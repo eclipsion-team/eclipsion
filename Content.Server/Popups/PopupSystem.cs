@@ -1,6 +1,5 @@
 using System.Globalization;
 using Content.Server._Crescent.Translator;
-using Content.Shared.CCVar;
 using Content.Shared.Popups;
 using Robust.Server.GameObjects;
 using Robust.Server.Player;
@@ -14,12 +13,9 @@ namespace Content.Server.Popups
     {
         [Dependency] private readonly IPlayerManager _player = default!;
         [Dependency] private readonly IConfigurationManager _cfg = default!;
-        [Dependency] private readonly INetConfigurationManager _netCfg = default!;
         [Dependency] private readonly ILocalizationManager _loc = default!;
         [Dependency] private readonly TransformSystem _xform = default!;
         [Dependency] private readonly RelocalizeSystem _relocalize = default!;
-
-        private readonly Dictionary<string, CultureInfo?> _cultures = new();
 
         public override void PopupCursor(string? message, PopupType type = PopupType.Small)
         {
@@ -164,20 +160,7 @@ namespace Content.Server.Popups
         // Eclipsion - players with another language get the popup rewritten in theirs
         private CultureInfo? CultureOf(ICommonSession session)
         {
-            var name = _netCfg.GetClientCVar(session.Channel, CCVars.PlayerLanguage);
-            if (name == _loc.DefaultCulture?.Name)
-                return null;
-
-            if (_cultures.TryGetValue(name, out var culture))
-                return culture;
-
-            // name is whatever the client sent, don't keep ones we don't have
-            if (Array.IndexOf(Content.Shared.Localizations.ContentLocalizationManager.Languages, name) < 0)
-                return null;
-
-            culture = new CultureInfo(name);
-            _cultures[name] = culture;
-            return culture;
+            return _relocalize.CultureOf(session);
         }
 
         private string Localize(string message, CultureInfo? culture)

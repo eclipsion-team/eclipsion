@@ -254,6 +254,11 @@ namespace Content.Shared.Examine
             return InRangeUnOccluded(originPos, other, range, predicate, ignoreInsideBlocker);
         }
 
+        protected virtual string Description(EntityUid entity)
+        {
+            return MetaData(entity).EntityDescription;
+        }
+
         public FormattedMessage GetExamineText(EntityUid entity, EntityUid? examiner)
         {
             var message = new FormattedMessage();
@@ -266,15 +271,16 @@ namespace Content.Shared.Examine
             var hasDescription = false;
 
             // Add an entity description if one is declared
-            if (!string.IsNullOrEmpty(EntityManager.GetComponent<MetaDataComponent>(entity).EntityDescription))
+            var description = Description(entity); // Eclipsion - server swaps it for the player language
+            if (!string.IsNullOrEmpty(description))
             {
                 try
                 {
-                    message.AddMarkupOrThrow(EntityManager.GetComponent<MetaDataComponent>(entity).EntityDescription);
+                    message.AddMarkupOrThrow(description);
                 }
                 catch (Exception _)
                 {
-                    message.AddText(EntityManager.GetComponent<MetaDataComponent>(entity).EntityDescription);
+                    message.AddText(description);
                 }
                 hasDescription = true;
             }

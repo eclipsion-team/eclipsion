@@ -1,4 +1,6 @@
+using System.Globalization;
 using System.Linq;
+using Content.Server._Crescent.Translator;
 using Content.Server.Verbs;
 using Content.Shared.Examine;
 using Content.Shared.Verbs;
@@ -12,6 +14,10 @@ namespace Content.Server.Examine
     public sealed class ExamineSystem : ExamineSystemShared
     {
         [Dependency] private readonly VerbSystem _verbSystem = default!;
+        [Dependency] private readonly RelocalizeSystem _relocalize = default!;
+
+        // Eclipsion - language of the player whose examine text is being built
+        private CultureInfo? _culture;
 
         private readonly FormattedMessage _entityNotFoundMessage = new();
         private readonly FormattedMessage _entityOutOfRangeMessage = new();
@@ -43,6 +49,15 @@ namespace Content.Server.Examine
             RaiseNetworkEvent(ev, session.Channel);
         }
 
+        protected override string Description(EntityUid entity)
+        {
+            var desc = base.Description(entity);
+            if (_culture == null)
+                return desc;
+
+            return _relocalize.Description(desc, _culture);
+        }
+
         private void ExamineInfoRequest(ExamineSystemMessages.RequestExamineInfoMessage request, EntitySessionEventArgs eventArgs)
         {
             var player = eventArgs.SenderSession;
@@ -65,11 +80,25 @@ namespace Content.Server.Examine
                 return;
             }
 
+            // Eclipsion - built in the player's language, otherwise this overwrites the client's own text with english
+            _culture = _relocalize.CultureOf(session);
             SortedSet<Verb>? verbs = null;
-            if (request.GetVerbs)
-                verbs = _verbSystem.GetLocalVerbs(entity, playerEnt, typeof(ExamineVerb));
+            FormattedMessage text;
+            try
+            {
+                text = _relocalize.InCulture(_culture, () =>
+                {
+                    if (request.GetVerbs)
+                        verbs = _verbSystem.GetLocalVerbs(entity, playerEnt, typeof(ExamineVerb));
 
-            var text = GetExamineText(entity, player.AttachedEntity);
+                    return GetExamineText(entity, player.AttachedEntity);
+                });
+            }
+            finally
+            {
+                _culture = null;
+            }
+
             RaiseNetworkEvent(new ExamineSystemMessages.ExamineInfoResponseMessage(
                 request.NetEntity, request.Id, text, verbs?.ToList()), channel);
         }

@@ -4,7 +4,11 @@ using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
+using Content.Shared.CCVar;
+using Content.Shared.Localizations;
 using Linguini.Syntax.Ast;
+using Robust.Shared.Configuration;
+using Robust.Shared.Player;
 using Linguini.Syntax.Parser;
 using Robust.Shared.ContentPack;
 using Robust.Shared.Prototypes;
@@ -18,6 +22,7 @@ public sealed class RelocalizeSystem : EntitySystem
     [Dependency] private readonly ILocalizationManager _loc = default!;
     [Dependency] private readonly IResourceManager _res = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private readonly INetConfigurationManager _netCfg = default!;
 
     private const string Source = "en-US";
     private const int MaxLength = 400;
@@ -43,6 +48,7 @@ public sealed class RelocalizeSystem : EntitySystem
     // culture -> key -> what the message needs from its variables
     private readonly Dictionary<string, Dictionary<string, Dictionary<string, VarUse>>> _targets = new();
     private readonly Dictionary<string, Dictionary<string, string>> _names = new();
+    private readonly Dictionary<string, Dictionary<string, string>> _descs = new();
     private readonly Dictionary<(string, string), string?> _cache = new();
 
     private enum VarUse { Any, Number, Text }
@@ -61,31 +67,56 @@ public sealed class RelocalizeSystem : EntitySystem
 
     public bool Ready => _state == 2;
 
+    private readonly Dictionary<string, CultureInfo> _cultures = new();
+
+    // null for english or a language we don't have
+    public CultureInfo? CultureOf(ICommonSession session)
+    {
+        var name = _netCfg.GetClientCVar(session.Channel, CCVars.PlayerLanguage);
+        if (name == _loc.DefaultCulture?.Name)
+            return null;
+
+        if (_cultures.TryGetValue(name, out var culture))
+            return culture;
+
+        // name is whatever the client sent, don't keep ones we don't have
+        if (Array.IndexOf(ContentLocalizationManager.Languages, name) < 0)
+            return null;
+
+        culture = new CultureInfo(name);
+        _cultures[name] = culture;
+        return culture;
+    }
+
+    // runs make() with the loc culture switched, english if the index isn't built yet
+    public T InCulture<T>(CultureInfo? culture, Func<T> make)
+    {
+        if (culture == null)
+            return make();
+
+        StartBuild();
+        var old = _loc.DefaultCulture;
+        if (_state != 2 || old == null || !_loc.HasCulture(culture))
+            return make();
+
+        try
+        {
+            _loc.DefaultCulture = culture;
+            return make();
+        }
+        finally
+        {
+            _loc.DefaultCulture = old;
+        }
+    }
+
     public bool TryRelocalize(string text, CultureInfo culture, out string result)
     {
         result = text;
         if (culture.Name == Source || string.IsNullOrWhiteSpace(text) || text.Length > MaxLength)
             return false;
 
-        // takes a second or two so do it in the background, text stays english until then
-        if (_state == 0)
-        {
-            _state = 1;
-            Task.Run(() =>
-            {
-                try
-                {
-                    BuildAll();
-                    _state = 2;
-                }
-                catch (Exception e)
-                {
-                    Log.Error($"relocalize index failed: {e}");
-                    _state = 3;
-                }
-            });
-        }
-
+        StartBuild();
         if (_state != 2)
             return false;
 
@@ -119,6 +150,44 @@ public sealed class RelocalizeSystem : EntitySystem
 
         result = done;
         return true;
+    }
+
+    // entity description from the prototypes, english text -> translated text
+    public string Description(string text, CultureInfo culture)
+    {
+        if (culture.Name == Source || string.IsNullOrWhiteSpace(text))
+            return text;
+
+        StartBuild();
+        if (_state != 2)
+            return text;
+
+        if (_descs.TryGetValue(culture.Name, out var descs) && descs.TryGetValue(text, out var desc))
+            return desc;
+
+        return TryRelocalize(text, culture, out var result) ? result : text;
+    }
+
+    private void StartBuild()
+    {
+        // takes a second or two so do it in the background, text stays english until then
+        if (_state == 0)
+        {
+            _state = 1;
+            Task.Run(() =>
+            {
+                try
+                {
+                    BuildAll();
+                    _state = 2;
+                }
+                catch (Exception e)
+                {
+                    Log.Error($"relocalize index failed: {e}");
+                    _state = 3;
+                }
+            });
+        }
     }
 
     private string? Translate(string text, CultureInfo culture, int depth)
@@ -283,6 +352,14 @@ public sealed class RelocalizeSystem : EntitySystem
     private void BuildAll()
     {
         var sw = System.Diagnostics.Stopwatch.StartNew();
+
+        // fill the engine entity cache in english now, later the culture gets swapped for a moment
+        // and anything looked up first during that would stay russian for everyone
+        foreach (var proto in _proto.EnumeratePrototypes<EntityPrototype>())
+        {
+            _ = proto.Name;
+        }
+
         Build();
 
         foreach (var lang in Content.Shared.Localizations.ContentLocalizationManager.Languages)
@@ -291,17 +368,29 @@ public sealed class RelocalizeSystem : EntitySystem
                 continue;
 
             var messages = new Dictionary<string, Pattern>();
+            var descs = new Dictionary<string, Pattern>();
             foreach (var resource in Parse(lang))
             {
                 foreach (var item in resource.Entries)
                 {
-                    if (item is AstMessage { Value: { } value } msg)
-                        messages.TryAdd(msg.Id.Name.ToString(), value);
+                    if (item is not AstMessage msg)
+                        continue;
+
+                    var id = msg.Id.Name.ToString();
+                    if (msg.Value is { } value)
+                        messages.TryAdd(id, value);
+
+                    foreach (var attr in msg.Attributes)
+                    {
+                        if (attr.Id.Name.ToString() == "desc")
+                            descs.TryAdd(id, attr.Value);
+                    }
                 }
             }
 
             _targets[lang] = Targets(messages);
             _names[lang] = Names(messages);
+            _descs[lang] = Descriptions(descs, messages);
         }
 
         Log.Info($"relocalize index: {_entries.Count} messages in {sw.ElapsedMilliseconds} ms");
@@ -539,6 +628,34 @@ public sealed class RelocalizeSystem : EntitySystem
             {
                 var id = parent?.CustomLocalizationID ?? $"ent-{proto.ID}";
                 if (!messages.TryGetValue(id, out var pattern))
+                    continue;
+
+                if (Plain(pattern, messages, 0) is { } text && !string.IsNullOrWhiteSpace(text))
+                    result[en] = text;
+                break;
+            }
+        }
+
+        return result;
+    }
+
+    // same walk as the engine does for .desc
+    private Dictionary<string, string> Descriptions(Dictionary<string, Pattern> descs, Dictionary<string, Pattern> messages)
+    {
+        var result = new Dictionary<string, string>();
+        foreach (var proto in _proto.EnumeratePrototypes<EntityPrototype>())
+        {
+            if (proto.Abstract)
+                continue;
+
+            var en = proto.Description;
+            if (string.IsNullOrWhiteSpace(en) || result.ContainsKey(en))
+                continue;
+
+            foreach (var parent in _proto.EnumerateParents<EntityPrototype>(proto.ID, true))
+            {
+                var id = parent?.CustomLocalizationID ?? $"ent-{proto.ID}";
+                if (!descs.TryGetValue(id, out var pattern))
                     continue;
 
                 if (Plain(pattern, messages, 0) is { } text && !string.IsNullOrWhiteSpace(text))
