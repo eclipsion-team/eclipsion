@@ -1,0 +1,10 @@
+ent-HeadChitinid = kitinid kafası
+ent-LeftArmChitinid = sol kitinid kolu
+ent-LeftFootChitinid = sol kitinid ayağı
+ent-LeftHandChitinid = sol kitinid eli
+ent-LeftLegChitinid = sol kitinid bacağı
+ent-RightArmChitinid = sağ kitinid kolu
+ent-RightFootChitinid = sağ kitinid ayağı
+ent-RightHandChitinid = sağ kitinid eli
+ent-RightLegChitinid = sağ kitinid bacağı
+ent-TorsoChitinid = kitinid gövdesi

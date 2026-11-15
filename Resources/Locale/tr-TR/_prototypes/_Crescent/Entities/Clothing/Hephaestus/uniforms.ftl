@@ -1,0 +1,14 @@
+ent-ClothingUniformJumpsuitHephAtmos = atmos teknisyeni tulumu
+    .desc = Hephaestus Heavy Industries'ten sözleşmeli atmos teknisyenlerinin giydiği bir üniforma
+ent-ClothingUniformJumpsuitHephCargoTech = kargo teknisyeni tulumu
+    .desc = Hephaestus Heavy Industries'ten sözleşmeli kargo teknisyenlerinin giydiği bir üniforma
+ent-ClothingUniformJumpsuitHephCargoTechAlt = kargo teknisyeni tulumu
+    .desc = Hephaestus Heavy Industries'ten sözleşmeli kargo teknisyenlerinin giydiği bir üniforma
+ent-ClothingUniformJumpsuitHephEngineer = mühendis tulumu
+    .desc = Hephaestus Heavy Industries'ten sözleşmeli mühendislerin giydiği bir üniforma
+ent-ClothingUniformJumpsuitHephEngineerApprentice = çırak mühendis tulumu
+    .desc = Hephaestus Heavy Industries'ten sözleşmeli mühendislik çıraklarının giydiği bir üniforma
+ent-ClothingUniformJumpsuitHephMiner = maden işçisi tulumu
+    .desc = Hephaestus Heavy Industries'ten sözleşmeli maden işçilerinin giydiği bir üniforma
+ent-ClothingUniformJumpsuitHephRoboticist = robotikçi tulumu
+    .desc = Hephaestus Heavy Industries'ten sözleşmeli robotikçilerin giydiği bir üniforma

@@ -1,0 +1,13 @@
+oracle-communard-demand-1 = Plan değiştirildi. Komün bir {$item} istiyor.
+oracle-communard-demand-2 = Kolektife bir {$item}. Senden herkesten istenmeyen hiçbir şey istenmiyor.
+oracle-communard-demand-3 = Bu vardiyanın kotası bir {$item}. Karşıla.
+oracle-communard-demand-4 = Bir {$item} getir. Lige teslim ettiğini, Lig aynı şekilde geri verir.
+oracle-communard-demand-5 = Komite oy verdi. Bir {$item}, en yakında kim duruyorsa ondan.
+oracle-communard-demand-6 = Bir {$item} esirgeyen işçi, onu tüm cepheden esirgemiş olur.
+oracle-communard-demand-7 = Burada lütuf yok ve hiçbiri sunulmuyor. Bir {$item} var ve ardından gelen erzak var.
+oracle-communard-demand-8 = Bir {$item}. Birlik zaten kendisine borçlu olunan şey için yalvarmaz.
+oracle-communard-demand-9 = Cephe senin tereddüdünü beklemez. Bir {$item}!
+oracle-communard-demand-10 = El koyma emri, bir {$item}. Vardiya komitene kaydet ya da etme. Hiçbir şey değişmez.
+oracle-communard-demand-11 = Kane Vaucelles'e kibarca sormadı. Bir {$item} getir.
+oracle-communard-demand-12 = Ortak stoka bir {$item}. Yağ zaten hepinize ait.
+oracle-communard-feedback = PLAN DUVARDA ASILI. NEDEN ONUN YERİNE BENİ OKUYORSUN?

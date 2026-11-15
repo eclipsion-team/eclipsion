@@ -1,0 +1,5 @@
+loadout-name-LoadoutHandsColorWhite = eldiven (boyanabilir)
+loadout-name-LoadoutHandsGlovesFingerlessWhite = parmaksız eldiven (boyanabilir)
+loadout-name-LoadoutHandsGlovesEvening = gece eldiveni (boyanabilir)
+loadout-name-LoadoutHandsGlovesEnviroglovesColor = çevre eldiveni (boyanabilir)
+loadout-name-LoadoutHandsGlovesEnviroglovesEvening = gece çevre eldiveni (boyanabilir)

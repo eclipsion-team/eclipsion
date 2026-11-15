@@ -1,0 +1,13 @@
+Hullrot: Eclipsion'a hoş geldin.
+
+Burası rol yapmanın ağır bastığı bir sunucu, raunt bazlı bir ölüm maçı değil. Bir şirket istasyonundaki yalnız bir mürettebat değilsin - rakip hiziplerin, gemilerin ve mürettebatların savaştığı, ticaret yaptığı ve hayatta kalmaya çalıştığı soğuk ve acımasız bir sınır bölgesi olan Taypan'da yaşayan bir insansın. Katılan herkes bu dünyayı birlikte kurar, o yüzden karakterini ve ortamı ciddiye al.
+
+Her şeyden önce: Rehberi aç (Numpad 0'a bas ya da oyun menüsündeki Rehber düğmesine tıkla) ve Kurallar bölümünü baştan sona oku. Orada hem sunucu kuralları hem de isyanı, rauntan kalıcı olarak çıkarmayı ve nefret söylemini anlatan Rol Yapma Kuralları var. Bir raunta katılmadan önce bunları bilmen beklenir.
+
+Bir hizibe ve o hizip içinde bir role aitsin. O rolü oyna, komuta zincirine uy ve karakterinden çıkma. Taypan tehlikelidir: öleceksin ve üzerindeki teçhizatı kaybedeceksin. Buna takılma - ortamın bir parçası.
+
+Sorun varsa mürettebatına yüz yüze ya da telsizden sor. Bir yöneticiye ihtiyacın olursa - örneğin birinin kuralları çiğnediğini düşünüyorsan - Escape > Yönetici Yardımı (ahelp) ile ekibe yaz.
+
+Saldırmak için tıklamak yerine Savaş Modu kullanıyoruz. Tuşunu aşağıdaki Kontroller bölümünde bulabilirsin. Kapalıyken kimseye zarar veremezsin, böylece kendi aletlerinle kendine vurmazsın.
+
+Hullrot: Eclipsion özgür bir yazılımdır ve GNU AGPLv3 lisansı altındadır. Oynadığın sunucunun kaynak kodunun tamamını alma hakkın var: https://github.com/eclipsion-team/eclipsion

@@ -1,0 +1,10 @@
+ent-CrimeAssistCartridge = suç yardımcısı kartuşu
+    .desc = Suçları tespit etmeye ve uygun cezayı görmeye yardımcı olan bir kartuş.
+ent-MailMetricsCartridge = posta ölçüm kartuşu
+    .desc = Posta teslimatlarıyla ilgili istatistikleri takip eden bir kartuş.
+ent-NanoChatCartridge = NanoChat kartuşu
+    .desc = Başkalarına mesaj atmanı sağlar!
+ent-SecWatchCartridge = güvenlik takip kartuşu
+    .desc = Şu anda aranan kişilerin durumunu takip eden bir kartuş.
+ent-StockTradingCartridge = BorsaTicareti kartuşu
+    .desc = Galaksiler arası borsayı takip eden bir kartuş.

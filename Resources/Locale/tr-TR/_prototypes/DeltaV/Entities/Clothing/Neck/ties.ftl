@@ -1,0 +1,12 @@
+ent-ClothingNeckTieBlack = siyah kravat
+    .desc = Kömür karası bir kravat.
+ent-ClothingNeckTieBlue = mavi kravat
+    .desc = Gök mavisi bir kravat.
+ent-ClothingNeckTieBrown = kahverengi kravat
+    .desc = Çikolata kahvesi bir kravat.
+ent-ClothingNeckTieChem = kimya kravatı
+    .desc = Güvenlik turuncusu bir kravat.
+ent-ClothingNeckTieGreen = yeşil kravat
+    .desc = Çimen yeşili bir kravat.
+ent-ClothingNeckTieWhite = beyaz kravat
+    .desc = Fildişi beyazı bir kravat.

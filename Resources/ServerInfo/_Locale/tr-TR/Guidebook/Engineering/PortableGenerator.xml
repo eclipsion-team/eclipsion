@@ -1,0 +1,43 @@
+<Document>
+  # Taşınabilir Jeneratörler
+
+  Güce mi ihtiyacın var? Çalışan motor yok mu? "P.A.C.M.A.N." serisi taşınabilir jeneratörler imdadına yetişir.
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="S.U.P.E.R.P.A.C.M.A.N." />
+  </Box>
+
+  # Küçük Kardeş
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="WeldingFuelTank" />
+  </Box>
+
+  J.R.P.A.C.M.A.N. istasyonun dört bir yanında bakım tünellerinde bulunabilir ve güç sorunları olduğunda mürettebatın kendi başına kurması için idealdir.
+  Kurulumu inanılmaz kolaydır: bir [color=green]AG[/color] güç kablosunun üstüne İngiliz anahtarıyla sabitle, biraz kaynak yakıtı ver ve çalıştır.
+
+  İstasyonda bol miktarda kaynak yakıtı bulunmalıdır. Sıkışırsan büyük tanklardan bir gazoz kutusu ya da su şişesiyle bile biraz aktarabilirsin. Sadece önce gazoz kutusunu boşaltmayı unutma, gazozu yakıt olarak sevdiğini sanmıyorum.
+
+  # Büyükler
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="SheetPlasma" />
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="S.U.P.E.R.P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="SheetUranium" />
+  </Box>
+
+  (S.U.P.E.R.)P.A.C.M.A.N., mühendisliğin gelişmiş güç senaryolarında kullanması için tasarlanmıştır: daha büyük motorları ilk çalıştırmak, departmanlara güç vermek ve benzeri.
+
+  S.U.P.E.R.P.A.C.M.A.N. daha büyük bir güç çıkışına ve azami çıkışta daha uzun çalışma süresine sahiptir, ama düşük çıkışlarda daha az verimli çalışır.
+
+  Doğrudan [color=yellow]OG[/color] ya da [color=orange]YG[/color] güç kablolarına bağlanırlar ve esneklik için aralarında geçiş yapabilirler.
+
+  S.U.P.E.R.P.A.C.M.A.N ve P.A.C.M.A.N yakıt olarak sırasıyla uranyum levha ve plazma levha gerektirir.
+</Document>

@@ -22,7 +22,7 @@
             <LineEdit Name="AddressBox"
                       Access="Public"
                       Text="localhost"
-                      PlaceHolder="server address:port"
+                      PlaceHolder="{Loc 'hrtr-ui-server-address'}"
                       HorizontalExpand="True" />
         </GridContainer>
         <Button Name="DirectConnectButton"

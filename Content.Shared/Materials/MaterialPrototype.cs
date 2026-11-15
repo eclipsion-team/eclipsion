@@ -1,6 +1,7 @@
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Array;
 using Robust.Shared.Utility;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Materials
 {
@@ -31,8 +32,14 @@ namespace Content.Shared.Materials
         [DataField]
         public EntProtoId? StackEntity;
 
-        [DataField]
-        public string Name = string.Empty;
+        [DataField("name")]
+        private string _name = string.Empty;
+
+        public string Name
+        {
+            get => ProtoLoc.Get("material", ID, "name", _name);
+            set => _name = value;
+        }
 
         /// <summary>
         /// Locale id for the unit of this material.

@@ -1,0 +1,49 @@
+<Document>
+# Kontroller
+
+<Box Orientation="Vertical">Tuş atamalarını istediğin zaman buradan değiştirebilirsin:</Box>
+<Box Orientation="Vertical"><CommandButton Text="ui-options-tab-controls" Command="options 1"/></Box>
+
+## Temel kontroller
+WASD ile yürümeyi zaten bildiğini kibarca varsayacağız.
+Bunun ötesinde SS14'te, önem sırasına göre dizilmiş bir avuç temel etkileşim vardır:
+
+- Eşyaları almak ve düğmeler ya da bilgisayarlar gibi nesneleri etkinleştirmek için [color=#a4885c][keybind="Use"/][/color], eşyaları etkinleştirmek için [color=#a4885c][keybind="ActivateItemInWorld"/][/color]. Bazı nesnelerde alternatif etkileşimleri tetiklemek için bunu yaparken [color=#a4885c]alt[/color] tuşuna da basabilirsin.
+- Elinde tuttuğun eşyaları sırasıyla [color=#a4885c][keybind="ActivateItemInHand"/][/color] ve [color=#a4885c][keybind="AltActivateItemInHand"/][/color] ile hızlıca etkinleştirebilirsin.
+- Bağlam menüsünü açmak için [color=#a4885c][keybind="UIRightClick"/][/color]. Sonra bir girdiye dünyada yaptığın gibi sol tıklayabilir ya da bir nesneyle daha karmaşık yollarla etkileşim kurmanı sağlayan eylem menüsünü açmak için yeniden sağ tıklayabilirsin.
+- Nesneleri incelemek, adlarını ve ayrıntılı (çoğu zaman da esprili) açıklamalarını görmek için [color=#a4885c][keybind="ExamineEntity"/][/color] kullanabilirsin.
+
+Bu kontrolleri aşağıdaki maymunla hızlıca deneyebilirsin (not: ona tıklamak yalnızca oyun içinde çalışır, lobide çalışmaz); ayrıca bu rehberin herhangi bir yerinde sana bir varlık gösterilirse, [color=#a4885c][keybind="ExamineEntity"/] ile incelemek her zaman çalışır[/color]:
+
+
+<GuideEntityEmbed Entity="MobGuidebookMonkey" Interactive="True" Caption=""/>
+
+## Envanter
+Eşyaları envanterinde ve kaplar arasında taşımak için eşyaya (ya da eşyanın adına) tıklayarak onu aktif eline alabilir, sonra gitmesini istediğin yere (HUD'undaki bir yuvaya ya da kaba) tıklayabilirsin.
+
+Ellerindeki eşyalardan bir seferde yalnızca biri aktiftir; o an kullandığın şeyler arasında geçiş yapmak için aktif elini değiştirmek üzere klavyende [color=#a4885c][keybind="SwapHands"/][/color] tuşuna basabilirsin.
+
+Envanterindeki kapları açmak da kolaydır: ya eşyanın üzerine gelip [color=#a4885c][keybind="ActivateItemInWorld"/][/color] ile etkinleştir ya da bulunduğu yuvanın sağ alt köşesindeki çanta simgesine tıkla.
+
+Bir kabı açtığında, kabın içindekileri ve bir şeyler alabilmek için ne kadar boş yeri olduğunu gösteren bir pencere açılır.
+Tüm eşyaların atanmış bir boyutu vardır; bazıları çoğu ya da tüm kaplara sığmayacak kadar büyüktür.
+
+Eşyaları bırakmak için [color=#a4885c][keybind="Drop"/][/color], onları daha şiddetli bırakmak (fırlatmak olarak da bilinir) için [color=#a4885c][keybind="ThrowItemInHand"/][/color] tuşuna basabilirsin.
+
+Envanterini yönetmenin biraz daha gelişmiş bir yolu [color=#a4885c][keybind="SmartEquipBackpack"/][/color] kullanmaktır. Aktif elin boşsa bu kısayol çantana en son konan eşyayı çıkarır. Elinde bir eşya varsa aynı kısayol o eşyayı çantana koyar.
+[color=#a4885c][keybind="SmartEquipBelt"/][/color] tamamen aynı şekilde çalışır, ama depolama olarak kemerini kullanır.
+
+## Eylemler
+HUD'unun solunda, yapabileceğin çeşitli eylemleri gösteren bir çubuk vardır.
+Ne olduğunu ve nasıl çalıştığını anlatan adını ve açıklamasını görmek için her birinin üzerine gelebilirsin.
+Bir eylemi çağırmak için ona tıklayabilir ya da tıklamadan çağırmak için istediğin zaman bir sayı tuşuna basabilirsin.
+
+Eylemlerini yeniden düzenlemek için onları başka yuvalara sürükleyip bırak, kaldırmak için sağ tıkla ve onları (yeniden) eklemek üzere bir menü açmak için çubuğun üstündeki dişli simgesine bas.
+Toplam 10 eylem sayfan vardır ve aralarında [color=#a4885c]shift-(sayı)[/color] ile geçiş yapabilirsin.
+Ayrıca eylem çubuğunun değiştirilmesini önlemek için kilit simgesine basabilirsin.
+
+## Hareket
+Hareketini değiştirebilecek epey şey var; en önemlileri kaymak (genellikle kaçınmak için [color=#a4885c]shift[/color] ile yürümen gerekir) ve yerçekiminin olmamasıdır.
+Kaymak seni sadece kısa bir süre sersemletir, ama istasyon dışındaysan ve en yakın duvardan ya da katı yapıdan yaklaşık 1,5 metreden fazla uzaklaşırsan yerçekimsizlik ölümcül olabilir; tutunacak yerini kaybeder ve bir şey fırlatmadan artık hareket edemezsin.
+
+</Document>

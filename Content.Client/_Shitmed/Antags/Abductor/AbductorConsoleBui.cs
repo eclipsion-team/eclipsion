@@ -50,7 +50,7 @@ public sealed class AbductorConsoleBui : BoundUserInterface
         if (_window != null) return;
         _window = new AbductorConsoleWindow();
         _window.OnClose += Close;
-        _window.Title = "console";
+        _window.Title = Loc.GetString("hrtr-abductor-console");
 
         _window.TeleportTabButton.OnPressed += _ => View(ViewType.Teleport);
 

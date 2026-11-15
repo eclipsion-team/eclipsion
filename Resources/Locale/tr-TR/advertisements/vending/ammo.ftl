@@ -1,0 +1,10 @@
+advertisement-ammo-1 = Kurtuluş İstasyonu: Silah hakkına dair her şey için tek adresiniz!
+advertisement-ammo-2 = Bugün bir vatansever ol, bir silah al!
+advertisement-ammo-3 = Ucuz fiyatlara kaliteli silahlar!
+advertisement-ammo-4 = Kızıl olmaktansa ölü olmak iyidir!
+advertisement-ammo-5 = Astronot gibi süzül, mermi gibi sok!
+advertisement-ammo-6 = Silah hakkını bugün kullan!
+advertisement-ammo-7 = Silahlar insan öldürmez, ama sen öldürebilirsin!
+advertisement-ammo-8 = Silahların varken sorumluluğa kimin ihtiyacı var?
+advertisement-ammo-9 = İnsan öldürmek eğlencelidir!
+advertisement-ammo-10 = Git, kurşunla hepsini!

@@ -1,0 +1,10 @@
+generic-not-available-shorthand = Yok
+generic-article-a = bir
+generic-article-an = bir
+generic-unknown = bilinmiyor
+generic-unknown-title = Bilinmiyor
+generic-error = hata
+generic-invalid = geçersiz
+generic-hours = saat
+generic-playtime-title = Oynama Süresi
+generic-confirm = Onayla

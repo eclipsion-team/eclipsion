@@ -1,0 +1,12 @@
+ent-ClothingModsuitBootsInquisitory = Engizisyon mod giysisi botları
+    .desc = Engizisyon mod giysisi için son teknoloji bir çift manyetik bot. Giysiye güç verildiği sürece takanı yavaşlatmazlar.
+ent-ClothingModsuitChestplateInquisitory = Engizisyon mod giysisi göğüslüğü
+    .desc = NanoTrasen tarafından Engizisyon Mod giysisi için tasarlanmış son teknoloji bir göğüslük. Ekipman yükünü azaltmak için güçlü servolar içerir.
+ent-ClothingModsuitGauntletsInquisitory = Engizisyon mod giysisi zırh eldivenleri
+    .desc = Engizisyon mod giysisi için yapılmış bir çift zırh eldiveni.
+ent-ClothingModsuitHelmetInquisitory = Engizisyon mod giysisi kaskı
+    .desc = NanoTrasen tarafından Engizisyon mod giysisi için tasarlanmış son teknoloji bir kask. Dahili HUD içerir.
+ent-ClothingModsuitInquisitory = Engizisyon mod giysisi kontrolü
+    .desc = Bir Engizisyon mod giysisinin ana kontrolcüsü.
+ent-SuitStorageInquisitory = giysi saklama ünitesi
+    .desc = Uzay giysilerini saklamak için yapılmış süslü, yüksek teknolojili bir saklama ünitesi.

@@ -1,0 +1,16 @@
+ent-ClosetChefFilled = aşçının dolabı
+    .desc = Yemek servisi kıyafetleri ve fare kapanları için bir saklama ünitesi.
+ent-ClosetJanitorBombFilled = hademe bomba giysisi dolabı
+    .desc = Hademelerin patlamaya karşı koruyucu giysileri için bir saklama ünitesi.
+ent-ClosetJanitorFilled = temizlik dolabı
+    .desc = Hademe kıyafetleri ve teçhizatı için bir saklama ünitesi.
+ent-ClosetLegalFilled = hukuk dolabı
+    .desc = Mahkeme salonu kıyafetleri ve eşyaları için bir saklama ünitesi.
+ent-LockerBartenderFilled = barmenin dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-LockerBoozeFilled = içki deposu
+    .desc = Barmenin içkileri sakladığı yer.
+ent-LockerBotanistFilled = botanikçinin dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-LockerBotanistLoot = botanikçinin dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.

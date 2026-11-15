@@ -1,0 +1,14 @@
+ent-CMMMainframeConsole = Gliess Komuta Konsolu
+    .desc = Gözetleme, diplomasi, uyarı, pazar ve duyuru konsollarını her biri kendi sekmesinde olmak üzere tek ekranda toplayan bir fraksiyon komuta terminali. Verildiği fraksiyona kilitlidir.
+ent-DSMMainframeConsole = İmparatorluk Komuta Konsolu
+    .desc = Gözetleme, diplomasi, uyarı, pazar ve duyuru konsollarını her biri kendi sekmesinde olmak üzere tek ekranda toplayan bir fraksiyon komuta terminali. Verildiği fraksiyona kilitlidir.
+ent-NCWLMainframeConsole = İşçi Birliği Komuta Konsolu
+    .desc = Gözetleme, diplomasi, uyarı, pazar ve duyuru konsollarını her biri kendi sekmesinde olmak üzere tek ekranda toplayan bir fraksiyon komuta terminali. Verildiği fraksiyona kilitlidir.
+ent-SHIMainframeConsole = Shinohara Komuta Konsolu
+    .desc = Gözetleme, diplomasi, uyarı, pazar ve duyuru konsollarını her biri kendi sekmesinde olmak üzere tek ekranda toplayan bir fraksiyon komuta terminali. Verildiği fraksiyona kilitlidir.
+ent-SRMMainframeConsole = Av Komuta Konsolu
+    .desc = Gözetleme, diplomasi, uyarı, pazar ve duyuru konsollarını her biri kendi sekmesinde olmak üzere tek ekranda toplayan bir fraksiyon komuta terminali. Verildiği fraksiyona kilitlidir.
+ent-TAPMainframeConsole = Aileler Komuta Konsolu
+    .desc = Gözetleme, diplomasi, uyarı, pazar ve duyuru konsollarını her biri kendi sekmesinde olmak üzere tek ekranda toplayan bir fraksiyon komuta terminali. Verildiği fraksiyona kilitlidir.
+ent-TFSCMainframeConsole = TFCF Komuta Konsolu
+    .desc = Gözetleme, diplomasi, uyarı, pazar ve duyuru konsollarını her biri kendi sekmesinde olmak üzere tek ekranda toplayan bir fraksiyon komuta terminali. Verildiği fraksiyona kilitlidir.

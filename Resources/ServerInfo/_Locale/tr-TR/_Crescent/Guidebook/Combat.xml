@@ -1,0 +1,44 @@
+<Document>
+[head=2][color=#e8b04b]Gemi Muharebesi[/color][/head]
+
+Gemi silahları gemileri, istasyonları ve diğer oyuncuları neredeyse hiç uyarı vermeden yok edebilir. Ateş etmeden önce hedefini, komuta zincirini ve [textlink="Rol Yapma Kuralları" link="RoleplayRules"]'nı teyit et. Oyun içi düşmanlık asla sunucu kurallarının önüne geçmez.
+
+[head=3][color=#e8b04b]Taretler ve hedefleme konsolları[/color][/head]
+
+<Box>
+<GuideEntityEmbed Entity="WeaponTurretPDT"/>
+<GuideEntityEmbed Entity="BaseWeaponTurretSolaris"/>
+</Box>
+
+Taret silahları silah yuvalarına monte edilir ve bir hedefleme konsoluyla kontrol edilir. İstediğin silahı ya da silah grubunu seç, mühimmatını ve hazır olup olmadığını kontrol et, sonra taktik ekranda bir hedef seç. Seçilen silahlar geminin IFF ekranında vurgulanır.
+
+[bold]IFF[/bold], Dost ya da Düşman Tanımlama demektir. Temasları tanımlamaya yardım eder ama ateş izni değildir: gemiler kayıtsız, ele geçirilmiş, kılık değiştirmiş ya da yanlış tanımlanmış olabilir. Önemli temasları mümkünse telsizden teyit et.
+
+[head=3][color=#e8b04b]Sabit silahlar[/color][/head]
+
+<Box>
+<GuideEntityEmbed Entity="ShuttleGunPlasmaRepeater"/>
+<GuideEntityEmbed Entity="ShuttleGunMissileRack"/>
+</Box>
+
+Sabit silahlar gövdeyle aynı yöne bakar ve mekik konsolundan ya da bağlı kontrollerden yönetilebilir. Taretin kapsama alanından feragat edip doğrudan ileri ateş sunarlar. Muharebeden önce güçlerini, mühimmatlarını, atış açılarını ve kontrol yöntemlerini teyit et; bu ayrıntıları dost bir rıhtıma yanaşırken keşfetme.
+
+[head=3][color=#e8b04b]Silah yuvaları[/color][/head]
+
+<Box>
+<GuideEntityEmbed Entity="AAAHardpointLargeMissile"/>
+<GuideEntityEmbed Entity="AAAHardpointMediumBallistic"/>
+</Box>
+
+Silah yuvaları uyumlu taret silahlarını gemiye bağlar. Boyutları ve silah türleri, nelerin takılabileceğini sınırlar. Çoğu gövdenin parçasıdır ve gemiler arasında öylece taşınamaz; bir tareti söküp değiştirmeden önce deneyimli bir mühendise danış.
+
+[head=3][color=#e8b04b]Kalkanlar ve güç[/color][/head]
+
+<Box>
+<GuideEntityEmbed Entity="ShieldEmitterMedium"/>
+</Box>
+
+Saptırıcı yayıcılar mermileri ve patlamaları durdurmak için geminin gücünü kullanır. Hasarlı bir kalkan toparlanırken güç tüketir; aşırı yüklenmiş ya da yetersiz beslenen bir kalkan iticileri, silahları, yaşam desteğini ya da diğer sistemleri güçsüz bırakabilir. Çöken bir kalkanı tekrar tekrar zorla açmak yerine güç şebekesini izle ve mühendislikle koordine ol.
+
+[color=#8fc98a]Rıhtımdan ayrılmadan önce bir pilot, topçu, mühendis ve telsiz kanalı belirle. İletişim kuran bir mürettebat çok daha tehlikelidir ve yanlış hedefi vurma ihtimali çok daha düşüktür.[/color]
+</Document>

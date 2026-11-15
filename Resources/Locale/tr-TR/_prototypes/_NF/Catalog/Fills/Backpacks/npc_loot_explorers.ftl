@@ -1,0 +1,14 @@
+ent-ClothingBackpackExplorerBoss = kaşif paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackExplorerMeleeT1 = kaşif paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackExplorerMeleeT2 = kaşif paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackExplorerMeleeT3 = kaşif paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackExplorerRangedT1 = kaşif paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackExplorerRangedT2 = kaşif paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackExplorerRangedT3 = kaşif paketi
+    .desc = Ganimet kutusu mu? Burada mı?

@@ -1,0 +1,65 @@
+<Document>
+
+  <GuideEntityEmbed Entity="Supermatter" Caption="" Margin="0"/>
+
+  # Süpermadde Motoru
+
+  Demek bu zorluğa göğüs germeye ve Süpermadde Motorunu kurmaya karar verdin? Önce ana Süpermadde kristaline kısaca bir göz atalım.
+
+  Başlıca özelliği, tesla bobinleri aracılığıyla istasyona güç vermek için kullanılan elektrik arkları yaymasıdır.
+
+  Yan etkileri arasında radyasyon yayma, sıcak oksijen ve plazma salma, çevresindeki havayı ısıtma ve yeterince büyük bir hata yaparsan patlayıp bir kara deliğe ya da enerji topuna dönüşerek bütün istasyonu yutma vardır.
+
+  Başlangıçta etkisizdir, ama bir nesne ya da mermiyle vurulması onu etkinleştirir ve yukarıda bahsedilen özelliklerin neredeyse tamamını sergilemeye başlar.
+
+  ## Uyarı Sözleri
+
+  1. Süpermadde kristali [color=red]ÇOK TEHLİKELİDİR[/color]. Kristali etkinleştirmek, Süpermadde tabanlı herhangi bir güç düzeneğini kurmanın son adımı olmalıdır!
+
+  2. [color=red]RADYASYON GİYSİNİ GİY[/color].
+
+  3. Süpermadde düzeneğinin büyük kısmı, Süpermadde odasını soğutmak için tasarlanmış bir gaz döngüsünü içerir. Lütfen gazlar ve atmosfer özellikleri hakkında en azından biraz bilgi sahibi ol.
+
+  4. Süpermaddeye çarpan her şey [color=red]temelden yok edilir[/color]. [color=red]Ona dokunma[/color]. Bu, odanın kapısını kaynakla ve sürgüle demektir.
+
+  ## Gaz Etkileşimleri
+
+  İşte en az tehlikeliden en tehlikeliye tüm gazların listesi.
+
+  1. [color=#bffffe]Frezon[/color]. Süpermaddeyi soğutmanın yanı sıra temelde güç ve atık üretimini durdurur; Süpermadde delaminasyona yakınsa ve onu hızla kapatman gerekiyorsa işe yarayabilir.
+
+  2. [color=#c20000]Azot[/color]. N2, çoğu Süpermadde düzeneğinin yalnızca onunla çalıştığı temel gazdır ve kurulumu çok basittir. Isıdan güç üretimini sönümler ve SM'nin püskürttüğü plazma miktarını azaltır; saçma bir şey yapmaya çalışmıyorsan iyidir.
+
+  3. [color=#b16d6d]Diazot monoksit[/color]. Kristalin ısı direncini güçlendirerek normalden çok daha sıcak düzeneklere izin verir. Ancak yüksek sıcaklıklarda Azot ve Oksijene ayrışır. N2 iyi olsa da O2 kesinlikle değildir. Bu O2 ayrıca Plazmayla tepkimeye girerek Trityum ve ardından bir Trityum yangını oluşturur.
+
+  4. [color=#62d5ca]Oksijen[/color]. Atık gaz miktarını ya da sıcaklığı aktif olarak artırmadan güç aktarımına destek sağlar. Kullanması oldukça risklidir, çünkü soğutma döngüsündeki herhangi bir aksaklık kısa sürede kristal odasında bir plazma yangınına yol açar. Sadece yüksek bir O2 yoğunluğu bile kristali etkinleştirir ve sürekli güç verir.
+
+  5. [color=#19b348]Amonyak[/color]. Isı cezasına küçük bir bedelle güç üretimini biraz artırır.
+
+  6. [color=#979797]Karbondioksit[/color]. Düşük yoğunluklarda kristalin güç üretimini artırır. Yüksek yoğunluklarda kristalin enerjisini son derece yüksek seviyelere çıkarır. Kötü yönetim ve yetersiz ya da düpedüz kötü hazırlıkla sonunda güvenli enerji seviyelerini aşar ve bir yük delaminasyonu başlatır; sonunda bir Tesla topuna dönüşüp patlayana kadar elektrik arkları ve anomaliler üretir.
+
+  [color=red]7[/color]. [color=#ff9d00]Plazma[/color]. Oksijene çok benzer ama daha yüksek bir güç artışının yanı sıra çok daha yüksek bir atık ve ısı cezası getirir. Bu gazın ürettiği aşırı basınç ve gaz hacimlerinin boruları tıkaması ve odayı aşırı ısıtması çok olasıdır.
+
+  [color=red]8[/color]. [color=#08a800]Trityum[/color]. Süpermaddenin güç üretimini 3 katına kadar artırır, ama küçük bir sorunu var. Tehlikelidir. Çok tehlikelidir. Trityum korkunç derecede huysuz ve ürkek bir gazdır. Isı seviyesine Plazma kadar zararlı olmasa da (ucu ucuna), tüm gazlar arasında en kötü ikinci ısı kapasitesine sahiptir; Plazma ise en yüksek ikinciye. Bu, Plazmanın yeterli soğutmayla uslu tutulabileceği, Trityumun ise güvenli bir uzay döngüsünden hevesle yanan bir cehennem ateşine dönüşeceği anlamına gelir. Buna büyük miktarda Oksijen üretimi yan ürününü de ekle (yalnızca Trityuma özgü değil, Plazma motorunda da sorundur), elinde bir trityum yangını ve çok sıcak bir kristal olur. Atmosfer ve Süpermadde konusunda çok sağlam bir anlayışın yoksa ve yaratıcı olmaya hazır değilsen bu gazı kullanma.
+
+  ## Süpermaddeye pratik rehber
+
+  Şimdi az önce okuduğun her şeyi unut ve var olan en temel döngüyü kurmaya koyul: Azot döngüsü.
+
+  Atmosfer düzeneği en temel hâliyle şöyle görünmelidir:
+
+  (Görseller için yeterli bütçemiz yoktu, işte metin hâli)
+
+  1. Azot, bir taraftan pasif menfezlerle odaya pompalanır
+
+  2. Diğer taraftan Sifon modunda ayarlanmış temizleyiciler kullanılarak tüm gazlar odadan dışarı pompalanır.
+
+  3. Çıkış filtrelenir, soğutulur ve fazla azot ya uzaya yönlendirilir ya da yeniden girişe döndürülür.
+
+  Temelde bu kadar. Umarım bu örnekten en azından bir şey anlamışsındır. Şimdi işe koyul!
+
+  ## Deney
+
+  Süpermadde kristalini kullanarak elektrik üretmenin en verimli yolunu bulmadıysan gerçek bir mühendis sayılmazsın, değil mi?
+
+</Document>

@@ -1,0 +1,12 @@
+ent-NpcStationAiApproacher = yaklaşıcı çekirdek
+    .desc = Orada tehditkâr bir şekilde duruyor.
+ent-NpcStationAiAttacker = saldırgan çekirdek
+    .desc = Sana ateş ediyor.
+ent-NpcStationAiRammer = koçbaşı çekirdek
+    .desc = Buna bakıyor olmanın burasının güvenli olmadığı anlamına geldiğini hissediyorsun.
+ent-NpcStationAiRammerSmart = koçbaşı çekirdek
+    .desc = Buna bakıyor olmanın burasının güvenli olmadığı anlamına geldiğini hissediyorsun.
+ent-SpawnMobApproacherCore = yaklaşıcı çekirdek oluşturucu
+ent-SpawnMobAttackerCoreSmart = saldırgan çekirdek oluşturucu
+ent-SpawnMobRammerCore = koçbaşı çekirdek oluşturucu
+ent-SpawnMobRammerCoreSmart = akıllı koçbaşı çekirdek oluşturucu

@@ -1,0 +1,14 @@
+ent-ClothingHeadHatDraugr = draugrun savaş mantosu
+    .desc = Nişanlı bir kabile savaşçısı için baş mantosu ve sargısı.
+ent-ClothingHeadHatServile = köle hizmetkârın baş sargısı
+    .desc = Acemi bir kabile savaşçısı için baş sargısı.
+ent-ClothingHeadHelmetHardsuitArabet = arabetin zırhlı giysi kaskı
+    .desc = Kırılgan kafatasın için uzaya dayanıklı koruma.
+ent-ClothingHeadHelmetHardsuitDraugr = draugrun dış miğferi
+    .desc = Kırılgan kafatasın için uzaya dayanıklı koruma.
+ent-ClothingHeadHelmetHardsuitIzdari = kuşak yolcusunun zırhlı giysi kaskı
+    .desc = Kırılgan kafatasın için uzaya dayanıklı koruma.
+ent-ClothingHeadHelmetHardsuitThukker = thukkerin mühendislik zırhlı giysi kaskı
+    .desc = Kırılgan kafatasın için uzaya dayanıklı koruma.
+ent-ClothingHeadHelmetIzdariEVA = kuşak yolcusunun yumuşak giysi kaskı
+    .desc = Bir Izdari kuşak yolcusunun EVA kaskı.

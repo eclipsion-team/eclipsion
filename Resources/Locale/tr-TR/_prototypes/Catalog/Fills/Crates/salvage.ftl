@@ -1,0 +1,10 @@
+ent-CratePartsT3 = 3. seviye parça sandığı
+    .desc = Makineleri yükseltmek için rastgele 5 adet 3. seviye parça içerir.
+ent-CratePartsT3T4 = 3/4. seviye parça sandığı
+    .desc = Makineleri yükseltmek için rastgele 5 adet 3. veya 4. seviye parça içerir.
+ent-CratePartsT4 = 4. seviye parça sandığı
+    .desc = Makineleri yükseltmek için rastgele 5 adet 4. seviye parça içerir.
+ent-CrateSalvageAssortedGoodies = sandık
+    .desc = Eşyalar için büyük bir konteyner.
+ent-CrateSalvageEquipment = kurtarma ekipmanı sandığı
+    .desc = Cesurlar için.

@@ -1,0 +1,14 @@
+ent-ModsuitBoots = MOD botları
+    .desc = MOD yapımında kullanılan bir parça.
+ent-ModsuitChestplate = MOD göğüslüğü
+    .desc = MOD yapımında kullanılan bir parça.
+ent-ModsuitCoreStandard = MOD standart çekirdeği
+    .desc = Sprout gezegeninin en verimli, en bereketli bölgelerinde Kalpçiçeği olarak bilinen bir kristal yetişir. Bu nadir, organik piezoelektrik kristaller, görünüşleri tam olarak bir Eterealin kalbine benzediği için Eterealların sanatçı kastları için inanılmaz kültürel öneme sahiptir. Giysindekinin hangisi olduğu belirsiz, ama her hâlükârda bir Modüler Dış Giyim Cihazı için dahili güç kaynağı olarak yeniden kullanılmış.
+ent-ModsuitGauntlets = MOD zırh eldivenleri
+    .desc = MOD yapımında kullanılan bir parça.
+ent-ModsuitHelmet = MOD kaskı
+    .desc = MOD yapımında kullanılan bir parça.
+ent-ModsuitPlatingExternal = MOD standart dış kaplama
+    .desc = MOD yapımında kullanılan bir parça.
+ent-ModsuitShell = MOD kabuğu
+    .desc = MOD yapımında kullanılan bir parça.

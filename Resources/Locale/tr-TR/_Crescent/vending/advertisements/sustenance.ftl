@@ -1,0 +1,9 @@
+advertisement-shi-sustenance-1 = Shinohara Heavy Industries. Sektörü, her seferinde bir tayınla besliyoruz.
+advertisement-shi-sustenance-2 = Kompakt askeri beslenme. Görev seni nereye götürürse götürsün, yemeye hazır.
+advertisement-shi-sustenance-3 = Üniforman değişebilir. Tayın tedarikçinin değişmesi gerekmez.
+advertisement-shi-sustenance-4 = Önünde uzun bir devriye mi var? SHI saha tayınlarından stok yap.
+advertisement-shi-sustenance-5 = Tersaneden cepheye, Shinohara seni tok tutar.
+advertisement-shi-sustenance-6 = Sektördeki her bayrağa hizmet ediyoruz. Kredilerini hazır tut.
+thankyou-shi-sustenance-1 = Shinohara Heavy Industries'i tercih ettiğin için teşekkürler.
+thankyou-shi-sustenance-2 = Tayınlar alındı. İyi yolculuklar, müşteri.
+thankyou-shi-sustenance-3 = Saha ikmalini en yakın SHI otomatından yenilemeyi unutma.

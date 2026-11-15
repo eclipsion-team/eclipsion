@@ -18,4 +18,8 @@ public sealed partial class NpcIffComponent : Component
     /// </summary>
     [ViewVariables]
     public EntityUid? SquadLeader;
+
+    // mercenaries: rounds only hit who it was set on, bystanders in the way get nothing
+    [DataField]
+    public bool HitsOnlyHostiles;
 }

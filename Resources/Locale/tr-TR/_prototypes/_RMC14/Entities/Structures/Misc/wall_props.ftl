@@ -1,0 +1,14 @@
+ent-RMCWallPropBloodWall = kan
+ent-RMCWallPropBloodWallAlt = kan
+ent-RMCWallPropBloodWallFloor = kan
+ent-RMCWallPropDeadPilot = başı kesilmiş Weston-Yamada Pilotu
+    .desc = Bir Weston-Yamada Pilotundan geriye kalanlar. Başının tamamı yok. Nereye yuvarlandı acaba?...
+ent-RMCWallPropDeadPilotAlt = başı kesilmiş Weston-Yamada Pilotu
+    .desc = Bir Weston-Yamada Pilotundan geriye kalanlar. Başının tamamı yok. Nereye yuvarlandı acaba?...
+ent-RMCWallPropGraffiti = grafiti
+ent-RMCWallPropGraffitiFive = grafiti
+ent-RMCWallPropGraffitiFour = grafiti
+ent-RMCWallPropGraffitiSeven = grafiti
+ent-RMCWallPropGraffitiSix = grafiti
+ent-RMCWallPropGraffitiThree = grafiti
+ent-RMCWallPropGraffitiTwo = grafiti

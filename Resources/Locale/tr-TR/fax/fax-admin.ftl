@@ -1,0 +1,11 @@
+cmd-faxui-desc = Faks göndermek için yönetici penceresini açar
+cmd-faxui-help = Kullanım: faxui
+admin-fax-title = Yönetici Faks Yöneticisi
+admin-fax-fax = Faks:
+admin-fax-follow = Takip et
+admin-fax-title-placeholder = Kâğıt adı...
+admin-fax-from-placeholder = Mühürleyen...
+admin-fax-message-placeholder = Mesajın buraya...
+admin-fax-stamp = Mühür simgesi:
+admin-fax-stamp-color = Mühür rengi:
+admin-fax-send = Gönder

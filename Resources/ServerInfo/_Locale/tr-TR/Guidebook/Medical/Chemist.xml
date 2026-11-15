@@ -1,0 +1,50 @@
+<Document>
+# Kimyager
+İşte yaptın yapacağını; -matematiğin- zorunlu olduğu tek mesleği seçtin. Beherini kap, bir sandalye çek ve işe koyul; kimyasal pişirme vakti.
+
+Kimyagerler öncelikle ilaç yapsa da yapılabilecek çok çeşitli kimyasallar vardır ve hepsi Rehber'in Kimyasallar bölümünde gösterilir.
+
+## Ekipman:
+
+<Box>
+<GuideEntityEmbed Entity="ChemDispenser"/>
+<GuideEntityEmbed Entity="ChemBag"/>
+<GuideEntityEmbed Entity="KitchenReagentGrinder"/>
+<GuideEntityEmbed Entity="ChemMaster"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="LargeBeaker"/>
+<GuideEntityEmbed Entity="ChemistryEmptyBottle01"/>
+<GuideEntityEmbed Entity="HandLabeler"/>
+<GuideEntityEmbed Entity="Syringe"/>
+<GuideEntityEmbed Entity="PillCanister"/>
+</Box>
+
+## Temeller:
+Ne bekleyeceğini bildiğinde kimya oldukça basittir. İşte nasıl başlayacağına dair basit, adım adım bir süreç.
+
+- Bir beher, bir Hap Kutusu ve istersen birkaç Şişe al.
+- Beheri Kimyasal Dağıtıcıya, Hap Kutusunu (ya da şişeyi) Chem Master'a koy.
+- Kimyasal Dağıtıcı arayüzünü aç ve karışımını yap. Tarifler rehberin diğer bölümlerinde.
+- Beherini çıkarmak için dağıtıcıya alt-tık yap ve onu Chem Master'a koy.
+- Chem Master arayüzünü aç. Giriş sekmesinde karışımını tampona taşı.
+- Çıkış sekmesine geç, hapını özelleştir ve Oluştur düğmesine bas.
+- Hap şişesini çıkarmak için Chem Master'a alt-tık yap. Önce beheri çıkarman gerekebilir.
+- İstersen hap şişesini boşaltmak için bir masaya, sandığa ya da başka bir yüzeye tıkla. Ya da onu başka bir saklama kabında sakla veya içine boşalt.
+
+İşte bu kadar, ilk hap takımını yaptın! Başka ne istendiğini görmek için Doktorlara ve diğer mürettebata danışmayı, revir deposundaki ilk yardım kitlerini yeniden doldurmayı ya da sadece deney yapmayı düşün!
+
+Chem Master etiketleme sistemini kullanmadan tek tek şişeleri ya da torbaları düzenlemek için el etiketleyicisini de kullanabilirsin.
+
+## Ek İçerik:
+
+Deneyden söz açılmışken, kimya söz konusu olduğunda kullanabileceğin birkaç oyuncak daha var. Bu meslek çok fazla deneme yanılma gerektirir, ama bu şeylerin var olduğunu belirtmeye değerdi! Onlarla ne yapacağını bulmak sana kalmış.
+
+<Box>
+<GuideEntityEmbed Entity="ModularGrenade"/>
+<GuideEntityEmbed Entity="CableApcStack"/>
+<GuideEntityEmbed Entity="ChemicalPayload"/>
+<GuideEntityEmbed Entity="TimerTrigger"/>
+</Box>
+
+</Document>

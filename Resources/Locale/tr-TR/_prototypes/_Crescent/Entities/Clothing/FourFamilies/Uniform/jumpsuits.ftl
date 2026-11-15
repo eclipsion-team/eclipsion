@@ -1,0 +1,16 @@
+ent-ClothingUniformJumpsuitAntiquarianFamilies = antikacının iş takımı
+    .desc = Ciddi iş adamları için ciddi kıyafetler. Hakiki Terra güve ipeğinden eğrilmiş. İnsanlar sadece kumaşı için servetler öderdi.
+ent-ClothingUniformJumpsuitBeltrunner = kuşak yolcusunun gündelik kıyafeti
+    .desc = Gündelik iş adamları için gündelik kıyafetler. En çok ödül avcıları, kuşak yolcuları ve kaçakçılarla ilişkilendirilir.
+ent-ClothingUniformJumpsuitBodysuit = vaizin ruhban kıyafeti
+    .desc = Doğal liflerden yapılmış rahatsız bir tulum. Genellikle kabile vaizleri tarafından giyilir.
+ent-ClothingUniformJumpsuitDraugr = draugrun muharebe kıyafeti
+    .desc = Ağır zırhın altına giyilmek üzere yapılmış sade bir tulum. Al'Seik ailesinin nişanını taşır.
+ent-ClothingUniformJumpsuitHangarTechnician = hangar teknisyeninin iş kıyafeti
+    .desc = Atyria Paktı'nın Thukker ailesine atfedilen sıradan bir ThukkerCorp tulumu. Bu, güverte mürettebatı ve hangar uzmanları içindir.
+ent-ClothingUniformJumpsuitServile = köle hizmetkârın tulumu
+    .desc = Bir Al'Seik köle hizmetkârı için süssüz bir tulum.
+ent-ClothingUniformJumpsuitTechminer = teknomadencinin iş kıyafeti
+    .desc = Atyria Paktı'nın Thukker ailesine atfedilen sıradan bir ThukkerCorp tulumu. Bu, kurtarma pilotları içindir.
+ent-ClothingUniformJumpsuitTinkerer = tamircinin iş kıyafeti
+    .desc = Atyria Paktı'nın Thukker ailesine atfedilen sıradan bir ThukkerCorp tulumu. Bu, araştırma ve geliştirme analistleri içindir.

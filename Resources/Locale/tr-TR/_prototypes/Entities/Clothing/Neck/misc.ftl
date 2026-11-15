@@ -1,0 +1,13 @@
+ent-ActionStethoscope = Steteskopla dinle
+ent-ClothingNeckBellCollar = çıngıraklı tasma
+    .desc = Başkalarına varlığını bildirmenin ya da sadece etrafındaki herkesi sinir etmenin bir yolu!
+ent-ClothingNeckBling = şatafat
+    .desc = Lanet olsun, gangster olmak güzel.
+ent-ClothingNeckDogtags = künye
+    .desc = Bir çift kazınmış metal kimlik künyesi.
+ent-ClothingNeckHeadphones = kulaklık
+    .desc = Drunk Masters'tan, iyi ses yalıtımlı kaliteli kulaklık.
+ent-ClothingNeckLawyerbadge = avukat rozeti
+    .desc = Sahibinin, avukatlık yapmak için gereken NT baro sınavını geçmiş 'meşru' bir avukat olduğunu gösteren rozet.
+ent-ClothingNeckStethoscope = steteskop
+    .desc = İnsan vücudunun seslerini dinlemek için modası geçmiş bir tıbbi alet. Ayrıca ne yaptığını biliyormuş gibi görünmeni sağlar.

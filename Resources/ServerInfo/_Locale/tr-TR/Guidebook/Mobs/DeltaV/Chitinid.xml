@@ -1,0 +1,27 @@
+<Document>
+  # Kitinid
+
+  <Box>
+    <GuideEntityEmbed Entity="MobChitinid" Caption=""/>
+  </Box>
+
+  Çalışkan bir zar kanatlılar türü olan Kitinidler güçlü ve gayretlidir. Evrim sayesinde radyasyona karşı keskin bir direnç geliştirmişlerdir, ama bunun yan etkileri de vardır.
+
+  ## Beslenme
+  - Çiğ et yiyebilir.
+
+  ## Avantajlar
+  - %80 daha az Radyasyon, %10 daha az Kesici, Darbe ve Delici hasar alır.
+  - Bedenleri hafif radyasyon hasarından belli bir noktaya kadar doğal olarak iyileşir; yeterince radyasyon biriktirdiklerinde onu küçük bir taş şeklinde sistemlerinden atmaları gerekir [color=#ff0f0f]UYARI: Dışarı attıkları Kitzit hafif radyoaktiftir [/color].
+  - Bir şeyleri çekme ve taşıma konusunda Daha İyidirler.
+  - Biyolojik bir ışıkları vardır.
+
+  ## Dezavantajlar
+  - Biyolojileri yüzünden %15 daha fazla Şok hasarı alırlar.
+  - Sert kabukları yüzünden normal şırıngalar onları delemez; bu sertliği aşmak için hipospray gerekir.
+  - Aşırı aktif sistemleri sayesinde %33 daha hızlı acıkırlar.
+  - Soğuk biyolojilerine uymaz ve hava soğudukça hareketlerini ağırlaştırır; soğuk onlara diğerlerinden daha fazla zarar da verir, %25 daha fazla hasar almalarına yol açar.
+  - Yaşam tarzları ve beslenmeleri yüzünden göründüklerinden ağırdırlar.
+  - Böcek Kanı.
+
+</Document>

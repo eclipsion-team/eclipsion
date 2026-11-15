@@ -1,0 +1,10 @@
+ent-FoodCheeseCurds = peynir topakları
+    .desc = Lor peyniriyle karıştırılmamalı. Kızartınca lezzetli.
+ent-FoodCurdCheese = lor peyniri
+    .desc = Mutfakta pek çok adla bilinen lor peyniri çok çeşitli yemekler için kullanışlıdır.
+ent-FoodMothHerbyCheese = otlu peynir
+    .desc = Güve mutfağının temel malzemesi olan peynir, beslenmelerinde çeşitlilik sağlamak için sıklıkla çeşitli tatlarla zenginleştirilir.
+ent-FoodMothSaladBase = güve salatası
+    .desc = Lahana, kırmızı soğan ve domatesten basit bir salata.
+ent-FoodMozzarella = mozzarella peyniri
+    .desc = Tek bir basit pakette nefis, kremamsı ve peynirli.

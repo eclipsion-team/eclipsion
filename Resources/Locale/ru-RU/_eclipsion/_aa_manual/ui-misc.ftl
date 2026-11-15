@@ -75,3 +75,6 @@ ecl-ui-thief-select = Выбрать
 ecl-ui-actions = Действия
 ecl-ui-stripping = Обыск
 ecl-ui-language-menu-tooltip = Открыть меню языков
+ecl-ammo-no-magazine = Нет магазина!
+ecl-gps-error = Ошибка
+ecl-marking-state-color = Цвет: {$state}

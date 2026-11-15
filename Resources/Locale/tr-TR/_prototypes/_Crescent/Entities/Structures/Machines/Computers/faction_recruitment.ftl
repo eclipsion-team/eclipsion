@@ -1,0 +1,14 @@
+ent-FactionRecruitmentConsoleCMM = Minutemen askere alma terminali
+    .desc = Bir yoklama terminali. Yakındaki personeli fraksiyona kaydet ve onlara uygun kimlik belgelerini ver.
+ent-FactionRecruitmentConsoleDSM = Manda askere alma terminali
+    .desc = Bir yoklama terminali. Yakındaki personeli fraksiyona kaydet ve onlara uygun kimlik belgelerini ver.
+ent-FactionRecruitmentConsoleGliess = Gliess askere alma terminali
+    .desc = Bir yoklama terminali. Yakındaki personeli fraksiyona kaydet ve onlara uygun kimlik belgelerini ver.
+ent-FactionRecruitmentConsoleNCWL = Birlik askere alma terminali
+    .desc = Bir yoklama terminali. Yakındaki personeli fraksiyona kaydet ve onlara uygun kimlik belgelerini ver.
+ent-FactionRecruitmentConsoleSHI = Shinohara askere alma terminali
+    .desc = Bir yoklama terminali. Yakındaki personeli fraksiyona kaydet ve onlara uygun kimlik belgelerini ver.
+ent-FactionRecruitmentConsoleTAP = TAP askere alma terminali
+    .desc = Bir yoklama terminali. Yakındaki personeli fraksiyona kaydet ve onlara uygun kimlik belgelerini ver.
+ent-FactionRecruitmentConsoleTFSC = TFCF askere alma terminali
+    .desc = Bir yoklama terminali. Yakındaki personeli fraksiyona kaydet ve onlara uygun kimlik belgelerini ver.

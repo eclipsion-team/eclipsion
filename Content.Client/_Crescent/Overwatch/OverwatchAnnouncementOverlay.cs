@@ -14,6 +14,8 @@ namespace Content.Client._Crescent.Overwatch;
 public sealed class OverwatchAnnouncementOverlay : Overlay
 {
     private const string FontPath = "/Fonts/Fondamento-Regular.ttf";
+    // fondamento has no ğ ş ı İ
+    private const string FallbackFontPath = "/Fonts/NotoSans/NotoSans-Regular.ttf";
     private const int TitleFontSize = 20;
     private const int MessageFontSize = 25;
     private const float TitleAnimationDuration = 1.5f;
@@ -48,8 +50,8 @@ public sealed class OverwatchAnnouncementOverlay : Overlay
     {
         _cache = cache;
         _timing = timing;
-        _titleFont = _cache.GetFont(FontPath, TitleFontSize);
-        _messageFont = _cache.GetFont(FontPath, MessageFontSize);
+        _titleFont = _cache.GetFont(new[] { FontPath, FallbackFontPath }, TitleFontSize);
+        _messageFont = _cache.GetFont(new[] { FontPath, FallbackFontPath }, MessageFontSize);
     }
 
     /// <summary>

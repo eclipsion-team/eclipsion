@@ -246,12 +246,27 @@ public sealed class TerritoryGarrisonTest
                     "An escort didn't join the squad of whoever called it.");
             }
 
-            // a higher level makes room on the territory, but not past two per player
+            // never past two per player, whatever the level
             server.System<PersistentPoiProgressionSystem>().SetLevel(regionId, 3);
             var ent = (console, entMan.GetComponent<TerritoryRecruitmentConsoleComponent>(console));
             Assert.That(server.System<TerritoryRecruitmentSystem>().TryRecruit(ent, holder, TerritoryRecruitKind.Escort,
                 "Rifleman", 1, PaymentSource.Personal, out _, out _, out var error), Is.False, "A third escort came.");
             Assert.That(error, Is.EqualTo("territory-recruit-squad-full"));
+
+            // dismissing one doesn't open a place while it's still alive
+            server.System<NpcSquadSystem>().Dismiss(escorts[0]);
+            Assert.That(server.System<TerritoryRecruitmentSystem>().TryRecruit(ent, holder, TerritoryRecruitKind.Escort,
+                "Rifleman", 1, PaymentSource.Personal, out _, out _, out _), Is.False, "A dismissed escort made room for a new one.");
+
+            // and somebody else of the side still gets their own two, even back at level 1
+            server.System<PersistentPoiProgressionSystem>().SetLevel(regionId, 1);
+            var other = entMan.SpawnEntity("MobHuman", new EntityCoordinates(grid, 5.5f, 4.5f));
+            entMan.EnsureComponent<HullrotFactionComponent>(other).Faction = "DSM";
+            entMan.EnsureComponent<BankAccountComponent>(other).Balance = 100_000;
+            entMan.System<SharedGodmodeSystem>().EnableGodmode(other);
+            Assert.That(server.System<TerritoryRecruitmentSystem>().TryRecruit(ent, other, TerritoryRecruitKind.Escort,
+                "Rifleman", 5, PaymentSource.Personal, out var otherEscorts, out _, out error), Is.True, error);
+            Assert.That(otherEscorts, Is.EqualTo(2), "A second player didn't get their two escorts.");
 
             entMan.DeleteEntity(entMan.GetComponent<TransformComponent>(grid).MapUid);
             server.System<TerritoryProfileSystem>().ArchiveProfile(campaign);

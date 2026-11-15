@@ -1,0 +1,1 @@
+ent-ExplosionLight = patlama ışığı

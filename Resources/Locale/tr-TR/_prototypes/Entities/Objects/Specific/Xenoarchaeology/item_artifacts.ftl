@@ -1,0 +1,12 @@
+ent-ArtifactFragment = eser parçası
+    .desc = Bir eserin kırık bir parçası. Daha fazlası olsaydı muhtemelen onu onarabilirdin.
+ent-ArtifactFragment1 = eser parçası
+    .desc = Bir eserin kırık bir parçası. Daha fazlası olsaydı muhtemelen onu onarabilirdin.
+ent-ComplexXenoArtifactItem = uzaylı eseri
+    .desc = Tuhaf, el tipi bir uzaylı cihazı.
+ent-MediumXenoArtifactItem = uzaylı eseri
+    .desc = Tuhaf, el tipi bir uzaylı cihazı.
+ent-SimpleXenoArtifactItem = uzaylı eseri
+    .desc = Tuhaf, el tipi bir uzaylı cihazı.
+ent-VariedXenoArtifactItem = uzaylı eseri
+    .desc = Tuhaf, el tipi bir uzaylı cihazı.

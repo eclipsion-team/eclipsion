@@ -1,0 +1,10 @@
+ent-AsteroidAltRock = asteroit kayası
+    .desc = Kayalık bir asteroit.
+ent-AsteroidAltRockMining = asteroit kayası
+    .desc = Kayalık bir asteroit.
+ent-AsteroidRockOreCrab = asteroit kayası
+    .desc = Kayalık bir asteroit.
+ent-MountainRock = dağ kayası
+    .desc = Sarp bir dağ duvarı. Kazmak için fazla sert.
+ent-MountainRockMining = dağ kayası
+    .desc = Sarp bir dağ duvarı.

@@ -1,0 +1,10 @@
+ent-ComputerDroneControl = drone kontrol konsolu
+    .desc = Bir drone filosu üreten ve komuta eden bir konsol.
+ent-ComputerDroneControlNCWL = drone kontrol konsolu
+    .desc = Bir drone filosu üreten ve komuta eden bir konsol.
+ent-ComputerDroneControlStation = istasyon drone kontrol konsolu
+    .desc = Bağlı drone'ları kontrol etmeni sağlayan bir konsol.
+ent-DroneControlCircuitboard = drone kontrol konsolu kartı
+    .desc = Bir drone kontrol konsolu için bilgisayar baskılı devre kartı.
+ent-DroneController = drone kontrol sunucusu
+    .desc = Bir drone kontrol konsolu tarafından kontrol edilirse üzerinde bulunduğu drone'u yönetir.

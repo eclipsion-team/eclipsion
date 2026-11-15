@@ -1,0 +1,14 @@
+ent-BaseGeneratorWallmountFrame = duvar tipi jeneratör çerçevesi
+    .desc = Duvar tipi bir jeneratör için yapım çerçevesi.
+ent-GeneratorBasic = jeneratör
+    .desc = Yüksek verimli bir termoelektrik jeneratör.
+ent-GeneratorBasic15kW = jeneratör
+    .desc = Yüksek verimli bir termoelektrik jeneratör.
+ent-GeneratorRTG = RTG
+    .desc = Uzun süreli güç için bir Radyoizotop Termoelektrik Jeneratör.
+ent-GeneratorRTGDamaged = hasarlı RTG
+    .desc = Uzun süreli güç için bir Radyoizotop Termoelektrik Jeneratör. Bunun kalkanı hasarlı.
+ent-GeneratorWallmountAPU = mekik APU'su
+    .desc = Bir mekik için yardımcı güç ünitesi - 12kW.
+ent-GeneratorWallmountBasic = duvar tipi jeneratör
+    .desc = Bir duvar dolabına sıkıştırılmış yüksek verimli bir termoelektrik jeneratör.

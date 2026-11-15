@@ -1,0 +1,12 @@
+ent-AdminAssistantPDA = idari asistan PDA'sı
+    .desc = Kenarları kalem karalamalarıyla dolu ve üzerine birkaç yapışkan not yapıştırılmış.
+ent-ChiefJusticePDA = başyargıç PDA'sı
+    .desc = Bu PDA'yı taşıyan kimse, kanun odur.
+ent-ClerkPDA = kâtip PDA'sı
+    .desc = Resmen tasdik edildiğini kanıtlayan mühür üzerinde!
+ent-CorpsmanPDA = sıhhiye eri PDA'sı
+    .desc = Kırmızı ve Steril. Dahili bir sağlık analizörü var.
+ent-ProsecutorPDA = savcı PDA'sı
+    .desc = Keskin. Tek başına hepinizi kovuşturabilecekmiş gibi görünüyor.
+ent-SyndiListeningPostPDA = Sendika PDA'sı
+    .desc = Tamam, üretken bir üye olma vakti- aa harika, kötü adamım, adam öldürme vakti!

@@ -1,0 +1,16 @@
+ent-FoodBoritoPie = borito turtası
+    .desc = Hücrede otururken normal yemeklerden sıkıldığında.
+ent-FoodMothBakedCheese = fırında peynir tekeri
+    .desc = Fırınlanmış bir peynir tekeri, erimiş ve nefis...
+ent-FoodMothBakedCheesePlatter = fırında peynir tabağı
+    .desc = Paylaşmak için bir favori. Genellikle batırmak için çıtır ekmek dilimleriyle servis edilir, çünkü iyi peynirden daha iyi tek şey ekmek üstünde iyi peynirdir.
+ent-FoodMothChiliCabbageWrap = tatlı acı soslu lahana dürüm
+    .desc = Lahana dürümünde kızarmış peynir ve salata, üstünde nefis tatlı acı sos.
+ent-FoodMothEngineFodder = motor yemi
+    .desc = Güve mühendisleri için yaygın bir atıştırmalık; ekstra bir enerjiye ihtiyaç duyulduğunda kolayca atıştırılabilen, kalorisi yoğun tohum, kuruyemiş, çikolata, patlamış mısır ve patates cipsinden yapılır.
+ent-FoodMothFueljackLunch = yakıtçının öğle yemeği
+    .desc = Kızarmış sebzelerden yapılan bir yemek. Uzayın tehlikeleriyle yüzleşen cesur güveler arasında popüler.
+ent-FoodMothSqueakingFry = gıcırdayan sote
+    .desc = Peynir topakları ve tofuyla (diğer şeylerin yanı sıra) yapılan bir güve klasiği.
+ent-FoodMothToastedSeeds = kavrulmuş tohumlar
+    .desc = Doyurucu olmaktan uzak olsalar da kavrulmuş tohumlar güveler arasında popüler bir atıştırmalıktır. Ekstra canlılık için bazı daha egzotik tatlar eklenebilir.

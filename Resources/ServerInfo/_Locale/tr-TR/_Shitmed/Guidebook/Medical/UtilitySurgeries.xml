@@ -1,0 +1,24 @@
+<Document>
+# Yardımcı Ameliyatlar
+
+## Yara Tedavisi
+
+Yara Tedavisi, topikal ilaçlara ihtiyaç duymadan bir hastanın darbe ya da yanık hasarını iyileştirmeni sağlayan bir ameliyattır.
+Başlamak için hastanın bedeninde bir kesik açman, ardından bölüm tamamen iyileşene kadar ona Hemostat uygulaman gerekir.
+O noktada kesiği bir Koter ile kapatabilirsin.
+
+<Box>
+<GuideEntityEmbed Entity="Scalpel" Caption="scalpel"/>
+<GuideEntityEmbed Entity="Hemostat" Caption="hemostat"/>
+<GuideEntityEmbed Entity="Cautery" Caption="cautery"/>
+</Box>
+
+Bu ameliyat hastan ne kadar hasarlıysa, özellikle hâlâ hayattaysa o kadar iyi sonuç verir. Ve aksi hâlde kurtarılamayacak
+hastaları, örneğin az önce yakma odasına dalan aptal Teknik Asistanı geri getirmeni sağlar.
+
+## Boşluk İmplantı
+
+Bu ameliyat, herhangi bir Minik ya da Küçük eşyayı bir hastanın gövdesine yerleştirmeni sağlar. Başlamak için bir kesik açman, sonra göğüs kafesini açman gerekir.
+Hastan yerleştirilen eşyaya normalde erişemez, gerçi bunun Nükleer Kimlik Doğrulama Diski'ni saklamak gibi kullanım alanları olabilir.
+
+</Document>

@@ -1,0 +1,10 @@
+ent-GladiatorIDCard = gladyatör kimlik kartı
+    .desc = İstasyondaki çeşitli alanlara erişmek için gereken bir kart.
+ent-MailCarrierIDCard = kurye kimlik kartı
+    .desc = İstasyondaki çeşitli alanlara erişmek için gereken bir kart.
+ent-MartialArtistIDCard = dövüş sanatçısı kimlik kartı
+    .desc = İstasyondaki çeşitli alanlara erişmek için gereken bir kart.
+ent-PrisonGuardIDCard = hapishane gardiyanı kimlik kartı
+    .desc = İstasyondaki çeşitli alanlara erişmek için gereken bir kart.
+ent-PrisonerIDCard = mahkûm kimlik kartı
+    .desc = İstasyondaki çeşitli alanlara erişmek için gereken bir kart.

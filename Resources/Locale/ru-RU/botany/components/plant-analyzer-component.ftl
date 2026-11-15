@@ -11,9 +11,9 @@ plant-analyzer-component-dead = [color=red]МЁРТВ[/color]
 plant-analyzer-component-unviable = [color=red]НЕЖИЗНЕСПОСОБНЫЙ[/color]
 plant-analyzer-component-mutating = [color=#00ff5f]МУТИРУЕТ[/color]
 plant-analyzer-component-kudzu = [color=red]КУДЗУ[/color]
-plant-analyzer-soil = Есть {$count ->
-    [one]невпитанное вещество
-    *[other]невпитанные вещества
+plant-analyzer-soil = В этом { $holder } есть [color=white]{ $chemicals }[/color], { $count ->
+    [one] которое ещё не впиталось
+    *[other] которые ещё не впитались
 }.
 plant-analyzer-soil-empty = В {$holder} нет невпитанных веществ.
 plant-analyzer-component-environment = Этот [color=green]{$seedName}[/color] нуждается в атмосфере с давлением [color=lightblue]{$kpa}kPa ± {$kpaTolerance}kPa[/color], температурой [color=lightsalmon]{$temp}°k ± {$tempTolerance}°k[/color] и уровнем света [color=white]{$lightLevel} ± {$lightTolerance}[/color].

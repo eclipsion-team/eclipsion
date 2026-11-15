@@ -1,0 +1,192 @@
+hrtr-action-cooldown = {$duration} sn bekleme süresi ({$remaining} sn kaldı)
+hrtr-faction-limited-warning = UYARI: Bu hizip yalnızca raunt ortası doğuşlarla veya belirli oyun modlarında kullanılabilir.
+hrtr-faction-confirm = Onayla
+hrtr-drone-title = dron kontrol konsolu
+hrtr-drone-deployed = Dronlar: {$count} ({$alive}/{$max} yuva)
+hrtr-drone-hangar = Hangar: {$count} boş yuva
+hrtr-drone-hangar-empty = Hangar boş - dron kalmadı
+hrtr-drone-lost = Kayıp: {$count} yuva - bir onarım istasyonunda yenile
+hrtr-drone-treasury = Hazine: {$amount} kr
+hrtr-drone-entry-slots = {$name} ({$slots} yuva)
+hrtr-drone-squadron = Filo
+hrtr-drone-squadron-count = Filo ({$count})
+hrtr-drone-scuttling-in = {$seconds} SN İÇİNDE İMHA
+hrtr-drone-no-power = GÜÇ YOK
+hrtr-drone-mode-launching = Kalkışta
+hrtr-drone-mode-follow = Düzende
+hrtr-drone-mode-attack = Çatışmada
+hrtr-drone-mode-manual = Elle verilen emir
+hrtr-drone-mode-scuttling = İmha ediliyor
+hrtr-drone-mode-idle = Boşta
+hrtr-drone-hull = Gövde
+hrtr-drone-none-deployed = Konuşlu dron yok.
+hrtr-drone-scuttle = İmha Et
+hrtr-drone-abort = İptal
+hrtr-drone-control = Dron Kontrolü
+hrtr-drone-produce = Üret
+hrtr-drone-deploy-docked = Kenetli Dronları Konuşlandır
+hrtr-drone-stance = Tavır
+hrtr-drone-attack = Saldır
+hrtr-drone-defend = Savun
+hrtr-drone-follow = Takip Et
+hrtr-drone-targeting = Hedefleme
+hrtr-drone-enemies = Düşmanlar
+hrtr-drone-all = Hepsi
+hrtr-drone-formation = Düzen
+hrtr-vendor-mandatory = Zorunlu: {$name}
+hrtr-vendor-recommended = Önerilen: {$name}
+hrtr-vendor-points = Kalan Puan: {$points}
+hrtr-vendor-take-all = {" "}(HEPSİNİ AL)
+hrtr-vendor-take-one = {" "}(BİRİNİ AL)
+hrtr-vendor-choose = {" "}({$count} TANE SEÇ)
+hrtr-surgery-title = Ameliyat
+hrtr-surgery-title-part = Ameliyat - {$part}
+hrtr-surgery-title-step = Ameliyat - {$part}, {$surgery}
+hrtr-surgery-need-tool = Bu adımı yapmak için {$tool} gerekiyor!
+hrtr-surgery-tool-bone-gel = kemik jeli
+hrtr-surgery-tool-bone-saw = kemik testeresi
+hrtr-surgery-tool-bone-setter = kemik düzenleyici
+hrtr-surgery-tool-cautery = koter
+hrtr-surgery-tool-drill = cerrahi matkap
+hrtr-surgery-tool-hemostat = hemostat
+hrtr-surgery-tool-retractor = ekartör
+hrtr-surgery-tool-scalpel = neşter
+hrtr-surgery-tool-tending = yara bakım aleti
+hrtr-surgery-tool-tweezers = cımbız
+hrtr-iff-heat = ISI : {$current} / {$max}
+hrtr-shipyard-no-deed = Yok
+hrtr-shipyard-towed = Gemin yerel istasyon sahasına çekildi. Bir jetpack ve kütle tarayıcı kullanarak ona uç!
+hrtr-deed-owned-by = Sahibi: {$owner}.
+hrtr-console-locked = Konsol kilitlendi
+hrtr-console-unlocked = Konsolun kilidi açıldı. Gemiye hoş geldin, kaptan.
+hrtr-console-pilot = Konsola pilot olarak yetkilendirildin.
+hrtr-console-swipe-id = Kendini yetkilendirmek için kimliğini okut.
+hrtr-crew-insert-id = Çalışan Kimliği Tak
+hrtr-crew-target-id = Hedef Kimlik
+hrtr-crew-id-slot = Çalışan kimlik yuvası
+hrtr-trade-station-name = Otomatik Ticaret İstasyonu {$number}
+hrtr-pointcannon-group-title = Grup adı
+hrtr-pointcannon-group-prompt = Ad (büyük/küçük harf duyarsız)
+hrtr-vending-free = BEDAVA
+hrtr-language-choose = Seç
+hrtr-unit-sec = sn
+hrtr-ahelp-title = Yönetici Yardımı
+hrtr-abductor-cameras = Ele geçirilmiş kameralar.
+hrtr-abductor-console = konsol
+hrtr-abductor-back-stations = < İstasyonlar
+hrtr-mainmenu-unable-connect = Bağlanılamadı: {$error}
+hrtr-mainmenu-connection-error = Bağlantı hatası.
+hrtr-marking-customize = Özelleştir
+hrtr-guidebook-parse-error = HATA: Belge okunamadı.
+hrtr-rotate-reset = Sıfırla
+hrtr-ui-air-alarm = Hava Alarmı
+hrtr-ui-gas-filters = Gaz filtreleri
+hrtr-ui-canister = Tüp
+hrtr-ui-filter = Filtre
+hrtr-ui-gas-mixer = Gaz Karıştırıcı
+hrtr-ui-pressure-pump = Basınç Pompası
+hrtr-ui-volume-pump = Hacim Pompası
+hrtr-ui-temperature-control = Sıcaklık Kontrol Ünitesi
+hrtr-ui-realtime = Anlık
+hrtr-ui-chemmaster-textbox-hint = Yukarıdaki iki düğme de metin kutusunu kullanır
+hrtr-ui-search = Ara
+hrtr-ui-aac-tablet = AAC Tableti
+hrtr-ui-start = Başla
+hrtr-ui-home = Ana Sayfa
+hrtr-ui-yes = Evet
+hrtr-ui-no = Hayır
+hrtr-ui-current-language = Mevcut Dil:
+hrtr-ui-tip = İpucu
+hrtr-ui-mmss = {" "}(dd:ss)
+hrtr-ui-server-address = sunucu adresi:port
+hrtr-ui-unknown-station = Bilinmeyen istasyon
+hrtr-ui-set = Ayarla
+hrtr-ui-add = Ekle
+hrtr-ui-edit = Düzenle
+hrtr-ui-clear = Temizle
+hrtr-ui-copy = Kopyala
+hrtr-ui-show = Göster
+hrtr-ui-ready-manifest = Hazır Listesi
+hrtr-ui-sell = Sat
+hrtr-ui-iff-color-picking = RENK SEÇİMİ
+hrtr-ui-iff-ship-white = Gemi Beyazı
+hrtr-ui-iff-asteroid-brown = Asteroit Kahvesi
+hrtr-ui-iff-scrap-blue = Hurda mavisi
+hrtr-ui-iff-meteor-purple = Meteor Moru
+hrtr-ui-ship-iff = Gemi IFF:
+hrtr-ui-no-iff = IFF Yok
+hrtr-ui-refund = İade Et
+hrtr-ui-select = Seç
+hrtr-ui-select-all = Hepsini Seç
+hrtr-ui-description = Açıklama
+hrtr-ui-actions = Eylemler
+hrtr-ui-stripping = Soyma
+hrtr-ui-open-language-menu = Dil Menüsünü Aç
+hrtr-ui-mainframe = ANA BİLGİSAYAR
+hrtr-ui-reagents = Reaktifler
+hrtr-poker-community-cards = ORTA KARTLAR
+hrtr-poker-your-hand = ELİN
+hrtr-poker-join = Masaya Otur
+hrtr-poker-leave = Masadan Kalk
+hrtr-poker-start = Oyunu Başlat
+hrtr-poker-fold = Çekil
+hrtr-poker-check = Pas
+hrtr-poker-bet = Bahis
+hrtr-poker-waiting = Bekleniyor
+hrtr-damage-popup-type = Hedef türü ayarlandı: {$type}
+hrtr-station-renamed = {$old} istasyonunun adı {$new} olarak değiştirildi.
+hrtr-traits-illegal = Geçersiz bir özellik listesiyle doğmaya çalıştın. Özelliklerinin hiçbiri uygulanmayacak. Bunun bir hata olduğunu düşünüyorsan lütfen lobiye dön ve özellik seçimlerini düzelt.
+hrtr-factory-toggle-power = Fabrika gücünü aç/kapat
+hrtr-factory-auto-seek = Otomatik tarif aramaya ayarla
+hrtr-factory-force-recipe = Yalnızca {$recipe} tarifine zorla
+hrtr-factory-status-active = Fabrikanın durum göstergesi: Çalışıyor
+hrtr-factory-status-inactive = Fabrikanın durum göstergesi: Durdu
+hrtr-factory-auto-seek-examine = Fabrika otomatik tarif arama modunda. Girdi ve çıktıları gösteremez
+hrtr-factory-in = GİRDİ: {$amount} adet {$item}
+hrtr-factory-out = ÇIKTI: {$amount} adet {$item}
+hrtr-elevator-no-receiver = Hata 404: RFID Alıcısı bulunamadı
+hrtr-elevator-codes-sent = Erişim kodları başarıyla iletildi!
+hrtr-hierophant-point-set = Işınlanma noktası belirlendi.
+hrtr-hierophant-no-marker = İşaretçi yerleştirilmemiş!
+hrtr-skillchip-slot = beceri çipi yuvası {$number}
+hrtr-dispenser-slot = Depolama Yuvası {$number}
+hrtr-req-faction = Hizbin {$faction} olmalı.
+hrtr-req-faction-not = Hizbin {$faction} OLMAMALI.
+hrtr-req-bank = Banka bakiyen {$min} ile {$max} arasında olmalı!
+hrtr-conquest-won = Taypan savaşını {$winners} kazandı.
+hrtr-planetfall-sender = Kale Garnizonu
+hrtr-planetfall-midway =
+    {"["}GARNİZON TEBLİĞİ]
+
+    Dış yerleşimlerde işçi huzursuzluğu. Kotalar tutturulmadı, bir çalışma takımı tarlalara dönmeyi reddediyor, bir kontrol noktası taşlandı. Devriyeler tutuklamalar yaptı ve sulh hâkimi meselenin kapandığını bildiriyor.
+
+    Kargaşanın haberi Olywier'in kulağına ulaştı. Ferman Lordu duydu ve geçiştirdi - köylü homurdanması, o kadar. Şenlik planlandığı gibi devam edecek.
+
+    Tüm personel düzeni korumalı ve şenlik katılımcılarını telaşlandırmaktan kaçınmalıdır.
+hrtr-planetfall-release =
+    {"["}ACİL DURUM YAYINI]
+
+    Düşman varlığı tespit edildi. Tüm personel silah başına. Olywier'i koru-
+
+    Sinyal kesildi...
+
+    Tüm personel, silahlarınızı bırakın. Dominion yenilmez değil. Hâkimiyeti bugün sona eriyor. Ayaklanmanın yanında durun ve özgürlüğünüzü geri alın!
+
+    KANE İÇİN!
+
+    {"["}Planetfall bariyeri kalktı!]
+hrtr-unionfall-front-detected = ŞİDDETLİ DÖNÜŞÜM CEPHESİ TESPİT EDİLDİ - Acil kronal alan konuşlandırıldı, cephenin tahmini geçiş süresi: <{$time}>... Tekrarlama telemetrisi harekât alanında düşman bir filoyu doğruluyor.
+hrtr-unionfall-front-periodic = Dönüşüm cephesinin geçmesine <{$time}> kaldı.
+hrtr-unionfall-front-almost = DÖNÜŞÜM CEPHESİNİN GEÇMESİNE <00:01:00> KALDI.
+hrtr-unionfall-front-countdown = DÖNÜŞÜM CEPHESİ <00:00:{$seconds}> İÇİNDE GEÇİYOR...
+hrtr-unionfall-front-passed = DÖNÜŞÜM CEPHESİ GEÇTİ. Acil kronal alan devre dışı bırakıldı. Uzun menzilli radar düşman bir filoyu doğruluyor.
+hrtr-unionfall-front-passed-vladzena = DÖNÜŞÜM CEPHESİ GEÇTİ. Acil kronal alan devre dışı bırakıldı. Uzun menzilli radar, NanoTrasen Vladzena Çıkarım İstasyonu'na önleme rotasında düşman bir filoyu doğruluyor.
+hrtr-unionfall-point-secured = {$faction} kontrol noktasını ele geçirdi! Raunt sona erdi.
+hrtr-unionfall-won = {$faction} KAZANDI. RAUNT 1 DAKİKA İÇİNDE YENİDEN BAŞLIYOR
+hrtr-unionfall-point-activated = {$faction} kontrol noktasını etkinleştirdi! {$seconds} saniye içinde tamamlanacak.
+hrtr-unionfall-point-seized = {$faction} kontrol noktasının denetimini ele geçirdi! Kalan süre {$seconds} saniye.
+hrtr-unionfall-cloner-rigged = Bir {$faction} klonlayıcı veritabanına patlayıcı kuruldu! {$seconds} saniye içinde infilak edecek.
+hrtr-unionfall-cloner-defused = {$faction} klonlayıcı veritabanındaki patlayıcı etkisiz hâle getirildi.
+hrtr-unionfall-faction-lost = {$faction} tüm savaş gemilerini ve klonlayıcı veritabanlarını kaybetti. Taypan'da yavaş bir ölüme mahkûmlar.
+hrtr-unionfall-round-over = {$faction} hizbinin tüm klonlayıcı veritabanları yok edildi. RAUNT BİTTİ
+hrtr-unionfall-cloner-destroyed = Bir {$faction} klonlayıcı veritabanı yok edildi! | DSM İÇİN KALAN: {$dsm} | NCWL İÇİN KALAN: {$ncwl}

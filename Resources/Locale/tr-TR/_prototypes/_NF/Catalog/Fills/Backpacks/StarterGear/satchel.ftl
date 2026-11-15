@@ -1,0 +1,16 @@
+ent-ClothingBackpackSatchelMercenaryFilled = paralı asker omuz çantası
+    .desc = Pek çok tehlikeli yerde bulunmuş, güvenilir bir muharebe omuz çantası.
+ent-ClothingBackpackSatchelNfsdBrownDetectiveFilled = nfsd omuz çantası
+    .desc = Güvenlik ihtiyaçları için sağlam bir omuz çantası.
+ent-ClothingBackpackSatchelNfsdBrownFilled = nfsd omuz çantası
+    .desc = Güvenlik ihtiyaçları için sağlam bir omuz çantası.
+ent-ClothingBackpackSatchelNfsdBrownRadioFilled = nfsd omuz çantası
+    .desc = Güvenlik ihtiyaçları için sağlam bir omuz çantası.
+ent-ClothingBackpackSatchelNfsdBrownSheriffFilled = nfsd omuz çantası
+    .desc = Güvenlik ihtiyaçları için sağlam bir omuz çantası.
+ent-ClothingBackpackSatchelNfsdCreamFilled = nfsd omuz çantası
+    .desc = Güvenlik ihtiyaçları için sağlam bir omuz çantası.
+ent-ClothingBackpackSatchelPilotFilled = pilot omuz çantası
+    .desc = Gerçek bir As için üretilmiş bir omuz çantası.
+ent-ClothingBackpackSatchelSrFilled = omuz çantası
+    .desc = Şık görünümlü bir omuz çantası.

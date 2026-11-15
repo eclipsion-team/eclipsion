@@ -1,0 +1,11 @@
+ent-HullrotHighYieldLarge = Asteroit Enkazı
+ent-HullrotHighYieldLarger = Asteroit Enkazı
+ent-HullrotHighYieldMedium = Asteroit Enkazı
+ent-HullrotHighYieldSmall = Küçük Asteroit Enkazı
+ent-HullrotLowYieldLarge = Büyük Asteroit Enkazı
+ent-HullrotLowYieldLarger = Daha Büyük Asteroit Enkazı
+ent-HullrotLowYieldLargest = En Büyük Asteroit Enkazı
+ent-HullrotLowYieldSmall = Büyük Asteroit Enkazı
+ent-HullrotMediumYieldLarge = Asteroit Enkazı
+ent-HullrotMediumYieldMedium = Asteroit Enkazı
+ent-HullrotMediumYieldSmall = Küçük Asteroit Enkazı

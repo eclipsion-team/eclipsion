@@ -1,0 +1,12 @@
+ent-DrinkIceBucket = buz kovası
+    .desc = Ferahlatıcı buzla dolu özel bir kova. Aynı adı taşıyan meydan okuma için kullanılması yasaktır!
+ent-DrinkJar = kavanoz
+    .desc = Hipsterın bardağı
+ent-DrinkJarWhat = bir şey kavanozu
+    .desc = Bunun ne olduğunu tam olarak anlayamıyorsun.
+ent-DrinkJigger = jigger
+    .desc = Çalkalayıcı gibi ama daha küçük. Malzeme miktarını kontrol etmek için kullanılır.
+ent-DrinkShaker = çalkalayıcı
+    .desc = Barmenin güvenilir karıştırma dostu.
+ent-DrinkShotGlass = shot bardağı
+    .desc = Sinirle masaya vurmak için birebir.

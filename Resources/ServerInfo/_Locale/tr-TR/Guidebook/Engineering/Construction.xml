@@ -1,0 +1,11 @@
+<Document>
+  # İnşaat
+
+  [color=#a4885c][keybind="OpenCraftingMenu"][/color] tuşuna basarak çeşitli nesneler üretip inşa etmeni sağlayan inşaat menüsünü açabilirsin.
+
+  Izgaraya "oturan" nesneleri yerleştirirken, bir seferde koca bir sıra yerleştirmek için [color=#a4885c]Shift[/color], bir seferde koca bir ızgara yerleştirmek için [color=#a4885c]Ctrl[/color] tuşunu basılı tutabilirsin.
+
+  Çok malzemeli nesneler üretirken her şeyi aynı anda tutmak zorunda olmadığını unutma; malzemeleri yere, sırt çantana ya da yakınındaki bir masaya koyabilirsin, üretim sırasında normal şekilde kullanılırlar.
+
+  Dünyada bir yere bir "inşaat hayaleti" yerleştirirken hayaleti saat yönünde döndürmek için [color=#a4885c][keybind="EditorRotateObject"][/color] tuşuna bas. Aynalanabilir bir bileşen (düşün: Gaz Karıştırıcılar/Filtreler) inşa ediyorsan hayaleti çevirmek için [color=#a4885c][keybind="EditorFlipObject"][/color] tuşuna basabilirsin.
+</Document>

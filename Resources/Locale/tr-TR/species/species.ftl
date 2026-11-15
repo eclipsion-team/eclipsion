@@ -1,0 +1,14 @@
+species-name-human = İnsan
+species-name-dwarf = Cüce
+species-name-reptilian = Unathi
+species-name-slime = Balçık İnsan
+species-name-diona = Diona
+species-name-arachnid = Araknid
+species-name-arachne = Arachne
+species-name-moth = Atyrian
+species-name-skeleton = İskelet
+species-name-vox = Vox
+species-name-ipc = IPC
+species-name-voidborn = Boşlukdoğan
+species-name-plasmaman = Plazma İnsan
+snail-hurt-by-salt-popup = Tuzlu çözelti asit gibi yakıyor!

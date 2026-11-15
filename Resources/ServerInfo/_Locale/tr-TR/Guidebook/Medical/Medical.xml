@@ -1,0 +1,22 @@
+<Document>
+# Tıbbi
+Burası insanların yaralandıklarında gittiği departmandır; onları iyileştirmek burada çalışanlara kalır.
+
+Şu anda revir iki farklı bakım alanına ayrılmıştır:
+
+## Tıbbi Tedavi
+<Box>
+<GuideEntityEmbed Entity="Brutepack"/>
+<GuideEntityEmbed Entity="Bloodpack"/>
+<GuideEntityEmbed Entity="Ointment"/>
+<GuideEntityEmbed Entity="Gauze"/>
+<GuideEntityEmbed Entity="HandheldHealthAnalyzer"/>
+</Box>
+## Kimyasal Üretim
+<Box>
+<GuideEntityEmbed Entity="ChemDispenser"/>
+<GuideEntityEmbed Entity="LargeBeaker"/>
+<GuideEntityEmbed Entity="PillCanister"/>
+<GuideEntityEmbed Entity="ChemMaster"/>
+</Box>
+</Document>

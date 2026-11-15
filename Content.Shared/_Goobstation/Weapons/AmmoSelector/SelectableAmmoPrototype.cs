@@ -3,6 +3,7 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom;
 using Robust.Shared.Utility;
+using Content.Shared.Localizations;
 
 namespace Content.Shared._Goobstation.Weapons.AmmoSelector;
 
@@ -16,8 +17,14 @@ public sealed partial class SelectableAmmoPrototype : IPrototype, ICloneable
     [DataField(required: true)]
     public SpriteSpecifier Icon;
 
-    [DataField(required: true)]
-    public string Desc;
+    [DataField("desc", required: true)]
+    private string _desc;
+
+    public string Desc
+    {
+        get => ProtoLoc.Get("selectableAmmo", ID, "desc", _desc);
+        set => _desc = value;
+    }
 
     [DataField(required: true)]
     public EntProtoId ProtoId;

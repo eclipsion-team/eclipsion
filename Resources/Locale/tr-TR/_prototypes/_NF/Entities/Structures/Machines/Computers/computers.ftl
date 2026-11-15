@@ -1,0 +1,14 @@
+ent-ComputerContrabandPalletConsole = kaçak mal takas bilgisayarı
+    .desc = Kaçak mal takası için kullanılır
+ent-ComputerIFFPOI = IFF bilgisayarı
+    .desc = Bu istasyonun IFF ve gizlilik özelliklerini kontrol etmeni sağlar.
+ent-ComputerPalletConsoleNFHighMarket = kargo satış bilgisayarı
+    .desc = Kargo paletlerine yüklenen malları satmak için kullanılır
+ent-ComputerPalletConsoleNFLowMarket = kargo satış bilgisayarı
+    .desc = Kargo paletlerine yüklenen malları satmak için kullanılır
+ent-ComputerPalletConsoleNFNormalMarket = kargo satış bilgisayarı
+    .desc = Kargo paletlerine yüklenen malları satmak için kullanılır
+ent-ComputerPalletConsoleNFVeryLowMarket = kargo satış bilgisayarı
+    .desc = Kargo paletlerine yüklenen malları satmak için kullanılır
+ent-ComputerShuttleAntag = mekik konsolu
+    .desc = Bir mekiği yönetmek için kullanılır.

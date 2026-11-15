@@ -1,0 +1,14 @@
+ent-BaseBulletEmp = temel mermi emp
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletBoosterWave = hızlandırıcı dalgası
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletRailArmorPiercing = ray
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletRailEMP = ray
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-CartridgeRailArmorPiercing = 1000 Zırh Delici ray
+    .desc = Raylı Top için tasarlanmış 1000 kalibre bir ray. Plazma katkılı katı tungsten çubuktan yapılmış. Gövdeyi tereyağı gibi deler.
+ent-CartridgeRailEMP = 1000 EMP ray
+    .desc = Raylı Top için tasarlanmış 1000 kalibre bir ray. Plazma katkılı katı tungsten çubuktan yapılmış. Gövdeyi tereyağı gibi deler.
+ent-ThermonuclearMissile = kurulu termonükleer füze
+    .desc = Kadim genetik anılar sana 'Bu bana acı verdi. Bu beni mahvetti. Ben bir zamanlar bir insandım' derken geri çekiliyorsun. Ama başka yolu yok. Bir silah. Bir kılıç. Bir bomba. Bir titreşimli khopeş. Başka yolu yok.

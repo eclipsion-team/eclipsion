@@ -1,0 +1,10 @@
+ent-PillCanisterChloralHydrate = hap kabı
+    .desc = 10 hap alır.
+ent-PillCanisterCryptobiolin = hap kabı
+    .desc = 10 hap alır.
+ent-PillChloralHydrate = kloral hidrat
+    .desc = Güçlü bir yatıştırıcı.
+ent-PillCryptobiolin = kriptobiolin
+    .desc = Hafif kafa karışıklığına yol açan ama seni psionik olarak yalıtan uzun etkili bir ilaç.
+ent-PillMindbreakerToxin = zihin kırıcı toksin
+    .desc = Yutulduğunda psionikleri yok eder. Hafif zehirli.

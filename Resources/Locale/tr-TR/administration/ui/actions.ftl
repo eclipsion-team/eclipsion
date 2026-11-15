@@ -1,0 +1,12 @@
+admin-player-actions-bans = Yasak Listesi
+admin-player-actions-notes = Notlar
+admin-player-actions-kick = At
+admin-player-actions-ban = Yasakla
+admin-player-actions-ahelp = AHelp
+admin-player-actions-respawn = Yeniden Doğur
+admin-player-actions-spawn = Burada oluştur
+admin-player-spawn-failed = Geçerli koordinat bulunamadı
+admin-player-actions-player-panel = Oyuncu Panelini Aç
+admin-player-actions-clone = Klonla
+admin-player-actions-follow = Takip Et
+admin-player-actions-confirm = Emin misin?

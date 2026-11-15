@@ -1,0 +1,17 @@
+loadout-group-contractor-gloves = eldivenler
+loadout-group-contractor-head = baş
+loadout-group-contractor-jumpsuit = tulum
+loadout-group-contractor-outerclothing = dış giyim
+loadout-group-contractor-belt = kemer
+loadout-group-contractor-shoes = ayakkabılar
+loadout-group-contractor-neck = boyun
+loadout-group-contractor-id = kimlik
+loadout-group-contractor-backpack = sırt çantası
+loadout-group-contractor-glasses = gözlük
+loadout-group-contractor-face = maske
+loadout-group-contractor-utility = aletler
+loadout-group-contractor-fun = eğlence
+loadout-group-contractor-trinkets = süs eşyaları
+loadout-group-contractor-survival-box = hayatta kalma kutusu
+loadout-group-contractor-encryption-key = şifreleme anahtarları
+loadout-group-contractor-implanter = implantörler

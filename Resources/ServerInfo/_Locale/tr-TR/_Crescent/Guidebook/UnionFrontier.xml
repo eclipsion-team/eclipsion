@@ -1,0 +1,24 @@
+<Document>
+[head=2][color=#e8b04b]Sınır İşleri ve Kriyo Uyku[/color][/head]
+
+Sınır rauntları uzundur ve işe yarar işlerin çoğu ekiplerle yapılır. Yeni bir oyuncu, tek başına gemi satın almak yerine yerleşik bir gemiye katılarak daha hızlı öğrenir ve daha uzun hayatta kalır.
+
+[head=3][color=#e8b04b]İş bulmak[/color][/head]
+
+- [textlink="Telsiz" link="Radio"] rehberindeki kanalından hizbine rapor ver. Rolünü, konumunu ve bir mürettebat aradığını söyle.
+- Gemiye binmeden önce geminin ne yaptığını sor. Madencilik, kurtarma, yük taşıma, tıbbi destek, mühendislik, devriye ve muharebe farklı ekipman gerektirir.
+- Kalkıştan önce ücret, kurtarılan malların sahipliği ve kimin emir vereceği konusunda anlaş. Riskler yüksekse yazılı ve mühürlü bir sözleşme kullan.
+- Her seferinde bir istasyon ve bir gemi rolü öğren. Gemiyi güvenle kullanamıyorsan, sırf bir yuva boş diye komutayı alma.
+
+Kişisel fonlar için [textlink="Bankacılık ve Krediler" link="Bank"], bir geminin sorumluluğunu almadan önce [textlink="Gemi Alım Satımı" link="Shipyard"] sayfasını kullan.
+
+[head=3][color=#e8b04b]Bir rauntu güvenle terk etmek[/color][/head]
+
+<Box>
+<GuideEntityEmbed Entity="MachineCryoSleepPod"/>
+</Box>
+
+Uzun bir vardiyadan ayrılman gerekiyorsa güvenli bir istasyona dön ve bir kriyo uyku kapsülü kullan. Mürettebatına haber ver, görev için kritik eşyaları ya da komuta sorumluluklarını devret, sonra kapsülü etkinleştir ve yönergelerini izle.
+
+[color=#d9776c]Kriyo uykuya ulaşabiliyorken bir koridorda, aktif bir gemide ya da muharebe alanında bağlantını kesme.[/color] Başıboş bırakılmış bir karakter bir mesleği bloke edebilir, ekipmanı ortada bırakabilir ya da bir mürettebatı habersiz yalnız bırakabilir.
+</Document>

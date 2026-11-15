@@ -1,0 +1,12 @@
+ent-Cablecuffs = derme çatma kelepçe
+    .desc = Yedek kablolardan el yapımı kelepçe.
+ent-CablecuffsBroken = kopuk kablolar
+    .desc = Bu kablolar birkaç yerinden kopmuş ve pek işe yarar görünmüyor.
+ent-ClothingOuterStraightjacket = deli gömleği
+    .desc = Kendine ya da başkalarına zarar verebilecek olanları kısıtlamak için kullanılır.
+ent-Handcuffs = kelepçe
+    .desc = Suçluları ve diğer pislikleri gözaltına almak için kullanılır.
+ent-Zipties = plastik kelepçe
+    .desc = Sağlam, tek kullanımlık plastik kelepçeler; azgın mahkûmları kısıtlamak için ideal.
+ent-ZiptiesBroken = kopuk plastik kelepçe
+    .desc = Bu plastik kelepçeler yanlış kabloları toplamaya çalışmış gibi görünüyor.

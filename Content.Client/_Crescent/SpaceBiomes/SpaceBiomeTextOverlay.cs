@@ -35,8 +35,9 @@ public sealed class SpaceBiomeTextOverlay : Overlay
     public SpaceBiomeTextOverlay()
     {
         IoCManager.InjectDependencies(this);
-        _font = _cache.GetFont("/Fonts/Fondamento-Regular.ttf", 25);
-        _descriptionfont = _cache.GetFont("/Fonts/Fondamento-Regular.ttf", 15);
+        // fondamento has no ğ ş ı İ, noto draws those
+        _font = _cache.GetFont(new[] { "/Fonts/Fondamento-Regular.ttf", "/Fonts/NotoSans/NotoSans-Regular.ttf" }, 25);
+        _descriptionfont = _cache.GetFont(new[] { "/Fonts/Fondamento-Regular.ttf", "/Fonts/NotoSans/NotoSans-Regular.ttf" }, 15);
     }
 
     public void Reset()

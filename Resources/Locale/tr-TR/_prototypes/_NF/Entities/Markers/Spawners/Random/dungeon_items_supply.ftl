@@ -1,0 +1,9 @@
+ent-SpawnDungeonLootCircuitBoardSalvage = rastgele makine kartı
+ent-SpawnDungeonLootClothesSalvage = rastgele kıyafet
+ent-SpawnDungeonLootClutterSalvage = rastgele dağınıklık
+ent-SpawnDungeonLootHardsuitsSalvage = rastgele zırhlı giysiler
+ent-SpawnDungeonLootLatheSalvage = rastgele makine teknofabı
+ent-SpawnDungeonLootLockersSalvage = rastgele dolap
+ent-SpawnDungeonLootSuitStorageUnitsSalvage = rastgele giysi saklama ünitesi
+ent-SpawnDungeonLootToolsSalvage = rastgele alet
+ent-SpawnDungeonVendomatsSalvage = rastgele otomatlar

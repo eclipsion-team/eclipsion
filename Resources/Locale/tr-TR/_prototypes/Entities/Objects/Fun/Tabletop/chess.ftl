@@ -1,0 +1,15 @@
+ent-BlackBishop = siyah fil
+ent-BlackKing = siyah şah
+ent-BlackKnight = siyah at
+ent-BlackPawn = siyah piyon
+ent-BlackQueen = siyah vezir
+ent-BlackRook = siyah kale
+ent-ChessBoard = satranç tahtası
+    .desc = Bir satranç tahtası. Taşlar dahil!
+ent-ChessBoardTabletop = satranç tahtası
+ent-WhiteBishop = beyaz fil
+ent-WhiteKing = beyaz şah
+ent-WhiteKnight = beyaz at
+ent-WhitePawn = beyaz piyon
+ent-WhiteQueen = beyaz vezir
+ent-WhiteRook = beyaz kale

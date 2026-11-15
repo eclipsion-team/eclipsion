@@ -1,0 +1,10 @@
+loadout-description-LoadoutCommandHOSNeckMantle = Burada otoritenin kimde olduğunu gerçekten göstermek için.
+loadout-description-LoadoutCommandHOSNeckCloak = Burada otoritenin kimde olduğunu sahiden göstermek için.
+loadout-description-LoadoutCommandHOSJumpsuitParade = Şık bir subay için şık bir üniforma; hangi etkinliğe katılacağını merak ediyorum.
+loadout-description-LoadoutCommandHOSJumpsuitFormal = Kıyafet oldukça şık. Böyle şık bir görünümü haklı çıkarmak için giyenin nereye gidiyor olabileceğini merak ediyorum.
+loadout-description-LoadoutCommandHOSJumpskirtParade = Şık bir subay için şık bir üniforma; hangi etkinliğe katılacağını merak ediyorum.
+loadout-description-LoadoutCommandHOSJumpskirtFormal = Kıyafet oldukça şık. Böyle şık bir görünümü haklı çıkarmak için giyenin nereye gidiyor olabileceğini merak ediyorum.
+loadout-description-LoadoutCommandHOSOuterWinter = Uzayın soğuğu için sıcak bir mont.
+loadout-description-LoadoutCommandHOSOuterTrench = Güvenlik Şefi için bir trençkot.
+loadout-description-LoadoutCommandHOSHatBeret = Güvenlik Şefi için bir bere.
+loadout-description-LoadoutCommandHOSHatHoshat = Güvenlik Şefinin şapkası, epey güzel.

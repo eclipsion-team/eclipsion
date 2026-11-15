@@ -1,0 +1,11 @@
+ent-SpawnDungeonLootClothesEngi = rastgele kıyafet
+ent-SpawnDungeonLootClutterEngi = rastgele dağınıklık
+ent-SpawnDungeonLootLatheEngi = rastgele makine teknofabı
+ent-SpawnDungeonLootLockersEngi = rastgele dolap
+ent-SpawnDungeonLootPartsEngi = rastgele parçalar
+ent-SpawnDungeonLootPowerCell = rastgele güç hücresi
+ent-SpawnDungeonLootSuitStorageUnitsEngi = rastgele giysi saklama ünitesi
+ent-SpawnDungeonLootToolbox = rastgele alet kutusu
+ent-SpawnDungeonLootToolsAdvancedEngineering = rastgele alet
+ent-SpawnDungeonLootToolsBasicEngineering = rastgele alet
+ent-SpawnDungeonVendomatsEngi = rastgele otomatlar

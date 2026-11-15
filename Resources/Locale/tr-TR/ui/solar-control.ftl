@@ -1,0 +1,9 @@
+solar-control-window-title = Güneş Paneli Kontrol Konsolu
+solar-control-window-output-power = Çıkış Gücü:
+solar-control-window-watts = W
+solar-control-window-sun-angle = Güneş Açısı:
+solar-control-window-degrees = °
+solar-control-window-panel-angle = Panel Açısı:
+solar-control-window-panel-angular-velocity = Panel Açısal Hızı:
+solar-control-window-degrees-per-minute = °/dk.
+solar-control-window-press-enter-to-confirm = Onaylamak için Enter'a bas.

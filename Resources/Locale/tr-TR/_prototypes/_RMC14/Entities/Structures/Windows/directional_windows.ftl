@@ -1,0 +1,16 @@
+ent-CMWindowDirectional = pencere
+    .desc = Bir cam pencere. İnce ve dayanıksız görünüyor. Herhangi bir şeyle birkaç vuruş onu kırmaya yeter.
+ent-CMWindowReinforcedDirectional = güçlendirilmiş pencere
+    .desc = Destek çubuklarıyla güçlendirilmiş bir cam pencere. Oldukça sağlam görünüyor. Kırmak için birkaç sağlam darbe gerekebilir.
+ent-CMWindowStrongReinforcedDirectional = sağlam güçlendirilmiş pencere
+    .desc = Destek çubuklarıyla güçlendirilmiş bir cam pencere. Çok sağlam görünüyor. Yumruklarınla kıramazsın.
+ent-CMWindowTintedDirectional = renkli pencere
+    .desc = Renkli bir cam pencere. Oldukça sağlam ve opak görünüyor. Kırmak için birkaç sağlam darbe gerekebilir.
+ent-CMWindowUltraDirectional = aşırı güçlendirilmiş pencere
+    .desc = Brifing kürsüsünü güvenli bir alan olarak tutmak için tasarlanmış aşırı güçlendirilmiş bir pencere.
+ent-RMCWindowDirectionalAltDrawDepth = pencere
+    .desc = Bir cam pencere. İnce ve dayanıksız görünüyor. Herhangi bir şeyle birkaç vuruş onu kırmaya yeter.
+ent-RMCWindowDirectionalBlue = pencere
+    .desc = Bir cam pencere. İnce ve dayanıksız görünüyor. Herhangi bir şeyle birkaç vuruş onu kırmaya yeter.
+ent-RMCWindowTintedDirectionalBlue = renkli pencere
+    .desc = Renkli bir cam pencere. Oldukça sağlam ve opak görünüyor. Kırmak için birkaç sağlam darbe gerekebilir.

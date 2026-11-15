@@ -1,0 +1,1 @@
+ent-CrescentTileFire = yayılan ateş

@@ -1,0 +1,14 @@
+ent-BulletLightRifle = mermi (5.56x45mm)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletLightRifleIncendiary = mermi (5.56x45mm ejderha nefesi)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletLightRiflePractice = mermi (5.56x45mm tatbikat)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletLightRifleRubber = mermi (5.56x45mm plastik mermi)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletLightRifleShrapnel = mermi (5.56x45mm şarapnel)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletLightRifleShrapnelSpread = mermi (5.56x45mm şarapnel)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletLightRifleUranium = mermi (5.56x45mm siyah uçlu)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!

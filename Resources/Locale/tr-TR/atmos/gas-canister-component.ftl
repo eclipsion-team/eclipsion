@@ -1,0 +1,11 @@
+gas-canister-bound-user-interface-title = Gaz Kanisteri
+gas-canister-popup-denied = Erişim reddedildi
+gas-canister-window-ok-text = Tamam
+gas-canister-window-edit-text = Düzenle
+gas-canister-window-label-label = Etiket:
+gas-canister-window-pressure-label = Basınç:
+gas-canister-window-release-pressure-label = Salma basıncı:
+gas-canister-window-valve-label = Vana:
+gas-canister-window-valve-closed-text = Kapalı
+gas-canister-window-valve-open-text = Açık
+gas-canister-window-pressure-format-text = {$pressure}kPa

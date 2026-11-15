@@ -1,0 +1,10 @@
+ent-AirlockGlassShuttle = dış hava kilidi
+    .desc = İki uzay aracını birbirine bağlamak için gereklidir.
+ent-AirlockGlassShuttleSyndicate = dış hava kilidi
+    .desc = İki uzay aracını birbirine bağlamak için gereklidir.
+ent-AirlockShuttle = dış hava kilidi
+    .desc = İki uzay aracını birbirine bağlamak için gereklidir.
+ent-AirlockShuttleAssembly = dış hava kilidi düzeneği
+    .desc = İki uzay aracını birbirine bağlamak için gereken tamamlanmamış bir yapı.
+ent-AirlockShuttleSyndicate = dış hava kilidi
+    .desc = İki uzay aracını birbirine bağlamak için gereklidir.

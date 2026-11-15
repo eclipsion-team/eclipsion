@@ -1,0 +1,14 @@
+ent-OrganArachnidEyes = gözler
+    .desc = İki tane bile fazlaydı.
+ent-OrganArachnidHeart = kalp
+    .desc = Örümcekler için yapılmış, iğrenç derecede inatçı küçük bir biyolojik pompa.
+ent-OrganArachnidKidneys = böbrekler
+    .desc = Kan dolaşımındaki toksinleri süzer.
+ent-OrganArachnidLiver = karaciğer
+    .desc = Eşleştirme önerisi: chianti ve bakla.
+ent-OrganArachnidLungs = ciğerler
+    .desc = Atmosferden oksijen süzer... sadece daha açgözlüce.
+ent-OrganArachnidStomach = mide
+    .desc = İğrenç. Bunu sindirmek zor.
+ent-OrganArachnidTongue = dil
+    .desc = Çoğunlukla yalan söylemek için kullanılan etli bir kas.

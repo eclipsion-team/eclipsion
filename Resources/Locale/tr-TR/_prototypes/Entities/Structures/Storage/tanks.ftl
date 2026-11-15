@@ -1,0 +1,12 @@
+ent-StorageTank2 = yakıt tankı
+    .desc = Bir yakıt tankı. Yüksek miktarda yakıt depolamak için kullanılır.
+ent-StorageTankFullFuel = yakıt tankı
+    .desc = Bir yakıt tankı. Yüksek miktarda yakıt depolamak için kullanılır.
+ent-StorageTankHuge = yakıt tankı
+    .desc = Bir yakıt tankı. Yüksek miktarda yakıt depolamak için kullanılır.
+ent-StorageTankHugeFullFuel = yakıt tankı
+    .desc = Bir yakıt tankı. Yüksek miktarda yakıt depolamak için kullanılır.
+ent-StorageTankWide = yakıt tankı
+    .desc = Bir yakıt tankı. Yüksek miktarda yakıt depolamak için kullanılır.
+ent-StorageTankWideFullFuel = yakıt tankı
+    .desc = Bir yakıt tankı. Yüksek miktarda yakıt depolamak için kullanılır.

@@ -1,0 +1,13 @@
+comp-solution-transfer-fill-normal = {THE($owner)} içinden {$amount}u ile {THE($target)} dolduruyorsun.
+comp-solution-transfer-fill-fully = {THE($owner)} içinden {$amount}u ile {THE($target)} ağzına kadar dolduruyorsun.
+comp-solution-transfer-transfer-solution = {THE($target)} içine {$amount}u aktarıyorsun.
+comp-solution-transfer-is-empty = {THE($target)} boş!
+comp-solution-transfer-is-full = {THE($target)} dolu!
+comp-solution-transfer-verb-custom-amount = Özel
+comp-solution-transfer-verb-amount = {$amount}u
+comp-solution-transfer-verb-toggle = {$amount}u olarak değiştir
+comp-solution-transfer-set-amount = Aktarım miktarı {$amount}u olarak ayarlandı.
+comp-solution-transfer-verb-mode-receive = Çekme moduna geç
+comp-solution-transfer-verb-mode-send = Dökme moduna geç
+comp-solution-transfer-mode-receive = Aktarım modu çekme olarak ayarlandı.
+comp-solution-transfer-mode-send = Aktarım modu dökme olarak ayarlandı.

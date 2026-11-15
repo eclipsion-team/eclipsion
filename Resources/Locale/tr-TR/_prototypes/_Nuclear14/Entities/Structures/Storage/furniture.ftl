@@ -1,0 +1,10 @@
+ent-N14ClosetSafe = kasa
+    .desc = Değerli eşyalarla dolu olabilir.
+ent-N14ClosetSafeSpinner = kasa
+    .desc = Değerli eşyalarla dolu olabilir.
+ent-N14LootClosetSafe = kasa
+    .desc = Değerli eşyalarla dolu olabilir.
+ent-N14LootClosetSafeCurrency = kasa
+    .desc = Değerli eşyalarla dolu olabilir.
+ent-N14LootClosetSafePrewar = kasa
+    .desc = Değerli eşyalarla dolu olabilir.

@@ -1,4 +1,5 @@
-﻿using Robust.Shared.Prototypes;
+﻿using Content.Shared.Localizations;
+using Robust.Shared.Prototypes;
 
 namespace Content.Shared.Store;
 
@@ -14,7 +15,7 @@ public static class ListingLocalisationHelpers
         var name = string.Empty;
 
         if (listingData.Name != null)
-            name = Loc.GetString(listingData.Name);
+            name = ProtoLoc.Get("listing", listingData.ID, "name", Loc.GetString(listingData.Name));
         else if (listingData.ProductEntity != null)
             name = prototypeManager.Index(listingData.ProductEntity.Value).Name;
 
@@ -31,7 +32,7 @@ public static class ListingLocalisationHelpers
         var desc = string.Empty;
 
         if (listingData.Description != null)
-            desc = Loc.GetString(listingData.Description);
+            desc = ProtoLoc.Get("listing", listingData.ID, "description", Loc.GetString(listingData.Description));
         else if (listingData.ProductEntity != null)
             desc = prototypeManager.Index(listingData.ProductEntity.Value).Description;
 

@@ -1,0 +1,11 @@
+ent-BriefcaseSmugglerCash = kaçakçının evrak çantası
+    .desc = Eşyaları elinde taşımak için kullanışlı.
+ent-ClothingBackpackDuffelClownSmuggler = kaçakçının palyaço spor çantası
+    .desc = Ekstra honk eşyalarını taşımak için büyük bir spor çantası.
+ent-ClothingBackpackSatchelSmuggler = kaçakçının omuz çantası
+    .desc = Pis, şüpheli görünümlü bir omuz çantası.
+ent-ClothingBackpackSatchelSmugglerFilled = kaçakçının omuz çantası
+    .desc = Pis, şüpheli görünümlü bir omuz çantası.
+ent-ClothingBackpackSatchelSmugglerUnanchored = kaçakçının omuz çantası
+    .desc = Pis, şüpheli görünümlü bir omuz çantası.
+ent-RandomSatchelSpawner = rastgele kaçakçı omuz çantası oluşturucu

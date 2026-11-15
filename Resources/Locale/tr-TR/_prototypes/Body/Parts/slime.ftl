@@ -1,0 +1,10 @@
+ent-HeadSlime = balçık kafası
+ent-LeftArmSlime = sol balçık kolu
+ent-LeftFootSlime = sol balçık ayağı
+ent-LeftHandSlime = sol balçık eli
+ent-LeftLegSlime = sol balçık bacağı
+ent-RightArmSlime = sağ balçık kolu
+ent-RightFootSlime = sağ balçık ayağı
+ent-RightHandSlime = sağ balçık eli
+ent-RightLegSlime = sağ balçık bacağı
+ent-TorsoSlime = balçık gövdesi

@@ -1,0 +1,12 @@
+ent-ClothingRandomSpawner = rastgele renkli kostüm
+    .desc = En son moda trendlerine göre sinir ağları tarafından üretilmiş.
+ent-ClothingUniformRandomArmless = renkli eller-serbest kostüm
+    .desc = En son moda trendlerine göre sinir ağları tarafından üretilmiş.
+ent-ClothingUniformRandomBra = renkli sütyen
+    .desc = En son moda trendlerine göre sinir ağları tarafından üretilmiş.
+ent-ClothingUniformRandomShirt = renkli kostüm
+    .desc = En son moda trendlerine göre sinir ağları tarafından üretilmiş.
+ent-ClothingUniformRandomShorts = renkli pantolon
+    .desc = En son moda trendlerine göre sinir ağları tarafından üretilmiş.
+ent-ClothingUniformRandomStandard = renkli kostüm
+    .desc = En son moda trendlerine göre sinir ağları tarafından üretilmiş.

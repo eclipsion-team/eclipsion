@@ -1,0 +1,12 @@
+ent-ActionCreateThrowingStar = Fırlatma yıldızı oluştur
+    .desc = Giysi gücünü ekstra dayanıklılık hasarı veren bir fırlatma yıldızı yaratmaya yönlendirir.
+ent-ActionEnergyKatanaDash = Katana atılışı
+    .desc = Enerji Katanan elindeyse görebildiğin herhangi bir yere ışınlan.
+ent-ActionNinjaEmp = EM Patlaması
+    .desc = Elektromanyetik bir darbeyle yakındaki tüm teknolojiyi devre dışı bırak.
+ent-ActionRecallKatana = Katanayı geri çağır
+    .desc = Bu giysiye bağlı Enerji Katanayı kullanıcısına ışınlar, maliyet mesafeye bağlıdır.
+ent-ActionToggleNinjaGloves = Ninja eldivenlerini aç/kapat
+    .desc = Sol tıkta tüm eldiven eylemlerini açar/kapatır. Kapı kırıcın, güç emme, düşmanları sersemletme ve bazı bilgisayarları hackleme dahildir.
+ent-ActionTogglePhaseCloak = Faz pelerini
+    .desc = Giysinin faz pelerinini açar/kapatır. Vurulursan pelerin dahil tüm yeteneklerin 5 saniyeliğine devre dışı kalır!

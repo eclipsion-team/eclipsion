@@ -1,0 +1,23 @@
+salvage-expedition-structure-examine = Bu bir [color=#B02E26]yok etme[/color] hedefi
+salvage-expedition-structure-remaining = {$count} yapı kaldı.
+salvage-expedition-type = Görev
+salvage-expedition-window-title = Kurtarma seferleri
+salvage-expedition-window-difficulty = Zorluk:
+salvage-expedition-window-details = Ayrıntılar:
+salvage-expedition-window-hostiles = Düşmanlar:
+salvage-expedition-window-duration = Süre:
+salvage-expedition-window-biome = Biyom:
+salvage-expedition-window-modifiers = Değiştiriciler:
+offering-window-claimed = Alındı
+offering-window-claim = Al
+salvage-expedition-window-next = Sonraki teklif
+salvage-expedition-difficulty-Moderate = Orta
+salvage-expedition-difficulty-Hazardous = Tehlikeli
+salvage-expedition-difficulty-Extreme = Aşırı
+salvage-expedition-difficulty-players = Önerilen kurtarıcı sayısı:
+salvage-expedition-not-all-present = Tüm kurtarıcılar mekikte değil!
+salvage-expedition-announcement-countdown-minutes = Seferi tamamlamak için {$duration} dakika kaldı.
+salvage-expedition-announcement-countdown-seconds = Seferi tamamlamak için {$duration} saniye kaldı.
+salvage-expedition-announcement-dungeon = Zindan {$direction} yönünde.
+salvage-expedition-completed = Sefer tamamlandı.
+salvage-expedition-reward-description = Görev tamamlama ödülü

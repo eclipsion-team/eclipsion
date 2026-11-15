@@ -109,7 +109,7 @@ namespace Content.Client.VendingMachines.UI
                     vendingItem.Text = $"{itemName} [{entry.Amount}] {entry.Price}$";
                 else
                 {
-                    vendingItem.Text = $"{itemName} [{entry.Amount}] FREE";
+                    vendingItem.Text = $"{itemName} [{entry.Amount}] {Loc.GetString("hrtr-vending-free")}";
                 }
 
                 vendingItem.Icon = icon;

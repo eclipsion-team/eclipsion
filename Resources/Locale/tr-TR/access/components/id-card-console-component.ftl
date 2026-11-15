@@ -1,0 +1,11 @@
+id-card-console-window-privileged-id = Yetkili Kimlik:
+id-card-console-window-target-id = Hedef Kimlik:
+id-card-console-window-full-name-label = Tam ad:
+id-card-console-window-save-button = Kaydet
+id-card-console-window-job-title-label = Meslek unvanı:
+id-card-console-window-eject-button = Çıkar
+id-card-console-window-insert-button = Tak
+id-card-console-window-job-selection-label = Meslek ön ayarları (departmanı ve meslek simgesini ayarlar):
+access-id-card-console-component-no-hands-error = Ellerin yok.
+id-card-console-privileged-id = Yetkili Kimlik
+id-card-console-target-id = Hedef Kimlik

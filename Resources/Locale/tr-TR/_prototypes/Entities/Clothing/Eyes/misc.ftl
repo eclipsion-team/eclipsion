@@ -1,0 +1,14 @@
+ent-ClothingEyesBlindfold = göz bağı
+    .desc = Körün körü yönetmesi.
+ent-ClothingEyesBlindfoldColor = göz bağı
+    .desc = Körün körü yönetmesi.
+ent-ClothingEyesBlindfoldFake = göz bağı
+    .desc = Körün körü yönetmesi.
+ent-ClothingEyesBlindfoldFakeColor = göz bağı
+    .desc = Körün körü yönetmesi.
+ent-ClothingEyesEyepatch = göz bandı
+    .desc = Yarr.
+ent-ClothingEyesEyepatchColor = göz bandı
+    .desc = Yarr.
+ent-ClothingEyesEyepatchColorFlipped = göz bandı
+    .desc = Yarr.

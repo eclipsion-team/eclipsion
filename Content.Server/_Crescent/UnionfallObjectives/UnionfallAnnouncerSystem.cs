@@ -39,7 +39,7 @@ public sealed class UnionfallAnnouncerSystem : EntitySystem
         _currentGeneration++;
 
         _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallGraceOver"), Filter.Broadcast(),
-            "TURNING FRONT HAS PASSED. Emergency chronal field has been disabled. Long-range radar confirms a hostile fleet.");
+            Loc.GetString("hrtr-unionfall-front-passed"));
 
         var query = EntityQueryEnumerator<UnionfallGraceBarrierComponent>();
         while (query.MoveNext(out var barrierUid, out var _))
@@ -86,19 +86,19 @@ public sealed class UnionfallAnnouncerSystem : EntitySystem
     private void AnnouncementWarStart(TimeSpan time)
     {
         _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallBegin"), Filter.Broadcast(),
-                "SEVERE TURNING FRONT DETECTED - Emergency chronal field deployed, estimated front passage time: <" + time.ToString(@"hh\:mm\:ss") + ">... Recurrence telemetry confirms a hostile fleet in the operating area.");
+                Loc.GetString("hrtr-unionfall-front-detected", ("time", time.ToString(@"hh\:mm\:ss"))));
     }
 
     private void AnnouncementWarPeriodic(TimeSpan time)
     {
         _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallPeriodic"), Filter.Broadcast(),
-                "<" + time.ToString(@"hh\:mm\:ss") + "> until the Turning front passes.");
+                Loc.GetString("hrtr-unionfall-front-periodic", ("time", time.ToString(@"hh\:mm\:ss"))));
     }
 
     private void AnnouncementWarAlmost()
     {
         _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallAlmost"), Filter.Broadcast(),
-                "<00:01:00> LEFT UNTIL THE TURNING FRONT PASSES.");
+                Loc.GetString("hrtr-unionfall-front-almost"));
     }
 
     private void AnnouncementWarGraceOver(int myGeneration)
@@ -110,7 +110,7 @@ public sealed class UnionfallAnnouncerSystem : EntitySystem
             {
                 if (_currentGeneration != myGeneration) return;
                 _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallCountdown"), Filter.Broadcast(),
-                    "TURNING FRONT PASSING IN <00:00:" + countdown.ToString("D2") + ">...");
+                    Loc.GetString("hrtr-unionfall-front-countdown", ("seconds", countdown.ToString("D2"))));
             });
         }
 
@@ -118,7 +118,7 @@ public sealed class UnionfallAnnouncerSystem : EntitySystem
         {
             if (_currentGeneration != myGeneration) return;
             _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallGraceOver"), Filter.Broadcast(),
-                "TURNING FRONT HAS PASSED. Emergency chronal field has been disabled. Long-range radar confirms a hostile fleet.");
+                Loc.GetString("hrtr-unionfall-front-passed"));
         });
     }
 }

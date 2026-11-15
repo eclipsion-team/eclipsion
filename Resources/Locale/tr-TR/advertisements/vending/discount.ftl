@@ -1,0 +1,17 @@
+advertisement-discount-1 = İndirimci Dan, işte adam!
+advertisement-discount-2 = Bu dünyada bir lokma gizemden daha iyi bir şey yoktur.
+advertisement-discount-3 = O diğer makineleri dinleme, benim ürünümü al!
+advertisement-discount-4 = Kaliteden çok Nicelik!
+advertisement-discount-5 = CDC'deki o inek kafalıları dinleme, hemen al!
+advertisement-discount-6 = İndirimci Dan: Size iyi geliriz! Hayır, bunu ciddi bir yüzle söyleyemedim.
+advertisement-discount-7 = İndirimci Dan: Sadece en kaliteli ürü-*BZZT
+advertisement-discount-8 = İndirimci Dan(tm), ürününün yanlış kullanımından kaynaklanan hasarlardan sorumlu değildir.
+advertisement-discount-9 = Çok çeşitli ucuz atıştırmalıklar sunuyoruz!
+thankyou-discount-1 = Kullandığınız için teşe-*BZZT
+thankyou-discount-2 = Unutmayın: iade yok!
+thankyou-discount-3 = Artık senin sorunun!
+thankyou-discount-4 = Size bunu yememenizi hatırlatmakla yasal olarak yükümlüyüz.
+thankyou-discount-5 = Lütfen bize dava açmayın!
+thankyou-discount-6 = Yemin ederiz stoklarken öyle görünüyordu!
+thankyou-discount-7 = Evet, onunla bol şans.
+thankyou-discount-8 = Şeyinin, ıı... "atıştırmalığının" tadını çıkar.

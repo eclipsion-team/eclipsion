@@ -1,0 +1,17 @@
+piercing-induced-blunt = Delici Kaynaklı Künt
+advertisement-arcadiadrobe-1 = Mallar,
+advertisement-nfsddrobe-1 = Silahlar.
+advertisement-ship-1 = Gemiler.
+advertisement-war-1 = Savaş.
+reagent-name-Boriatic-fuel = Boriatik yakıt
+reagent-desc-Boriatic-fuel = Hidrojen ve hafif petrol ürünleriyle karıştırılmış plazma izotopları karışımı.
+narcan = Narcan
+narcan-desc = Narkotiklerden aşırı doz almış hastaları stabilize etmek için kullanılan bir kimyasal.
+workers-league-console = İşçi Ligi Ödül Konsolu. Para birimi olarak İmparatorluk kimliklerini kullanır.
+imperial-console = Manda Ödül Konsolu. Para birimi olarak komünar kimliklerini kullanır
+saw-console = Scrapaloid Ödül Konsolu. Para birimi olarak hurda kullanır
+gsc-console = gsc ödül konsolu. para birimi olarak ganimet kullanır
+ipm-console = Interdyne Ödül Konsolu. Para birimi olarak egzotik protein kullanır.
+ship-comm-console = gemi iletişim konsolu
+saint-romaine = Efsanevi Aziz Romaine'i, imzası olan güve pelerinini giymiş hâlde tasvir eden bir heykel.
+saint-serraine = Sevgili Azizemiz Serraine'i, saygı işareti olarak başına bir peçe konmuş hâlde tasvir eden bir heykel.

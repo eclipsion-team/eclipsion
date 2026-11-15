@@ -1,0 +1,87 @@
+<Document>
+# Botanik
+Bir botanikçi olarak işin, aşçının "alternatif kaynaklar" aramasını önleyecek kadar yiyecek yetiştirmektir. Bolca buğday yetiştir, bundan sıkıldığında ot yetiştir. Ot smoothie'leri yap ve içkilere ısırgan kat. Sadece bitki yetiştirmeye devam et, harika iş çıkaracaksın!
+
+## Vardiyana başlarken
+Önce etrafında kullanacağın makineleri tanı. Belirli bir şey yetiştirilmesini isteyip istemediğini görmek için Aşçıyla koordine ol; istemiyorsa buğday, muz ve canın ne istiyorsa onu yetiştir. Kimya (Revir), Barmen için ya da Kargo'nun satması için de bitki yetiştirebilirsin.
+
+
+# Aletler
+Ürünlerini sağlıklı ve büyür hâlde tutmak için kullanılabilecek pek çok alet var. Hidroponik Tepsi, bir botanikçi olarak zamanının çoğunu geçireceğin yerdir.
+
+## Hidroponik Tepsi
+<Box>
+<GuideEntityEmbed Entity="hydroponicsTray"/>
+</Box>
+Bu bir hidroponik tepsi; bitkileri suyla yetiştirir. Önce tepsiyi suyla doldur, sonra tohum ekle.
+Hidroponik tepsi ışıkları renk ve konuma göre farklı şeyleri gösterir:
+- [color=red]Kırmızı Işık, Sol[/color]: Yeniden ekilmesi gereken ölü bitki. Bitkiyi kaldırmak için bir kürek kullan.
+- [color=orange]Yanıp Sönen Turuncu Işık, Orta[/color]: Ortam ideal değil. Bitkiyi neyin etkilediğini Shift-Tık ile kontrol et. Büyük ihtimalle yabani otlardır ama istenmeyen basınç ya da oksijen eksikliği de olabilir. Yabani otsa mini çapa kullan ya da ot ilacıyla 1 kez püskürt. Ancak uyarı: ot öldürücülerin aşırı kullanımı bitkilerin sağlıksızlaşmasına, hatta ölmesine yol açabilir.
+- [color=#0336ff]Mavi Işık, Sağ[/color]: Suya ihtiyacı var. Kovayı su tankında kullan ve tepsiyi doldur.
+- [color=green]Yeşil Işık, Sol[/color]: Hasada hazır. Hasat etmek için sol tıkla.
+- [color=yellow]Sarı Işık, Sağ[/color]: Besine ihtiyacı var. Herhangi bir meyveyi toprağa koy ya da kimyadan EZ besin al.
+
+Bir hidroponik tepsinin yaşam döngüsü şöyledir:
+- [color=lightgreen]Boş[/color]: su, tohum ya da besin yok
+- [color=lightgreen]Sulanmış[/color]: içine su ekledin (örneğin bir şişeden ya da kovadan).
+- [color=lightgreen]Ekime hazır[/color]: içine su ve besin (yani gübre) ekledin.
+- [color=lightgreen]Ekilmiş[/color]: içine bir tohum ekledin
+- [color=lightgreen]Hasada Hazır[/color]: bitkinin büyümesini bekledin
+- [color=lightgreen]Örneklenmiş[/color]: bir örnek (tohum) aldın
+- [color=lightgreen]Hasat Edilmiş[/color]: hazır bitkileri topladın. Bazı bitkiler sonra yeniden büyür. Diğerleri ölür ve yeniden ekilmeleri gerekir.
+- [color=lightgreen]Sağlıksız[/color]: Çok fazla tohum örneği aldın ya da ölümcül kimyasallar püskürttün. Bitki pek iyi dayanamıyor. Büyümeye devam eder. Sağlığı gübrelerle geri kazandırılabilir ya da zararı kesip bir tohum çıkarabilir (bitki makası) ve yeniden ekebilirsin.
+- [color=lightgreen]Yaşlı / Solmuş[/color]: bitki olgunlaştı ve yakında ölecek. Hâlâ hasat edilebilir ve tohum çıkarabilirsin, ama yalnızca kısa bir süre. Tohumu çıkar, sonra onu sök / kes.
+- [color=lightgreen]Ölü[/color]: bitki hasat edildi ve büyümeyi bıraktı. Sökülmeli / kesilmeli. Tohum çıkarılamaz.
+
+## Tohum Çıkarıcı
+<Box>
+<GuideEntityEmbed Entity="SeedExtractor"/>
+</Box>
+Tohum çıkarır. Ürünü koy, tohumu al.
+
+
+# Bitki Genetiği
+NanoTrasen'in bildiği diğer tüm yaşam biçimleri gibi bitkiler de özelliklerini genleriyle yavrularına aktarır. Botanikçiler bitki genetiğini yönlendirerek bitki sağlığını ve verimini artıran istenen mutasyonlara sahip bitki çeşitleri üretebilir.
+
+## Özellikler
+Bir bitkinin fenotipi, yani gözlemlenebilir özellikleri ve nitelikleri, dikkatli gözlem ve inceleme yoluyla belirlenebilir. Birkaç yaygın özellik şunlardır:
+
+- [color=lightgreen]Biyolüminesans[/color]: bu özelliğe sahip bitkiler karanlıkta parlar
+- [color=lightgreen]Yüksek verim[/color]: bu özelliğe sahip bitkiler hasat başına daha fazla meyve verir
+- [color=lightgreen]Az su[/color]: bu özelliğe sahip bitkiler büyümek için normalden daha az suya ihtiyaç duyar
+- [color=lightgreen]Odunsu[/color]: bu özelliğe sahip bitkiler hasat için keskin aletler gerektirir
+- [color=lightgreen]Uzun ömür[/color]: bu özelliğe sahip bitkiler ölmeden önce daha fazla hasat döngüsü yaşar
+- [color=lightgreen]Az ışık[/color]: bu özelliğe sahip bitkiler büyümek için normalden daha az ışığa ihtiyaç duyar
+- [color=lightgreen]Haşere direnci[/color]: bu özelliğe sahip bitkiler haşerelere daha dayanıklıdır
+- [color=lightgreen]Çekirdeksiz[/color]: bu özelliğe sahip bitkiler verimli tohum üretmez
+- [color=lightgreen]Yabani ot direnci[/color]: bu özelliğe sahip bitkiler yabani ot büyümesini bastırır
+
+Bir bitkinin fenotipini sadece onu yetiştirip gözlemleyerek belirleyebilirsin! Genetiğin babası Gregor Mendel onları 1866'da böyle incelemişti.
+
+## Mutasyonlar
+[color=cyan]Dengesiz mutajen[/color] uygulanan bitkiler rastgele genetik mutasyonlar geçirir; bu da genlerini değiştirip özelliklerinde değişikliklere yol açabilir. İstediğin mutasyonlara sahip bitkileri tohumlarını hasat ederek saklayabilirsin.
+
+Ne kadar çok dengesiz mutajen kullanırsan o kadar çok mutasyon elde edersin. Pek çok gen bir bitkinin hayatta kalması için hayati olduğundan çoğu mutasyon bitkinin ölmesine yol açar.
+
+<Box>
+<GuideEntityEmbed Entity="UnstableMutagenChemistryBottle"/>
+</Box>
+
+## Çapraz Tozlaşma
+Poleni bir bitkiden diğerine aktarmak için [color=cyan]steril bir çubuk[/color] kullanabilirsin. Çapraz tozlaşan bitkilerin özellik aktarma şansı vardır. Çubukları yeniden kullanırken dikkatli ol; polen yapışkandır!
+
+<Box>
+<GuideEntityEmbed Entity="BoxMouthSwab"/>
+<GuideEntityEmbed Entity="DiseaseSwab"/>
+</Box>
+
+## Kimyasallar
+Bazı kimyasalların bitkiler üzerinde özel etkileri vardır.
+
+<GuideReagentEmbed Reagent="Dylovene"/>
+<GuideReagentEmbed Reagent="Cryoxadone"/>
+<GuideReagentEmbed Reagent="Necrosol"/>
+<GuideReagentEmbed Reagent="Phalanximine"/>
+<GuideReagentGroupEmbed Group="Botanical"/>
+
+</Document>

@@ -1,0 +1,13 @@
+store-ui-default-title = Mağaza
+store-ui-default-withdraw-text = Çek
+store-ui-balance-display = {$currency}: {$amount}
+store-ui-price-display = {$amount} {$currency}
+store-ui-discount-display-with-currency = {$currency} üzerinde {$amount} indirim
+store-ui-discount-display = ({$amount} indirim!)
+store-ui-traitor-flavor = Telif Hakkı (C) NT -30643
+store-ui-traitor-warning = Operatifler tespit edilmemek için kullandıktan sonra uplinklerini kilitlemelidir.
+store-withdraw-button-ui = {$currency} Çek
+store-ui-button-out-of-stock = {""} (Stokta Yok)
+store-not-account-owner = Bu {$store} sana bağlı değil!
+store-preset-name-uplink = Uplink
+store-preset-name-spellbook = Büyü Kitabı

@@ -1,0 +1,10 @@
+marking-HumanHairShortBedhead = Kısa Dağınık Saç
+marking-HumanHairBobClassic = Klasik Küt Saç
+marking-HumanHairMessyClassic = Klasik Dağınık
+marking-HumanHairClassicGentle = Klasik Zarif
+marking-HumanHairClassicNoFade = Fade (Yok, Klasik)
+marking-HumanHairClassicLowFade = Fade (Düşük, Klasik)
+marking-HumanHairClassicMedFade = Fade (Orta, Klasik)
+marking-HumanHairClassicOmbre = Klasik Ombre
+marking-HumanHairClassicCrewcut = Klasik Asker Tıraşı
+marking-HumanHairClassicLong = Klasik Uzun Saç 1

@@ -1,0 +1,9 @@
+addtag-command-description = Verilen bir varlığa etiket ekler
+addtag-command-help = Kullanım: addtag <varlık uid> <etiket>
+addtag-command-success = {$tag}, {$target} hedefine eklendi.
+addtag-command-fail = {$tag}, {$target} hedefine eklenemedi.
+removetag-command-description = Verilen bir varlıktan etiket kaldırır
+removetag-command-help = Kullanım: removetag <varlık uid> <etiket>
+removetag-command-success = {$tag}, {$target} hedefinden kaldırıldı.
+removetag-command-fail = {$tag}, {$target} hedefinden kaldırılamadı.
+tag-command-arg-tag = Etiket

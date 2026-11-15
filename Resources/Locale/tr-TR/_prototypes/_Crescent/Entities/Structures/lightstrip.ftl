@@ -1,0 +1,14 @@
+ent-LightStripArrow = ışık şeridi
+    .desc = Işıldayan bir ışık şeridi.
+ent-LightStripCorner = ışık şeridi
+    .desc = Işıldayan bir ışık şeridi.
+ent-LightStripEnd = ışık şeridi
+    .desc = Işıldayan bir ışık şeridi.
+ent-LightStripInner = ışık şeridi
+    .desc = Işıldayan bir ışık şeridi.
+ent-LightStripLineHorizontal = ışık şeridi
+    .desc = Işıldayan bir ışık şeridi.
+ent-LightStripLineRotate = ışık şeridi
+    .desc = Işıldayan bir ışık şeridi.
+ent-LightStripLineVertical = ışık şeridi
+    .desc = Işıldayan bir ışık şeridi.

@@ -1,0 +1,13 @@
+cuffable-component-cannot-interact-message = Bunu yapamazsın!
+cuffable-component-cannot-remove-cuffs-too-far-message = Bağları çözmek için çok uzaktasın.
+cuffable-component-start-uncuffing-self = Bağlarından acı içinde kıvranarak kurtulmaya başlıyorsun.
+cuffable-component-start-uncuffing-observer = {$user}, {$target} kişisinin bağlarını çözmeye başlıyor!
+cuffable-component-start-uncuffing-target-message = {$targetName} kişisinin bağlarını çözmeye başlıyorsun.
+cuffable-component-start-uncuffing-by-other-message = {$otherName} bağlarını çözmeye başlıyor!
+cuffable-component-remove-cuffs-success-message = Bağları başarıyla çözüyorsun.
+cuffable-component-remove-cuffs-by-other-success-message = {$otherName} ellerinin bağlarını çözüyor.
+cuffable-component-remove-cuffs-to-other-partial-success-message = Bağları başarıyla çözüyorsun. {$otherName} kişisinin {$cuffedHandCount} eli hâlâ bağlı.
+cuffable-component-remove-cuffs-by-other-partial-success-message = {$otherName} bağlarını çözüyor. {$cuffedHandCount} elin hâlâ bağlı.
+cuffable-component-remove-cuffs-partial-success-message = Bağları başarıyla çözüyorsun. {$cuffedHandCount} elin hâlâ bağlı.
+cuffable-component-remove-cuffs-fail-message = Bağları çözemiyorsun.
+uncuff-verb-get-data-text = Bağları Çöz

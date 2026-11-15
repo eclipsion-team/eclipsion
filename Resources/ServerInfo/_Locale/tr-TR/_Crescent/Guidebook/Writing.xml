@@ -1,0 +1,30 @@
+<Document>
+[head=2][color=#e8b04b]Yazı ve Kayıtlar[/color][/head]
+
+Savaşı hâlâ kâğıt yürütür. Emirler, raporlar, pasaportlar ve propaganda fiziksel belgelerle dolaşır; iyi yazılmış bir sayfa bir tüfek kadar güçlü olabilir. Yazı, Hullrot: Eclipsion'da temel bir rol yapma aracıdır; onu kullan.
+
+[head=3][color=#e8b04b]Kâğıt ve kalem[/color][/head]
+
+- Bir yaprak [color=#6ab7d6]kâğıt[/color] al ve üzerine yazmak için elinde bir [color=#6ab7d6]kalem[/color] varken onu kullan.
+- Bir belgeyi resmî olarak işaretlemek için [color=#6ab7d6]mühür[/color] kullan; emirler, tutuklama emirleri ve hükümler usulünce mühürlendiğinde ağırlık taşır.
+- Metnini yaz, sonra [bold]Kaydet[/bold]'e ya da [color=#6ab7d6][keybind="MultilineTextSubmit"/][/color] tuşuna bas. Pencereyi kapatmak kaydedilmemiş değişiklikleri [color=#d9776c]kaydetmez[/color]. Bir belgeyi okumak için onu etkinleştir; incelemek yalnızca yazı ya da mühür içerdiğini söyler.
+
+[head=3][color=#e8b04b]Biçimlendirme[/color][/head]
+
+Belgeleri açık ve resmî görünümlü yapmak için bu rehberin her yerinde gösterilen aynı biçimlendirmeyi kullanabilirsin. Metni köşeli parantez içinde yazılmış etiketlerle sar.
+
+- [color=#6ab7d6]\[head=2\]Saha Raporu\[\/head\][/color] bir başlık oluşturur.
+- [color=#6ab7d6]\[bold\]Önemli\[\/bold\][/color] metni vurgular.
+- [color=#6ab7d6]\[color=#e8b04b\]Uyarı\[\/color\][/color] metni bir onaltılık kodla renklendirir.
+
+Her etiket açılır ve etkilediği metinden sonra kapatılır. Yukarıdaki örnekleri kopyala ve yalnızca görünen kelimeleri ya da renk değerini değiştir.
+
+[head=3][color=#e8b04b]Ne yazmalı[/color][/head]
+
+- [bold]Emirler ve raporlar.[/bold] Komutanlar yazılı emir verir, askerler harekât sonrası rapor yazar. Kâğıt izi bir hizbi düzenli tutar.
+- [bold]Propaganda.[/bold] Birlik de Manda da bir fikir savaşı veriyor. Bildiriler, manifestolar ve beyannameler moral şekillendirir.
+- [bold]Kimlik ve izinler.[/bold] Pasaportlar, sözleşmeler ve izin belgeleri bir karakterin kim olduğunu ve neye izni olduğunu tanımlar.
+- [bold]Kişisel yazılar.[/bold] Günlükler, mektuplar ve son sözler karakterleri gerçek hissettirir ve başkalarına keşfedecek bir şey bırakır.
+
+[color=#6ab7d6]İpucu:[/color] mühürlü, imzalı, iyi biçimlendirilmiş bir belge, karakter içinde karalanmış bir nottan çok daha ikna edicidir. İnsanların emirlerini ciddiye almasını istiyorsan resmî görünmelerini sağla.
+</Document>

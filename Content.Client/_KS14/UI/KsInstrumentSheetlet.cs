@@ -36,6 +36,17 @@ public static class KsInstrumentSheetlet
     /// </summary>
     public const string FontPath = "/Fonts/_KS14/VT323/VT323-Regular.ttf";
 
+    // Eclipsion - VT323 has no cyrillic so russian text came out blank, noto mono draws what it can't
+    public const string FallbackFontPath = "/EngineFonts/NotoSans/NotoSansMono-Regular.ttf";
+
+    public static Font GetFont(IResourceCache cache, int size)
+    {
+        // noto is a lot bigger than VT323 at the same size
+        return new StackedFont(
+            new VectorFont(cache.GetResource<FontResource>(FontPath), size),
+            new VectorFont(cache.GetResource<FontResource>(FallbackFontPath), Math.Max(6, size * 3 / 4)));
+    }
+
     /// <summary>Body size: readouts, panel titles, plot labels.</summary>
     public const int FontSizeBody = 13;
 
@@ -116,9 +127,9 @@ public static class KsInstrumentSheetlet
 
     public static StyleRule[] GetRules(IResourceCache resCache)
     {
-        var small = resCache.GetFont(FontPath, size: FontSizeSmall);
-        var body = resCache.GetFont(FontPath, size: FontSizeBody);
-        var tab = resCache.GetFont(FontPath, size: FontSizeTab);
+        var small = GetFont(resCache, FontSizeSmall);
+        var body = GetFont(resCache, FontSizeBody);
+        var tab = GetFont(resCache, FontSizeTab);
 
         var tabBox = ChromeBox(KsInstrumentChrome.TabBackground, KsInstrumentChrome.TabBorder, 14, 4);
         var tabBoxHover = ChromeBox(KsInstrumentChrome.TabHoverBackground, KsInstrumentChrome.TabHoverBorder, 14, 4);

@@ -1,0 +1,16 @@
+ent-OrganAbductorBrain = beyin
+    .desc = İnanılmaz, bitmek bilmeyen zekânın kaynağı. Honk.
+ent-OrganAbductorEars = kulaklar
+    .desc = Kulağın üç bölümü vardır. İç, orta ve dış. Normalde bunlardan yalnızca biri görünür olmalıdır.
+ent-OrganAbductorEyes = gözler
+    .desc = Seni görüyorum!
+ent-OrganAbductorHeart = kalp
+    .desc = Bunu kaybeden kalpsiz herif için üzülüyorum.
+ent-OrganAbductorKidneys = böbrekler
+    .desc = Kan dolaşımındaki toksinleri süzer.
+ent-OrganAbductorLiver = karaciğer
+    .desc = Eşleştirme önerisi: chianti ve bakla.
+ent-OrganAbductorLungs = ciğerler
+    .desc = Atmosferden oksijen süzer; bu oksijen daha sonra elektron taşıyıcısı olarak kullanılmak üzere kan dolaşımına gönderilir.
+ent-OrganAbductorStomach = mide
+    .desc = İğrenç. Bunu sindirmek zor.

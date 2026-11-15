@@ -317,14 +317,14 @@ public sealed partial class ShuttleConsoleSystem : SharedShuttleConsoleSystem
             if (component.accesState != ShuttleConsoleAccesState.NoAcces)
             {
                 component.accesState = ShuttleConsoleAccesState.NoAcces;
-                _popup.PopupEntity("Console locked", uid, args.User, PopupType.Small);
+                _popup.PopupEntity(Loc.GetString("hrtr-console-locked"), uid, args.User, PopupType.Small);
                 _itemSlotsSystem.TryEject(uid, SharedShuttleConsoleComponent.IdSlotName, args.User, out _);
                 _itemSlotsSystem.SetLock(uid, SharedShuttleConsoleComponent.IdSlotName, true);
                 return;
             }
             component.accesState = ShuttleConsoleAccesState.CaptainAcces;
             _audio.PlayPvs("/Audio/Machines/high_tech_confirm.ogg", uid, AudioParams.Default);
-            _popup.PopupEntity("Console unlocked. Welcome onboard, captain.", uid, args.User);
+            _popup.PopupEntity(Loc.GetString("hrtr-console-unlocked"), uid, args.User);
             UpdateState(uid, component);
             return;
         }
@@ -334,14 +334,14 @@ public sealed partial class ShuttleConsoleSystem : SharedShuttleConsoleSystem
             if (component.accesState != ShuttleConsoleAccesState.NoAcces)
             {
                 component.accesState = ShuttleConsoleAccesState.NoAcces;
-                _popup.PopupEntity("Console locked", uid, args.User, PopupType.Small);
+                _popup.PopupEntity(Loc.GetString("hrtr-console-locked"), uid, args.User, PopupType.Small);
                 _itemSlotsSystem.TryEject(uid, SharedShuttleConsoleComponent.IdSlotName, args.User, out _);
                 _itemSlotsSystem.SetLock(uid, SharedShuttleConsoleComponent.IdSlotName, true);
                 return;
             }
             component.accesState = ShuttleConsoleAccesState.PilotAcces;
             _audio.PlayPvs("/Audio/Machines/high_tech_confirm.ogg", uid, AudioParams.Default);
-            _popup.PopupEntity("Authorized to console as pilot.", uid, args.User);
+            _popup.PopupEntity(Loc.GetString("hrtr-console-pilot"), uid, args.User);
             UpdateState(uid, component);
         }
 
@@ -558,7 +558,7 @@ public sealed partial class ShuttleConsoleSystem : SharedShuttleConsoleSystem
         if(component.accesState == ShuttleConsoleAccesState.NoAcces)
         {
             args.Cancel();
-            _popup.PopupEntity("Swipe ID to authorize yourself.", uid, args.User, PopupType.LargeCaution);
+            _popup.PopupEntity(Loc.GetString("hrtr-console-swipe-id"), uid, args.User, PopupType.LargeCaution);
             return;
         }
         var uis = _ui.GetActorUis(args.User);

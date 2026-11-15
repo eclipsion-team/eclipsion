@@ -1,0 +1,12 @@
+ent-ClothingOuterArmorElitePunkRandomized = punk ağır zırhı
+    .desc = Mermilere karşı mükemmel koruma sağlayan ama diğer her şeye karşı vasat kalan Tip III ağır kurşun geçirmez yelek.
+ent-ClothingOuterArmorPunkGreen = punk zırhı
+    .desc = Sert sentetik bir malzemeden yapılmış yüksek kaliteli zırhlı yelek. Heybetli zırh plakalarına rağmen şaşırtıcı derecede esnek ve hafif.
+ent-ClothingOuterArmorPunkOrange = punk zırhı
+    .desc = Sert sentetik bir malzemeden yapılmış yüksek kaliteli zırhlı yelek. Heybetli zırh plakalarına rağmen şaşırtıcı derecede esnek ve hafif.
+ent-ClothingOuterArmorPunkRandomized = punk zırhı
+    .desc = Sert sentetik bir malzemeden yapılmış yüksek kaliteli zırhlı yelek. Heybetli zırh plakalarına rağmen şaşırtıcı derecede esnek ve hafif.
+ent-ClothingOuterArmorPunkRed = punk zırhı
+    .desc = Sert sentetik bir malzemeden yapılmış yüksek kaliteli zırhlı yelek. Heybetli zırh plakalarına rağmen şaşırtıcı derecede esnek ve hafif.
+ent-ClothingOuterVestWebMercenary = paralı asker hamili yeleği
+    .desc = Sert sentetik bir malzemeden yapılmış yüksek kaliteli zırhlı yelek. Heybetli zırh plakalarına rağmen şaşırtıcı derecede esnek ve hafif.

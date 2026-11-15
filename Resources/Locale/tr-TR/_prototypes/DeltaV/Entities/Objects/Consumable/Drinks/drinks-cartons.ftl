@@ -1,0 +1,10 @@
+ent-DrinkChocolateJuicebox = çikolatalı süt kutusu
+    .desc = Küçük bir kutuda lezzetli çikolata ve süt. Teobromin içerir.
+ent-DrinkJuiceAppleJuicebox = elma suyu kutusu
+    .desc = Tatlı elma suyu. Okula geç kalma!
+ent-DrinkJuiceGrapeJuicebox = üzüm suyu kutusu
+    .desc = Eğlenceli küçük bir kapta lezzetli üzüm suyu. Alkolsüz!
+ent-DrinkJuiceOrangeJuicebox = portakal suyu kutusu
+    .desc = Harika bir vitamin kaynağı. Sağlıklı kal!
+ent-DrinkJuicePineappleJuicebox = ananas suyu kutusu
+    .desc = Herkesin en sevdiği meyve suyu.

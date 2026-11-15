@@ -1,6 +1,7 @@
 using Content.Shared.Roles;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Array;
+using Content.Shared.Localizations;
 
 namespace Content.Shared._Crescent.Ranks;
 
@@ -25,15 +26,27 @@ public sealed partial class RankPrototype : IPrototype, IInheritingPrototype
     ///     The name of the rank.
     /// </summary>
     [AlwaysPushInheritance]
-    [DataField(required: true)]
-    public string Name { get; set; } = default!;
+    [DataField("name", required: true)]
+    private string _name = default!;
+
+    public string Name
+    {
+        get => ProtoLoc.Get("rank", ID, "name", _name);
+        set => _name = value;
+    }
 
     /// <summary>
     ///     The shortened version of the rank.
     /// </summary>
     [AlwaysPushInheritance]
-    [DataField(required: true)]
-    public string Prefix { get; set; } = default!;
+    [DataField("prefix", required: true)]
+    private string _prefix = default!;
+
+    public string Prefix
+    {
+        get => ProtoLoc.Get("rank", ID, "prefix", _prefix);
+        set => _prefix = value;
+    }
 
     [AlwaysPushInheritance]
     [DataField]

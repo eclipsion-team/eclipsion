@@ -5,7 +5,7 @@
   <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True">
 
     <BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="6,4" SeparationOverride="12">
-      <Label Name="PhaseLabel" Text="Waiting" FontColorOverride="#AAAAAA"/>
+      <Label Name="PhaseLabel" Text="{Loc 'hrtr-poker-waiting'}" FontColorOverride="#AAAAAA"/>
       <Label Name="PotLabel" Text="  |  Pot: 0" FontColorOverride="#FFD700"/>
       <Label Name="MyStackLabel" Text="  |  Stack: 0" FontColorOverride="#CCFFCC"/>
       <Label Name="MyBetLabel" Text="  |  Bet: 0" FontColorOverride="#FFCCAA"/>
@@ -27,7 +27,7 @@
 
         <PanelContainer Name="TableFelt" VerticalExpand="True" Margin="8,4" HorizontalExpand="True">
           <BoxContainer Orientation="Vertical" VerticalAlignment="Center" HorizontalAlignment="Center">
-            <Label Name="CommunityLabel" Text="COMMUNITY CARDS" HorizontalAlignment="Center" FontColorOverride="#88BB88" Margin="0,8,0,6"/>
+            <Label Name="CommunityLabel" Text="{Loc 'hrtr-poker-community-cards'}" HorizontalAlignment="Center" FontColorOverride="#88BB88" Margin="0,8,0,6"/>
             <BoxContainer Name="CommunityCardsContainer" Orientation="Horizontal" HorizontalAlignment="Center" SeparationOverride="8" Margin="8"/>
             <BoxContainer Name="WinnerPanel" Orientation="Vertical" HorizontalAlignment="Center" Margin="0,6,0,4">
               <Label Name="WinnerLabel" Text="" HorizontalAlignment="Center" FontColorOverride="#FFD700" Margin="2"/>
@@ -47,20 +47,20 @@
 
         <PanelContainer Name="HandPanel" Margin="4,4,4,6">
           <BoxContainer Orientation="Vertical" Margin="6">
-            <Label Name="HandLabel" Text="YOUR HAND" HorizontalAlignment="Center" FontColorOverride="#88BB88" Margin="0,2,0,6"/>
+            <Label Name="HandLabel" Text="{Loc 'hrtr-poker-your-hand'}" HorizontalAlignment="Center" FontColorOverride="#88BB88" Margin="0,2,0,6"/>
             <BoxContainer Name="MyCardsContainer" Orientation="Horizontal" HorizontalAlignment="Center" SeparationOverride="6"/>
           </BoxContainer>
         </PanelContainer>
 
-        <Button Name="JoinButton" Text="Join Table" HorizontalExpand="True" Margin="4,2"/>
-        <Button Name="LeaveButton" Text="Leave Table" HorizontalExpand="True" Margin="4,2"/>
-        <Button Name="StartButton" Text="Start Game" HorizontalExpand="True" Margin="4,2"/>
-        <Button Name="FoldButton" Text="Fold" HorizontalExpand="True" Margin="4,2"/>
-        <Button Name="CheckButton" Text="Check" HorizontalExpand="True" Margin="4,2"/>
+        <Button Name="JoinButton" Text="{Loc 'hrtr-poker-join'}" HorizontalExpand="True" Margin="4,2"/>
+        <Button Name="LeaveButton" Text="{Loc 'hrtr-poker-leave'}" HorizontalExpand="True" Margin="4,2"/>
+        <Button Name="StartButton" Text="{Loc 'hrtr-poker-start'}" HorizontalExpand="True" Margin="4,2"/>
+        <Button Name="FoldButton" Text="{Loc 'hrtr-poker-fold'}" HorizontalExpand="True" Margin="4,2"/>
+        <Button Name="CheckButton" Text="{Loc 'hrtr-poker-check'}" HorizontalExpand="True" Margin="4,2"/>
         <Button Name="CallButton" Text="Call (0)" HorizontalExpand="True" Margin="4,2"/>
 
         <BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="4,6,4,2" SeparationOverride="4">
-          <Button Name="BetRaiseButton" Text="Bet" HorizontalExpand="True"/>
+          <Button Name="BetRaiseButton" Text="{Loc 'hrtr-poker-bet'}" HorizontalExpand="True"/>
           <SpinBox Name="BetAmountSpinBox" MinWidth="75"/>
         </BoxContainer>
         <Slider Name="BetSlider" HorizontalExpand="True" Margin="4,2"/>

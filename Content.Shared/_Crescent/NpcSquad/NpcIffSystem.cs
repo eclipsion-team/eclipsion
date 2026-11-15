@@ -45,7 +45,21 @@ public sealed class NpcIffSystem : EntitySystem
         if (!_iffQuery.TryComp(npc, out var iff) || !_mobQuery.HasComp(other) && !_mechQuery.HasComp(other))
             return false;
 
+        if (iff.HitsOnlyHostiles && !IsHostile(npc, other))
+            return true;
+
         return IsFriendly((npc, iff), other);
+    }
+
+    private bool IsHostile(EntityUid npc, EntityUid other)
+    {
+        if (_mechQuery.TryComp(other, out var mech) && !_factionQuery.HasComp(other))
+            return mech.PilotSlot?.ContainedEntity is { } pilot && IsHostile(npc, pilot);
+
+        if (_exceptionQuery.TryComp(npc, out var exception) && _npcFaction.GetHostiles((npc, exception)).Contains(other))
+            return true;
+
+        return _factionQuery.TryComp(npc, out var own) && _npcFaction.IsMemberOfAny(other, own.HostileFactions);
     }
 
     /// <summary>

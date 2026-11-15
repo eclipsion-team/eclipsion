@@ -1,0 +1,16 @@
+ent-ClothingHeadsetNfsdBrown = nfsd kulaklığı
+    .desc = Başa takılan, güncellenmiş modüler bir interkom. Şifreleme anahtarı alır.
+ent-ClothingHeadsetNfsdBrownCommon = nfsd kulaklığı
+    .desc = Başa takılan, güncellenmiş modüler bir interkom. Şifreleme anahtarı alır.
+ent-ClothingHeadsetNfsdCream = nfsd kulaklığı
+    .desc = Başa takılan, güncellenmiş modüler bir interkom. Şifreleme anahtarı alır.
+ent-ClothingHeadsetNfsdCreamCommon = nfsd kulaklığı
+    .desc = Başa takılan, güncellenmiş modüler bir interkom. Şifreleme anahtarı alır.
+ent-ClothingHeadsetNfsdCreamMed = nfsd kulaklığı
+    .desc = Başa takılan, güncellenmiş modüler bir interkom. Şifreleme anahtarı alır.
+ent-ClothingHeadsetNfsdGreen = nfsd kulaklığı
+    .desc = Başa takılan, güncellenmiş modüler bir interkom. Şifreleme anahtarı alır.
+ent-ClothingHeadsetNfsdGreenCommon = nfsd kulaklığı
+    .desc = Başa takılan, güncellenmiş modüler bir interkom. Şifreleme anahtarı alır.
+ent-ClothingHeadsetSecurityCommon = güvenlik kulaklığı
+    .desc = Seçkin güvenlik kuvvetin tarafından kullanılır.

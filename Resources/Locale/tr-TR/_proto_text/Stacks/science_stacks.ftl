@@ -1,0 +1,13 @@
+proto-stack-AdvancedCapacitor-name = gelişmiş kapasitör
+proto-stack-AdvancedMatterBin-name = gelişmiş madde haznesi
+proto-stack-ArtifactFragment-name = eser parçası
+proto-stack-BluespaceCapacitor-name = mavi uzay kapasitörü
+proto-stack-BluespaceManipulator-name = mavi uzay manipülatörü
+proto-stack-BluespaceMatterBin-name = mavi uzay madde haznesi
+proto-stack-Capacitor-name = kapasitör
+proto-stack-MatterBin-name = madde haznesi
+proto-stack-MicroManipulator-name = mikro manipülatör
+proto-stack-NanoManipulator-name = gelişmiş manipülatör
+proto-stack-PicoManipulator-name = süper manipülatör
+proto-stack-SuperCapacitor-name = süper kapasitör
+proto-stack-SuperMatterBin-name = süper madde haznesi

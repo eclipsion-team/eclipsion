@@ -1,0 +1,16 @@
+ent-AtmosFixBlockerMarker = Atmos Düzeltme Vakum İşaretçisi
+    .desc = Vakum, T20C
+ent-AtmosFixCoolant =
+    .desc = Süpermadde soğutucusu, bir sıvı azot kanisterine eşdeğer
+ent-AtmosFixFreezerMarker = Atmos Düzeltme Dondurucu İşaretçisi
+    .desc = Hava sıcaklığını 235K yapar; dondurucu kurulumu için biraz pay bırakır.
+ent-AtmosFixInstantPlasmaFireMarker = Atmos Düzeltme Anında Plazma Yangını İşaretçisi
+    .desc = ANINDA PLAZMA YANGINI
+ent-AtmosFixNitrogenMarker = Atmos Düzeltme Azot İşaretçisi
+    .desc = Gaz madencisi basıncında azot, T20C
+ent-AtmosFixOxygenMarker = Atmos Düzeltme Oksijen İşaretçisi
+    .desc = Gaz madencisi basıncında oksijen, T20C
+ent-AtmosFixPlasmaMarker = Atmos Düzeltme Plazma İşaretçisi
+    .desc = Gaz madencisi basıncında plazma, T20C
+ent-AtmosFixVoxMarker = Atmos Düzeltme Azot İşaretçisi
+    .desc = 101 kPa'da azot, 20C

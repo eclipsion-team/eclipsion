@@ -1,0 +1,12 @@
+ent-GoldRing = altın yüzük
+    .desc = Değerli bir yüzük.
+ent-GoldRingDiamond = pırlantalı altın yüzük
+    .desc = Etik yollarla çıkarılmış uzay elmaslarından yapılmış.
+ent-GoldRingGem = taşlı altın yüzük
+    .desc = Parlak ve değerli!
+ent-SilverRing = gümüş yüzük
+    .desc = Altın olandan biraz daha az değerli görünüyor.
+ent-SilverRingDiamond = pırlantalı gümüş yüzük
+    .desc = Etik yollarla çıkarılmış uzay elmaslarından yapılmış.
+ent-SilverRingGem = taşlı gümüş yüzük
+    .desc = Parlak ama o kadar da değerli değil!

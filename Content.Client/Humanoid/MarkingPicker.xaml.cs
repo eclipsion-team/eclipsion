@@ -325,7 +325,7 @@ public sealed partial class MarkingPicker : Control
 
             var colorSelector = new ColorSelectorSliders();
 
-            colorContainer.AddChild(new Label { Text = $"{stateNames[i]} color:" });
+            colorContainer.AddChild(new Label { Text = Loc.GetString("ecl-marking-state-color", ("state", stateNames[i])) });
             colorContainer.AddChild(colorSelector);
 
             var listing = _currentMarkings.Markings[_selectedMarkingCategory];

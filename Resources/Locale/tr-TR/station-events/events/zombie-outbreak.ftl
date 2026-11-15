@@ -1,0 +1,1 @@
+station-event-zombie-outbreak-announcement = İstasyonda çeşitli ölümsüzlerin görüldüğü doğrulandı. Daha fazla enfeksiyonu önlemek için tüm personel silahlanmalı, kapıları barikatlamalı ve bulunduğu yeri güvenceye almalıdır.

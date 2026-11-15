@@ -1,0 +1,6 @@
+ent-CartridgeRifle = fişek (7.62x51mm USM)
+ent-CartridgeRifleIncendiary = fişek (7.62x51mm USM yakıcı)
+ent-CartridgeRiflePractice = fişek (7.62x51mm tatbikat)
+ent-CartridgeRifleRubber = fişek (7.62x51mm USM kauçuk uçlu)
+ent-CartridgeRifleShrapnel = fişek (7.62x51mm USM şarapnel)
+ent-CartridgeRifleUranium = fişek (7.62x51mm USM siyah uçlu)

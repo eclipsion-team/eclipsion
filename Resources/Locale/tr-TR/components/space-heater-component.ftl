@@ -1,0 +1,15 @@
+comp-space-heater-ui-thermostat = Termostat:
+comp-space-heater-ui-mode = Mod
+comp-space-heater-ui-status-disabled = Kapalı
+comp-space-heater-ui-status-enabled = Açık
+comp-space-heater-ui-increase-temperature-range = +
+comp-space-heater-ui-decrease-temperature-range = -
+comp-space-heater-mode-Auto = Otomatik
+comp-space-heater-mode-Heat = Isıt
+comp-space-heater-mode-Cool = Soğut
+comp-space-heater-ui-power-consumption = Güç seviyesi:
+comp-space-heater-ui-Low-power-consumption = Düşük
+comp-space-heater-ui-Medium-power-consumption = Orta
+comp-space-heater-ui-High-power-consumption = Yüksek
+comp-space-heater-device-name = uzay ısıtıcısı
+comp-space-heater-unanchored = {$device} sabitlenmemiş.

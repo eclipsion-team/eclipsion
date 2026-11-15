@@ -1,0 +1,10 @@
+ent-DebugGyroscopeSecurity = jiroskop
+    .desc = Bir mekiğin hareket etmesini sağlayan bir itici.
+ent-DebugThrusterSecurity = itici
+    .desc = Bir mekiğin hareket etmesini sağlayan bir itici.
+ent-GyroscopeSecurity = jiroskop
+    .desc = Mekiğin potansiyel açısal dönüşünü artırır.
+ent-SmallGyroscopeSecurity = küçük jiroskop
+    .desc = Mekiğin potansiyel açısal dönüşünü artırır.
+ent-ThrusterSecurity = itici
+    .desc = Bir mekiğin hareket etmesini sağlayan bir itici.

@@ -1,0 +1,16 @@
+station-beacon-atm = ATM
+station-beacon-shipyard = Tersane
+station-beacon-sr-office = İT Ofisi
+station-beacon-sr-quarters = İT Odaları
+station-beacon-cargobay-one = Kargo Bölmesi 1
+station-beacon-cargobay-two = Kargo Bölmesi 2
+station-beacon-cargobay-three = Kargo Bölmesi 3
+station-beacon-cargobay-four = Kargo Bölmesi 4
+station-beacon-shops = Dükkânlar
+station-beacon-vending-machines = Otomatlar
+station-beacon-transit-shuttle = Otobüs Durağı
+station-beacon-dock = Rıhtım
+station-beacon-nfsd = NFSD
+station-beacon-nfsd-brig = Hapishane
+station-beacon-cafe = Kafe
+station-beacon-conference = Konferans

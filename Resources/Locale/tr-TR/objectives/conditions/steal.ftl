@@ -1,0 +1,11 @@
+objective-condition-steal-title-no-owner = {$itemName} çal.
+objective-condition-steal-title-alive-no-owner = {$itemName} çal.
+objective-condition-steal-title = {$owner} kişisine ait {$itemName} çal.
+objective-condition-steal-description = {$itemName} çalmanı istiyoruz. Yakalanma.
+objective-condition-steal-station = istasyon
+objective-condition-steal-Ian = personel şefinin corgisi
+objective-condition-thief-description = {$itemName} koleksiyonuma harika bir katkı olurdu!
+objective-condition-thief-animal-description = {$itemName} koleksiyonuma harika bir katkı olurdu! En önemlisi, canlı olarak.
+objective-condition-thief-multiply-description = {$count} adet {$itemName} almam ve yanımda götürmem gerekiyor.
+objective-condition-steal-smsliver-title = Süpermadde kristalinden bir parça kes.
+objective-condition-steal-smsliver-description = Elinin altındaki herhangi bir kesici aleti kullan. Neşter daha çok önerilir. Ayrıca radyasyon zehirlenmesinden ölme.

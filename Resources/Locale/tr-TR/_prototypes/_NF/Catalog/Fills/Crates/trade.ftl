@@ -1,0 +1,10 @@
+ent-CrateTradeContrabandSecureCyberSunFilled = Cybersun Industries kaçak mal sandığı
+    .desc = Eşyalar için büyük bir konteyner.
+ent-CrateTradeContrabandSecureDonkFilled = Donk Co. kaçak mal sandığı
+    .desc = Eşyalar için büyük bir konteyner.
+ent-CrateTradeContrabandSecureNormalFilled = Sendika kaçak mal sandığı
+    .desc = Eşyalar için büyük bir konteyner.
+ent-CrateTradeSecureHighFilled = yüksek değerli kargo ticaret sandığı
+    .desc = Frontier sektöründe üretilmiş, daha yüksek değere satılmak üzere bir kargo deposunda satılmaya hazır yüksek değerli mallar içerir. SANDIĞIN SAĞLAM OLDUĞUNDAN EMİN OL.
+ent-CrateTradeSecureNormalFilled = kargo ticaret sandığı
+    .desc = Frontier sektöründe üretilmiş, daha yüksek değere satılmak üzere bir kargo deposunda satılmaya hazır mallar içerir. SANDIĞIN SAĞLAM OLDUĞUNDAN EMİN OL.

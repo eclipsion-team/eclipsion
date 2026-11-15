@@ -1,0 +1,12 @@
+ent-ClothingModsuitApocryphal = Apocryphal mod giysisi kontrolü
+    .desc = Bir Apocryphal mod giysisinin ana kontrolcüsü.
+ent-ClothingModsuitBootsApocryphal = Apocryphal mod giysisi botları
+    .desc = Apocryphal mod giysisi için son teknoloji bir çift manyetik bot. Giysiye güç verildiği sürece takanı yavaşlatmazlar.
+ent-ClothingModsuitChestplateApocryphal = Apocryphal mod giysisi göğüslüğü
+    .desc = NanoTrasen tarafından Apocryphal Mod giysisi için tasarlanmış son teknoloji bir göğüslük. Ekipman yükünü azaltmak için güçlü servolar içerir.
+ent-ClothingModsuitGauntletsApocryphal = Apocryphal mod giysisi zırh eldivenleri
+    .desc = Apocryphal mod giysisi için yapılmış bir çift zırh eldiveni.
+ent-ClothingModsuitHelmetApocryphal = Apocryphal mod giysisi kaskı
+    .desc = NanoTrasen tarafından Apocryphal mod giysisi için tasarlanmış son teknoloji bir kask. Dahili HUD içerir.
+ent-SuitStorageApocryphal = giysi saklama ünitesi
+    .desc = Uzay giysilerini saklamak için yapılmış süslü, yüksek teknolojili bir saklama ünitesi.

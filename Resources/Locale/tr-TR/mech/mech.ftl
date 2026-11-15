@@ -1,0 +1,14 @@
+mech-verb-enter = Gir
+mech-verb-exit = Pilotu çıkar
+mech-equipment-begin-install = {THE($item)} takılıyor...
+mech-equipment-finish-install = {THE($item)} takılması tamamlandı
+mech-equipment-select-popup = {$item} seçildi
+mech-equipment-select-none-popup = Hiçbir şey seçilmedi
+mech-ui-open-verb = Kontrol panelini aç
+mech-menu-title = mech kontrol paneli
+mech-integrity-display = Bütünlük: %{$amount}
+mech-energy-display = Enerji: %{$amount}
+mech-energy-missing = Enerji: YOK
+mech-slot-display = Boş Yuvalar: {$amount}
+mech-no-enter = Bunu kullanamazsın.
+mech-custom-action-popup = Kütle tarayıcı etkinleştirildi! Radar ekranı açılıyor...

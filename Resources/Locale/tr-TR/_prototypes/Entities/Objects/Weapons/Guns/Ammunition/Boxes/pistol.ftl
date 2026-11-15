@@ -1,0 +1,6 @@
+ent-MagazineBoxPistol = mühimmat kutusu (9x19mm PSTF otomatik)
+ent-MagazineBoxPistolIncendiary = mühimmat kutusu (9x19mm PSTF yakıcı)
+ent-MagazineBoxPistolPractice = mühimmat kutusu (9x19mm PSTF tatbikat)
+ent-MagazineBoxPistolRubber = mühimmat kutusu (9x19mm PSTF plastik mermi)
+ent-MagazineBoxPistolShrapnel = mühimmat kutusu (9x19mm PSTF şarapnel)
+ent-MagazineBoxPistolUranium = mühimmat kutusu (9x19mm PSTF siyah uçlu)

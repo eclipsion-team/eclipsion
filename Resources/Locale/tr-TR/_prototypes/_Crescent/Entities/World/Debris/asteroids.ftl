@@ -1,0 +1,13 @@
+ent-RatAsteroidPoorHuge = Fakir Devasa Asteroit
+ent-RatAsteroidPoorLarge = Fakir Büyük Asteroit
+ent-RatAsteroidRichHuge = Zengin Devasa Asteroit
+ent-RatAsteroidRichLarge = Zengin Büyük Asteroit
+ent-RatBasaltAsteroidPoorHuge = Fakir Devasa Bazalt Asteroidi
+ent-RatBasaltAsteroidPoorLarge = Fakir Büyük Bazalt Asteroidi
+ent-RatBasaltAsteroidRichHuge = Zengin Devasa Bazalt Asteroidi
+ent-RatBasaltAsteroidRichLarge = Zengin Büyük Bazalt Asteroidi
+ent-RatChromiteAsteroidLarge = Büyük Kromit Asteroidi
+ent-RatIceAsteroidPoorHuge = Fakir Devasa Buz Asteroidi
+ent-RatIceAsteroidPoorLarge = Fakir Büyük Buz Asteroidi
+ent-RatIceAsteroidRichHuge = Zengin Devasa Buz Asteroidi
+ent-RatIceAsteroidRichLarge = Zengin Büyük Buz Asteroidi

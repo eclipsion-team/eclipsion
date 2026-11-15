@@ -1,0 +1,12 @@
+ent-BoxBuildABuddyHuman = Dost Yap kiti
+    .desc = "İnsan Henry" Dost Yap kiti. Biraz montaj gerektirir.
+ent-BoxBuildABuddyReptilian = Dost Yap kiti
+    .desc = "Sürüngen Randy" Dost Yap kiti. Biraz montaj gerektirir.
+ent-BoxBuildABuddySlime = Dost Yap kiti
+    .desc = "Balçık Steven" Dost Yap kiti. Biraz montaj gerektirir.
+ent-BoxBuildABuddyVulpkanin = Dost Yap kiti
+    .desc = "Vulpkanin Valerie" Dost Yap kiti. Biraz montaj gerektirir.
+ent-BoxSoapsAssorted = kokulu sabun numune paketi
+    .desc = Çeşitli kokulu sabunlardan oluşan bir kutu. Ooo, lavanta.
+ent-BoxSoapsAssortedOmega = kokulu sabun numune paketi
+    .desc = Çeşitli kokulu sabunlardan oluşan bir kutu. Ooo, mavi uzay.

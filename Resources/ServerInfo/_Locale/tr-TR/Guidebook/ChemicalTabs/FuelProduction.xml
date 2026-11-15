@@ -1,0 +1,37 @@
+<Document>
+
+# Yakıt Üretimi
+
+Boriatik yakıt yaygın gemi yakıtıdır. AME yakıtı çok daha pahalıdır ve iki ısıtmalı aşamada üretilmelidir. Uygun kimya ekipmanı kullan ve iki yakıtı da tutuşturucu kaynaklardan uzak tut.
+
+## Boriatik Yakıt
+
+Karışımı en az [color=orange]300 K[/color]'ye ısıt. Aşağıdaki tarif üç birim reaktiften üç birim yakıt üretir.
+
+<GuideReagentEmbed Reagent="BoriaticFuel"/>
+
+## AME Yakıtı
+
+Son yakıt karıştırılmadan önce AME yakıtı bir AME katalizörü gerektirir.
+
+### Adım 1: AME Katalizörü
+
+Katalizör karışımını en az [color=orange]370 K[/color]'ye ısıt.
+
+<GuideReagentEmbed Reagent="AmeCatalyst"/>
+
+### Adım 2: AME Yakıtı
+
+Katalizörü boriatik yakıt, plazma ve azotla birleştir, sonra karışımı en az [color=orange]420 K[/color]'ye ısıt. Tamamlanan tepkime iki birim AME yakıtı üretir.
+
+<GuideReagentEmbed Reagent="AmeFuel"/>
+
+## Asteroit Sızıntıları
+
+Yakıt sızıntıları bazen asteroitlerin içinde oluşur. Kum asteroitleri boriatik yakıt, kromit asteroitleri ise ham AME yakıtı barındırabilir.
+
+[color=orange]Sızıntı Çıkarımı[/color]'nı araştır, sonra bir boriatik kompostörde bir [color=orange]NT-FX-1 sızıntı matkabı paketi[/color] bas. Çok amaçlı aletle kur, bir sızıntının üzerine yuvarla, İngiliz anahtarıyla sabitle ve orta gerilim gücüne bağla.
+
+Matkap önce kendi tankını, sonra beşiğindeki doldurulabilir kabı doldurur. İkisi de dolduğunda matkap fazla yakıtı yere döker. Sızıntılar asla yeniden dolmaz.
+
+</Document>

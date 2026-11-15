@@ -1,0 +1,10 @@
+proto-construction-CraftCrossbowBoltGlassShard-description = Arbaletle kullanılmak üzere ucu cam kırığı parçalarıyla donatılmış bir ok.
+proto-construction-CraftCrossbowBoltGlassShard-name = cam kırığı ok
+proto-construction-CraftCrossbowBoltPlasmaGlassShard-description = Arbaletle kullanılmak üzere ucu plazma cam kırığı parçalarıyla donatılmış bir ok.
+proto-construction-CraftCrossbowBoltPlasmaGlassShard-name = plazma cam kırığı ok
+proto-construction-CraftCrossbowBoltUraniumGlassShard-description = Arbaletle kullanılmak üzere ucu uranyum cam kırığı parçalarıyla donatılmış bir ok.
+proto-construction-CraftCrossbowBoltUraniumGlassShard-name = uranyum cam kırığı ok
+proto-construction-ImprovisedCrossbow-description = Tahta ve kumaştan özensizce yapılmış bir arbalet. Pek bir şey değil ama binlerce yıldır işini görüyor.
+proto-construction-ImprovisedCrossbow-name = derme çatma arbalet
+proto-construction-RecipeWoodenStake-description = Basit bir sopanın gelişmiş versiyonu - sivri bir sopa.
+proto-construction-RecipeWoodenStake-name = tahta kazık

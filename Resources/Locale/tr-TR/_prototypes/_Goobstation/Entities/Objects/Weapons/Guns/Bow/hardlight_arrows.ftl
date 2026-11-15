@@ -1,0 +1,10 @@
+ent-ArrowDisabler = etkisizleştirici ok
+    .desc = Katı ışıktan yapılmış bir ok. Bu, kurbanı öldürücü olmayan bir şekilde sersemletir.
+ent-ArrowEnergy = enerji oku
+    .desc = Katı ışıktan yapılmış bir ok.
+ent-ArrowExplosive = patlayıcı ok
+    .desc = Katı ışıktan yapılmış bir ok. Bu, isabette patlar.
+ent-ArrowFiery = ateşli ok
+    .desc = Katı ışıktan yapılmış bir ok. Bu, kurbanı yakar.
+ent-ArrowXray = x-ışını oku
+    .desc = Katı ışıktan yapılmış bir ok. Bu, her şeyi delip geçer.

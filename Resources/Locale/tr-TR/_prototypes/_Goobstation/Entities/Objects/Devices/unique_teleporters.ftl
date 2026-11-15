@@ -1,0 +1,12 @@
+ent-BlueshieldOfficerLockerTeleporter = mavikalkan dolabı ışınlayıcısı
+    .desc = Mavikalkan görevlisi dolabının teslimatını talep etmeni sağlayan cihaz.
+ent-MagistrateLockerTeleporter = sulh hâkimi dolabı ışınlayıcısı
+    .desc = Sulh hâkimi dolabının teslimatını talep etmeni sağlayan cihaz.
+ent-NanorepLockerTeleporter = kurumsal irtibat görevlisi dolabı ışınlayıcısı
+    .desc = Merkez Komutanlığın izniyle kurumsal irtibat görevlisi için hazırlanmış eşyalar içeren bir dolabın teslimatını talep etmeni sağlayan cihaz.
+ent-UniqueBlueshieldOfficerLockerTeleporter = mavikalkan dolabı ışınlayıcısı
+    .desc = Mavikalkan görevlisi dolabının teslimatını talep etmeni sağlayan cihaz.
+ent-UniqueMagistrateLockerTeleporter = sulh hâkimi dolabı ışınlayıcısı
+    .desc = Sulh hâkimi dolabının teslimatını talep etmeni sağlayan cihaz.
+ent-UniqueNanorepLockerTeleporter = kurumsal irtibat görevlisi dolabı ışınlayıcısı
+    .desc = Merkez Komutanlığın izniyle kurumsal irtibat görevlisi için hazırlanmış eşyalar içeren bir dolabın teslimatını talep etmeni sağlayan cihaz.

@@ -1,0 +1,5 @@
+marking-VoxFacialHairBeard = Vox Sakalı (Tüy Dikenleri)
+marking-VoxFacialHairColonel = Vox Bıyığı (Albay)
+marking-VoxFacialHairFu = Vox Bıyığı (Fu Tüyleri)
+marking-VoxFacialHairNeck = Vox Sakalı (Boyun Tüyleri)
+marking-VoxFacialHairMane = Vox Sakalı (Yele)

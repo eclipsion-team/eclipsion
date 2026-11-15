@@ -137,6 +137,9 @@ public sealed class PersistentPoiProductionMachineState
 {
     public NetEntity Machine;
     public string Name = string.Empty;
+
+    // set when the name is the plain prototype name, the client then shows it in its own language
+    public string? Prototype;
     public bool Enabled;
     public PersistentPoiProductionStatus Status;
     public string? SelectedRecipe;

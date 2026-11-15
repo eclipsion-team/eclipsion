@@ -1,0 +1,31 @@
+<Document>
+  # Güvenlik
+  Hem istasyonun hem de mürettebatın güvenliğini sağlamak Güvenlik için bir numaralı önceliktir. Sendika Ajanları, Nükleer Ajanlar, İstilalar ya da sadece asi personel olsun. Güvenlik düzeni korumak ve kalabalıkları kontrol etmek için hazır bekler.
+
+  ## Teçhizat
+  Önce, birine talimatlara uymasını söylemekten bir adım ötede olan öldürücü olmayan silahlar var. Hem şok copu hem de etkisizleştirici bir saldırganın hareketini kısıtlayabilirken, kelepçeler bir suçlunun serbestçe hareket etmesini ve ellerini kullanmasını engellemek için takılabilir.
+  <Box>
+    <GuideEntityEmbed Entity="Stunbaton"/>
+    <GuideEntityEmbed Entity="Handcuffs"/>
+    <GuideEntityEmbed Entity="WeaponDisabler"/>
+  </Box>
+
+  ## Flaşlar
+  Flaşlar, korumasız herkesi kör eden geniş etki alanlarıyla kalabalıkları dağıtmak ve özellikle kaçak hedefleri yakalamak için etkili bir araçtır.
+  Flaşların hem geniş bir alanda ([color=yellow]Z[/color] kısayolu) hem de [color=red]zarar modu[/color] aktifken biriyle saldırarak kullanılabileceğini belirtmekte fayda var. Yerel flaşların geniş alan flaşlarından [color=yellow]2.5[/color] kat daha uzun sürdüğünü unutmamak önemlidir.
+  Güvenlik ve [color=#a4885c]bazı[/color] diğer personelin şok bombalarına ve flaşlara karşı göz koruması vardır.
+  <Box>
+    <GuideEntityEmbed Entity="Flash"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesSecurity"/>
+    <GuideEntityEmbed Entity="GrenadeFlashBang"/>
+
+  </Box>
+  ## Öldürücü Silahlar
+  Durum gerektirirse Güvenlik'in, istasyona karşı duran herkese yoğun ateş açabilecek lazer tüfeklerine, pompalılara, tabancalara ve otomatik tüfeklere erişimi vardır.
+  <Box>
+  <GuideEntityEmbed Entity="WeaponLaserCarbine"/>
+  <GuideEntityEmbed Entity="WeaponShotgunKammerer"/>
+  <GuideEntityEmbed Entity="WeaponPistolMk58"/>
+  <GuideEntityEmbed Entity="WeaponRifleLecter"/>
+  </Box>
+</Document>

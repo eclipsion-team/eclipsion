@@ -1,0 +1,11 @@
+market-console-menu-title = Pazar erişim terminali
+market-item-title = Eşya
+market-quantity-title = Miktar
+market-purchase-button = +
+market-return-button = -
+market-purchase-crate-button = Satın Al
+market-price = Fiyat
+market-bank-balance = Hesap Bakiyesi:
+market-no-bank-found = Banka hesabı yok.
+market-cart-balance = Sepet Tutarı:
+market-no-cart-found = Sepet yok.

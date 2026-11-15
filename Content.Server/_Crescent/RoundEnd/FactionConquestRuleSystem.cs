@@ -294,7 +294,7 @@ public sealed class FactionConquestRuleSystem : GameRuleSystem<FactionConquestRu
         else
             _chat.DispatchServerAnnouncement(Loc.GetString(conquest.MinorVictoryAnnouncement));
 
-        GameTicker.EndRound($"{string.Join(", ", winners.Select(FactionDisplay.Abbreviation))} won the war for Taypan.");
+        GameTicker.EndRound(Loc.GetString("hrtr-conquest-won", ("winners", string.Join(", ", winners.Select(FactionDisplay.Abbreviation)))));
         // An admin may restart by hand during the countdown; the timer must not then restart the next round too.
         var roundId = GameTicker.RoundId;
         Timer.Spawn(conquest.RestartDelay, () =>

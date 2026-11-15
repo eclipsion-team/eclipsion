@@ -1,0 +1,10 @@
+ent-HeadMoth = güve kafası
+ent-LeftArmMoth = sol güve kolu
+ent-LeftFootMoth = sol güve ayağı
+ent-LeftHandMoth = sol güve eli
+ent-LeftLegMoth = sol güve bacağı
+ent-RightArmMoth = sağ güve kolu
+ent-RightFootMoth = sağ güve ayağı
+ent-RightHandMoth = sağ güve eli
+ent-RightLegMoth = sağ güve bacağı
+ent-TorsoMoth = güve gövdesi

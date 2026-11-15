@@ -1,0 +1,14 @@
+<Document>
+
+# Botanik Kimyasallar
+
+Bu kimyasallar botanikçiler tarafından kullanılır. Kimyasalların bazıları bitkilerin özelliklerini değiştirir.
+
+<GuideReagentEmbed Reagent="Ammonia"/>
+<GuideReagentEmbed Reagent="Diethylamine"/>
+<GuideReagentEmbed Reagent="EZNutrient"/>
+<GuideReagentEmbed Reagent="Left4Zed"/>
+<GuideReagentEmbed Reagent="RobustHarvest"/>
+<GuideReagentEmbed Reagent="UnstableMutagen"/>
+
+</Document>

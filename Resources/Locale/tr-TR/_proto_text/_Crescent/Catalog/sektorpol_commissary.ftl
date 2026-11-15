@@ -1,0 +1,10 @@
+proto-listing-UplinkCMMHardsuit-description = cmm_hardsuit_description
+proto-listing-UplinkCMMHardsuit-name = cmm_hardsuit_name
+proto-listing-UplinkCMMHardsuitHeavy-description = cmm_hardsuit_heavy_description
+proto-listing-UplinkCMMHardsuitHeavy-name = cmm_hardsuit_heavy_name
+proto-listing-UplinkCMMSMG-description = cmm_smg_desc
+proto-listing-UplinkCMMSMG-name = cmm_smg_name
+proto-listing-UplinkSecurityNarcan-description = Narkotik aşırı dozu alan hastaları stabilize etmek için Narcan içeren bir oto-enjektör.
+proto-listing-UplinkSecurityNarcan-name = narcan oto-enjektörü
+proto-listing-UplinkSecurityRevolver-description = cmm_pistol_desc
+proto-listing-UplinkSecurityRevolver-name = cmm_pistol_name

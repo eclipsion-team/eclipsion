@@ -27,7 +27,9 @@ namespace Content.Shared.Localizations
         };
 
         // Eclipsion - languages a player can pick, first one is the fallback for missing strings
-        public static readonly string[] Languages = { "en-US", "ru-RU" };
+        public static readonly string[] Languages = { "en-US", "ru-RU", "tr-TR" };
+
+        private static readonly CultureInfo CodeCulture = new(Culture);
 
         public void Initialize()
         {
@@ -38,8 +40,17 @@ namespace Content.Shared.Localizations
             if (!picked.Equals(fallback))
                 LoadWithFunctions(picked);
 
-            _loc.DefaultCulture = picked;
+            SetDefaultCulture(_loc, picked);
             _loc.SetFallbackCluture(fallback);
+        }
+
+        // Eclipsion - the engine sets the thread culture too, keep that english or ToLower/ToUpper/parsing
+        // go turkish ("id" -> "İD") or russian ("1,5")
+        public static void SetDefaultCulture(ILocalizationManager loc, CultureInfo culture)
+        {
+            loc.DefaultCulture = culture;
+            CultureInfo.CurrentCulture = CodeCulture;
+            CultureInfo.CurrentUICulture = CodeCulture;
         }
 
         // Eclipsion - server loads every language for RelocalizeSystem
@@ -74,7 +85,7 @@ namespace Content.Shared.Localizations
             if (_loc.DefaultCulture?.Name == name)
                 return false;
 
-            _loc.DefaultCulture = culture;
+            SetDefaultCulture(_loc, culture);
             // drops the cached entity names
             _loc.ReloadLocalizations();
             return true;

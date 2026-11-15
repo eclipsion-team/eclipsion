@@ -105,7 +105,12 @@ public sealed class ChatTranslatorSystem : EntitySystem
         {
             plain = FormattedMessage.RemoveMarkupPermissive(text).Trim();
             if (plain.Length > 0 && plain.Length <= _cfg.GetCVar(CCVars.TranslatorMaxLength))
-                source = ChatTranslatorLanguages.Guess(plain);
+            {
+                string? authorLanguage = null;
+                if (author != null && _player.TryGetSessionById(author.Value, out var authorSession))
+                    authorLanguage = LanguageOf(authorSession.Channel);
+                source = ChatTranslatorLanguages.Guess(plain, authorLanguage);
+            }
         }
 
         List<INetChannel>? direct = null;
@@ -117,7 +122,8 @@ public sealed class ChatTranslatorSystem : EntitySystem
             (string, string)? key = null;
             if (source != null
                 && channel.UserId != author
-                && LanguageOf(channel) is var target and ("en" or "ru")
+                && LanguageOf(channel) is var target
+                && Array.IndexOf(ChatTranslatorLanguages.Supported, target) >= 0
                 && target != source
                 && _netCfg.GetClientCVar(channel, CCVars.TranslatorAuto)
                 && !IsSender(channel, sender))
@@ -354,7 +360,7 @@ public sealed class ChatTranslatorSystem : EntitySystem
         request.Content = JsonContent.Create(new Dictionary<string, object>
         {
             ["text"] = texts,
-            ["target_lang"] = target == "en" ? "EN-US" : "RU",
+            ["target_lang"] = target == "en" ? "EN-US" : target.ToUpperInvariant(),
         });
 
         using var response = await Http.SendAsync(request).ConfigureAwait(false);
@@ -413,7 +419,9 @@ public sealed class ChatTranslatorSystem : EntitySystem
     // swaps the original text inside a wrapped line
     public static string SwapInWrapped(string wrapped, string original, string translated)
     {
-        var escapedTranslation = FormattedMessage.EscapeText(translated);
+        // small grey mark so players can tell a machine translation from what was really typed
+        var escapedTranslation = $"[color=#8A8A8A]{FormattedMessage.EscapeText(Robust.Shared.Localization.Loc.GetString("chat-translator-mark"))}[/color] "
+                                 + FormattedMessage.EscapeText(translated);
         var escapedOriginal = FormattedMessage.EscapeText(original);
 
         if (escapedOriginal.Length > 0 && wrapped.Contains(escapedOriginal))

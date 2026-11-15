@@ -1,0 +1,15 @@
+ent-LavalandTendrilGoliath = dokunaç
+    .desc = Devasa bir yapı.
+ent-LavalandTendrilIcewingWatcher = dokunaç
+    .desc = Devasa bir yapı.
+ent-LavalandTendrilLavaWatcher = dokunaç
+    .desc = Devasa bir yapı.
+ent-LavalandTendrilLegion = dokunaç
+    .desc = Devasa bir yapı.
+ent-LavalandTendrilMagmaHand = dokunaç
+    .desc = Devasa bir yapı.
+ent-LavalandTendrilMagmawingWatcher = dokunaç
+    .desc = Devasa bir yapı.
+ent-LavalandTendrilSpaceCarp = dokunaç
+    .desc = Devasa bir yapı.
+ent-SpawnerRandomTendrilLavaland = dokunaç oluşturucu

@@ -1,0 +1,10 @@
+ent-FactionRoundEndComputerCMM = minutemen direktif terminali
+    .desc = Zemine kaynatılmış ve vandalizmin ötesinde zırhlanmış bir direktif terminali. Talep edilen malzemeyi bütün olarak yutar; bir direktifin kotası dolunca komuta, fraksiyonun hakkını almak için onu teslim eder.
+ent-FactionRoundEndComputerDSM = imparatorluk direktif terminali
+    .desc = Zemine kaynatılmış ve vandalizmin ötesinde zırhlanmış bir direktif terminali. Talep edilen malzemeyi bütün olarak yutar; bir direktifin kotası dolunca komuta, fraksiyonun hakkını almak için onu teslim eder.
+ent-FactionRoundEndComputerNCWL = birlik direktif terminali
+    .desc = Zemine kaynatılmış ve vandalizmin ötesinde zırhlanmış bir direktif terminali. Talep edilen malzemeyi bütün olarak yutar; bir direktifin kotası dolunca komuta, fraksiyonun hakkını almak için onu teslim eder.
+ent-FactionRoundEndComputerSHI = shinohara direktif terminali
+    .desc = Zemine kaynatılmış ve vandalizmin ötesinde zırhlanmış bir direktif terminali. Talep edilen malzemeyi bütün olarak yutar; bir direktifin kotası dolunca komuta, fraksiyonun hakkını almak için onu teslim eder.
+ent-FactionRoundEndComputerTFSC = TFCF direktif terminali
+    .desc = Zemine kaynatılmış ve vandalizmin ötesinde zırhlanmış bir direktif terminali. Talep edilen malzemeyi bütün olarak yutar; bir direktifin kotası dolunca komuta, fraksiyonun hakkını almak için onu teslim eder.

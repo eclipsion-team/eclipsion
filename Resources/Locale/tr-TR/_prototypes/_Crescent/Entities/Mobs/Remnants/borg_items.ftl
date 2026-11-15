@@ -1,0 +1,10 @@
+ent-JetpackBorgFilled = borg jetpack'i
+    .desc = Bu bir jetpack.
+ent-MassScannerEEBorg = el tipi kütle tarayıcı
+    .desc = Siborglara özel bir kütle tarayıcı.
+ent-RemnantDrill = NT Siborg Matkabı
+    .desc = Yere düşmüş rakipleri bitirmek için yapılmış sağlam bir testere.
+ent-RemnantFist = NT Siborg Yumruğu
+    .desc = Kafatası ezmek için yapılmış sağlam bir yumruk.
+ent-WeaponBorgEnergyCarbine = etkisizleştirici karabina
+    .desc = Borgların kullanımı için bir etkisizleştirici karabina. Kendi kendini şarj eden bir bataryayla gelir.

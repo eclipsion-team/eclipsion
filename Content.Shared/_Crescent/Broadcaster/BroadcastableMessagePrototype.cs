@@ -1,5 +1,6 @@
 using Robust.Shared.Audio;
 using Robust.Shared.Prototypes;
+using Content.Shared.Localizations;
 
 namespace Content.Server._Crescent.Broadcaster;
 
@@ -29,5 +30,11 @@ public sealed partial class BroadcastableMessagePrototype : IPrototype
     public string Outpost = default!;
 
     [DataField("text")]
-    public string Text = default!;
+    private string _text = default!;
+
+    public string Text
+    {
+        get => ProtoLoc.Get("broadcastMessage", ID, "text", _text);
+        set => _text = value;
+    }
 }

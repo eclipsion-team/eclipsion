@@ -1,0 +1,17 @@
+ent-SolarAssembly = güneş düzeneği
+    .desc = Bir güneş düzeneği. Güneş paneli yapmaya başlamak için bir kabloya sabitle.
+ent-SolarPanel = güneş paneli
+    .desc = Güç üreten bir güneş paneli.
+ent-SolarPanelBasePhysSprite = güneş paneli
+ent-SolarPanelBroken = güneş paneli
+    .desc = Bozuk bir güneş paneli.
+ent-SolarPanelPlasma = plazma güneş paneli
+    .desc = Güç üreten bir plazma güneş paneli.
+ent-SolarPanelPlasmaBroken = plazma güneş paneli
+    .desc = Bozuk bir plazma güneş paneli.
+ent-SolarPanelUranium = uranyum güneş paneli
+    .desc = Güç üreten bir uranyum güneş paneli.
+ent-SolarPanelUraniumBroken = uranyum güneş paneli
+    .desc = Bozuk bir uranyum güneş paneli.
+ent-SolarTracker = güneş takipçisi
+    .desc = Bir güneş takipçisi. En yakın yıldızı takip eder.

@@ -1,0 +1,16 @@
+ent-BoxBodyBag = ceset torbası kutusu
+    .desc = Ceset torbaları içerir.
+ent-BoxBottle = şişe kutusu
+    .desc = Şişelerle dolu bir kutu.
+ent-BoxLatexGloves = lateks eldiven kutusu
+    .desc = Steril lateks eldivenler içerir.
+ent-BoxNitrileGloves = nitril eldiven kutusu
+    .desc = Steril nitril eldivenler içerir. Lateksten iyidir.
+ent-BoxPillCanister = hap kabı kutusu
+    .desc = Hap kaplarıyla dolu bir kutu.
+ent-BoxSterileMask = steril maske kutusu
+    .desc = Bu kutu steril tıbbi maskeler içerir.
+ent-BoxSyringe = şırınga kutusu
+    .desc = Şırıngalarla dolu bir kutu.
+ent-BoxVial = tüp kutusu
+    .desc = Küçük tüplerle dolu bir kutu.

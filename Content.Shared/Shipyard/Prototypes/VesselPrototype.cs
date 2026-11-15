@@ -1,6 +1,7 @@
 using Content.Shared.Whitelist;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Shipyard.Prototypes;
 
@@ -13,14 +14,26 @@ public sealed partial class VesselPrototype : IPrototype
     /// <summary>
     /// Already localized name of the vessel.
     /// </summary>
-    [DataField(required: true)]
-    public string Name = string.Empty;
+    [DataField("name", required: true)]
+    private string _name = string.Empty;
+
+    public string Name
+    {
+        get => ProtoLoc.Get("vessel", ID, "name", _name);
+        set => _name = value;
+    }
 
     /// <summary>
     /// Already localized short description of the vessel.
     /// </summary>
-    [DataField(required: true)]
-    public string Description = string.Empty;
+    [DataField("description", required: true)]
+    private string _description = string.Empty;
+
+    public string Description
+    {
+        get => ProtoLoc.Get("vessel", ID, "description", _description);
+        set => _description = value;
+    }
 
     /// <summary>
     /// How much the vessel costs to purchase.

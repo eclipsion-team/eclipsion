@@ -1,0 +1,10 @@
+ent-Welder = kaynak makinesi
+    .desc = Yakıtı olduğu sürece her şeyi eritir, göz korumanı unutma!
+ent-WelderExperimental = deneysel kaynak makinesi
+    .desc = Gözlere daha az zararlı, daha sıcak aleve sahip ve yakıtı yavaşça yenilenen deneysel bir kaynak makinesi.
+ent-WelderIndustrial = endüstriyel kaynak makinesi
+    .desc = İki katından fazla yakıt kapasitesine sahip endüstriyel bir kaynak makinesi.
+ent-WelderIndustrialAdvanced = gelişmiş endüstriyel kaynak makinesi
+    .desc = Beş katından fazla yakıt kapasitesine ve daha sıcak bir aleve sahip gelişmiş endüstriyel bir kaynak makinesi.
+ent-WelderMini = acil durum kaynak makinesi
+    .desc = Acil durumlarda kullanılan minyatür bir kaynak makinesi.

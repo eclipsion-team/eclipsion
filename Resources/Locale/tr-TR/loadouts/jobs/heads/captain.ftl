@@ -1,0 +1,14 @@
+loadout-description-LoadoutCommandCapNeckMantle = Burada otoritenin kimde olduğunu göstermek için.
+loadout-description-LoadoutCommandCapNeckCloak = Burada otoritenin kimde olduğunu gerçekten göstermek için.
+loadout-description-LoadoutCommandCapNeckCloakFormal = Yalnızca otoritenin kimde olduğunu göstermekle kalmaz, en iyi moda anlayışının kimde olduğunu da gösterir.
+loadout-description-LoadoutCommandCapJumpsuitFormal = Kıyafet oldukça şık. Böyle şık bir görünümü haklı çıkarmak için giyenin nereye gidiyor olabileceğini merak ediyorum.
+loadout-description-LoadoutCommandCapJumpskirtFormal = Kıyafet oldukça şık. Böyle şık bir görünümü haklı çıkarmak için giyenin nereye gidiyor olabileceğini merak ediyorum.
+loadout-description-LoadoutCommandCapOuterWinter = Uzayın soğuğu için sıcak bir mont.
+loadout-description-LoadoutCommandCapGloves = Kaptanın eldivenleri. Çok güzel eldivenler.
+loadout-description-LoadoutCommandCapHat = Kaptanın şapkası. Çok güzel bir şapka.
+loadout-description-LoadoutCommandCapHatCapcap = Kaptanın kasketi, epey güzel.
+loadout-description-LoadoutCommandCapHatBeret = Kaptanın beresi, çok güzel.
+loadout-description-LoadoutCommandCapMaskGas = Kaptanın buna neden ihtiyacı olsun ki? Bilmiyorum, ama havalı görünüyor.
+loadout-description-LoadoutCommandCapItemDrinkFlask = En iyi içkiler için matataların en iyisi.
+loadout-name-LoadoutCaptainDrinkFlask = kaptanın içki matarası (boyanabilir)
+loadout-name-LoadoutCaptainGlovesInspection = denetim eldivenleri (boyanabilir)

@@ -1,0 +1,11 @@
+ent-HeadSkeleton = kafatası
+    .desc = Zavallı Yorick...
+ent-LeftArmSkeleton = sol iskelet kolu
+ent-LeftFootSkeleton = sol iskelet ayağı
+ent-LeftHandSkeleton = sol iskelet eli
+ent-LeftLegSkeleton = sol iskelet bacağı
+ent-RightArmSkeleton = sağ iskelet kolu
+ent-RightFootSkeleton = sağ iskelet ayağı
+ent-RightHandSkeleton = sağ iskelet eli
+ent-RightLegSkeleton = sağ iskelet bacağı
+ent-TorsoSkeleton = iskelet gövdesi

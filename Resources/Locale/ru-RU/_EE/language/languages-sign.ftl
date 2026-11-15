@@ -1,5 +1,5 @@
-chat-sign-tajaran-language-message-wrap = [italic][BubbleHeader][Name]{ $entityName }[/Name][/BubbleHeader] [BubbleContent]{ $verb } [font="{ $fontType }" size={ $fontSize }][color={ $color }]{ $message }[/color][/font][/italic][/BubbleContent]
-chat-sign-tajaran-language-whisper-wrap = [italic][BubbleHeader][Name]{ $entityName }[/Name][/BubbleHeader] [BubbleContent]тихо { $verb } [font="{ $fontType }" size={ $fontSize }][color={ $color }]{ $message }[/color][/font][/italic][/BubbleContent]
+chat-sign-tajaran-language-message-wrap = [BubbleHeader][Name][italic]{ $entityName }[/italic][/Name][/BubbleHeader] [BubbleContent][italic]{ $verb } [font="{ $fontType }" size={ $fontSize }][color={ $color }]{ $message }[/color][/font][/italic][/BubbleContent]
+chat-sign-tajaran-language-whisper-wrap = [BubbleHeader][Name][italic]{ $entityName }[/italic][/Name][/BubbleHeader] [BubbleContent][italic]тихо { $verb } [font="{ $fontType }" size={ $fontSize }][color={ $color }]{ $message }[/color][/font][/italic][/BubbleContent]
 chat-speech-verb-sign-nalrasan-1 = двигает хвостом
 chat-speech-verb-sign-nalrasan-2 = коротко двигает хвостом
 chat-speech-verb-sign-nalrasan-3 = несколько раз быстро двигает хвостом

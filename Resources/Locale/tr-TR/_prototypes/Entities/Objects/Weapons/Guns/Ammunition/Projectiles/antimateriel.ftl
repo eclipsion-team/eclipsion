@@ -1,0 +1,10 @@
+ent-BulletAntiMateriel = mermi (15.2×169mm)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletAntiMaterielIncendiary = mermi (15.2×169mm yakıcı)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletAntiMaterielShrapnel = mermi (15.2×169mm şarapnel)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletAntiMaterielShrapnelSpread = mermi (15.2×169mm şarapnel)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletAntiMaterielUranium = mermi (15.2×169mm ZD-SU)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!

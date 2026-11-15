@@ -1,0 +1,9 @@
+upgradeaction-command-need-one-argument = upgradeaction en az bir argüman gerektirir: eylem varlığının uid'si. İsteğe bağlı ikinci argüman belirli bir seviyedir.
+upgradeaction-command-max-two-arguments = upgradeaction en fazla iki argüman alır: eylem varlığının uid'si ve (isteğe bağlı) ayarlanacak seviye.
+upgradeaction-command-second-argument-not-number = upgradeaction'ın ikinci argümanı yalnızca bir sayı olabilir.
+upgradeaction-command-less-than-required-level = upgradeaction 0 ya da daha düşük bir seviyeyi kabul edemez.
+upgradeaction-command-incorrect-entityuid-format = upgradeaction için geçerli bir entityuid biçimi kullanmalısın.
+upgradeaction-command-entity-does-not-exist = Bu varlık mevcut değil, upgradeaction için geçerli bir varlık gerekir.
+upgradeaction-command-entity-is-not-action = Bu varlıkta eylem yükseltme bileşeni yok, bu yüzden bu eylemin seviyesi yükseltilemez.
+upgradeaction-command-cannot-level-up = Eylemin seviyesi yükseltilemez.
+upgradeaction-command-description = Bir eylemi bir seviye ya da uygunsa belirtilen seviyeye yükseltir.

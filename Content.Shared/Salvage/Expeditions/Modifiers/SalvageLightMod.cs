@@ -1,4 +1,5 @@
 using Robust.Shared.Prototypes;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Salvage.Expeditions.Modifiers;
 
@@ -7,7 +8,13 @@ public sealed partial class SalvageLightMod : IPrototype, IBiomeSpecificMod
 {
     [IdDataField] public string ID { get; private set; } = default!;
 
-    [DataField("desc")] public string Description { get; private set; } = string.Empty;
+    [DataField("desc")] private string _description = string.Empty;
+
+    public string Description
+    {
+        get => ProtoLoc.Get("salvageLightMod", ID, "desc", _description);
+        private set => _description = value;
+    }
 
     /// <inheritdoc/>
     [DataField("cost")]

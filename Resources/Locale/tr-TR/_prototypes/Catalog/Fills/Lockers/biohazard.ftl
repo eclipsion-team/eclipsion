@@ -1,0 +1,10 @@
+ent-ClosetL3Filled = seviye 3 biyolojik tehlike teçhizatı dolabı
+    .desc = Seviye 3 biyolojik tehlike teçhizatı için bir saklama ünitesi.
+ent-ClosetL3JanitorFilled = seviye 3 biyolojik tehlike teçhizatı dolabı
+    .desc = Seviye 3 biyolojik tehlike teçhizatı için bir saklama ünitesi.
+ent-ClosetL3ScienceFilled = seviye 3 biyolojik tehlike teçhizatı dolabı
+    .desc = Seviye 3 biyolojik tehlike teçhizatı için bir saklama ünitesi.
+ent-ClosetL3SecurityFilled = seviye 3 biyolojik tehlike teçhizatı dolabı
+    .desc = Seviye 3 biyolojik tehlike teçhizatı için bir saklama ünitesi.
+ent-ClosetL3VirologyFilled = seviye 3 biyolojik tehlike teçhizatı dolabı
+    .desc = Seviye 3 biyolojik tehlike teçhizatı için bir saklama ünitesi.

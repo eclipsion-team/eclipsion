@@ -1,0 +1,13 @@
+proto-stack-BananiumOre-name = bananyum cevheri
+proto-stack-BluespaceOre-name = ham mavi uzay
+proto-stack-Coal-name = kömür
+proto-stack-DiamondOre-name = ham elmas
+proto-stack-GoldOre-name = altın cevheri
+proto-stack-NormalityOre-name = ham normallik
+proto-stack-PlasmaOre-name = plazma cevheri
+proto-stack-SaltOre-name = tuz
+proto-stack-SilverOre-name = gümüş cevheri
+proto-stack-SpaceQuartz-name = uzay kuvarsı
+proto-stack-SteelOre-name = demir cevheri
+proto-stack-TungstenOre-name = ham volframit
+proto-stack-UraniumOre-name = uranyum cevheri

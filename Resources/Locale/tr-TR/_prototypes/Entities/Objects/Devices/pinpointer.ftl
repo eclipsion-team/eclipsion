@@ -1,0 +1,10 @@
+ent-PinpointerNuclear = hedef bulucu
+    .desc = El tipi bir takip cihazı. Genelde çok daha yetenekli olsa da bu, belirli sinyallere kilitlenecek şekilde ayarlanmış. Doğruluğunu korumak için dik tut.
+ent-PinpointerPsion = psion bulucu
+    .desc = Yakındaki psionik bir varlığın yönünü gösteren el tipi bir cihaz. Mistik teknolojiyle çalışır.
+ent-PinpointerStation = istasyon hedef bulucusu
+    .desc = Yakındaki herhangi bir istasyonun yönünü gösteren el tipi bir takip cihazı.
+ent-PinpointerSyndicateNuclear = Sendika hedef bulucusu
+    .desc = Özellikle nükleer ajan görevleri için üretilmiş; o diski al!
+ent-PinpointerUniversal = evrensel hedef bulucu
+    .desc = Kapalıyken herhangi bir fiziksel varlığa kilitlenen el tipi bir takip cihazı. Doğruluğunu korumak için dik tut.

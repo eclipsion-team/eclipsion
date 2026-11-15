@@ -1,0 +1,12 @@
+ent-ClothingOuterBioCmo = biyolojik giysi
+    .desc = BTG renklerinde, biyolojik kirlenmeye karşı koruyan gelişmiş bir giysi.
+ent-ClothingOuterBioGeneral = biyolojik giysi
+    .desc = Biyolojik kirlenmeye karşı koruyan bir giysi.
+ent-ClothingOuterBioJanitor = biyolojik giysi
+    .desc = Hademe renklerinde, biyolojik kirlenmeye karşı koruyan bir giysi.
+ent-ClothingOuterBioScientist = biyolojik giysi
+    .desc = Bilim İnsanı renklerinde, biyolojik kirlenmeye karşı koruyan bir giysi.
+ent-ClothingOuterBioSecurity = biyolojik giysi
+    .desc = Güvenlik renklerinde, biyolojik kirlenmeye karşı koruyan bir giysi.
+ent-ClothingOuterBioVirology = biyolojik giysi
+    .desc = Viroloji renklerinde, biyolojik kirlenmeye karşı koruyan bir giysi.

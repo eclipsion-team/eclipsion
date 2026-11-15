@@ -1,0 +1,1 @@
+ent-WarpPointShip = ışınlanma noktası

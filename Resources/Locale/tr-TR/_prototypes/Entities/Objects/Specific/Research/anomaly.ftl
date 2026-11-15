@@ -1,0 +1,16 @@
+ent-AnomalyLocator = anomali bulucu
+    .desc = Anomalilerin yerini bulmaya yardım etmek için tasarlanmış bir cihaz. Gaz madencilerini kontrol ettin mi?
+ent-AnomalyLocatorEmpty = anomali bulucu
+    .desc = Anomalilerin yerini bulmaya yardım etmek için tasarlanmış bir cihaz. Gaz madencilerini kontrol ettin mi?
+ent-AnomalyLocatorUnpowered = anomali bulucu
+    .desc = Anomalilerin yerini bulmaya yardım etmek için tasarlanmış bir cihaz. Gaz madencilerini kontrol ettin mi?
+ent-AnomalyLocatorWide = geniş spektrumlu anomali bulucu
+    .desc = Anomalileri geniş bir mesafeden arayan ama onlara olan uzaklığı belirleme imkânı olmayan bir cihaz.
+ent-AnomalyLocatorWideEmpty = geniş spektrumlu anomali bulucu
+    .desc = Anomalileri geniş bir mesafeden arayan ama onlara olan uzaklığı belirleme imkânı olmayan bir cihaz.
+ent-AnomalyLocatorWideUnpowered = geniş spektrumlu anomali bulucu
+    .desc = Anomalileri geniş bir mesafeden arayan ama onlara olan uzaklığı belirleme imkânı olmayan bir cihaz.
+ent-AnomalyScanner = anomali tarayıcı
+    .desc = Çeşitli anormal nesneler hakkında bilgi toplamak için yapılmış el tipi bir tarayıcı.
+ent-WeaponGauntletGorilla = G.O.R.I.L.L.A. eldiveni
+    .desc = Sağlam bir araştırma ekipmanı. Bir anomali çekirdeğiyle güçlendirildiğinde tek bir darbe anormal nesneleri havaya fırlatabilir.

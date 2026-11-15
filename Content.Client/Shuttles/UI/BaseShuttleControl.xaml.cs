@@ -71,8 +71,7 @@ public partial class BaseShuttleControl : MapGridControl
         Maps = EntManager.System<SharedMapSystem>();
         // KS14: the instrument face, so range rings, bearings and contact labels all read as
         //   part of the console rather than as stock UI text over it.
-        Font = new VectorFont(IoCManager.Resolve<IResourceCache>()
-            .GetResource<FontResource>(KsInstrumentSheetlet.FontPath), 14);
+        Font = KsInstrumentSheetlet.GetFont(IoCManager.Resolve<IResourceCache>(), 14);
 
         _drawJob = new GridDrawJob()
         {

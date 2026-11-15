@@ -1,0 +1,17 @@
+reagent-effect-status-effect-Stun = sersemletme
+reagent-effect-status-effect-KnockedDown = yere düşürme
+reagent-effect-status-effect-Jitter = titreme
+reagent-effect-status-effect-TemporaryBlindness = körlük
+reagent-effect-status-effect-SeeingRainbows = halüsinasyon
+reagent-effect-status-effect-Muted = konuşamama
+reagent-effect-status-effect-Stutter = kekeleme
+reagent-effect-status-effect-ForcedSleep = bilinçsizlik
+reagent-effect-status-effect-Drunk = sarhoşluk
+reagent-effect-status-effect-PressureImmunity = basınç bağışıklığı
+reagent-effect-status-effect-Pacified = muharebe sakinleştirmesi
+reagent-effect-status-effect-RatvarianLanguage = ratvarian dil kalıpları
+reagent-effect-status-effect-StaminaModifier = değiştirilmiş dayanıklılık
+reagent-effect-status-effect-RadiationProtection = radyasyon koruması
+reagent-effect-status-effect-Drowsiness = uyuşukluk
+reagent-effect-status-effect-NoScream = acı bağışıklığı
+reagent-effect-status-effect-Adrenaline = hasar kaynaklı yavaşlamaya bağışıklık

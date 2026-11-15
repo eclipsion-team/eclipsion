@@ -1,0 +1,27 @@
+cmd-createvote-desc = Bir oylama oluşturur
+cmd-createvote-help = Kullanım: createvote <'restart'|'preset'|'map'>
+cmd-createvote-cannot-call-vote-now = Şu anda oylama başlatamazsın!
+cmd-createvote-invalid-vote-type = Geçersiz oylama türü
+cmd-createvote-arg-vote-type = <oylama türü>
+cmd-customvote-desc = Özel bir oylama oluşturur
+cmd-customvote-help = Kullanım: customvote <başlık> <seçenek1> <seçenek2> [seçenek3...]
+cmd-customvote-on-finished-tie = {$ties} arasında beraberlik!
+cmd-customvote-on-finished-win = {$winner} kazandı!
+cmd-customvote-arg-title = <başlık>
+cmd-customvote-arg-option-n = <seçenek{ $n }>
+cmd-vote-desc = Aktif bir oylamada oy verir
+cmd-vote-help = vote <oylamaKimliği> <seçenek>
+cmd-vote-cannot-call-vote-now = Şu anda oylama başlatamazsın!
+cmd-vote-on-execute-error-must-be-player = Oyuncu olmalısın
+cmd-vote-on-execute-error-invalid-vote-id = Geçersiz oylama kimliği
+cmd-vote-on-execute-error-invalid-vote-options = Geçersiz oylama seçenekleri
+cmd-vote-on-execute-error-invalid-vote = Geçersiz oylama
+cmd-vote-on-execute-error-invalid-option = Geçersiz seçenek
+cmd-listvotes-desc = Şu anda aktif olan oylamaları listeler
+cmd-listvotes-help = Kullanım: listvotes
+cmd-cancelvote-desc = Aktif bir oylamayı iptal eder
+cmd-cancelvote-help = Kullanım: cancelvote <kimlik>
+                      Kimliği listvotes komutundan alabilirsin.
+cmd-cancelvote-error-invalid-vote-id = Geçersiz oylama kimliği
+cmd-cancelvote-error-missing-vote-id = Kimlik eksik
+cmd-cancelvote-arg-id = <kimlik>

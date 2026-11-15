@@ -1,0 +1,16 @@
+ent-CrateSecurityArmorCeramicPlates = Seramik Zırh Plakaları Sandığı
+    .desc = Mermileri durdurmaya hazır 6 seramik plaka.
+ent-CrateSecurityArmorHomelandPlates = Anavatan Alaşımı Zırh Plakaları Sandığı
+    .desc = Anavatandaki çatışmayı NCWL'ye kazandıran, çok değerli Anavatan Alaşımından 6 levha.
+ent-CrateSecurityArmorKevlarPlates = Kevlar Zırh Ruloları Sandığı
+    .desc = Tüfek boyutundaki mermileri engellemek için 6 rulo yüksek kaliteli kevlar.
+ent-CrateSecurityArmorNanoCeramicPlates = NanoSeramik Zırh Ruloları Sandığı
+    .desc = 6 rulo NanoSeramik plaka. Seramik olarak esnekliğini koruyan tescilli bir NT alaşımı.
+ent-CrateSecurityArmorNanoPolymerPlates = NanoPolimer Zırh Levhaları Sandığı
+    .desc = Dokunmaya hazır 6 rulo NanoPolimer.
+ent-CrateSecurityArmorPEKPlates = Plastaçelik Kaplı Kevlar Zırh Plakaları
+    .desc = Üzerine hidrolik presle plastaçelik kaplanmış 6 ham kevlar parçası. Sert mermileri engellemede müthiş.
+ent-CrateSecurityArmorPlasteelPlates = Plastaçelik Zırh Plakaları Sandığı
+    .desc = Zırh yuvalarına takılacak şekilde biçimlendirilmiş 6 plastaçelik plaka.
+ent-CrateSecurityArmorSteelPlates = Çelik Zırh Plakaları Sandığı
+    .desc = Zırh yuvalarına takılacak şekilde biçimlendirilmiş 6 çelik plaka.

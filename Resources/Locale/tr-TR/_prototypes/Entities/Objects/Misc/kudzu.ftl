@@ -1,0 +1,14 @@
+ent-FleshKudzu = tendonlar
+    .desc = Hızla büyüyen etli bir tendon kümesi. NEDEN DURUP ONA BAKIYORSUN?!
+ent-Kudzu = kudzu
+    .desc = Hızla büyüyen, tehlikeli bir bitki. NEDEN DURUP ONA BAKIYORSUN?!
+ent-KudzuFlowerAngry = çiçek halısı
+    .desc = Her yöne yayılan rengârenk bir çiçek halısı. Sökmek mi bırakmak mı gerektiğinden emin değilsin.
+ent-KudzuFlowerFriendly = çiçek halısı
+    .desc = Her yöne yayılan rengârenk bir çiçek halısı. Sökmek mi bırakmak mı gerektiğinden emin değilsin.
+ent-ShadowKudzu = karanlık pus
+ent-ShadowKudzuTemp = solan pus
+ent-ShadowKudzuWeak = Pus
+ent-VoidbornShadow = Boşlukdoğan Pusu
+ent-WeakKudzu = kudzu
+    .desc = Hızla büyüyen, tehlikeli bir bitki. NEDEN DURUP ONA BAKIYORSUN?!

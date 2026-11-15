@@ -1,0 +1,9 @@
+ui-lobby-title = Lobi
+ui-lobby-ahelp-button = AHelp
+ui-lobby-options-button = Ayarlar
+ui-lobby-leave-button = Ayrıl
+ui-lobby-observe-button = Gözlemle
+ui-lobby-ready-up-button = Hazır Ol
+ui-lobby-online-players-block = Çevrimiçi Oyuncular
+ui-lobby-server-info-block = Sunucu Bilgisi
+ui-lobby-manifest-button = Mürettebat Listesi

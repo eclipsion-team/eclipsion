@@ -1,0 +1,14 @@
+reagent-name-thermite = termit
+reagent-desc-thermite = Tutuşturulduğunda aşırı derecede ısınan bir karışım.
+reagent-name-napalm = napalm
+reagent-desc-napalm = Sadece birazcık yanıcı.
+reagent-name-phlogiston = flojiston
+reagent-desc-phlogiston = Seni ateşe verir ve tutuşturur.
+reagent-name-chlorine-trifluoride = CLF3
+reagent-desc-chlorine-trifluoride = Bu boku gerçekten, GERÇEKTEN yakınında istemezsin.
+reagent-name-foaming-agent = köpürtücü madde
+reagent-desc-foaming-agent = Metal köpük bombalarında gerekenler gibi köpük oluşturur.
+reagent-name-welding-fuel = kaynak yakıtı
+reagent-desc-welding-fuel = Kaynak makinelerinin kaynak yapmak için kullandığı yakıt.
+reagent-name-fluorosurfactant = florosürfaktan
+reagent-desc-fluorosurfactant = Suyla karıştırıldığında köpük oluşturan perflorlu bir sülfonik asit.

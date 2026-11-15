@@ -1,0 +1,10 @@
+ent-ActionPAIOpenMap = Haritayı Aç
+    .desc = Harita arayüzünü aç ve sahibine yol göster.
+ent-ActionPAIPlayMidi = MIDI Çal
+    .desc = Sahibini yatıştırmak için taşınabilir MIDI arayüzünü aç.
+ent-PersonalAI = kişisel yz cihazı
+    .desc = Birlikte olması eğlenceli elektronik dostun!
+ent-PotatoAI = patates yapay zekâsı
+    .desc = Bu bir patates. Onu bilinçli olmaya zorladın, seni canavar.
+ent-SyndicatePersonalAI = Sendika kişisel yz cihazı
+    .desc = Birlikte olması eğlenceli Sendika dostun!

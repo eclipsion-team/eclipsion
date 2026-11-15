@@ -1,0 +1,36 @@
+<Document>
+
+# Temel İlaçlar
+
+Bu ilaçlar revir için neredeyse her zaman bir şekilde işe yarar.
+
+<GuideReagentEmbed Reagent="Bicaridine"/>
+<GuideReagentEmbed Reagent="Kelotane"/>
+<GuideReagentEmbed Reagent="Dermaline"/>
+<GuideReagentEmbed Reagent="Dylovene"/>
+<GuideReagentEmbed Reagent="Inaprovaline"/>
+<GuideReagentEmbed Reagent="Dexalin"/>
+<GuideReagentEmbed Reagent="DexalinPlus"/>
+<GuideReagentEmbed Reagent="Iron"/>
+
+# Özel İlaçlar
+
+Bu ilaçların belirli kullanım alanları vardır.
+
+<GuideReagentEmbed Reagent="Cryoxadone"/>
+<GuideReagentEmbed Reagent="Epinephrine"/>
+<GuideReagentEmbed Reagent="Hyronalin"/>
+<GuideReagentEmbed Reagent="Arithrazine"/>
+<GuideReagentEmbed Reagent="Phalanximine"/>
+<GuideReagentEmbed Reagent="Tricordrazine"/>
+<GuideReagentEmbed Reagent="TranexamicAcid"/>
+<GuideReagentEmbed Reagent="Ambuzol"/>
+<GuideReagentEmbed Reagent="Oculine"/>
+
+# Tüm İlaçlar
+
+Bu, daha önce listelenenler de dahil olmak üzere kullanılabilen -tüm- ilaçların listesidir.
+
+<GuideReagentGroupEmbed Group="Medicine"/>
+
+</Document>

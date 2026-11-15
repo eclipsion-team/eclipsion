@@ -1,0 +1,10 @@
+ent-ClothingHeadHatAnimalCat = gri kedi şapkası
+    .desc = Gri bir kedinin sevimli ve kabarık kafası.
+ent-ClothingHeadHatAnimalCatBlack = siyah kedi şapkası
+    .desc = Siyah bir kedinin sevimli ve kabarık kafası.
+ent-ClothingHeadHatAnimalCatBrown = kahverengi kedi şapkası
+    .desc = Kahverengi bir kedinin sevimli ve kabarık kafası.
+ent-ClothingHeadHatAnimalHeadslime = kafa balçığı şapkası
+    .desc = Yeşil, yapışkan bir kafa balçığı; kafana takıyorsun.
+ent-ClothingHeadHatAnimalMonkey = maymun şapkası
+    .desc = Bu bir maymun kafası. Muz yemek için ağzında bir delik var.

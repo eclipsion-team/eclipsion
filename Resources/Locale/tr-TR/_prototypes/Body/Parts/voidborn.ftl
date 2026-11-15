@@ -1,0 +1,10 @@
+ent-HeadVoidborn = Boşlukdoğan kafası
+ent-LeftArmVoidborn = sol Boşlukdoğan kolu
+ent-LeftFootVoidborn = sol Boşlukdoğan ayağı
+ent-LeftHandVoidborn = sol Boşlukdoğan eli
+ent-LeftLegVoidborn = sol Boşlukdoğan bacağı
+ent-RightArmVoidborn = sağ Boşlukdoğan kolu
+ent-RightFootVoidborn = sağ Boşlukdoğan ayağı
+ent-RightHandVoidborn = sağ Boşlukdoğan eli
+ent-RightLegVoidborn = sağ Boşlukdoğan bacağı
+ent-TorsoVoidborn = Boşlukdoğan gövdesi

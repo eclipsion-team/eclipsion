@@ -1,0 +1,14 @@
+ent-Present = hediye
+    .desc = İçinde inanılmaz sürprizler olan küçük bir kutu.
+ent-PresentRandom = hediye
+    .desc = İçinde inanılmaz sürprizler olan küçük bir kutu.
+ent-PresentRandomAsh = hediye
+    .desc = İçinde inanılmaz sürprizler olan küçük bir kutu.
+ent-PresentRandomCash = hediye
+    .desc = İçinde inanılmaz sürprizler olan küçük bir kutu.
+ent-PresentRandomInsane = hediye
+    .desc = İçinde inanılmaz sürprizler olan küçük bir kutu.
+ent-PresentRandomUnsafe = hediye
+    .desc = İçinde inanılmaz sürprizler olan küçük bir kutu.
+ent-PresentTrash = Hediye Paketi Kâğıdı
+    .desc = Özenle katlanmış, bantlanmış ve fiyonkla bağlanmış. Sonra törenle yırtılıp yere atılmış.

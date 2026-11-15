@@ -1,0 +1,13 @@
+ent-ClothingBeltArcadia = arcadia kuşamı
+    .desc = Arcadia Industries tarafından yaratılmış bir kuşam. Çok sayıda eşya alabilecek gibi görünüyor.
+ent-ClothingBeltChaplainSash = papaz kuşağı
+    .desc = Atkıların bele de bağlanabileceğini kim bilirdi?
+ent-ClothingBeltCultForceField = tarikat rünik kemer tokası
+ent-ClothingBeltCultWebbing = tarikat kuşamı
+    .desc = Cepleri su geçirmez (su mu, hı?) malzemeyle kaplı bir kuşam.
+ent-ClothingBeltNfsd = nfsd kemeri
+    .desc = Taktik bir saldırı kemeri.
+ent-ClothingBeltNfsdWebbing = nfsd kuşamı
+    .desc = Taktik bir saldırı kuşamı.
+ent-ClothingBeltPilot = pilot kuşamı
+    .desc = Çok oturan biri için tasarlanmış bir kuşam.

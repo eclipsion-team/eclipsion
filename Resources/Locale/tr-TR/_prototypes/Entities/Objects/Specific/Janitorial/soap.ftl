@@ -1,0 +1,14 @@
+ent-Soap = sabun
+    .desc = Ucuz bir kalıp sabun. Kokmuyor.
+ent-SoapDeluxe = sabun
+    .desc = Lüks Waffle Co. marka bir kalıp sabun. Çilek kokuyor.
+ent-SoapHomemade = sabun
+    .desc = Ev yapımı bir kalıp sabun. Kokusu... şey....
+ent-SoapNT = sabun
+    .desc = Nanotrasen marka bir kalıp sabun. Plazma kokuyor.
+ent-SoapOmega = omega sabun
+    .desc = İnsanlığın bildiği en gelişmiş sabun. Mavi uzay kokuyor.
+ent-SoapSyndie = sabun
+    .desc = Güvenilmez bir kalıp sabun. Korku kokuyor.
+ent-SoapletSyndie = sabuncuk
+    .desc = Minik bir parça Sendika sabunu.

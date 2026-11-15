@@ -1,0 +1,16 @@
+action-name-spin-web = Ağ Ör
+action-desc-spin-web = Bulunduğun karoda örümcek ağı yapmak için ağ bezlerini kullan. Seni daha aç ve susuz bırakır.
+action-name-spin-web-space = Uzayda ağ öremezsin!
+action-name-spin-web-blocked = Burada ağ için yer yok.
+spin-web-action-hungry = Ağ öremeyecek kadar açsın!
+spin-web-action-thirsty = Ağ öremeyecek kadar susuzsun!
+spin-web-start-second-person = Ağ örmeye başlıyorsun.
+spin-web-start-third-person = {CAPITALIZE(THE($spider))} ağ örmeye başlıyor!
+cocoon-start-second-person = {THE($target)} hedefini kozaya sarmaya başlıyorsun.
+cocoon-start-third-person = {CAPITALIZE(THE($spider))}, {THE($target)} hedefini kozaya sarmaya başlıyor.
+uncocoon-start-second-person = {THE($target)} hedefini serbest bırakmaya başlıyorsun.
+uncocoon-start-third-person = {CAPITALIZE(THE($spider))}, {THE($target)} hedefini serbest bırakmaya başlıyor.
+spun-web-second-person = Bir ağ örüyorsun.
+spun-web-third-person = {CAPITALIZE(THE($spider))} bir ağ örüyor!
+cocoon = Kozaya Sar
+uncocoon = Kozadan Çıkar

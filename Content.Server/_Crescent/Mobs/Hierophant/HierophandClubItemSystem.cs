@@ -86,7 +86,7 @@ public sealed class HierophandClubItemSystem : EntitySystem
 
         ent.Comp.TeleportMarker = dummy;
 
-        _popup.PopupEntity("Teleportation point set.", user);
+        _popup.PopupEntity(Loc.GetString("hrtr-hierophant-point-set"), user);
 
         AddImmunity(user);
         _hierophant.SpawnDamageBox(user, 1, false);
@@ -101,7 +101,7 @@ public sealed class HierophandClubItemSystem : EntitySystem
 
         if (ent.Comp.TeleportMarker == null)
         {
-            _popup.PopupClient("Marker is not placed!", args.Performer, PopupType.MediumCaution);
+            _popup.PopupClient(Loc.GetString("hrtr-hierophant-no-marker"), args.Performer, PopupType.MediumCaution);
             return;
         }
 

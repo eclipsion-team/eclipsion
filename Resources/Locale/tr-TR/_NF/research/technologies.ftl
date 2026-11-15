@@ -1,0 +1,10 @@
+research-techology-advanced-personal-propulsion = Gelişmiş Kişisel İtki
+research-technology-rapid-construction = Hızlı İnşaat
+research-technology-hardsuits-basic = Temel Zırhlı Giysiler
+research-technology-hardsuits-specialized = Özel Zırhlı Giysiler
+research-technology-hardsuits-advanced = Gelişmiş Zırhlı Giysiler
+research-technology-hardsuits-experimental-industrial = Deneysel Kurtarıcı Zırhlı Giysisi
+research-technology-hardsuits-armored = Zırhlı Giysiler (Takviyeli)
+research-technology-hardsuits-armored-advanced = Gelişmiş Takviyeli Zırhlı Giysiler
+research-technology-hardsuits-experimental-rd = Deneysel Araştırma Zırhlı Giysisi
+research-technology-construction-bags = İnşaat Çantaları

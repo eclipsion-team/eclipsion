@@ -1,0 +1,10 @@
+ent-ClothingOuterArmorAblativeHeavy = ağır lazer emici zırh
+    .desc = Zavodskoi Interstellar tarafından üretilip NT Güvenliğine satılan ağır bir lazer emici zırh takımı. Lazer silahlarına karşı eşsiz koruma için hareket kabiliyetinden ödün verir.
+ent-ClothingOuterArmorBallisticHeavy = ağır balistik zırh
+    .desc = Zavodskoi Interstellar tarafından üretilip NT Güvenliğine satılan ağır bir balistik zırh takımı. Balistik silahlara karşı eşsiz koruma için hareket kabiliyetinden ödün verir.
+ent-ClothingOuterArmorHoSHeavy = ağır taktik zırh
+    .desc = Zavodskoi Interstellar tarafından üretilip NT Güvenliğine satılan ağır bir güvenlik zırhı takımı. Genel tehditlere karşı eşsiz koruma için hareket kabiliyetinden ödün verir. Bunun üzerinde NT Komuta personeli işaretleri var.
+ent-ClothingOuterArmorRiotHeavy = ağır isyan zırhı
+    .desc = Zavodskoi Interstellar tarafından üretilip NT Güvenliğine satılan ağır bir isyan teçhizatı takımı. Künt kuvvete karşı eşsiz koruma için hareket kabiliyetinden ödün verir.
+ent-ClothingOuterArmorStandardHeavy = ağır güvenlik zırhı
+    .desc = Zavodskoi Interstellar tarafından üretilip NT Güvenliğine satılan ağır bir güvenlik zırhı takımı. Genel tehditlere karşı eşsiz koruma için hareket kabiliyetinden ödün verir.

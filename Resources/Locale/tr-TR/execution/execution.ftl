@@ -1,0 +1,16 @@
+execution-verb-name = İnfaz Et
+execution-verb-message = Birini infaz etmek için silahını kullan.
+execution-popup-melee-initial-internal = {THE($weapon)} silahını {$victim} adlı kişinin boğazına dayıyorsun.
+execution-popup-melee-initial-external = {$attacker}, {$weapon} silahını {$victim} adlı kişinin boğazına dayıyor.
+execution-popup-melee-complete-internal = {$victim} adlı kişinin boğazını kesiyorsun!
+execution-popup-melee-complete-external = {$attacker}, {$victim} adlı kişinin boğazını kesiyor!
+execution-popup-gun-initial-internal = {THE($weapon)} silahını {$victim} adlı kişinin kafasına dayıyorsun.
+execution-popup-gun-initial-external = {$attacker}, {$weapon} silahını {$victim} adlı kişinin kafasına dayıyor.
+execution-popup-gun-complete-internal = {THE($weapon)} ile {$victim} adlı kişinin beynini dağıtıyorsun!
+execution-popup-gun-complete-external = {$attacker}, {$weapon} ile {$victim} adlı kişinin beynini dağıtıyor!
+execution-popup-gun-empty = {CAPITALIZE(THE($weapon))} boşa tık diyor.
+execution-popup-gun-cannot-fire = {THE($weapon)} silahını bu şekilde ateşleyemezsin!
+execution-popup-self-initial-internal = {THE($weapon)} silahını kendi boğazına dayıyorsun.
+execution-popup-self-initial-external = {$attacker}, {$weapon} silahını kendi boğazına dayıyor.
+execution-popup-self-complete-internal = Kendi boğazını kesiyorsun!
+execution-popup-self-complete-external = {$attacker} kendi boğazını kesiyor!

@@ -69,8 +69,8 @@ private void OnComponentInit(EntityUid uid, UnionfallCapturePointComponent compo
             if (capturepoint.CurrentCaptureProgress <= 0) //capturing complete. TODO: NEED TO END THE ROUND SOMEHOW
             {
                 _announcer.SendAnnouncement(_announcer.GetAnnouncementId("Fallback"), Filter.Broadcast(),
-            capturepoint.CapturingFaction + " has secured the control point! The round is over.");
-                _gameTicker.EndRound(capturepoint.CapturingFaction + " WON. RESTARTING ROUND IN 1 MINUTE");
+            Loc.GetString("hrtr-unionfall-point-secured", ("faction", capturepoint.CapturingFaction ?? string.Empty)));
+                _gameTicker.EndRound(Loc.GetString("hrtr-unionfall-won", ("faction", capturepoint.CapturingFaction ?? string.Empty)));
                 capturepoint.CurrentCaptureProgress = 999999;
                 // An admin may restart by hand during the countdown; the timer must not then restart the next round too.
                 var roundId = _gameTicker.RoundId;
@@ -125,7 +125,7 @@ private void OnComponentInit(EntityUid uid, UnionfallCapturePointComponent compo
         {
             component.CapturingFaction = faction;
             _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallPointCapture"), Filter.Broadcast(),
-                faction + " has activated the control point! It will finish in " + float.Round(component.CurrentCaptureProgress).ToString() + " seconds.");
+                Loc.GetString("hrtr-unionfall-point-activated", ("faction", faction), ("seconds", float.Round(component.CurrentCaptureProgress).ToString())));
         }
         else if (component.CapturingFaction != faction) //opposing faction touched control point
         {
@@ -134,29 +134,29 @@ private void OnComponentInit(EntityUid uid, UnionfallCapturePointComponent compo
             if (component.CurrentCaptureProgress > component.TimeToEnd) //cant go longer than this amount
                 component.CurrentCaptureProgress = component.TimeToEnd;
             _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallPointCapture"), Filter.Broadcast(),
-                faction + " seized control of the control point! The time left is " + float.Round(component.CurrentCaptureProgress).ToString() + " seconds.");
+                Loc.GetString("hrtr-unionfall-point-seized", ("faction", faction), ("seconds", float.Round(component.CurrentCaptureProgress).ToString())));
         }
     }
 
     private void AnnouncementWarStart(TimeSpan time)
     {
         _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallBegin"), Filter.Broadcast(),
-                "SEVERE TURNING FRONT DETECTED - Emergency chronal field deployed, estimated front passage time: <" + time + ">... Recurrence telemetry confirms a hostile fleet in the operating area.");
+                Loc.GetString("hrtr-unionfall-front-detected", ("time", time.ToString())));
     }
     private void AnnouncementWarPeriodic(TimeSpan time)
     {
         _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallPeriodic"), Filter.Broadcast(),
-                "<" + time + "> until the Turning front passes.");
+                Loc.GetString("hrtr-unionfall-front-periodic", ("time", time.ToString())));
     }
 
     private void AnnouncementWarAlmost()
     {
         _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallAlmost"), Filter.Broadcast(),
-                "<00:01:00> LEFT UNTIL THE TURNING FRONT PASSES.");
+                Loc.GetString("hrtr-unionfall-front-almost"));
     }
     private void AnnouncementWarGraceOver()
     {
         _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallGraceOver"), Filter.Broadcast(),
-                "TURNING FRONT HAS PASSED. Emergency chronal field has been disabled. Long-range radar confirms a hostile fleet on an interception course for NanoTrasen Vladzena Extraction Station.");
+                Loc.GetString("hrtr-unionfall-front-passed-vladzena"));
     }
 }

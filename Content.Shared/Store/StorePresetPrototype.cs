@@ -1,6 +1,7 @@
 using Content.Shared.StoreDiscount;
 using Robust.Shared.Prototypes;
 using Content.Shared.FixedPoint;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Store;
 
@@ -17,7 +18,13 @@ public sealed partial class StorePresetPrototype : IPrototype
     /// The name displayed at the top of the store window
     /// </summary>
     [DataField("storeName", required: true)]
-    public string StoreName { get; private set; } = string.Empty;
+    private string _storeName = string.Empty;
+
+    public string StoreName
+    {
+        get => ProtoLoc.Get("storePreset", ID, "storeName", _storeName);
+        private set => _storeName = value;
+    }
 
     /// <summary>
     /// The categories that this store can access

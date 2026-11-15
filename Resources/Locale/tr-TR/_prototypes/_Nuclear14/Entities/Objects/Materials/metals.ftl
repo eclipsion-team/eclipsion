@@ -1,0 +1,12 @@
+ent-IngotCopper = bakır külçe
+    .desc = Nanotrasen logosu damgalı ağır bir metal külçe.
+ent-IngotCopper1 = bakır külçe
+    .desc = Nanotrasen logosu damgalı ağır bir metal külçe.
+ent-N14IngotAluminium = alüminyum külçe
+    .desc = Nanotrasen logosu damgalı ağır bir metal külçe.
+ent-N14IngotAluminium1 = alüminyum külçe
+    .desc = Nanotrasen logosu damgalı ağır bir metal külçe.
+ent-N14IngotLead = kurşun külçe
+    .desc = Nanotrasen logosu damgalı ağır bir metal külçe.
+ent-N14IngotLead1 = kurşun külçe
+    .desc = Nanotrasen logosu damgalı ağır bir metal külçe.

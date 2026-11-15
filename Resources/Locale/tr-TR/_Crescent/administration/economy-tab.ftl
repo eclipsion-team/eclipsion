@@ -1,0 +1,16 @@
+admin-menu-economy-tab-type = Kategori
+admin-menu-economy-search = Ada veya ID'ye göre ara...
+admin-menu-economy-refresh = Yenile
+admin-menu-economy-no-selection = Fiyatını düzenlemek için bir kayıt seç
+admin-menu-economy-selected = { $name } ({ $id })
+admin-menu-economy-price = Fiyat
+admin-menu-economy-save = Kaydet
+admin-menu-economy-loading = Yükleniyor...
+admin-menu-economy-loaded = { $count } kayıt yüklendi
+admin-menu-economy-invalid-price = Geçersiz fiyat
+admin-menu-economy-saved = { $name } için fiyat kaydedildi
+admin-menu-economy-category-items = Eşyalar
+admin-menu-economy-category-vessels = Mekikler
+admin-menu-economy-category-treasury = Fraksiyon Hazineleri
+admin-menu-economy-category-players = Oyuncu Bankaları
+admin-menu-economy-category-stocks = Borsa

@@ -1,0 +1,12 @@
+ent-HydroponicsToolClippers = bitki makası
+    .desc = Bitkilerden numune almak için kullanılan bir alet.
+ent-HydroponicsToolHatchet = el baltası
+    .desc = Kısa bir lif-metal sap üzerinde çok keskin bir balta ağzı. Bir şeyleri doğramanın uzun bir geçmişi var ama artık odun kesmek için kullanılıyor.
+ent-HydroponicsToolMiniHoe = mini çapa
+    .desc = Yabani otları temizlemek ya da sırtını kaşımak için kullanılır.
+ent-HydroponicsToolScythe = tırpan
+    .desc = Uzun bir lif-metal sap üzerinde keskin ve kavisli bir bıçak; bu alet ektiğini biçmeyi kolaylaştırır.
+ent-HydroponicsToolSpade = kürek
+    .desc = Toprak kazmak ve taşımak için küçük bir alet.
+ent-PlantBag = bitki torbası
+    .desc = Botanikçilerin devasa hasatlarını kolayca taşıması için bir torba.

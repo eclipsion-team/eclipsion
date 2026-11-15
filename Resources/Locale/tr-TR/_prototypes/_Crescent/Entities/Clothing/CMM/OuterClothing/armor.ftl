@@ -1,0 +1,12 @@
+ent-ClothingOuterArmorCMM = devriyenin göğüs zırhı
+    .desc = Takviye için ve sürtünmeyi önlemek için balistik dayanıklı iplikle katmanlanmış, dövülmüş titanyum bir göğüs zırhı.
+ent-ClothingOuterArmorCMMCarapace = mareşalin paltosu
+    .desc = Minutemen Mareşaline ait, nişanlarla süslü bir subay paltosu.
+ent-ClothingOuterArmorCMMDeputyCarapace = milis askerinin paltosu
+    .desc = Kırmızı kemerli ve kollu, sade, mavi, kruvaze bir palto. İçi hafif zırh plakalarıyla kaplı; mermiyi durdurur ama soğuğu değil.
+ent-ClothingOuterHardsuitCMMEnsing = sancaktar devriye giysisi
+    .desc = Güçlendirilmiş devriye zırhlı giysisinin tasarımını modernleştirmeye ve ağırlığını azaltmaya yönelik bir Gliess girişimi. Gerekli teknoloji ve kaynak eksikliği nedeniyle bu hedefe ulaşmak için bazı zırhlardan feda edilmek zorunda kalındı.
+ent-ClothingOuterHardsuitCMMPatrol = balistik güçlendirilmiş devriye giysisi
+    .desc = Geçen yüzyıla ait hantal bir zırhlı giysi. Yüksek rütbeli Minutemen'in giydiği ikonik ve nadir bir parça; koleksiyoncular ve kanun adamları tarafından eşit derecede değerli bulunur.
+ent-ClothingOuterHardsuitMidshipman = asteğmen zırhlı giysisi
+    .desc = Geçen yüzyıla ait modüler bir zırhlı giysi. Feshedilmiş Minutemen tarafından toplu hâlde kullanılan bu yadigâr hâlâ güvenlik güçlerinin, milislerin ve nostaljiklerin elinde bulunuyor.

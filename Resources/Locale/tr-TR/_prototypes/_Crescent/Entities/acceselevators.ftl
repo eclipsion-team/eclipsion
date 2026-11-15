@@ -1,0 +1,16 @@
+ent-AccessElevatorBase = Hata Ayıklama Erişim Asansörü
+    .desc = Sana hiçbir halt vermez salak, bunu oluşturmamalıydın!!!!!!!!!!!.
+ent-AccessElevatorCD = CyberDawn Erişim Asansörü
+    .desc = Hedef kimliğe CyberDawn Technologies tesislerinin erişim kodlarını verir.
+ent-AccessElevatorGSC = GSC Erişim Asansörü
+    .desc = Hedef kimliğe Gorlex Güvenlik Danışmanlığı tesislerinin erişim kodlarını verir.
+ent-AccessElevatorGliess = Gliess Erişim Asansörü
+    .desc = Hedef kimliğe Gliess tesislerinin erişim kodlarını verir.
+ent-AccessElevatorIPM = IPM Erişim Asansörü
+    .desc = Hedef kimliğe Interdyne Pharmaceuticals tesislerinin erişim kodlarını verir.
+ent-AccessElevatorSAW = SAW Erişim Asansörü
+    .desc = Hedef kimliğe Uzay Havacılık İşçileri sendikası tesislerinin erişim kodlarını verir.
+ent-AccessElevatorSHI = SHI Erişim Asansörü
+    .desc = Hedef kimliğe Shinohara Kurumsal tesislerinin erişim kodlarını verir.
+ent-AccessElevatorTFSC = TFCF Erişim Asansörü
+    .desc = Hedef kimliğe Taypani Özgür Bölükler Federasyonu'nun kullandığı erişim kodlarını verir.

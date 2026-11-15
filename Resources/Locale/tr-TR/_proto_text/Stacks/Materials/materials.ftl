@@ -1,0 +1,14 @@
+proto-stack-Bananium-name = bananyum
+proto-stack-Biomass-name = biyokütle
+proto-stack-Bones-name = kemikler
+proto-stack-Cardboard-name = karton
+proto-stack-Cloth-name = kumaş
+proto-stack-Cotton-name = pamuk
+proto-stack-Diamond-name = elmas
+proto-stack-Durathread-name = dayanıklı iplik
+proto-stack-GoliathHide-name = goliath postu
+proto-stack-Gunpowder-name = barut
+proto-stack-MeatSheets-name = et levhası
+proto-stack-Pyrotton-name = pirotton
+proto-stack-WebSilk-name = ipek
+proto-stack-WoodPlank-name = tahta kalas

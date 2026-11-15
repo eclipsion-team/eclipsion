@@ -1,0 +1,16 @@
+reagent-grinder-bound-user-interface-instant-button = ANINDA
+reagent-grinder-bound-user-interface-cook-time-label = PİŞİRME SÜRESİ
+reagent-grinder-component-cannot-put-entity-message = Bunu reaktif öğütücüye koyamazsın!
+reagent-grinder-component-upgrade-work-time = Çalışma süresi
+reagent-grinder-component-upgrade-storage = Depolama
+grinder-menu-title = Hepsi Bir Arada Öğütücü 3000
+grinder-menu-grind-button = Öğüt
+grinder-menu-juice-button = Suyunu Sık
+grinder-menu-auto-label = Otomatik mod
+grinder-menu-auto-button-off = Kapalı
+grinder-menu-manual-label = Elle mod
+grinder-menu-chamber-content-box-label = Hazne
+grinder-menu-chamber-content-box-button = İçeriği Çıkar
+grinder-menu-beaker-content-box-label = Beher
+grinder-menu-beaker-content-box-button = Beheri Çıkar
+grinder-menu-beaker-content-box-is-empty = Boş

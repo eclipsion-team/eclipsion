@@ -1,0 +1,46 @@
+<Document>
+[head=2][color=#e8b04b]Özel Kontroller ve Muharebenin Temelleri[/color][/head]
+
+Bu sayfa standart Space Station 14'ten farklı olan kontrolleri anlatır. Hareket, envanter, etkileşim ve arayüzün temelleri için [textlink="Kontroller" link="Controls"] sayfasıyla başla. Buradaki her şeyi yeniden atayabilirsin:
+
+<Box Orientation="Vertical"><CommandButton Text="ui-options-tab-controls" Command="options 1"/></Box>
+
+[head=3][color=#e8b04b]Yakın Dövüş[/color][/head]
+Yakın dövüş burada kendine has bir sistemdir: geniş savuruşlar, savuşturmalar, karşı hamleler ve infazlar. Saldırmayı ya da savuşturmayı denemeden önce eylem çubuğundan [bold]Muharebe Modu[/bold]'nu aç.
+
+- [color=#6ab7d6][keybind="Use"/][/color] geniş bir yayı süpüren ve içindeki herkese isabet eden kararlı bir savuruştur.
+- [color=#6ab7d6][keybind="UseSecondary"/][/color] savuşturmak ya da bloklamak için gardını kaldırır.
+- [color=#6ab7d6][keybind="MouseMiddle"/][/color] daha uzun bekleme süreli, tek hedefli daha hafif bir darbedir.
+
+[textlink="Yakın Dövüş" link="MeleeCombat"] sayfası her birinin gerçekte ne işe yaradığını açıklar. Bir kılıca güvenmeden önce oku.
+
+[head=3][color=#e8b04b]İleriye Bakma / Gözetleme[/color][/head]
+[color=#6ab7d6][keybind="LookUp"/][/color] tuşunu basılı tut; kameran baktığın yöne kayar ve [color=#e8b04b]normalden daha uzağı[/color] görmeni sağlar.
+
+Bunu bir köşenin ya da duvarın arkasına bakmak, uzaktan yaklaşan bir tehdidi fark etmek veya ateş etmeden önce hedefini görmek için kullan. Ateş etmeden önce nereye nişan aldığını kontrol etmek istiyorsan bu tuş hayat kurtarır.
+
+[head=3][color=#e8b04b]Silahını Kavramak ve Mermi Sürmek[/color][/head]
+Neredeyse her yeni oyuncu burada iki şeye takılır. Çoğu tüfek, pompalı ve ağır silah [color=#d9776c]tek elle düzgün kullanılamaz[/color], ve çoğu ateşli silah [color=#d9776c]namluya kendiliğinden mermi sürmez[/color] — şarjör dolu olsa bile, hazne boşken silah ateş etmez.
+
+İkisi de aynı tuşu kullanır. Silah bir elindeyken ve diğer elin boşken onu kavramak için [color=#6ab7d6][keybind="ActivateItemInHand"/][/color] tuşuna bas, ardından hazneye mermi sürmek için bir kez daha bas.
+
+Unutma:
+- Silahı ilk aldığında bir kez mermi sür.
+- Şarjör bittiğinde yenisini tak ve tekrar mermi sür.
+- Pompalı ve elle kurmalı silahları her atıştan sonra kurman gerekebilir.
+- Kavramak isabeti çok artırır; bazı silahlar yalnızca kavrandığında ateş eder.
+
+Haznedeki mermiyi çıkarmak için silahı bir elinde tut, diğer elini etkin ve boş yap, sonra silahın üzerinde [color=#6ab7d6][keybind="AltActivateItemInWorld"/][/color] kullan.
+
+[head=3][color=#e8b04b]Yere Yatmak ve Siper Almak[/color][/head]
+[color=#6ab7d6][keybind="ToggleStanding"/][/color] seni yere yatırır ya da yeniden ayağa kaldırır.
+
+Yerde yatarken bazı nesnelerin altına ya da arkasına saklanmak için [color=#6ab7d6][keybind="ToggleCrawlingUnder"/][/color] tuşuna bas. Bu, siper almana ve görünmeden kalmana yardım eder.
+
+Yere yatmak seni daha küçük bir hedef yapar ve alçak siperleri daha etkili kullanmanı sağlar.
+
+[head=3][color=#e8b04b]Eylem Yuvaları[/color][/head]
+Eylem çubuğundaki yetenekleri yuvalarında gösterilen sayı tuşlarıyla tetikleyebilirsin. Varsayılan olarak üst sıradaki [color=#6ab7d6][keybind="Hotbar1"/][/color] ile [color=#6ab7d6][keybind="Hotbar0"/][/color] arasındaki tuşlar ilgili yuvaları etkinleştirir; bu, tıklamaktan çok daha hızlıdır.
+
+Eylemleri düzenlemek için sürükleyip bırak. [color=#d9776c]Numpad 0 bir eylemi etkinleştirmez[/color]; Rehberi açar.
+</Document>

@@ -1,0 +1,53 @@
+<Document>
+  # Güç
+
+  SS14'te, istasyondaki tüm cihazların elektrik aldığı oldukça ayrıntılı bir güç sistemi vardır. Üç ana güç ağına ayrılır: Yüksek Gerilim, Orta Gerilim ve Alçak Gerilim.
+  <Box>
+  <GuideEntityEmbed Entity="CableHVStack"/>
+  <GuideEntityEmbed Entity="CableMVStack"/>
+  <GuideEntityEmbed Entity="CableApcStack"/>
+  </Box>
+
+  ## Kablolama
+  Üç ana kablo türü (YG, OG ve AG) bağımsız güç ağları oluşturmak için kullanılabilir. Kullanım alanlarının açıklaması için onları incele.
+  <Box>
+  <GuideEntityEmbed Entity="CableHV"/>
+  <GuideEntityEmbed Entity="CableMV"/>
+  <GuideEntityEmbed Entity="CableApcExtension"/>
+  </Box>
+
+  ## Güç depolama
+  Gösterilen her güç depolama cihazı kendi güç seviyesi (YG, OG ve AG) için trafo işlevi görür; ayrıca güç kullanımındaki ani artış ve düşüşleri dengelemeye yardım eden oldukça büyük bir yedek batarya sağlar.
+  <Box>
+  <GuideEntityEmbed Entity="SMESBasic"/>
+  <GuideEntityEmbed Entity="SubstationBasic"/>
+  <GuideEntityEmbed Entity="APCBasic"/>
+  </Box>
+
+  ## Kademeli artış
+  Bir video oyunu elektrik simülasyonundan beklenenin aksine güç, talep edildiğinde anında sağlanmaz. Jeneratörler ve bataryaların üzerlerine binen yükü karşılayacak seviyeye çıkması zaman alır; bu da akım çekişinde aynı anda büyük değişiklikler olduğunda (örneğin bataryalar bittiğinde) voltaj düşüşlerine yol açar.
+
+  ## Güç depolama kurulumu
+  Trafolar kendini en iyi açıklayanlardır. Makineyi bir OG ve YG kablosunun üstüne kur; YG kablosundan güç çekip OG'ye verir.
+
+  APC kurmak da benzer şekilde basittir, ancak APC'ler yalnızca duvara monte edilen makinelerdir ve yere kurulamazlar. Hem OG hem de AG bağlantısı olduğundan emin ol.
+
+  Bir SMES kurmak, giriş olarak kullanmak üzere bir kablo terminali inşa etmeni gerektirir. SMES gücü terminalden çeker ve altından dışarı verir. Terminal, YG girişi ile YG çıkışının birbirine bağlanmamasını sağlar. Bir SMES'i kendine bağlamaktan kaçın; bu kısa devreye yol açar ve ciddiyetine göre güç dalgalanmalarına ya da kesintilerine neden olabilir.
+
+  ## APC'nin atması
+  Şu anda ağa verdiği güç sınırlı olan tek güç depolama cihazı APC'dir. Bağlı tüm cihazlar ve makineler [color=#a4885c]24kW[/color]'tan fazla güç talep eder etmez sigortası atar ve her şey kapanır. Mühendis değilsen, yükü 24kW'ın [color=#a4885c]altına[/color] düşürdükten sonra yeniden açması için bir mühendis (ya da siborg) çağır.
+  <Box>
+  <GuideEntityEmbed Entity="APCBasic"/>
+  </Box>
+
+  ## Güç şebekesini kontrol etmek
+  1. Karoların altına gizlenmiş kabloları bulmak için [color=#a4885c]t-ışını tarayıcısını[/color] kullan. (kablolar gizli değilse bu adımı atla)
+  2. Kabloya erişimini engelleyen karoyu bir [color=#a4885c]levye[/color] ile kanırtarak aç. (kablolar gizli değilse bu adımı atla)
+  3. Güvenilir [color=#a4885c]Çok Amaçlı Aletini[/color] eline al ve güç şebekesi istatistiklerini görmek için herhangi bir kabloya tıkla.
+  <Box>
+  <GuideEntityEmbed Entity="Multitool"/>
+  <GuideEntityEmbed Entity="Crowbar"/>
+  <GuideEntityEmbed Entity="trayScanner"/>
+  </Box>
+
+</Document>

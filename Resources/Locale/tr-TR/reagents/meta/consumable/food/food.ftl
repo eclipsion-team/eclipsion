@@ -1,0 +1,14 @@
+reagent-name-nutriment = besin
+reagent-desc-nutriment = Vücudun ihtiyaç duyduğu tüm vitaminler, mineraller ve karbonhidratlar saf hâlde.
+reagent-name-glucose = glikoz
+reagent-desc-glucose = Pek çok yiyecekte bulunan basit bir şeker.
+reagent-name-vitamin = vitamin
+reagent-desc-vitamin = Sağlıklı, eksiksiz öğünlerde bulunur.
+reagent-name-protein = protein
+reagent-desc-protein = Bazı öğünlerde bulunur, vücut sağlığı için iyidir.
+reagent-name-cocoapowder = kakao tozu
+reagent-desc-cocoapowder = En iyi kakao çekirdeği çeşitlerinden
+reagent-name-butter = tereyağı
+reagent-desc-butter = İnanabilirsin!
+reagent-name-pumpkin-flesh = balkabağı eti
+reagent-desc-pumpkin-flesh = Bir balkabağının lapamsı, tatlı kalıntıları.

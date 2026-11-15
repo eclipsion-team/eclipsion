@@ -1,0 +1,12 @@
+ui-info-title = Bilgi
+ui-info-tab-rules = Sunucu Kuralları
+ui-info-tab-tutorial = Öğretici
+ui-info-text-controls = SS14 kontrollerini gözden geçirip yeniden atayabileceğin yer:
+ui-info-header-intro = Giriş
+ui-info-header-controls = Kontroller
+ui-info-header-gameplay = Oynanış
+ui-info-header-sandbox = Sandbox Oluşturucu
+ui-info-subheader-entityoptions = Varlık oluşturma paneli seçenekleri:
+ui-info-subheader-gridoptions = Grid hizalı seçenekler:
+ui-info-header-feedback = Geri Bildirim
+ui-info-button-controls = Ayarlar Menüsü

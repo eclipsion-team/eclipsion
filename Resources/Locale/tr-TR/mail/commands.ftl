@@ -1,0 +1,15 @@
+command-mailto-description = Bir varlığa teslim edilmek üzere bir koli sıraya koyar. Örnek kullanım: `mailto 1234 5678 false false`. Hedef kabın içindekiler gerçek bir posta kolisine aktarılır.
+command-mailto-help = Kullanım: {$command} <alıcı entityUid> <kap entityUid> [kırılgan: true ya da false] [öncelikli: true ya da false] [büyük: true ya da false, isteğe bağlı]
+command-mailto-no-mailreceiver = Hedef alıcı varlıkta {$requiredComponent} yok.
+command-mailto-no-blankmail = {$blankMail} prototipi mevcut değil. Bir şeyler çok yanlış. Bir programcıyla iletişime geç.
+command-mailto-bogus-mail = {$blankMail} içinde {$requiredMailComponent} yoktu. Bir şeyler çok yanlış. Bir programcıyla iletişime geç.
+command-mailto-invalid-container = Hedef kap varlığında {$requiredContainer} kabı yok.
+command-mailto-unable-to-receive = Hedef alıcı varlık posta almak üzere ayarlanamadı. Kimlik eksik olabilir.
+command-mailto-no-teleporter-found = Hedef alıcı varlık hiçbir istasyonun posta ışınlayıcısıyla eşleştirilemedi. Alıcı istasyon dışında olabilir.
+command-mailto-success = Başarılı! Posta kolisi {$timeToTeleport} saniye sonraki ışınlanma için sıraya alındı.
+command-mailnow = Tüm posta ışınlayıcılarını en kısa sürede bir tur daha posta teslim etmeye zorlar. Bu, teslim edilmemiş posta sınırını atlamaz.
+command-mailnow-help = Kullanım: {$command}
+command-mailnow-success = Başarılı! Tüm posta ışınlayıcıları yakında bir tur daha posta teslim edecek.
+command-mailtestbulk = Belirli bir posta ışınlayıcısına her koli türünden birer tane gönderir. Örtük olarak mailnow'u çağırır.
+command-mailtestbulk-help = Kullanım: {$command} <ışınlayıcı_kimliği>
+command-mailtestbulk-success = Başarılı! Tüm posta ışınlayıcıları yakında bir tur daha posta teslim edecek.

@@ -1,0 +1,10 @@
+ent-ClothingHeadsetAltMercenary = paralı asker kulak üstü kulaklığı
+    .desc = Başa takılan, güncellenmiş modüler bir interkom. Şifreleme anahtarı alır.
+ent-ClothingHeadsetAltNfsdBrown = nfsd kulak üstü kulaklığı
+    .desc = Başa takılan, güncellenmiş modüler bir interkom. Şifreleme anahtarı alır.
+ent-ClothingHeadsetAltNfsdCreamandBrown = şerifin kulak üstü kulaklığı
+    .desc = Başa takılan, güncellenmiş modüler bir interkom. Şifreleme anahtarı alır.
+ent-ClothingHeadsetAltNfsdGreen = nfsd kulak üstü kulaklığı
+    .desc = Başa takılan, güncellenmiş modüler bir interkom. Şifreleme anahtarı alır.
+ent-ClothingHeadsetAltPilot = pilot kulak üstü kulaklığı
+    .desc = Başa takılan, güncellenmiş modüler bir interkom. Şifreleme anahtarı alır.

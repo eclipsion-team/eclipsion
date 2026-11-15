@@ -1,0 +1,16 @@
+ent-CMFence = çit
+    .desc = İki direk arasına gerilmiş büyük bir metal ağ. İçini görmeye izin verirken alanları ayırmanın ucuz bir yolu olarak tasarlanmış.
+ent-RMCFenceBroken = kırık çit
+    .desc = İki direk arasına gerilmiş kırık tel yığını; kimsenin yolunu kesmiyor.
+ent-RMCFenceHybrisa = çit
+    .desc = İki direk arasına gerilmiş büyük bir metal ağ. İçini görmeye izin verirken alanları ayırmanın ucuz bir yolu olarak tasarlanmış.
+ent-RMCFenceHybrisaBroken = kırık çit
+    .desc = İki direk arasına gerilmiş kırık tel yığını; kimsenin yolunu kesmiyor.
+ent-RMCFenceHybrisaElectric = çit
+    .desc = İki direk arasına gerilmiş büyük bir metal ağ. İçini görmeye izin verirken alanları ayırmanın ucuz bir yolu olarak tasarlanmış.
+ent-RMCFenceHybrisaElectricBroken = kırık çit
+    .desc = İki direk arasına gerilmiş kırık tel yığını; kimsenin yolunu kesmiyor.
+ent-RMCFenceOvergrown = sarmaşık sarmış çit
+    .desc = İki direk arasına gerilmiş, sarmaşık ve sürüngen bitkilerle dolanmış büyük bir metal ağ. Hâlâ alanları ayırıyor ama doğa onu geri alıyor.
+ent-RMCFenceOvergrownBroken = kırık, sarmaşık sarmış çit
+    .desc = İki direk arasına gerilmiş, yıllarca kontrolsüz büyümeye yenik düşmüş kırık tel ve sürüngen ot yığını.

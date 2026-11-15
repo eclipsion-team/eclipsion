@@ -1,0 +1,14 @@
+marking-ScarsVoxRoadrashLeftHead-roadrash_l_head = Sürtünme Yarası (Sol)
+marking-ScarsVoxRoadrashLeftHead = Sürtünme Yarası (Sol)
+marking-ScarsVoxRoadrashRightHead-roadrash_r_head = Sürtünme Yarası (Sağ)
+marking-ScarsVoxRoadrashRightHead = Sürtünme Yarası (Sağ)
+marking-ScarsVoxBigslashLeftHead-bigslash_l_head = Büyük Kesik (Sol)
+marking-ScarsVoxBigslashLeftHead = Büyük Kesik (Sol)
+marking-ScarsVoxBigslashRightHead-roadrash_r_head = Büyük Kesik (Sağ)
+marking-ScarsVoxBigslashRightHead = Büyük Kesik (Sağ)
+marking-ScarsVoxSlashLeftHead-slash_l_head = Kesik (Sol)
+marking-ScarsVoxSlashLeftHead = Kesik (Sol)
+marking-ScarsVoxSlashRightHead-slash_r_head = Kesik (Sağ)
+marking-ScarsVoxSlashRightHead = Kesik (Sağ)
+marking-ScarsVoxClawTorso-claw_torso = Pençe İzi
+marking-ScarsVoxClawTorso = Pençe İzi

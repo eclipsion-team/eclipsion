@@ -1,0 +1,9 @@
+reagent-name-dsm-rabenau-wine = Rabenau Rezerv
+reagent-desc-dsm-rabenau-wine = Rabenau Hanesi'nin mahzenlerinden gelen, İlahi Sol Mandası'nın soylu sofralarında sunulan, meşe fıçısında yıllandırılmış yakut kırmızısı şarap.
+reagent-name-dsm-conclave-wine = Konklav Altını
+reagent-desc-dsm-conclave-wine = Manda'nın seçim ziyafetlerine ayrılmış, bal ve armut notaları taşıyan altın sarısı beyaz şarap.
+reagent-name-dsm-courtier-wine = Saraylının Gülü
+reagent-desc-dsm-courtier-wine = Manda'nın soylu salonlarında sevilen, çiçek notalı ve sek bitişli narin pembe şarap.
+flavor-complex-dsm-rabenau-wine = kara üzüm, meşe ve sek kırmızı şarap
+flavor-complex-dsm-conclave-wine = armut, bal ve ferah beyaz şarap
+flavor-complex-dsm-courtier-wine = gül yaprağı, orman meyveleri ve sek roze şarap

@@ -1,0 +1,11 @@
+reagent-dispenser-component-activate-no-hands = Ellerin yok.
+reagent-dispenser-component-cannot-put-entity-message = Bunu dağıtıcıya koyamazsın!
+reagent-dispenser-bound-user-interface-title = Reaktif dağıtıcı
+reagent-dispenser-window-amount-to-dispense-label = Miktar
+reagent-dispenser-window-clear-button = Temizle
+reagent-dispenser-window-eject-button = Çıkar
+reagent-dispenser-window-eject-container-button = ⏏
+reagent-dispenser-window-no-container-loaded-text = Kap yüklenmedi.
+reagent-dispenser-window-reagent-name-not-found-text = Reaktif adı bulunamadı
+reagent-dispenser-window-unknown-reagent-text = Bilinmeyen reaktif
+reagent-dispenser-window-quantity-label-text = {$quantity}u

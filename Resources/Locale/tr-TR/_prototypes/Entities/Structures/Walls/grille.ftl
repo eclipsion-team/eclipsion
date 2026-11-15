@@ -1,0 +1,12 @@
+ent-ClockworkGrille = saat işi ızgara
+    .desc = geleneksel Ratvar usulüyle birleştirilmiş demir çubuklardan dayanıksız bir iskelet.
+ent-ClockworkGrilleBroken = saat işi ızgara
+    .desc = Geleneksel Ratvar usulüyle birleştirilmiş demir çubuklardan dayanıksız bir iskelet. Daha iyi günler görmüş.
+ent-ClockworkGrilleDiagonal = çapraz saat işi ızgara
+    .desc = geleneksel Ratvar usulüyle birleştirilmiş demir çubuklardan dayanıksız bir iskelet.
+ent-Grille = ızgara
+    .desc = Demir çubuklardan dayanıksız bir iskelet.
+ent-GrilleBroken = ızgara
+    .desc = Demir çubuklardan dayanıksız bir iskelet. Daha iyi günler görmüş.
+ent-GrilleDiagonal = çapraz ızgara
+    .desc = Demir çubuklardan dayanıksız bir iskelet.

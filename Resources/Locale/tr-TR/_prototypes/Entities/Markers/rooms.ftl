@@ -1,0 +1,1 @@
+ent-BaseRoomMarker = Oda işaretçisi

@@ -1,0 +1,14 @@
+ent-DieObjective = Şanlı bir ölümle öl
+    .desc = Öl.
+ent-EscapeShuttleObjective = Merkez komutanlığa canlı ve kısıtlanmamış olarak kaç.
+    .desc = Vardığında gizli ajanlarımızdan biri seninle bilgi alışverişi yapacak. Kelepçeli gelme.
+ent-HijackShuttleObjective = Acil durum mekiğini kaçır
+    .desc = Mekikte sadık Nanotrasen mürettebatı olmadan, serbest ve temiz şekilde ayrıl. Elindeki HER yöntemi kullan. Sendika ajanları, Nanotrasen düşmanları ve kelepçeli rehineler mekikte hayatta kalabilir. Destek ajanı dışında kimsenin yardımını dikkate alma.
+ent-KillRandomHeadObjective =
+    .desc = Bu şefin gitmesi gerekiyor ve muhtemelen nedenini biliyorsun. Bol şans, ajan.
+ent-KillRandomPersonObjective =
+    .desc = Nasıl istersen yap, yeter ki CentCom'a varamasınlar.
+ent-RandomTraitorAliveObjective =
+    .desc = Kendini tanıtmak senin riskin. Sadece hayatta kalmalarına ihtiyacımız var.
+ent-RandomTraitorProgressObjective =
+    .desc = Kendini tanıtmak senin riskin. Sadece başarmalarına ihtiyacımız var.

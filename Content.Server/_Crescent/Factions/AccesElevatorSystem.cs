@@ -64,10 +64,10 @@ public sealed partial class AccesElevatorSystem : EntitySystem
             return;
         if (!TryComp<AccessComponent>(args.Target.Value, out var accesComp))
         {
-            _chat.TrySendInGameICMessage(owner, "Error 404: Unable to locate RFID Receiver", InGameICChatType.Speak, ChatTransmitRange.Normal);
+            _chat.TrySendInGameICMessage(owner, Loc.GetString("hrtr-elevator-no-receiver"), InGameICChatType.Speak, ChatTransmitRange.Normal);
             return;
         }
-        _chat.TrySendInGameICMessage(owner, "Acces codes succesfully transmitted!", InGameICChatType.Speak, ChatTransmitRange.Normal);
+        _chat.TrySendInGameICMessage(owner, Loc.GetString("hrtr-elevator-codes-sent"), InGameICChatType.Speak, ChatTransmitRange.Normal);
         accesComp.Tags.UnionWith(comp.giveAcces);
 
 

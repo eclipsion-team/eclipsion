@@ -1,0 +1,1 @@
+station-event-breaker-flip-announcement = { $data } nedeniyle ekipman hasarını önlemek için belirli APC'leri devre dışı bırakmayı tercih ettik. Yeniden etkinleştirmek için lütfen mühendislik departmanıyla iletişime geçin.

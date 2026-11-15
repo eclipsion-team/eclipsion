@@ -1,0 +1,10 @@
+ent-ClothingUniformJumpsuitCMM = minuteman üniforması
+    .desc = Çok eski çağlardan kalma savaşçı kıyafeti. Bu solmuş üniforma ilk gezegen devrimlerine dayanıyor, şüphesiz bir Birlik artığı.
+ent-ClothingUniformJumpsuitCMMMachinist = makinist üniforması
+    .desc = Çok eski çağlardan kalma makinist kıyafeti. Bu solmuş üniforma ilk gezegen devrimlerine dayanıyor, şüphesiz bir Birlik artığı.
+ent-ClothingUniformJumpsuitCMMOfficer = subay üniforması
+    .desc = Çok eski çağlardan kalma subay kıyafeti. Bu solmuş üniforma ilk gezegen devrimlerine dayanıyor, şüphesiz bir Birlik artığı.
+ent-ClothingUniformJumpsuitCMMOrdnanceman = cephaneci üniforması
+    .desc = Çok eski çağlardan kalma topçu operatörü kıyafeti. Bu solmuş üniforma ilk gezegen devrimlerine dayanıyor, şüphesiz bir Birlik artığı.
+ent-ClothingUniformJumpsuitCMMPhysician = hekim üniforması
+    .desc = Çok eski çağlardan kalma doktor kıyafeti. Bu solmuş üniforma ilk gezegen devrimlerine dayanıyor, şüphesiz bir Birlik artığı.

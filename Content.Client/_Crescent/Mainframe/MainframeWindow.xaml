@@ -11,7 +11,7 @@
 
             <!-- Masthead -->
             <BoxContainer Orientation="Horizontal" Margin="0 0 0 2">
-                <Label Name="MastheadLabel" StyleClasses="ConsoleHeading" Text="MAINFRAME"/>
+                <Label Name="MastheadLabel" StyleClasses="ConsoleHeading" Text="{Loc 'hrtr-ui-mainframe'}"/>
                 <Control HorizontalExpand="True"/>
                 <Label Name="ClockLabel" StyleClasses="ConsoleText" Text="--:--:--"/>
             </BoxContainer>

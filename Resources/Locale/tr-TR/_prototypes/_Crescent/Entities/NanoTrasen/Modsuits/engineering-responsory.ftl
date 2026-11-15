@@ -1,0 +1,12 @@
+ent-ClothingModsuitBootsResponsoryEngineering = Mühendislik Müdahale mod giysisi botları
+    .desc = Mühendislik Müdahale mod giysisi için son teknoloji bir çift manyetik bot. Giysiye güç verildiği sürece takanı yavaşlatmazlar.
+ent-ClothingModsuitChestplateResponsoryEngineering = Mühendislik Müdahale mod giysisi göğüslüğü
+    .desc = NanoTrasen tarafından Mühendislik Müdahale Mod giysisi için tasarlanmış son teknoloji bir göğüslük. Ekipman yükünü azaltmak için güçlü servolar içerir.
+ent-ClothingModsuitGauntletsResponsoryEngineering = Mühendislik Müdahale mod giysisi zırh eldivenleri
+    .desc = Mühendislik Müdahale mod giysisi için yapılmış bir çift zırh eldiveni.
+ent-ClothingModsuitHelmetResponsoryEngineering = Mühendislik Müdahale mod giysisi kaskı
+    .desc = NanoTrasen tarafından Mühendislik Müdahale mod giysisi için tasarlanmış son teknoloji bir kask. Dahili HUD içerir.
+ent-ClothingModsuitResponsoryEngineering = Mühendislik Müdahale mod giysisi kontrolü
+    .desc = Bir Mühendislik Müdahale mod giysisinin ana kontrolcüsü.
+ent-SuitStorageResponsoryEngineering = giysi saklama ünitesi
+    .desc = Uzay giysilerini saklamak için yapılmış süslü, yüksek teknolojili bir saklama ünitesi.

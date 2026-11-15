@@ -1,0 +1,17 @@
+shuttle-console-designation = Tanımlama:
+shuttle-console-designation-unknown = Bilinmiyor
+shuttle-console-target = Radar Hedefi
+shuttle-console-set-target = Ayarla
+shuttle-console-set-target-description = Radardaki hedef koordinatlarını ayarlar
+shuttle-console-hide-target = Göster
+shuttle-console-hide-target-description = Hedefin radardaki görünürlüğünü açar/kapatır
+shuttle-console-target-name = Hedef
+nav-screen-free = Seyir
+nav-screen-dampen = Sönümleme
+nav-screen-anchor = Çapa
+nav-screen-module-a = Modül A
+nav-screen-module-b = Modül B
+nav-screen-module-c = Modül C
+nav-screen-module-d = Modül D
+nav-screen-module-e = Modül E
+nav-screen-renaming-mode = Yeniden adlandırma modu

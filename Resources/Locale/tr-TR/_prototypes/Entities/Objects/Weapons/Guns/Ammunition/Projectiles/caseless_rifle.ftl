@@ -1,0 +1,14 @@
+ent-BulletCaselessRifle = mermi (9x39mm kovansız)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletCaselessRifleIncendiary = mermi (9x39mm kovansız yakıcı)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletCaselessRiflePractice = mermi (9x39mm kovansız tatbikat)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletCaselessRifleRubber = mermi (9x39mm kovansız plastik mermi)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletCaselessRifleShrapnel = mermi (9x39mm kovansız şarapnel)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletCaselessRifleShrapnelSpread = mermi (9x39mm kovansız şarapnel)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletCaselessRifleUranium = mermi (9x39mm kovansız ZD-SU)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!

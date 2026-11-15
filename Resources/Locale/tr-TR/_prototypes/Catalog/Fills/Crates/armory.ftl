@@ -1,0 +1,14 @@
+ent-CrateArmoryBRDIR25 = BRDI-R25 sandığı
+    .desc = Entegre susturuculu iki bullpup tüfek içerir. Biesel Cumhuriyeti Savunma Sanayii'nden ithal. Açmak için Cephanelik erişimi gerekir.
+ent-CrateArmoryLaser = lazer sandığı
+    .desc = Üç standart lazer tüfeği içerir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateArmoryPistols = tabanca sandığı
+    .desc = Dört şarjörlü iki standart NT tabancası içerir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateArmorySMG = HMT sandığı
+    .desc = Dört şarjörlü iki yüksek güçlü yarı otomatik tüfek içerir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateArmoryShotgun = pompalı tüfek sandığı
+    .desc = Düşmanın mutlaka kurşunla değiştirilmesi gerektiğinde. İki Enforcer Muharebe Pompalısı ve birkaç standart fişek içerir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateTrackingImplants = takip implantları
+    .desc = Bir avuç takip implantörü içerir. Serbest bırakmak isteyip yine de izini sürmek istediğin mahkûmlar için ideal.
+ent-CrateTrainingBombs = tatbikat bombaları
+    .desc = Güvenliğin imha ve güvenli mühimmat bertarafını öğrenmesi için üç düşük güçlü tatbikat bombası içerir; EOD giysisi dahil değildir. Açmak için Cephanelik erişimi gerekir.

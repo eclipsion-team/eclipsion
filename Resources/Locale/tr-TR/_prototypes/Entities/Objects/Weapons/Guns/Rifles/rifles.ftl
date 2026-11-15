@@ -1,0 +1,10 @@
+ent-WeaponRifleAk = TFCF AKMS Kalash 7.62x51mm
+    .desc = İkonik bir savaş silahı. Bu, genellikle terör gruplarıyla ilişkilendirilen 7.62x51mm'ye yeniden kalibre edilmiş. Ucuz ve kolay yapılır.
+ent-WeaponRifleFoam = Foam Force Astro Ace
+    .desc = En yüksek kalitede birinci sınıf bir köpük tüfek. Plastiği sağlam, mekanizmaları dayanıklı hissettiriyor.
+ent-WeaponRifleLecter = SHI M931c Lecter 5.56x45mm
+    .desc = Her yerdeki şirketlere ve güvenlik güçlerine satılan şık bir SHI marka tüfek.
+ent-WeaponRifleLecterRubber = SHI PAA-2 Lecter 7.62x51mm
+    .desc = Her yerdeki şirketlere ve güvenlik güçlerine satılan şık bir SHI marka tüfek.
+ent-WeaponRifleM90GrenadeLauncher = NT M-90gl Hercules 7.62x51mm
+    .desc = Namlu altına bomba atar takılmış basit bir muharebe karabinası modeli. 7.62x51mm mühimmat kullanır.

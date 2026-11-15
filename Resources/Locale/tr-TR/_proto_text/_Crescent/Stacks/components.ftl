@@ -1,0 +1,15 @@
+proto-stack-AdvancedElectronics-name = temel elektronik bileşenler
+proto-stack-AdvancedMechatronics-name = gelişmiş mekatronik parçalar
+proto-stack-BasicElectronics-name = temel elektronik bileşenler
+proto-stack-BasicMechatronics-name = temel mekatronik parçalar
+proto-stack-HardlightGenerator-name = katı ışık jeneratörü kanalı
+proto-stack-HardsuitElectronics-name = zırhlı giysi elektroniği
+proto-stack-LaserLocus-name = odaklanmış lazer odağı
+proto-stack-NanotrasenElectronics-name = öncül elektronik bileşenler
+proto-stack-NanotrasenMechatronics-name = mavi uzay mekatronik parçalar
+proto-stack-PlastitaniumFibreAlloy-name = plastitanyum lif alaşım plakası
+proto-stack-StarshipElectronics-name = mekik elektroniği
+proto-stack-StarshipEngineComponents-name = mekik motor bileşenleri
+proto-stack-StarshipHull-name = mekik gövde parçaları
+proto-stack-TubeLoader-name = tüp yükleyici robotik
+proto-stack-WeakLaserLocus-name = zayıf lazer odağı

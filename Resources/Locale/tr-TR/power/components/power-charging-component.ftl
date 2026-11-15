@@ -1,0 +1,13 @@
+power-charge-window-status = Durum:
+power-charge-window-power = Güç:
+power-charge-window-eta = Tahmini süre:
+power-charge-window-charge = Şarj:
+power-charge-window-status-fully-charged = Tamamen Şarjlı
+power-charge-window-status-off = Kapalı
+power-charge-window-status-charging = Şarj Oluyor
+power-charge-window-status-discharging = Boşalıyor
+power-charge-window-power-on = Açık
+power-charge-window-power-off = Kapalı
+power-charge-window-power-label = { $draw } / { $max } W
+power-charge-window-eta-none = Yok
+power-charge-window-eta-value = { TOSTRING($left, "m\\:ss") }

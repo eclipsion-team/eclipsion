@@ -1,0 +1,14 @@
+ent-CrateNfsdArmor = nfsd zırh sandığı
+    .desc = Çok yönlü, makul düzeyde koruyucu üç zırh yeleği. Açmak için Güvenlik erişimi gerekir.
+ent-CrateNfsdBioSuit = nfsd biyolojik giysi sandığı
+    .desc = Hiçbir hastalığın seni görevlerinden alıkoymaması için 2 biyolojik tehlike giysisi içerir. Açmak için Güvenlik erişimi gerekir.
+ent-CrateNfsdHelmet = nfsd kask sandığı
+    .desc = Üç standart beyin kovası içerir. Açmak için Güvenlik erişimi gerekir.
+ent-CrateNfsdNonlethal = nfsd öldürücü olmayan silah sandığı
+    .desc = Etkisizleştirici silahlar. Açmak için Güvenlik erişimi gerekir.
+ent-CrateNfsdRestraints = nfsd kısıtlama sandığı
+    .desc = İkişer kutu kelepçe ve plastik kelepçe içerir. Açmak için Güvenlik erişimi gerekir.
+ent-CrateNfsdRiot = nfsd SWAT sandığı
+    .desc = İki takım isyan zırhı, kask, kalkan ve fasulye torbasıyla doldurulmuş enforcer içerir. Ekstra mühimmat dahildir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateNfsdSupplies = nfsd malzeme sandığı
+    .desc = İstasyonun Güvenlik ekibi için çeşitli malzemeler içerir. Açmak için Güvenlik erişimi gerekir.

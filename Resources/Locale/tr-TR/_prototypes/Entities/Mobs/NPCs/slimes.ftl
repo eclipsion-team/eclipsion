@@ -1,0 +1,14 @@
+ent-MobAdultSlimesBlue = mavi balçık
+    .desc = Jöleye çok benziyor. Acaba tadı nasıldır?
+ent-MobAdultSlimesBlueAngry = mavi balçık
+    .desc = Jöleye çok benziyor. Acaba tadı nasıldır?
+ent-MobAdultSlimesGreen = yeşil balçık
+    .desc = Jöleye çok benziyor. Acaba tadı nasıldır?
+ent-MobAdultSlimesGreenAngry = yeşil balçık
+    .desc = Jöleye çok benziyor. Acaba tadı nasıldır?
+ent-MobAdultSlimesYellow = sarı balçık
+    .desc = Jöleye çok benziyor. Acaba tadı nasıldır?
+ent-MobAdultSlimesYellowAngry = sarı balçık
+    .desc = Jöleye çok benziyor. Acaba tadı nasıldır?
+ent-MobSlimesGeras = geras
+    .desc = Bir balçığın gerası - isim ironik, değil mi?

@@ -1,0 +1,10 @@
+ent-GasFilterFlippedHighFlow = yüksek akışlı gaz filtresi
+    .desc = Gazları filtrelemek için çok kullanışlı.
+ent-GasFilterHighFlow = yüksek akışlı gaz filtresi
+    .desc = Gazları filtrelemek için çok kullanışlı. Standart bir filtrenin üç katı hacmi kaldırabilir, bu da onu Süpermadde motorlarında kullanıma uygun kılar.
+ent-GasMixerFlippedHighFlow = yüksek basınçlı gaz karıştırıcı
+    .desc = Gazları karıştırmak için çok kullanışlı.
+ent-GasMixerHighFlow = yüksek basınçlı gaz karıştırıcı
+    .desc = Süpermadde motorlarının gerektirdiği aşırı basınçlarda gazları karıştırmak için kullanılır.
+ent-PressureControlledValveHighFlow = tahliye vanası
+    .desc = Süpermadde motorlarının yangın söndürmesi için tasarlanmış pnömatik vana çeşidi. Akış yönündeki basınç yanındaki "referans" basıncı aştığında vana açılır.

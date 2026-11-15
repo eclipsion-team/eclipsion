@@ -1,0 +1,16 @@
+ent-ToolboxArtistic = sanatsal alet çantası
+    .desc = Genellikle sanat malzemeleriyle doldurulan bir alet çantası.
+ent-ToolboxElectrical = elektrik alet çantası
+    .desc = Genellikle elektrik teçhizatıyla doldurulan bir alet çantası.
+ent-ToolboxElectricalTurret = elektrik alet çantası
+    .desc = Genellikle elektrik teçhizatıyla doldurulan bir alet çantası.
+ent-ToolboxEmergency = acil durum alet çantası
+    .desc = Acil durum aletleriyle dolu, parlak kırmızı bir alet çantası.
+ent-ToolboxGolden = altın alet çantası
+    .desc = Som altından bir alet çantası. Bir rapçi bunun için adam öldürür.
+ent-ToolboxMechanical = mekanik alet çantası
+    .desc = Mekanik aletlerle dolu mavi bir kutu.
+ent-ToolboxSyndicate = şüpheli alet çantası
+    .desc = Oldukça şaibeli bir alet çantası, acaba kim yaptı.
+ent-ToolboxThief = hırsızın belirsiz alet çantası
+    .desc = En sevdiğin hırsızın malzemelerinin yattığı yer. Hangilerinin olduğunu hatırlamaya çalış.

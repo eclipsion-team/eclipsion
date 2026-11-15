@@ -1,0 +1,9 @@
+ghost-role-information-albert-wesker-name = Albert Wesker
+ghost-role-information-albert-wesker-description = Sen Albert Wesker'sın. Mermiler sana asla değmez - isabet etmeden önce göz açıp kapayıncaya kadar yoldan çekilirsin - ve yumrukların her zırhı deler. Doygunluğu tamamla.
+wesker-dodge-popup = {CAPITALIZE(THE($user))} bulanıklaşarak yoldan çekiliyor!
+chat-emote-name-wesker-finger-wag = Parmak sallama
+chat-emote-msg-wesker-finger-wag-1 = bir parmağını kaldırıp yavaşça sallıyor.
+chat-emote-msg-wesker-finger-wag-2 = parmağını sallıyor. Bunu yapmamalıydın.
+chat-emote-msg-wesker-finger-wag-3 = bir parmağını kaldırıp cık cık diyerek iki yana sallıyor.
+job-title-wesker = Umbrella Yöneticisi
+wesker-grab-popup = {CAPITALIZE(THE($user))}, {THE($target)} adlı kişiyi yere çarpıyor!

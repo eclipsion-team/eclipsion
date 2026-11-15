@@ -1,0 +1,11 @@
+damage-command-description = Bir varlığa hasar ekler ya da hasarı kaldırır.
+damage-command-help = Kullanım: {$command} <tür/grup> <miktar> [dirençleriYoksay] [uid]
+damage-command-arg-type = <hasar türü ya da grubu>
+damage-command-arg-quantity = [miktar]
+damage-command-arg-target = [hedef euid]
+damage-command-error-type = {$arg} geçerli bir hasar grubu ya da türü değil.
+damage-command-error-euid = {$arg} geçerli bir varlık uid'si değil.
+damage-command-error-quantity = {$arg} geçerli bir miktar değil.
+damage-command-error-bool = {$arg} geçerli bir mantıksal değer değil.
+damage-command-error-player = Oturuma bağlı varlık yok. Bir hedef uid belirtmelisin
+damage-command-error-args = Geçersiz argüman sayısı

@@ -74,6 +74,7 @@
     shoes: ClothingShoesBootsJack
     belt: ClothingBeltUtilityEngineering
     id: EmployeePDA
+    pocket1: TradePassportIssued
     ears: ClothingHeadsetShinohara
     gloves: ClothingHandsGlovesFingerless
     outerClothing: ClothingOuterShinoharaVest

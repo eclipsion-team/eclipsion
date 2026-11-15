@@ -1,0 +1,12 @@
+ent-CheapRollerBed = tekerlekli sedye
+    .desc = Köhne bir tekerlekli sedye. Hastaları taşımak için kullanılır.
+ent-CheapRollerBedSpawnFolded = tekerlekli sedye
+    .desc = Köhne bir tekerlekli sedye. Hastaları taşımak için kullanılır.
+ent-EmergencyRollerBed = tekerlekli sedye
+    .desc = Acil durumlar için kullanılan sağlam görünümlü bir tekerlekli sedye.
+ent-EmergencyRollerBedSpawnFolded = tekerlekli sedye
+    .desc = Acil durumlar için kullanılan sağlam görünümlü bir tekerlekli sedye.
+ent-RollerBed = tekerlekli sedye
+    .desc = Hastaları zarar vermeden taşımak için kullanılır.
+ent-RollerBedSpawnFolded = tekerlekli sedye
+    .desc = Hastaları zarar vermeden taşımak için kullanılır.

@@ -1,0 +1,15 @@
+ghost-role-information-emotional-support-name = Duygusal destek hayvanı
+ghost-role-information-emotional-support-description = Sen bir duygusal destek hayvanısın! Sahibine sadık ol, onu neşelendirmeyi unutma!
+ghost-role-information-emotional-support-rules = Sen bir duygusal destek hayvanısın! Sahibine sadık ol, onu neşelendirmeyi unutma!
+ghost-role-information-clippy-name = Clippy
+ghost-role-information-clippy-description = İstasyon Temsilcisinin sadık çalışanı; karton ve kâğıt kokuyor.
+ghost-role-information-clarpy-name = Clarpy
+ghost-role-information-clarpy-description = Durun, posta! Farelere karşı işlenen suçlardan Nanotrasen tarafından aranıyor.
+ghost-role-information-cappy-name = Cappy
+ghost-role-information-cappy-description = Direnmeyi bırak! Öldürücü güç ve savunma taktiklerinde sertifikalı.
+ghost-role-information-crispy-name = Crispy
+ghost-role-information-crispy-description = Hatalar yapıldı.
+ghost-role-information-mistake-name = ?????
+ghost-role-information-mistake-description = Ymg' ph'nglui ah li.
+ghost-role-information-ert-mailcarrier-name = AMT Postacısı
+ghost-role-information-ert-mailcarrier-description = İstasyonun sorunlarını çözmek için evrak işlerine yardım et.

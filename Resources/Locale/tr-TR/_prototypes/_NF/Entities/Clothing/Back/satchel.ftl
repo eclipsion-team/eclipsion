@@ -1,0 +1,10 @@
+ent-ClothingBackpackSatchelArcadia = arcadia omuz çantası
+    .desc = Arcadia Industries tarafından üretilmiş bir omuz çantası.
+ent-ClothingBackpackSatchelMercenary = paralı asker omuz çantası
+    .desc = Pek çok tehlikeli yerde bulunmuş, güvenilir bir muharebe omuz çantası.
+ent-ClothingBackpackSatchelNfsdBrown = nfsd omuz çantası
+    .desc = Güvenlik ihtiyaçları için sağlam bir omuz çantası.
+ent-ClothingBackpackSatchelNfsdCream = nfsd omuz çantası
+    .desc = Güvenlik ihtiyaçları için sağlam bir omuz çantası.
+ent-ClothingBackpackSatchelPilot = pilot omuz çantası
+    .desc = Gerçek bir As için üretilmiş bir omuz çantası.

@@ -1,0 +1,13 @@
+ent-BlinkBook = Kaçışçının fantezisi
+    .desc = Kitap, kendini farklı bir yerde hayal etme üzerine bir zihinsel egzersizi anlatıyor. Ayrıntılar hızla aklından siliniyor.
+ent-FireballSpellbook = Bir Piromanın takıntısı
+    .desc = Kitap, ateş büyüsünü tek bir ateş topunda yoğunlaştırmaya yönelik bir zihinsel egzersizi anlatıyor. Ayrıntılar hızla aklından siliniyor.
+ent-ForceWallSpellbook = Kendini ve zihnini korumak
+    .desc = Kitap, kişinin kendini zarardan korumasına yönelik bir zihinsel egzersizi anlatıyor. Ayrıntılar hızla aklından siliniyor.
+ent-KnockSpellbook = kilit açma büyü kitabı
+ent-ScrollRunes = çizim koleksiyonu
+    .desc = Çizildiklerinde bir şeyler yapıyor gibi görünen tuhaf çizimlerin aceleyle karalanmış notlarından oluşan bir koleksiyon. Hafızandan silinse de işe yaradıklarından kesinlikle eminsin.
+ent-SmiteBook = çarpma büyü kitabı
+ent-SpawnSpellbook = çağırma büyü kitabı
+ent-WizardsGrimoire = büyücü grimuarı
+ent-WizardsGrimoireNoRefund = büyücü grimuarı

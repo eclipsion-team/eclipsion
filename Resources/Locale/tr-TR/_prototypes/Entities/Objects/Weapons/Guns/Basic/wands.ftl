@@ -1,0 +1,14 @@
+ent-WeaponWandCluwne = klovnlaştırma asası
+    .desc = Onları klovna dönüştürerek durumlarını daha da kötüleştir.
+ent-WeaponWandDeath = anında ölüm sihirli asası
+    .desc = Bu güzelliği yaratmak için Uzay Büyücüleri Ar-Ge ekibinin yalnızca en iyileri ve en parlakları birlikte çalıştı.
+ent-WeaponWandFireball = ateş topu asası
+    .desc = Kocaman ateş topları!
+ent-WeaponWandPolymorphBread = sihirli ekmek asası
+    .desc = Tüm arkadaşlarını ekmeğe dönüştür! Patronunu! Düşmanlarını! Köpeğini! Her şeyi ekmek yap!
+ent-WeaponWandPolymorphCarp = sazana dönüştürme asası
+    .desc = Hemen bir sazan filetosuna ihtiyacın olduğunda ve palyaço da sulu göründüğünde.
+ent-WeaponWandPolymorphDoor = giriş değneği
+    .desc = Bir kaçış yoluna ihtiyacın olduğunda.
+ent-WeaponWandPolymorphMonkey = maymuna dönüştürme asası
+    .desc = Bir maymun arkadaşa ihtiyacın olduğunda.

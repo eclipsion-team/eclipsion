@@ -1,0 +1,15 @@
+advertisement-cigs-1 = Uzay sigarası tam bir sigara gibi lezzetlidir.
+advertisement-cigs-2 = Marka değiştirmektense alet çantasıyla dayak yerim.
+advertisement-cigs-3 = İç!
+advertisement-cigs-4 = Raporlara inanma - bugün iç!
+advertisement-cigs-5 = Muhtemelen sana zararı yoktur!
+advertisement-cigs-6 = Bilim insanlarına inanma!
+advertisement-cigs-7 = Sana iyi gelir!
+advertisement-cigs-8 = Bırakma, daha çok al!
+advertisement-cigs-9 = Nikotin cenneti.
+advertisement-cigs-10 = 2150'den beri en iyi sigaralar.
+advertisement-cigs-11 = Ödüllü sigaralar.
+advertisement-cigs-12 = İşin stresini almak için buradayız!
+thankyou-cigs-1 = Aldın, şimdi iç!
+thankyou-cigs-2 = Muhtemelen pişman olmayacaksın!
+thankyou-cigs-3 = Kısa sürede bağımlı olacaksın!

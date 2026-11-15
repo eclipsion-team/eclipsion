@@ -1,0 +1,10 @@
+ent-HeadAbductor = kaçırıcı kafası
+ent-LeftArmAbductor = sol kaçırıcı kolu
+ent-LeftFootAbductor = sol kaçırıcı ayağı
+ent-LeftHandAbductor = sol kaçırıcı eli
+ent-LeftLegAbductor = sol kaçırıcı bacağı
+ent-RightArmAbductor = sağ kaçırıcı kolu
+ent-RightFootAbductor = sağ kaçırıcı ayağı
+ent-RightHandAbductor = sağ kaçırıcı eli
+ent-RightLegAbductor = sağ kaçırıcı bacağı
+ent-TorsoAbductor = kaçırıcı gövdesi

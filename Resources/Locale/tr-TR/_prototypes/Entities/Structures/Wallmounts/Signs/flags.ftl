@@ -1,0 +1,10 @@
+ent-BlankFlag = boş bayrak
+    .desc = Bir parça beyaz bez. Kesinlikle Fransa bayrağı değil.
+ent-LGBTQFlag = LGBTQ bayrağı
+    .desc = Gay ol suç işle bayrağı
+ent-NTFlag = Nanotrasen bayrağı
+    .desc = NT'ye şan olsun! Dur, bir şirket için gerçekten bayrak mı yapmışlar?
+ent-PirateFlag = korsan bayrağı
+    .desc = Korsan bayrağını kaldırın, haylazlar!
+ent-SyndieFlag = Sendika bayrağı
+    .desc = Kan kokuyor. Kahrolsun NT!

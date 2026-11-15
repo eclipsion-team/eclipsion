@@ -1,0 +1,17 @@
+modular-computer-no-program = HATA: Program yüklenmedi!
+modular-computer-no-program-on-disk = HATA: Diskte program yok!
+modular-computer-examine-no-disk = Bu bilgisayarda yüklü bir program yok.
+modular-computer-examine-disk-error = Bu bilgisayarda yüklü bir program yok. Ekrandaki bir hata, takılı diskte program olmadığını bildiriyor.
+modular-computer-examine-has-program = Bu bilgisayarda {$program} programı yüklü.
+modular-computer-no-power = Bilgisayar elektriksiz.
+program-disk-no-program = Bu diske yazılmış bir program yok.
+program-disk-error = Bu diske bozuk bir program yazılmış.
+program-disk-has-program = Bu diske {$program} programı yazılmış.
+disk-burner-missing = Disk yazıcı, takılı bir {$missing} olmadığını bildiriyor.
+disk-burner-bad-disk = Disk yazıcı, diskin yazmaya uygun olmadığını bildiriyor.
+disk-burner-incompatible-board = Disk yazıcı, takılı kartın uyumlu olmadığını bildiriyor.
+disk-burner-ready = Disk yazıcı hazır olduğunu bildiriyor.
+disk-burner-admemes-fail = Disk yazıcı, gerekli bir yuvanın kullanılamadığını bildiriyor.
+disk-burner-activate-not-ready = Disk yazıcı henüz hazır değil!
+disk-burner-activate-finished = Disk yazıcı başarıyla bipliyor!
+research-technology-modular-computing = Modüler Bilgisayar

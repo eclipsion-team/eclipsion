@@ -1,0 +1,10 @@
+reagent-name-triclor = triklor
+reagent-desc-triclor = Kanla temas edince kendini çoğaltır ve metabolize edenin sürekli kusmasına yol açarak midesini ve fazlasını hızla boşaltır. Etkisi görece düşüktür ve öldürmek için yüksek dozlar gerekir. Eser miktarlarda etkisizdir.
+reagent-name-cyanide = siyanür
+reagent-desc-cyanide = Yapımı kolay, ortalama dozlarda ölümcül potansiyele sahip bir toksin. Ancak sürekli nefes alma güçlükleri potansiyel kurbanı hızla uyarır.
+reagent-name-anacea = anasea
+reagent-desc-anacea = Çoğu ilacı kan dolaşımından hızla temizler, bu da onu her zehir karışımının paha biçilmez bir bileşeni yapar. Güçlü zehir karşıtı ilaçlar bu süreci büyük ölçüde yavaşlatabilir.
+reagent-name-pendetide = pendetid
+reagent-desc-pendetide = Çoğunlukla nötr olsa da mevcut radyasyon hasarını artırır. Ayrıca ilaçları kan dolaşımından temizleyerek iyileşmeyi zorlaştırır.
+reagent-name-aluite = aluit
+reagent-desc-aluite = Düşük sıcaklıklarda diğer kimyasallara bağlanarak onları taşıyan ve verimliliklerini artıran tepkimeye girmeyen bir molekül. Kan dolaşımında patlar; aşırı doz organ yırtılmalarına yol açar.

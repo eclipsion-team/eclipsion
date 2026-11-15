@@ -1,0 +1,12 @@
+ent-UniformScrubsColorBlack = siyah cerrahi forma
+    .desc = Birinin her bir organını çıkarıp bir uzay robotuna satmayı çok daha resmi göstermek için tasarlanmış konfor ve kullanışlılık birleşimi.
+ent-UniformScrubsColorCyan = camgöbeği cerrahi forma
+    .desc = Birinin her bir organını çıkarıp bir uzay robotuna satmayı çok daha resmi göstermek için tasarlanmış konfor ve kullanışlılık birleşimi.
+ent-UniformScrubsColorCybersun = cybersun cerrahi forması
+    .desc = Cybersun biyoteknoloji bölümünün resmi üniforması
+ent-UniformScrubsColorPink = pembe cerrahi forma
+    .desc = Birinin her bir organını çıkarıp bir uzay robotuna satmayı çok daha resmi göstermek için tasarlanmış konfor ve kullanışlılık birleşimi.
+ent-UniformScrubsColorRainbow = gökkuşağı cerrahi forma
+    .desc = Birinin her bir organını çıkarıp bir uzay robotuna satmayı çok daha resmi göstermek için tasarlanmış konfor ve kullanışlılık birleşimi.
+ent-UniformScrubsColorWhite = beyaz cerrahi forma
+    .desc = Birinin her bir organını çıkarıp bir uzay robotuna satmayı çok daha resmi göstermek için tasarlanmış konfor ve kullanışlılık birleşimi.

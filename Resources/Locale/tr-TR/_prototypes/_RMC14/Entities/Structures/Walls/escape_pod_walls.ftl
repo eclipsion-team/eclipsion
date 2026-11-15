@@ -1,0 +1,16 @@
+ent-RMCWallEscapePod0 = duvar
+ent-RMCWallEscapePod1 = duvar
+ent-RMCWallEscapePod10 = duvar
+ent-RMCWallEscapePod11 = duvar
+ent-RMCWallEscapePod12 = duvar
+ent-RMCWallEscapePod13 = duvar
+ent-RMCWallEscapePod14 = duvar
+ent-RMCWallEscapePod15 = duvar
+ent-RMCWallEscapePod2 = duvar
+ent-RMCWallEscapePod3 = duvar
+ent-RMCWallEscapePod4 = duvar
+ent-RMCWallEscapePod5 = duvar
+ent-RMCWallEscapePod6 = duvar
+ent-RMCWallEscapePod7 = duvar
+ent-RMCWallEscapePod8 = duvar
+ent-RMCWallEscapePod9 = duvar

@@ -1,0 +1,10 @@
+ent-MobCarpExpeditions = gezegen uzay sazanı
+    .desc = Bir gezegen uzay sazanı.
+ent-MobCarpHoloExpeditions = holosazan
+    .desc = Holografik enerjilerden yapılmış sazan. Ne yazık ki senin için, gayet gerçek.
+ent-MobCarpMagicExpeditions = büyüsazan
+    .desc = Bir tür balığa benziyor. Büyülü olabilir.
+ent-MobCarpRainbowExpeditions = gökkuşağı sazanı
+    .desc = Vay, ne parlak bir balıkçık!
+ent-MobSharkExpeditions = köpekbalığı
+    .desc = Sonsuz uzayın karanlığından gelen, kan içmeyi seven tehlikeli bir köpekbalığı.

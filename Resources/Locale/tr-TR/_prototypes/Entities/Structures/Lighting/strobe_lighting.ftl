@@ -1,0 +1,10 @@
+ent-AlwaysPoweredStrobeLight = çakar
+    .desc = HA?! Pardon, tek duyabildiğim Vİİ-UUU-Vİİ-UUU!
+ent-PoweredStrobeLightEmpty = çakar
+    .desc = HA?! Pardon, tek duyabildiğim Vİİ-UUU-Vİİ-UUU!
+ent-PoweredStrobeLightEpsilon = çakar
+    .desc = HA?! Pardon, tek duyabildiğim Vİİ-UUU-Vİİ-UUU!
+ent-PoweredStrobeLightPolice = çakar
+    .desc = HA?! Pardon, tek duyabildiğim Vİİ-UUU-Vİİ-UUU!
+ent-PoweredStrobeLightSiren = çakar
+    .desc = HA?! Pardon, tek duyabildiğim Vİİ-UUU-Vİİ-UUU!

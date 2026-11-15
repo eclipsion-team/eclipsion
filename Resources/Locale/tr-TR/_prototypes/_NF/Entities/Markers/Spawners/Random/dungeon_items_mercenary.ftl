@@ -1,0 +1,15 @@
+ent-SpawnDungeonLootArmorMercenary = rastgele zırh
+ent-SpawnDungeonLootArmoryClutter = rastgele dağınıklık
+ent-SpawnDungeonLootArmoryClutterSec = rastgele dağınıklık
+ent-SpawnDungeonLootArmoryExplosives = rastgele silah
+ent-SpawnDungeonLootArmoryGuns = rastgele silah
+ent-SpawnDungeonLootArmoryMelee = rastgele silah
+ent-SpawnDungeonLootArmoryRare = rastgele silah
+ent-SpawnDungeonLootCrateArmoryArmor = rastgele sandık
+ent-SpawnDungeonLootCrateArmoryWeapon = rastgele sandık
+ent-SpawnDungeonLootHardsuitsMercenary = rastgele zırhlı giysiler
+ent-SpawnDungeonLootLatheArmory = rastgele makine teknofabı
+ent-SpawnDungeonLootLockersArmory = rastgele dolap
+ent-SpawnDungeonLootShieldsMercenary = rastgele kalkanlar
+ent-SpawnDungeonLootVaultGuns = rastgele silah
+ent-SpawnDungeonVendomatsArmory = rastgele otomat

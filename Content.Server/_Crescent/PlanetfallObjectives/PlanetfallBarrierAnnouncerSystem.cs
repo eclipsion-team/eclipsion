@@ -15,30 +15,10 @@ public sealed class PlanetfallBarrierAnnouncerSystem : EntitySystem
     private const string AnnouncerId = "HullrotAnnouncer";
     private static readonly TimeSpan ReleaseAnnouncementDelay = TimeSpan.FromSeconds(8);
     private const string MarkerBlockerPrototypeId = "MarkerBlocker";
-    private const string MidwaySender = "Castle Garrison";
+    private const string MidwaySender = "hrtr-planetfall-sender";
     // Sent silently (no announcer audio) halfway through the barrier timer, as flavour before the release.
-    private const string MidwayAnnouncement = """
-        [GARRISON DISPATCH]
-
-        Labour trouble in the outer settlements. Quotas unmet, a work gang refusing to return to the fields, a checkpoint pelted with stones. Patrols have made arrests and the magistrate reports the matter settled.
-
-        Word of the disturbance has reached the ears of Olywier. The Charter Lord has heard it, and waved it away - peasant grumbling, nothing more. The festival will proceed as planned.
-
-        All personnel are to keep order and avoid alarming the celebrants.
-        """;
-    private const string ReleaseAnnouncement = """
-        [EMERGENCY BROADCAST]
-
-        Enemy presence detected. All personnel to arms. Protect Olyw-
-
-        Signal interrupted...
-
-        All personnel, lay down your arms. The Dominion is not unbreakable. Its control ends today. Stand with the uprising and reclaim your freedom!
-
-        FOR KANE!
-
-        [The Planetfall barrier has been released!]
-        """;
+    private const string MidwayAnnouncement = "hrtr-planetfall-midway";
+    private const string ReleaseAnnouncement = "hrtr-planetfall-release";
 
     [Dependency] private readonly AnnouncerSystem _announcer = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;
@@ -92,7 +72,7 @@ public sealed class PlanetfallBarrierAnnouncerSystem : EntitySystem
 
         _prototype.TryIndex<AnnouncerPrototype>(AnnouncerId, out var announcer);
         var announcementId = _announcer.GetAnnouncementId(AnnouncementId);
-        _announcer.SendAnnouncementMessage(announcementId, MidwayAnnouncement, MidwaySender,
+        _announcer.SendAnnouncementMessage(announcementId, MidwayAnnouncement, Loc.GetString(MidwaySender),
             announcerOverride: announcer);
     }
 

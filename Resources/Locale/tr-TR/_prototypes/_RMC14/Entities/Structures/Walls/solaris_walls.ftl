@@ -1,0 +1,10 @@
+ent-CMWallSolaris = koloni duvarı
+    .desc = Dikildikleri günden beri kumla dövülmüş sağlam görünümlü duvarlar. İnsan iradesinin bir kanıtı.
+ent-CMWallSolarisHull = ağır güçlendirilmiş koloni duvarı
+    .desc = Dikildikleri günden beri kumla dövülmüş sağlam görünümlü duvarlar. İnsan iradesinin bir kanıtı.
+ent-CMWallSolarisReinforced = güçlendirilmiş koloni duvarı
+    .desc = Dikildikleri günden beri kumla dövülmüş sağlam görünümlü duvarlar. İnsan iradesinin bir kanıtı.
+ent-CMWallSolarisRock = kaya duvar
+    .desc = Dikildikleri günden beri kumla dövülmüş sağlam görünümlü duvarlar. İnsan iradesinin bir kanıtı.
+ent-RMCWallSolarisRockTimed = kaya duvar
+    .desc = Dikildikleri günden beri kumla dövülmüş sağlam görünümlü duvarlar. İnsan iradesinin bir kanıtı.

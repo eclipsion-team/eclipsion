@@ -1,0 +1,14 @@
+player-tab-username = Kullanıcı adı
+player-tab-character = Karakter
+player-tab-job = Meslek
+player-tab-antagonist = Antagonist
+player-tab-roletype = Rol Türü
+player-tab-playtime = Oyun Süresi
+player-tab-show-disconnected = Bağlantısı Kesilenleri Göster
+player-tab-overlay = Katman
+player-tab-entry-tooltip = Oyun süresi gün:saat:dakika olarak gösterilir.
+player-tab-filter-line-edit-placeholder = Filtrele
+player-tab-is-antag-yes = EVET
+player-tab-is-antag-no = HAYIR
+player-tab-player-count = Oyuncu Sayısı
+player-list-control-filter-placeholder = Filtrele

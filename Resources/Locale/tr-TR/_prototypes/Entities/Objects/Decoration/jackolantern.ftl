@@ -1,0 +1,12 @@
+ent-CarvedPumpkin = oyulmuş balkabağı
+    .desc = Geleneksel ürkütücü bir süs.
+ent-CarvedPumpkinLarge = oyulmuş balkabağı
+    .desc = Geleneksel ürkütücü bir süs.
+ent-CarvedPumpkinSmall = oyulmuş balkabağı
+    .desc = Geleneksel ürkütücü bir süs.
+ent-PumpkinLantern = balkabağı feneri
+    .desc = Tekinsiz bir parıltı yayan oyulmuş bir balkabağı.
+ent-PumpkinLanternLarge = balkabağı feneri
+    .desc = Tekinsiz bir parıltı yayan oyulmuş bir balkabağı.
+ent-PumpkinLanternSmall = balkabağı feneri
+    .desc = Tekinsiz bir parıltı yayan oyulmuş bir balkabağı.

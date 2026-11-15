@@ -1,0 +1,12 @@
+ent-ShadowBasaltFive = gölge taşı
+    .desc = Gerçeklikte parlayan çatlaklar. Muhtemelen sorun yok.
+ent-ShadowBasaltFour = gölge taşı
+    .desc = Gerçeklikte parlayan çatlaklar. Muhtemelen sorun yok.
+ent-ShadowBasaltOne = gölge taşı
+    .desc = Gerçeklikte parlayan çatlaklar. Muhtemelen sorun yok.
+ent-ShadowBasaltRandom = gölge taşı
+    .desc = Gerçeklikte parlayan çatlaklar. Muhtemelen sorun yok.
+ent-ShadowBasaltThree = gölge taşı
+    .desc = Gerçeklikte parlayan çatlaklar. Muhtemelen sorun yok.
+ent-ShadowBasaltTwo = gölge taşı
+    .desc = Gerçeklikte parlayan çatlaklar. Muhtemelen sorun yok.

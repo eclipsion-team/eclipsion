@@ -1,0 +1,14 @@
+ent-HamtrCentralElectronics = HAMTR merkezi kontrol modülü
+    .desc = HAMTR mekasının elektrik kontrol merkezi.
+ent-HamtrPeripheralsElectronics = HAMTR çevre birim kontrol modülü
+    .desc = HAMTR mekasının elektrik çevre birim kontrolü.
+ent-HonkerCentralElectronics = H.O.N.K. merkezi kontrol modülü
+    .desc = H.O.N.K. mekasının elektrik kontrol merkezi.
+ent-HonkerPeripheralsElectronics = H.O.N.K. çevre birim kontrol modülü
+    .desc = H.O.N.K. mekasının elektrik çevre birim kontrolü.
+ent-HonkerTargetingElectronics = H.O.N.K. silah kontrol ve hedefleme modülü
+    .desc = H.O.N.K. mekasının elektrik hedefleme kontrolü.
+ent-RipleyCentralElectronics = ripley merkezi kontrol modülü
+    .desc = Ripley mekasının elektrik kontrol merkezi.
+ent-RipleyPeripheralsElectronics = ripley çevre birim kontrol modülü
+    .desc = Ripley mekasının elektrik çevre birim kontrolü.

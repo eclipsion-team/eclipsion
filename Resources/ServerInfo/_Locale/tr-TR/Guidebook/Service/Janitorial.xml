@@ -1,0 +1,57 @@
+<Document>
+# Temizlik
+
+Ortalığı temiz tutarsın; bazen zor bir iştir, ama birinin yapması gerek. Bu bölüm sana mesleğin aletlerini ve nasıl kullanıldıklarını anlatacak.
+
+## Temel Ekipman
+<Box>
+<GuideEntityEmbed Entity="MopItem"/>
+<GuideEntityEmbed Entity="JanitorialTrolley"/>
+<GuideEntityEmbed Entity="MopBucket"/>
+<GuideEntityEmbed Entity="Bucket"/>
+<GuideEntityEmbed Entity="TrashBag"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="SprayBottleSpaceCleaner"/>
+<GuideEntityEmbed Entity="BoxLightMixed"/>
+<GuideEntityEmbed Entity="SoapNT"/>
+<GuideEntityEmbed Entity="Mousetrap"/>
+</Box>
+
+## Ek Ekipman
+<Box>
+<GuideEntityEmbed Entity="WetFloorSign"/>
+<GuideEntityEmbed Entity="Holoprojector" Caption="holosign projector"/>
+<GuideEntityEmbed Entity="LightReplacer"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="AdvMopItem" Caption="Advanced mop, ask in R&D"/>
+</Box>
+
+## Sıvı Temini ve Bertarafı
+<Box>
+<GuideEntityEmbed Entity="WaterTankFull"/>
+<GuideEntityEmbed Entity="Sink"/>
+<GuideEntityEmbed Entity="FloorDrain"/>
+</Box>
+
+## Ortalığı toplamak.
+Şimdi gelelim (mecazi) esas meseleye. Temizlemek için buradayız, değil mi? Basit tutalım. Kullanacağın ana aletler güvenilir paspas, bir çöp torbası, uzay temizleyicisi ve üç farklı kovadan biridir.
+
+Paspaslamak: Arabanı suyla doldur, sonra birkaç su birikintisi bul! Paspasını ıslat ve onları sil; ortaya çıkan su birikintisi kısa sürede kurur. Islak zemin tabelalarını unutma!
+- Arabanı boşaltmak için onu (imlecinle) bir yer süzgecinin üzerine sürükle. Bu içindeki tüm sıvıları boşaltır! Yer süzgeçleri genellikle tıbbi bölümde, mutfak dondurucusunda ve tabii ki hademe dolabında bulunabilir.
+
+Çöp: Doğrudan torbaya koy ya da elinde tut. Yakındaki -tüm- çöpleri toplamak için çöpün -yakınına- tıkla ya da her parçaya tek tek tıkla. Torbayı bir atık oluğunda kullanmak onu boşaltır.
+- Lojistik çöplerinin bir kısmını isteyebilir; ara sıra onlara uğramaya değer!
+
+Uzay Temizleyicisi: Bu mucize sprey iki şey yapabilir: grafiti temizler ve sıkışınca su birikintilerini temizler!
+- Bundan daha fazlasını kimyadan alabilirsin.
+
+## Ekstra Görevler
+İyi bir hademe her zaman yapacak biraz daha iş arar ve elinde bolca alet var. Kırık lambaları gözle, aşçının mutfaktaki farelerle başa çıkmasına yardım et ve -gerçekten- cömert hissediyorsan istasyondaki otomatları ve acil durum dolaplarını yeniden doldurmaya çalış!
+
+##Ek Bilgi:
+<GuideReagentEmbed Reagent="SpaceCleaner"/>
+<GuideReagentEmbed Reagent="Ammonia"/>
+
+</Document>

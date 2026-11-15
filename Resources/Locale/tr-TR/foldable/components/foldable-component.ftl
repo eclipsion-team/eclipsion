@@ -1,0 +1,10 @@
+foldable-deploy-fail = {$object} buraya kurulamaz.
+fold-verb = Katla
+unfold-verb = Aç
+fold-flip-verb = Çevir
+fold-zip-verb = Fermuarı çek
+fold-unzip-verb = Fermuarı aç
+fold-rollsleeves-verb = kolları sıva
+fold-unrollsleeves-verb = kolları indir
+fold-verb-clothing-jacket = Ceketi çıkar
+unfold-verb-clothing-jacket = Ceketi giy

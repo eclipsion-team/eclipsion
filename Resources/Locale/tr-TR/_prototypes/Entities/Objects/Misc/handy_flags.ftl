@@ -1,0 +1,10 @@
+ent-BlankHandyFlag = boş el bayrağı
+    .desc = Bir çubuğa sarılmış bir parça beyaz bez.
+ent-LGBTQHandyFlag = LGBTQ el bayrağı
+    .desc = Gay ol suç işle el bayrağı.
+ent-NTHandyFlag = Nanotrasen el bayrağı
+    .desc = NT'ye şan olsun! Dur, bir şirket için gerçekten el bayrağı mı yapmışlar?
+ent-PirateHandyFlag = korsan el bayrağı
+    .desc = Elinde tutarak şu sazanlara şaka yapmadığını göster.
+ent-SyndieHandyFlag = Sendika el bayrağı
+    .desc = Gerçekten asi vatanseverler için. Kahrolsun NT!

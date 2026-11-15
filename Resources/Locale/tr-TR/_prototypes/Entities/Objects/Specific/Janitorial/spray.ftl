@@ -1,0 +1,10 @@
+ent-BigVapor = buhar
+ent-MegaSprayBottle = mega sprey şişesi
+    .desc = Rakipsiz hademe gücüne sahip devasa bir sprey şişesi.
+ent-SprayBottle = sprey şişesi
+    .desc = Kapağı çevrilerek açılabilen bir sprey şişesi.
+ent-SprayBottleSpaceCleaner = uzay temizleyici
+    .desc = BLAM! marka köpürmeyen uzay temizleyici!
+ent-SprayBottleWater = sprey şişesi
+    .desc = Kapağı çevrilerek açılabilen bir sprey şişesi.
+ent-Vapor = buhar

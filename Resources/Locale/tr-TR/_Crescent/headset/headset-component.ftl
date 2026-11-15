@@ -1,0 +1,15 @@
+chat-radio-ncwl = İşçi Ligi
+chat-radio-ncwlcommand = İşçi Ligi Komutası
+chat-radio-empire = İmparatorluk Komutası
+chat-radio-hunter = Aziz'in Milisleri Avı
+chat-radio-shi = Shinohara
+chat-radio-empireciv = İmparatorluk Geniş Bant
+chat-radio-syndiesaws = Gemi Sökücüler Sendikası
+chat-radio-syndiegorlex = Gorlex Security Consulting
+chat-radio-syndieipm = Interdyne Pharmaceuticals
+chat-radio-syndiecyberdawn = Cyberdawn Technologies
+chat-radio-pact = Atyria Paktı
+chat-radio-authoritat = Taç Seferi
+chat-radio-clarizian = Aurevienne Sürgünleri
+chat-radio-american = Yeni Amerikan Protektorası
+chat-radio-syndicatecommand = TFCF Komutası

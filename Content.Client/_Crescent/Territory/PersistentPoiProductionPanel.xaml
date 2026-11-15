@@ -34,10 +34,8 @@
                         ClipText="True"/>
             </BoxContainer>
             <RichTextLabel Name="PaymentNote" HorizontalExpand="True"/>
-            <BoxContainer Orientation="Horizontal" SeparationOverride="8">
-                <Label Name="OvertimeLabel" HorizontalExpand="True" VerticalAlignment="Center" ClipText="True"/>
-                <Button Name="OvertimeButton" StyleClasses="OpenBoth"/>
-            </BoxContainer>
+            <Label Name="OvertimeLabel" ClipText="True"/>
+            <Button Name="OvertimeButton" StyleClasses="OpenBoth" HorizontalAlignment="Left"/>
         </BoxContainer>
     </PanelContainer>
 

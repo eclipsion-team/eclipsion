@@ -1,0 +1,12 @@
+proto-construction-Bayonet-description = Dürt dürt yapmak için genellikle silahlara takılır.
+proto-construction-Bayonet-name = süngü
+proto-construction-CartridgeMusket-description = Misket tüfeğini doldurmak için kullanılan kâğıt bir fişek.
+proto-construction-CartridgeMusket-name = fişek (misket tüfeği)
+proto-construction-ModularBreech-description = Mermiyi ve itici barutu silahın haznesine yükler. Çakmaklı tüfek yapımında kullanılır.
+proto-construction-ModularBreech-name = modüler kama
+proto-construction-ModularTrigger-description = Etkinleştirildiğinde silahın piv yapmasını sağlar. Silah yapımında kullanılır.
+proto-construction-ModularTrigger-name = modüler tetik
+proto-construction-WeaponPistolFlintlockCrafted-description = Eski bir çakmaklı tabanca, 1800'lerin çete savaşları gibi hissettiriyor. Tüfek fişeği kullanır.
+proto-construction-WeaponPistolFlintlockCrafted-name = çakmaklı tabanca
+proto-construction-WeaponRifleMusket-description = Eski bir çakmaklı tüfek. Tüfek fişeği kullanır.
+proto-construction-WeaponRifleMusket-name = misket tüfeği

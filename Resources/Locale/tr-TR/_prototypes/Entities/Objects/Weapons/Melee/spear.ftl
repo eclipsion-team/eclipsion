@@ -1,0 +1,12 @@
+ent-SalvageHarpoon = kurtarma zıpkını
+    .desc = Kurtarma ve avcılık amacıyla üretilmiş, rafine çelikten bir mızrak. Avcılar çeşitli sazan türlerini avlarken bunu tercih eder.
+ent-Spear = mızrak
+    .desc = Klasiğin tanımı. M.Ö. 200.000'den beri cinayeti uygun fiyatlı tutuyor.
+ent-SpearBone = kemik mızrak
+    .desc = Kemiklerden yapılmış bir mızrak.
+ent-SpearPlasma = plazma mızrak
+    .desc = Ucunda plazma kırığı olan bir mızrak.
+ent-SpearReinforced = güçlendirilmiş mızrak
+    .desc = Ucunda güçlendirilmiş cam kırığı olan bir mızrak.
+ent-SpearUranium = uranyum mızrak
+    .desc = Ucunda uranyum kırığı olan bir mızrak.

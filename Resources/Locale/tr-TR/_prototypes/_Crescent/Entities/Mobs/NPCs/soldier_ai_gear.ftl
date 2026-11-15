@@ -1,0 +1,14 @@
+ent-ClothingBeltMilitaryWebbingSoldierAIFilled = göğüs teçhizatı
+    .desc = Çıkarma ekiplerinin taktığı taktik bir kuşam takımı.
+ent-ClothingOuterHardsuitHunterSoldierAI = kurtarılmış av zırhlı giysisi
+    .desc = Kurtarılmış İmparatorluk parçalarından toplanmış gibi görünen modüler bir zırhlı giysi. Avdaki yırtıcılar için.
+ent-ClothingOuterHardsuitMidshipmanSoldierAI = asteğmen zırhlı giysisi
+    .desc = Geçen yüzyıla ait modüler bir zırhlı giysi. Feshedilmiş Minutemen tarafından toplu hâlde kullanılan bu yadigâr hâlâ güvenlik güçlerinin, milislerin ve nostaljiklerin elinde bulunuyor.
+ent-JetpackSoldierAIFilled = jetpack
+    .desc = Bu bir jetpack.
+ent-SoldierAIBrutepack = darbe paketi
+    .desc = Künt travmayı tedavi etmek için tasarlanmış terapötik bir jel paketi ve bandajlar.
+ent-SoldierAIGauze = gazlı bez rulosu
+    .desc = Kanlı güdüklere sarmak için biraz steril gazlı bez.
+ent-SoldierAIOintment = merhem
+    .desc = O berbat yanıkları tedavi etmek için kullanılır. Aşındırıcı yanıklarda daha az etkili.

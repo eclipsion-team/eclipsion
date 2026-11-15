@@ -1,0 +1,10 @@
+ent-DurandArmorPlate = durand zırh plakaları
+    .desc = Durand dış iskeleti için plastaçelikten yapılmış zırh plakaları.
+ent-GygaxArmorPlate = gygax zırh plakaları
+    .desc = Gygax dış iskeleti için çelikten yapılmış zırh plakaları.
+ent-MechAirTank = dış iskelet hava tüpü
+    .desc = Büyük miktarda hava tutabilen özel bir hava kanisteri.
+ent-MechThruster = dış iskelet iticisi
+    .desc = Dış iskeletin yerçekimi yokluğunda güvenle hareket edebildiği bir itici.
+ent-RipleyUpgradeKit = dış iskelet yükseltme kiti
+    .desc = Bu kit bir Ripley MK-II dış iskeleti birleştirmeni sağlar.

@@ -1,0 +1,16 @@
+ent-PaperBiscuit = bisküvi kart
+    .desc = Bir bisküvi kart. Arkasında büyük harflerle 'SİNDİRMEYİN' yazıyor.
+ent-PaperBiscuitCorporate = gizli bisküvi kart
+    .desc = Gizli bir bisküvi kart. Önündeki zevkli mavi renk ve NT logosu onu biraz çikolataya benzetiyor.
+ent-PaperBiscuitCorporateFilled = gizli bisküvi kart
+    .desc = Gizli bir bisküvi kart. Önündeki zevkli mavi renk ve NT logosu onu biraz çikolataya benzetiyor.
+ent-PaperBiscuitCorporateSpareID = acil erişim bisküvisi
+    .desc = Gizli bir bisküvi kart. Önündeki zevkli mavi renk ve NT logosu onu biraz çikolataya benzetiyor.
+ent-PaperBiscuitFilled = bisküvi kart
+    .desc = Bir bisküvi kart. Arkasında büyük harflerle 'SİNDİRMEYİN' yazıyor.
+ent-PaperSlip = kâğıt fiş
+    .desc = Daha büyük bir parça kesildikten sonra arta kalan küçük bir kâğıt fiş. Vay.
+ent-PaperSlipCorporate = kurumsal plastik kart
+    .desc = Gizli kurumsal meseleler için plastik bir kart.
+ent-PaperSlipSpareID = acil erişim kartı
+    .desc = Gizli kurumsal meseleler için plastik bir kart. Arkasında manyetik bir şerit var.

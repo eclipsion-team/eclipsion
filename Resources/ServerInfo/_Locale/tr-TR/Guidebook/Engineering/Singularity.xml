@@ -1,0 +1,141 @@
+<Document>
+  # Tekillik / Tesla Motoru
+
+  Tekillik Motoru / Tesla Motoru, hiç yakıt gerektirmeden [color=#a4885c]sonsuz güç[/color] üretebilir. Aynı kolaylıkla [color=red]bütün istasyonu da yok edebilir[/color]. Bir tekillik ya da yıldırım topu oluşturmak için bir Tekillik Jeneratörüne yüksek enerjili parçacıklar ateşleyen bir Parçacık Hızlandırıcı kullanır.
+  Ardından tekillik, Radyasyon Toplayıcıların emdiği radyasyon darbeleri yayar ya da yıldırım topu güç sağlamak için yakındaki tesla bobinlerine ve topraklama çubuklarına şimşek çaktırır.
+
+  # Kurulum
+
+  İki motorun da düzgün çalışması için 4 alt sistem gerekir; ikisi iki motorda ortaktır:
+
+  ## Muhafaza alanı jeneratörleri ve Yayıcılar
+  <Box>
+    <GuideEntityEmbed Entity="Emitter"/>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator"/>
+    <GuideEntityEmbed Entity="ContainmentField"/>
+  </Box>
+  Yayıcılar OG kablolarına bağlanır ve güçleri olduğu ve açık oldukları sürece lazer ateşler.
+  Muhafaza alanı jeneratörlerini etkinleştirmek için yayıcıları açık durumdaki jeneratörlere ateşle.
+  İki muhafaza alanı jeneratörü aktifse, menzil içindeyse ve aynı ana eksen üzerindeyse bir muhafaza alanı belirir.
+  Muhafaza alanı tekilliği ya da teslayı iterek kaçmasını engeller ve ona her çarpan şeyde biraz güç üretir.
+
+  Yayıcı lazerleri ve muhafaza alanları hasar da verebilir ve/veya seni derin uzaya fırlatabilir; aktifken [color=#a4885c]onlara dokunmaktan kaçın[/color].
+  İçeri sızan kötü niyetlilerin sadece alanı kapatarak tekilliği ya da teslayı serbest bırakmasını önlemek için [color=#a4885c]yayıcıları[/color] [keybind="AltActivateItemInWorld"/] ile [color=#a4885c]kilitlemen[/color] önerilir.
+
+  Teslaların muhafaza alanları tekillik muhafaza alanlarından çok daha küçük olabilir; basit bir 3x3 alan düzeninde teslayı izlemek daha kolay olduğundan alan boyutunu ayarlaman önerilir.
+
+  ## Parçacık hızlandırıcı
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEndCap" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorFuelChamber" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="CableMV" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorPowerBox" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterStarboard" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterFore" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterPort" Caption="" Margin="0"/>
+  </Box>
+
+  Parçacık Hızlandırıcı (PH), yayıcılarından hızlandırılmış parçacıklar fırlatan çok karolu bir yapıdır. Yayıcıları her zaman jeneratöre bakmalıdır.
+  Bazı istasyonlarda zaten tamamlanmamış bir PH bulunur. Onu tamamlamak için önce PH güç kutusunun altında bir OG kablosu olduğundan emin ol, tüm parçaları sabitle, sonra her parçaya bir AG kablosu ekle.
+  <Box>
+    <GuideEntityEmbed Entity="CableApcStack"/>
+  </Box>
+  Ardından panelleri tornavidayla geri vidala.
+  Çalışır durumda olup olmadığını kontrol etmek için PH kontrol bilgisayarıyla [color=#a4885c]parçaları tara[/color] (taramazsan PH çalışmaz!). Eksik görünüyorsa neyin eksik olduğunu incele.
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox"/>
+  </Box>
+
+  Diğer iki alt sistem her motora özgüdür:
+
+  ## Kütleçekimsel tekillik jeneratörü ya da Yıldırım topu jeneratörü
+  <Box>
+    <GuideEntityEmbed Entity="SingularityGenerator"/>
+    <GuideEntityEmbed Entity="TeslaGenerator"/>
+  </Box>
+  Jeneratör muhafaza alanının merkezine sabitlenmelidir, çünkü tekillik/tesla orada belirecektir.
+
+  ## Radyasyon toplayıcılar ya da Tesla bobinleri
+  <Box>
+    <GuideEntityEmbed Entity="RadiationCollector"/>
+    <GuideEntityEmbed Entity="PlasmaTank"/>
+  </Box>
+  Radyasyon toplayıcılar YG kablolarına bağlanır ve açıldıklarında yakındaki radyasyon kaynaklarından güç üretir.
+  Radyasyon toplayıcıların çalışması için gaz hâlinde plazma dolu bir tüp gerekir.
+  Sürekli radyasyon maruziyeti depolanan plazmayı yavaş yavaş trityuma dönüştürür; yüksek güç çıkışını korumak için tükenmiş plazma tüplerini düzenli olarak yenileriyle değiştir.
+
+  <Box>
+    <GuideEntityEmbed Entity="TeslaCoil"/>
+    <GuideEntityEmbed Entity="TeslaGroundingRod"/>
+  </Box>
+  Tesla bobinleri YG kablolarına bağlanır ve yıldırım topu tarafından çarpıldıktan sonra bir güç akışı sağlar.
+  Ancak tesla bobinleri genellikle şimşek darbesini tamamen emmez ve şimşeğin yakındaki makinelere sıçrayıp onları yok etmesini önlemek için topraklama çubukları gerekir.
+  Tek bir topraklama çubuğunun kusursuz bir çözüm olmadığını unutma; teslanın kaçmasını matematiksel olarak olasılık dışı kılmak için muhafaza alanının etrafına [color=#a4885c]en az 4 çubuk[/color] koy.
+  Yıldırım topu tesla bobinlerine çaktıkça bobinler aşınır; güç üretmeye devam etmeleri için ara sıra [color=#a4885c]onları kaynakla onar[/color].
+
+  ## Motorları Çalıştırmak
+
+  Diğer tüm alt sistemler düzgün çalışmıyorsa ve motoru başlatmak için yeterli güç yoksa PH'yi [color=red]açma[/color].
+
+  Gücü PH kontrol bilgisayarından aç. Gücü uygun bir seviyeye ayarla. Şu anda tek uygun seviye [color=#f0684d]1[/color]'dir; bunun üzerindeki her şey tekilliğin baş edilemeyecek kadar güçlenmesine yol açar.
+  PH kontrol bilgisayarında çıkış gücü ne kadar yüksek ayarlanırsa tekillik o kadar büyük olur.
+
+  Şu anda çıkış gücü, yıldırım topunun etrafına ekstra küreler eklemek dışında yıldırım topunu etkilemez.
+
+  PH artık güç ağından güç çekecek ve jeneratörlere parçacık ateşlemeye başlayacaktır.
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticlesProjectile" Caption=""/>
+    <GuideEntityEmbed Entity="ParticlesProjectile"/>
+    <GuideEntityEmbed Entity="ParticlesProjectile" Caption=""/>
+  </Box>
+
+  Kısa süre içinde Kütleçekimsel tekillik jeneratörünün olduğu yerde bir tekillik ya da yıldırım topu belirecektir.
+  <Box>
+    <GuideEntityEmbed Entity="Singularity"/>
+    ya da
+    <GuideEntityEmbed Entity="TeslaEnergyBall"/>
+  </Box>
+
+  Tekilliğe hiç parçacık çarpmazsa tekillik kaybolana kadar yavaş yavaş sönmeye başlar.
+  Bu tesla için geçerli değildir; tesla kurulduktan sonra PH'nin bağlantısını kesebilirsin.
+
+  ## Güvenlik
+  Tekillik etrafına büyük miktarda radyasyon yayar; bu yüzden ondan her zaman uzak dur. Önceden [color=yellow]radyasyon koruma teçhizatı[/color] edinmeyi düşün. Sağlık sorunları yaşıyorsan tıbbi yardım al.
+
+  <Box>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitEngineering"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ClosetRadiationSuit"/>
+    <GuideEntityEmbed Entity="ClothingOuterSuitRad"/>
+    <GuideEntityEmbed Entity="GeigerCounter"/>
+  </Box>
+
+  Tekillik etrafta dolaşabilir, ama muhafaza alanı onu geri iter.
+
+  Tesla etrafında büyük şimşekler oluşturur; bu yüzden ona yaklaşmadan önce yalıtımlı eldiven taktığından emin ol. Takmıyorsan ve sana çakarsa, yıldırım topunun seni sersemletip sonunda kritik duruma sokmaması için dua et.
+  <Box>
+    <GuideEntityEmbed Entity="ClothingHandsGlovesColorYellow"/>
+  </Box>
+  Bir tekillik ya da tesla muhafaza alanından kaçarsa (genellikle sırasıyla "singuloose" ya da "tesloose" denir), yolundaki her şeyi çekip yutarak büyür ya da yolundaki her makineyi yok etmeye ve tüm mürettebatı çarpmaya başlar.
+
+  Böyle durumlarda ters yöne koşmaktan başka yapılacak pek bir şey yoktur.
+  <Box>
+    <GuideEntityEmbed Entity="WeaponParticleDecelerator"/>
+  </Box>
+  Ancak bilim [color=#D381C9]Taşınabilir Parçacık Yavaşlatıcıları[/color]'nı araştırmışsa ya da kargo onları zamanında sipariş edebilirse, tekilliğin bütün istasyonu yutmasını durdurabilirsin.
+  Teslada ise bol şans; kaçtıktan sonra yeniden zapt edilemeyecek kadar güçlüdür.
+</Document>

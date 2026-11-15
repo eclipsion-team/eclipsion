@@ -1,0 +1,14 @@
+ent-ActionDroneOpenMap = Haritayı Aç
+    .desc = Kendine bak.
+ent-ActionDronePlayMidi = MIDI Çal
+    .desc = Atmosfere katkıda bulun.
+ent-DroneSatchelUnremovable = omuz çantası
+    .desc = Şık görünümlü bir omuz çantası.
+ent-OmnitoolUnremoveable = omnialet
+    .desc = Bir drone'un en iyi dostu.
+ent-PinpointerStationUnremoveable = istasyon hedef bulucusu
+    .desc = İstasyon sensin. Kendini bul. Etkinleştirmek için E'ye bas.
+ent-WelderExperimentalUnremoveable = deneysel kaynak makinesi
+    .desc = Gözlere daha az zararlı, daha sıcak aleve sahip ve yakıtı yavaşça yenilenen deneysel bir kaynak makinesi.
+ent-trayScannerUnremoveable = t-ışını tarayıcı
+    .desc = Zemin altı altyapısını tespit etmek için Terahertz Radyasyonu kullanan yüksek teknolojili bir tarama cihazı.

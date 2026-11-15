@@ -1,0 +1,14 @@
+ent-ColMarTechEquipmentCMM = otomatik minutemen ekipman rafı
+    .desc = Devasa bir standart Minutemen ekipmanı deposuna bağlı otomatik bir raf.
+ent-ColMarTechEquipmentDSM = otomatik imparatorluk ekipman rafı
+    .desc = Devasa bir standart İmparatorluk ekipmanı deposuna bağlı otomatik bir raf.
+ent-ColMarTechEquipmentGSC = otomatik paralı asker ekipman rafı
+    .desc = Devasa bir standart serbest paralı asker ekipmanı deposuna bağlı otomatik bir raf.
+ent-ColMarTechEquipmentGliess = otomatik milis ekipman rafı
+    .desc = Devasa bir standart Gliess milis ekipmanı deposuna bağlı otomatik bir raf.
+ent-ColMarTechEquipmentInterdyne = otomatik Interdyne ekipman rafı
+    .desc = Devasa bir standart Interdyne Pharmaceuticals ekipmanı deposuna bağlı otomatik bir raf.
+ent-ColMarTechEquipmentNCWL = otomatik komünar ekipman rafı
+    .desc = Devasa bir standart Birlik ekipmanı deposuna bağlı otomatik bir raf.
+ent-ColMarTechEquipmentSHI = otomatik kurumsal ekipman rafı
+    .desc = Devasa bir standart Shinohara kurumsal güvenlik ekipmanı deposuna bağlı otomatik bir raf.

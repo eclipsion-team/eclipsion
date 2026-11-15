@@ -1,0 +1,10 @@
+advertisement-dinnerware-1 = Mm, yiyecek şeyler!
+advertisement-dinnerware-2 = Yiyecek ve yiyecek aksesuarları.
+advertisement-dinnerware-3 = Tabaklarını al!
+advertisement-dinnerware-4 = Çatal sever misin?
+advertisement-dinnerware-5 = Ben çatal severim.
+advertisement-dinnerware-6 = Vuhu, mutfak gereçleri.
+advertisement-dinnerware-7 = Bunlara gerçekten ihtiyacın yok...
+advertisement-dinnerware-8 = İstersen al!
+advertisement-dinnerware-9 = Beherlerin olmazsa olmaz olduğundan eminim.
+advertisement-dinnerware-10 = NEDEN BU KADAR ÇOK KUPA ÇEŞİDİ VAR?

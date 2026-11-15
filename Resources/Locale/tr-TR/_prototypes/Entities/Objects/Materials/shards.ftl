@@ -1,0 +1,10 @@
+ent-ShardGlass = cam kırığı
+    .desc = Küçük bir cam parçası.
+ent-ShardGlassClockwork = saat işi cam kırığı
+    .desc = Pirinç katkılı küçük bir cam parçası.
+ent-ShardGlassPlasma = plazma cam kırığı
+    .desc = Küçük bir plazma cam parçası.
+ent-ShardGlassReinforced = güçlendirilmiş cam kırığı
+    .desc = Küçük bir güçlendirilmiş cam parçası.
+ent-ShardGlassUranium = uranyum cam kırığı
+    .desc = Küçük bir uranyum cam parçası.

@@ -1,0 +1,5 @@
+loadout-name-LoadoutBackpack = gri sırt çantası (boyanabilir)
+loadout-name-LoadoutBackpackDuffel = gri spor çantası (boyanabilir)
+loadout-name-LoadoutBackpackSatchel = gri omuz çantası (boyanabilir)
+loadout-name-LoadoutBackpackSatchelPurse = el çantası (boyanabilir)
+loadout-name-LoadoutBackpackSatchelPurseFlipped = el çantası, ters (boyanabilir)

@@ -1,0 +1,13 @@
+ent-CMMFighterCircuitBoard = minuteman avcı uçağı devre kartı
+ent-CMMWarshipCircuitBoard = minutemen savaş gemisi devre kartı
+ent-DSMFighterCircuitBoard = imparatorluk avcı uçağı devre kartı
+ent-DSMWarshipCircuitBoard = imparatorluk savaş gemisi devre kartı
+ent-NCWLFighterCircuitBoard = birlik avcı uçağı devre kartı
+ent-NCWLWarshipCircuitBoard = birlik savaş gemisi devre kartı
+ent-SHIFighterCircuitBoard = shinohara avcı uçağı devre kartı
+ent-SHIWarshipCircuitBoard = shinohara savaş gemisi devre kartı
+ent-SRMFighterCircuitBoard = avcı avcı uçağı devre kartı
+ent-SRMWarshipCircuitBoard = avcı savaş gemisi devre kartı
+ent-TFSCFighterCircuitBoard = TFCF avcı uçağı devre kartı
+ent-TFSCSmugglerCircuitBoard = Özgür Bölük kaçakçı itici devre kartı
+ent-TFSCWarshipCircuitBoard = TFCF savaş gemisi devre kartı

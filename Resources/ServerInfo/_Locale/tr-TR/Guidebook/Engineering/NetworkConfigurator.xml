@@ -1,0 +1,40 @@
+<Document>
+  # Ağ Yapılandırıcısı
+  Ağ yapılandırıcısı cihaz listelerini düzenlemeni, cihazları birbirine bağlamanı ve kapı elektroniği aracılığıyla hava kilitlerinin erişimlerini yapılandırmanı sağlar.
+  <Box>
+    <GuideEntityEmbed Entity="NetworkConfigurator"/>
+  </Box>
+  Yapılandırıcının iki modu vardır: Liste ve Bağlantı. Aralarında geçiş yapmak için [color=gray]Alt+Z[/color] ya da [color=gray]Alt+Y[/color] tuşlarına basabilirsin.
+
+  ## Liste Modu
+  Liste modunda ağ cihazlarına tıklayarak onları yapılandırıcıya kaydedebilir, sonra [color=#a4885c]Hava Alarmı[/color] gibi bir cihaz listesine sahip bir ağ cihazına tıklayabilirsin.
+
+  Hava Alarmı gibi bir cihaza tıkladığında, cihazda o an kayıtlı listeyi ve o listeyi düzenlemek için düğmeleri gösteren bir arayüz açılır.
+
+  Şunları yapabilirsin:
+  - Mevcut listeyi yapılandırıcıda kayıtlı olanla değiştirmek
+  - Yapılandırıcıdaki listeyi mevcut listeye eklemek
+  - Mevcut listeyi temizlemek
+  - Mevcut listeyi yapılandırıcıya kopyalamak
+  - Mevcut listedeki cihazlarla bağlantıları görselleştirmek
+
+  [color=gray][keybind="ActivateItemInHand"][/color] tuşuna basmak, kayıtlı cihazları kaldırabileceğin, yapılandırıcıda kayıtlı listeyi açar.
+
+  ## Bağlantı Modu
+  Bağlantı modunda, cihaz bağlamaya uygun bir cihaza tıklayıp ardından alıcı ya da kaynak olan başka herhangi bir cihaza tıklayabilirsin.
+
+  Örneğin önce [color=#a4885c]sinyal düğmesi[/color] gibi bir kaynağa, sonra [color=#a4885c]küçük lamba[/color] gibi bir alıcıya tıklamak; solda kaynak portlarını, sağda alıcı portlarını gösteren bir arayüz açar.
+
+  Şimdi bir kaynak + alıcı birleşimi için varsayılan portları bağlamak üzere [color=gray]Varsayılanları Bağla[/color]'ya tıklayabilir ya da bir kaynak portuna, sonra bir alıcı portuna basarak onları bağlayabilirsin.
+
+  Yukarıda bahsedilen cihaz birleşimi için varsayılan bağlantıya bir örnek şudur:
+  <Box>
+    [color=cyan]Basıldı 🠒 Aç/Kapat[/color]
+   </Box>
+  İstediğin portları bağlamayı bitirdiğinde arayüzü kapatmak için [color=gray]Tamam[/color]'a tıklayabilirsin.
+
+  Önce bağlanabilen bir cihaza tıklayıp ardından birbirine bağlamak istediğin cihazlarda [color=gray]Alt+Sol Fare düğmesi[/color] kullanarak birden fazla cihazı varsayılan portlarına hızla bağlayabilirsin.
+
+  ## Hava Kilidi Erişimi
+  Bir hava kilidinin erişimini yapılandırmak için hava kilidinin kapı elektroniğini al ve onunla bir ağ yapılandırıcısı (ya da çok amaçlı alet) kullanarak etkileşime gir. İstediğin erişimleri seç, kapı elektroniğini bir hava kilidi iskeletine tak ve bitirmek için inşa et!
+</Document>

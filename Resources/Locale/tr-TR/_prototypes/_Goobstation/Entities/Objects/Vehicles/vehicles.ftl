@@ -1,0 +1,12 @@
+ent-VehicleATV = ATV
+    .desc = Her Karoda Araç.
+ent-VehicleJanicart = hademe arabası
+    .desc = Hademenin güvenilir atı.
+ent-VehicleSecway = secway
+    .desc = Ulaşımın geleceği. Güvenlik görevlilerinin ve internet forumu moderatörlerinin koruyucu azizi Aziz James tarafından popülerleştirildi.
+ent-VehicleSyndicateSegway = Sendika segway
+    .desc = Şirketin düşmanı ol, şık bir şekilde.
+ent-VehicleWheelchair = tekerlekli sandalye
+    .desc = Büyük tekerlekli bir sandalye. Bunlarla kendi kendine hareket edebilirsin gibi görünüyor.
+ent-VehicleWheelchairFolded = tekerlekli sandalye
+    .desc = Büyük tekerlekli bir sandalye. Bunlarla kendi kendine hareket edebilirsin gibi görünüyor.

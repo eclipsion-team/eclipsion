@@ -1,5 +1,6 @@
 using Content.Shared.Atmos;
 using Robust.Shared.Prototypes;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Salvage.Expeditions.Modifiers;
 
@@ -16,7 +17,13 @@ public sealed partial class SalvageAirMod : IPrototype, IBiomeSpecificMod
 
     /// <inheritdoc/>
     [DataField("desc")]
-    public string Description { get; private set; } = string.Empty;
+    private string _description = string.Empty;
+
+    public string Description
+    {
+        get => ProtoLoc.Get("salvageAirMod", ID, "desc", _description);
+        private set => _description = value;
+    }
 
     /// <inheritdoc/>
     [DataField("cost")]

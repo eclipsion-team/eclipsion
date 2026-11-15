@@ -1,0 +1,12 @@
+ent-DrinkNCWLVodkaChengridzBottleFull = Chengridz votka şişesi
+    .desc = Damıtılmış patates votkası, Chengridz markası. NCWL İşçileri için şişelenmiş.
+ent-DrinkNCWLVodkaCommuneBottleFull = Komün votka şişesi
+    .desc = NCWL komünlerinin paylaştırdığı sade, dürüst bir votka.
+ent-DrinkNCWLVodkaFoundryBottleFull = Dökümhane votka şişesi
+    .desc = NCWL dökümhane işçilerinin uzun bir vardiyadan sonra tercih ettiği sert bir votka.
+ent-DrinkSportsBlueBottleFull = mavi Supernade şişesi
+    .desc = Kanserojen içerdiği için satışı yasaklanmış çarpıcı mavi bir performans sporu içeceği. İddiaya göre serin frezon aromalı.
+ent-DrinkSportsRedBottleFull = kırmızı Supernade şişesi
+    .desc = Kanserojen içerdiği için satışı yasaklanmış hastalıklı kırmızı bir performans sporu içeceği. İddiaya göre diazot punch aromalı.
+ent-DrinkSportsYellowBottleFull = sarı Supernade şişesi
+    .desc = Tuhaf derecede yarı saydam ve yanardöner bir spor içeceği. İddiaya göre limon-misket aromalı.

@@ -1,0 +1,16 @@
+ent-CigPackBlack = Nomads paketi
+    .desc = Nomads ekstra sert; hayatın ekstra zor olduğunda.
+ent-CigPackBlue = AcmeCo paketi
+    .desc = Bir şekilde en çok kanserli tümör rekorunu kırmak isteyenler için.
+ent-CigPackGreen = Spessman's Smokes paketi
+    .desc = Paketin üzerindeki etikette şöyle yazıyor: Yavaş bir ölüm değişiklik olmaz mıydı?
+ent-CigPackMixed = Dan'in ıslatılmış sigaraları
+    .desc = Dan, fazla kimyasalları elden çıkarmak için NT kimyasıyla çalıştı, TADINI ÇIKARIN.
+ent-CigPackMixedMedical = Dan'in ıslatılmış sigaraları
+    .desc = Dan, fazla kimyasalları elden çıkarmak için NT kimyasıyla çalıştı, TADINI ÇIKARIN.
+ent-CigPackMixedNasty = Dan'in ıslatılmış sigaraları
+    .desc = Dan, fazla kimyasalları elden çıkarmak için NT kimyasıyla çalıştı, TADINI ÇIKARIN.
+ent-CigPackRed = DromedaryCo paketi
+    .desc = Uzay Olimpiyatlarının sponsoru, en popüler Uzay Sigarası markası.
+ent-CigPackSyndicate = Interdyne bitkisel paketi
+    .desc = Interdyne Şirketinden birinci sınıf tıbbi sigaralar. Terra-Gov Başhekimi tarafından onaylanmamıştır.

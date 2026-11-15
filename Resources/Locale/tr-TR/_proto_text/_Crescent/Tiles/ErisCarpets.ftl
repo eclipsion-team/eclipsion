@@ -1,0 +1,9 @@
+proto-tile-ErisCarpetBase-name = Eris Halı
+proto-tile-ErisCarpetBlue-name = Eris Halı Mavi
+proto-tile-ErisCarpetBrightBlue-name = Eris Halı Parlak Mavi
+proto-tile-ErisCarpetGay-name = Eris Halı Pembe
+proto-tile-ErisCarpetMonotoneBlue-name = Eris Halı Tek Ton Mavi
+proto-tile-ErisCarpetOrange-name = Eris Halı Turuncu
+proto-tile-ErisCarpetPurple-name = Eris Halı Mor
+proto-tile-ErisCarpetTurqoise-name = Eris Halı Turkuaz
+proto-tile-TAPCarpet-name = Ana'nın Halısı

@@ -1,0 +1,11 @@
+marking-FelinidFluffyTail-Felinid_fluffy_tail_full = Kabarık Kuyruk
+marking-FelinidFluffyTailRings-Felinid_fluffy_tail_full = Kabarık kuyruk
+marking-FelinidFluffyTailRings-felinid_fluffy_tail_rings = Kabarık Kuyruk Halkaları
+marking-FelinidFluffyTail = Kabarık Kuyruk
+marking-FelinidFluffyTailRings = Halkalı Kabarık Kuyruk
+marking-FelinidAlternativeTail = Alternatif Sallanan Kuyruk
+marking-FelinidAlternativeTail-m_waggingtail_cat_FRONT = Alternatif Sallanan Kuyruk
+marking-FelinidTiger = Kaplan kuyruğu
+marking-FelinidTiger-m_tail_tiger_primary = Ana renk
+marking-FelinidTiger-m_tail_tiger_secondary = Kuyruk ucu rengi
+marking-FelinidTiger-m_tail_tiger_tertiary = Çizgiler

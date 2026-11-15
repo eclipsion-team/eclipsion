@@ -1,0 +1,12 @@
+ent-filingCabinet = dosya dolabı
+    .desc = Tüm dosyalama ihtiyaçların için bir dolap.
+ent-filingCabinetDrawer = çekmeceli dolap
+    .desc = Tüm dosyalama ihtiyaçların için küçük bir çekmece. Şimdi tekerlekli!
+ent-filingCabinetDrawerRandom = çekmeceli dolap
+    .desc = Tüm dosyalama ihtiyaçların için küçük bir çekmece. Şimdi tekerlekli!
+ent-filingCabinetRandom = dosya dolabı
+    .desc = Tüm dosyalama ihtiyaçların için bir dolap.
+ent-filingCabinetTall = uzun dolap
+    .desc = Tüm dosyalama ihtiyaçların için bir dolap.
+ent-filingCabinetTallRandom = uzun dolap
+    .desc = Tüm dosyalama ihtiyaçların için bir dolap.

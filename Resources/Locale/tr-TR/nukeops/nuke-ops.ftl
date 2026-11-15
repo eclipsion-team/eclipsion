@@ -1,0 +1,2 @@
+nuke-ops-no-more-threat-announcement-shuttle-call = Uzun menzilli sensörlerimizin taramalarına göre nükleer tehdit artık ortadan kaldırıldı. Kısa süre içinde varacak bir acil durum mekiği çağıracağız. Tahmini varış: {$time} {$units}. Vardiyayı uzatmak için mekiği geri çağırabilirsiniz.
+nuke-ops-no-more-threat-announcement = Uzun menzilli sensörlerimizin taramalarına göre nükleer tehdit artık ortadan kaldırıldı. Mekik zaten çağrıldı.

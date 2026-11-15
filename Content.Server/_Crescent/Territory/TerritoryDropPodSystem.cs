@@ -88,6 +88,7 @@ public sealed class TerritoryDropPodSystem : EntitySystem
         marker.Faction = payload.Faction;
         marker.RegionId = payload.RegionId;
         marker.Escort = payload.Escort;
+        marker.Recruiter = payload.Escort ? payload.Recruiter : null;
 
         if (!payload.Escort)
         {

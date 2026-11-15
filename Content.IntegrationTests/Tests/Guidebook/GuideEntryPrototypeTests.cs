@@ -28,7 +28,7 @@ public sealed class GuideEntryPrototypeTests
         {
             await client.WaitAssertion(() =>
             {
-                using var reader = resMan.ContentFileReadText(proto.Text);
+                using var reader = resMan.ContentFileReadText(GuideLocalization.Localize(proto.Text));
                 var text = reader.ReadToEnd();
                 Assert.That(parser.TryAddMarkup(new Document(), text), $"Failed to parse guidebook: {proto.Id}");
             });

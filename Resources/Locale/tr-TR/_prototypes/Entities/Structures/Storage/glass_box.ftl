@@ -1,0 +1,12 @@
+ent-GlassBoxBroken = kırık cam vitrin
+    .desc = Çalınmış pahalı bir sergi eseri için kırık bir vitrin.
+ent-GlassBoxFrame = cam vitrin çerçevesi
+    .desc = Pahalı bir sergi eseri için camsız, sağlam bir vitrin.
+ent-GlassBoxLaser = cam vitrin
+    .desc = Pahalı bir sergi eseri için sağlam bir vitrin.
+ent-GlassBoxLaserFilled = cam vitrin
+    .desc = Pahalı bir sergi eseri için sağlam bir vitrin.
+ent-GlassBoxLaserFilledOpen = cam vitrin
+    .desc = Pahalı bir sergi eseri için sağlam bir vitrin.
+ent-GlassBoxLaserOpen = cam vitrin
+    .desc = Pahalı bir sergi eseri için sağlam bir vitrin.

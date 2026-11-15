@@ -1,0 +1,11 @@
+ent-GunSafeShuttleCaptain = mekik kasası
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-GunSafeShuttleT1 = mekik silah kasası
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-GunSafeShuttleT1Spawner = mekik silah kasası
+ent-GunSafeShuttleT2 = mekik silah kasası
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-GunSafeShuttleT2Spawner = mekik silah kasası
+ent-GunSafeShuttleT3 = mekik silah kasası
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-GunSafeShuttleT3Spawner = mekik silah kasası

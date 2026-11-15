@@ -1,0 +1,10 @@
+ent-ClothingBackpackDuffelArcadia = arcadia spor çantası
+    .desc = Arcadia Industries tarafından üretilmiş bir spor çantası
+ent-ClothingBackpackDuffelMercenary = paralı asker spor çantası
+    .desc = Pek çok tehlikeli yerde bulunmuş, güvenilir bir muharebe spor çantası.
+ent-ClothingBackpackDuffelNfsdBrown = nfsd spor çantası
+    .desc = Ekstra güvenlik eşyalarını taşımak için büyük bir spor çantası.
+ent-ClothingBackpackDuffelNfsdCream = nfsd spor çantası
+    .desc = Ekstra güvenlik eşyalarını taşımak için büyük bir spor çantası.
+ent-ClothingBackpackDuffelPilot = pilot spor çantası
+    .desc = Gerçek bir As için üretilmiş bir spor çantası.

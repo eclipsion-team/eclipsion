@@ -1,0 +1,10 @@
+ent-ShipRepairDevice = SRD
+    .desc = Gemilerin yok edilmiş bölümlerini yeniden inşa edebilen bir Gemi Onarım Cihazı. 300 şarj tutar.
+ent-ShipRepairDeviceAdmin = SRD
+    .desc = Gemilerin yok edilmiş bölümlerini yeniden inşa edebilen bir Gemi Onarım Cihazı.
+ent-ShipRepairDeviceAmmo = gemi onarım maddesi
+    .desc = Gemi onarım cihazı için mühimmat kartuşu.
+ent-ShipRepairDeviceEmpty = SRD
+    .desc = Gemilerin yok edilmiş bölümlerini yeniden inşa edebilen bir Gemi Onarım Cihazı. 300 şarj tutar.
+ent-ShipRepairDeviceRecharging = SRD
+    .desc = Gemilerin yok edilmiş bölümlerini yeniden inşa edebilen bir Gemi Onarım Cihazı. 300 şarj tutar ve yavaşça kendini şarj eder.

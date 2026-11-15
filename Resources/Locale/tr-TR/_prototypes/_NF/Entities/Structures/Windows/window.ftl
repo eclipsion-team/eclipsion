@@ -1,0 +1,1 @@
+ent-WallInvisibleShip = Görünmez Duvar

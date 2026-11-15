@@ -1,0 +1,10 @@
+marking-ThavenCheekBarbels-cheek_barbels = Kafa
+marking-ThavenCheekBarbels = Thaven Kafa (Yanak Bıyıkları)
+marking-ThavenEyebrowBarbels-eyebrow_barbels = Kafa
+marking-ThavenEyebrowBarbels = Thaven Kafa (Kaş Bıyıkları)
+marking-ThavenUnderbellyFace-underbelly_face = Kafa
+marking-ThavenUnderbellyFace = Thaven Kafa (Alt Karın Yüz)
+marking-ThavenUnderbellyTorso-underbelly_torso = Göğüs
+marking-ThavenUnderbellyTorso = Thaven Göğüs (Alt Karın Gövde)
+marking-ThavenCarpSpots-carp_spots = Göğüs
+marking-ThavenCarpSpots = Thaven Göğüs (Sazan Benekleri)

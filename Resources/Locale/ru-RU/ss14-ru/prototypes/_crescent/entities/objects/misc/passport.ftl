@@ -18,3 +18,5 @@ ent-ImperialPassportBareFake = паспорт
     .suffix = Империя, Подделка
 ent-TradePassport = торговое разрешение
     .desc = Небольшая книжка с подтверждением личности владельца. Часто выдаётся торговцам и корпоративным сотрудникам.
+ent-TradePassportIssued = { ent-TradePassport }
+    .desc = { ent-TradePassport.desc }

@@ -414,7 +414,7 @@ public sealed class StationSystem : EntitySystem
 
         if (loud)
         {
-            _chatSystem.DispatchStationAnnouncement(station, $"The station {oldName} has been renamed to {name}.");
+            _chatSystem.DispatchStationAnnouncement(station, Loc.GetString("hrtr-station-renamed", ("old", oldName), ("new", name)));
         }
 
         RaiseLocalEvent(station, new StationRenamedEvent(oldName, name), true);

@@ -1,0 +1,12 @@
+ent-MachineParticleAcceleratorEmitterForeCircuitboard = PH ön yayıcı kartı
+    .desc = Bir parçacık hızlandırıcı merkez yayıcısı için makine kartı
+ent-MachineParticleAcceleratorEmitterPortCircuitboard = PH iskele yayıcı kartı
+    .desc = Bir parçacık hızlandırıcı sağ yayıcısı için makine kartı
+ent-MachineParticleAcceleratorEmitterStarboardCircuitboard = PH sancak yayıcı kartı
+    .desc = Bir parçacık hızlandırıcı sol yayıcısı için makine kartı
+ent-MachineParticleAcceleratorEndCapCircuitboard = PH uç kapak kartı
+    .desc = Bir parçacık hızlandırıcı uç kapağı için makine kartı
+ent-MachineParticleAcceleratorFuelChamberCircuitboard = PH yakıt odası kartı
+    .desc = Bir parçacık hızlandırıcı yakıt odası için makine kartı
+ent-MachineParticleAcceleratorPowerBoxCircuitboard = PH güç kutusu kartı
+    .desc = Bir parçacık hızlandırıcı güç kutusu için makine kartı

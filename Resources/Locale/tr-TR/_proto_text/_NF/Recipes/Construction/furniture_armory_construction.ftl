@@ -1,0 +1,12 @@
+proto-construction-GunRackConstruction-description = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+proto-construction-GunRackConstruction-name = silah rafı
+proto-construction-GunRackWallmountedConstruction-description = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+proto-construction-GunRackWallmountedConstruction-name = silah rafı (duvara monte)
+proto-construction-MeleeRackConstruction-description = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+proto-construction-MeleeRackConstruction-name = yakın dövüş silahı rafı
+proto-construction-MeleeRackWallmountedConstruction-description = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+proto-construction-MeleeRackWallmountedConstruction-name = yakın dövüş silahı rafı (duvara monte)
+proto-construction-PistolRackConstruction-description = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+proto-construction-PistolRackConstruction-name = tabanca rafı
+proto-construction-PistolRackWallmountedConstruction-description = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+proto-construction-PistolRackWallmountedConstruction-name = tabanca rafı (duvara monte)

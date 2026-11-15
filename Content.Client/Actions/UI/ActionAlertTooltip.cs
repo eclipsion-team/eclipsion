@@ -105,7 +105,7 @@ namespace Content.Client.Actions.UI
                 try
                 {
                     _cooldownLabel.SetMessage(FormattedMessage.FromMarkupOrThrow(
-                        $"[color=#a10505]{(int) duration.TotalSeconds} sec cooldown ({(int) timeLeft.TotalSeconds + 1} sec remaining)[/color]"));
+                        "[color=#a10505]" + Loc.GetString("hrtr-action-cooldown", ("duration", (int) duration.TotalSeconds), ("remaining", (int) timeLeft.TotalSeconds + 1)) + "[/color]"));
 
                 }
                 catch(Exception e)

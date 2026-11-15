@@ -2,6 +2,7 @@ using Content.Shared._Goobstation.MartialArts.Components;
 using Content.Shared._Goobstation.MartialArts.Events;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
+using Content.Shared.Localizations;
 
 namespace Content.Shared._Goobstation.MartialArts;
 
@@ -55,8 +56,14 @@ public sealed partial class ComboPrototype : IPrototype
     /// <summary>
     /// Name of the move
     /// </summary>
-    [DataField(required: true)]
-    public string Name = string.Empty;
+    [DataField("name", required: true)]
+    private string _name = string.Empty;
+
+    public string Name
+    {
+        get => ProtoLoc.Get("combo", ID, "name", _name);
+        set => _name = value;
+    }
 
 }
 

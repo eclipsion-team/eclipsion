@@ -1,0 +1,14 @@
+admin-logs-title = Yönetici Kayıtları Paneli
+admin-logs-count = {$round} için {$showing}/{$total} gösteriliyor
+admin-logs-pop-out = Ayrı Pencerede Aç
+admin-logs-round = Raunt{" "}
+admin-logs-reset = Sıfırla
+admin-logs-reset-with-id = Rauntu Sıfırla (#{$id})
+admin-logs-search-types-placeholder = Tür Ara (VEYA)
+admin-logs-select-all = Tümü
+admin-logs-select-none = Hiçbiri
+admin-logs-search-players-placeholder = Oyuncu Ara (VEYA)
+admin-logs-include-non-player = Oyuncu Olmayanları Dahil Et
+admin-logs-search-logs-placeholder = Kayıt Ara
+admin-logs-refresh = Yenile
+admin-logs-next = Sonraki

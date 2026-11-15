@@ -1,0 +1,14 @@
+ent-DSMDogtagStore = imparatorluk talep otomatı
+    .desc = Shinohara patentli bir otomatik satıcı makine. Sana bir şeyler satmak için entegre, lobotomi geçirmiş zirkon sınıfı bir yapay zekâ alt çekirdeği kullanır. Fişlerin varsa tabii.
+ent-GSCDogtagStore = GSC talep otomatı
+    .desc = Çalıntı, Shinohara patentli bir otomatik satıcı makine. Sana bir şeyler satmak için entegre, lobotomi geçirmiş zirkon sınıfı bir yapay zekâ alt çekirdeği kullanır. Ödülün varsa tabii.
+ent-IPMDogtagStore = Interdyne kara borsa otomatı
+    .desc = Çalıntı, Shinohara patentli bir otomatik satıcı makine. Sana bir şeyler satmak için entegre, lobotomi geçirmiş zirkon sınıfı bir yapay zekâ alt çekirdeği kullanır. Numunelerin varsa tabii.
+ent-NCWLDogtagStore = birlik komiserliği otomatı
+    .desc = Shinohara patentli bir otomatik satıcı makine. Sana bir şeyler satmak için entegre, lobotomi geçirmiş zirkon sınıfı bir yapay zekâ alt çekirdeği kullanır. Liyakat puanların varsa tabii.
+ent-SAWDogtagStore = SAW talep otomatı
+    .desc = Çalıntı, Shinohara patentli bir otomatik satıcı makine. Sana bir şeyler satmak için entegre, lobotomi geçirmiş zirkon sınıfı bir yapay zekâ alt çekirdeği kullanır. Hurdan varsa tabii.
+ent-SRMDogtagStoreR = Aziz Romaine Heykeli
+    .desc = Aziz Romaine'in heykeli, adı mübarek olsun. Belki kanla dolu kâse, onun iradesini yerine getirmek için ihtiyaç duyabileceğin eşyalar karşılığında dindarlık kırıntılarını kabul eder.
+ent-SRMDogtagStoreS = Azize Serraine Türbesi
+    .desc = Azize Serraine'in heykeli, O'nun lütfunda huzur bulsun. Ayaklarındaki tütsü davetkâr görünüyor; bazıları ona dua edersen intikamını alman için seni eşyalarla kutsayacağını söyler.

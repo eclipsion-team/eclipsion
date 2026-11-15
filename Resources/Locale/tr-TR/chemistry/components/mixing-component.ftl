@@ -1,0 +1,12 @@
+mixing-verb-default-mix = karıştır
+mixing-verb-default-grind = öğüt
+mixing-verb-default-juice = suyunu sık
+mixing-verb-default-condense = yoğunlaştır
+mixing-verb-centrifuge = santrifüj
+mixing-verb-electrolysis = elektroliz et
+mixing-verb-holy = kutsa
+mixing-verb-stir = çalkala
+mixing-verb-shake = salla
+default-mixing-success = {$mixed} ile {$mixer} karıştırıyorsun
+bible-mixing-success = {$mixed}, {$mixer} ile kutsuyorsun
+spoon-mixing-success = {$mixed}, {$mixer} ile çalkalıyorsun

@@ -1,0 +1,16 @@
+proto-construction-TileBrassFilled-description = Yalnızca pirinç kaplamayla uyumlu dört parça pirinç istasyon zemini.
+proto-construction-TileBrassFilled-name = dolgulu pirinç plaka
+proto-construction-TileBrassReebe-description = Yalnızca pirinç kaplamayla uyumlu dört parça pürüzsüz pirinç istasyon zemini.
+proto-construction-TileBrassReebe-name = pürüzsüz pirinç plaka
+proto-construction-TileDark-description = Dört koyu istasyon karosu.
+proto-construction-TileDark-name = koyu karo
+proto-construction-TileFlesh-description = Dört etli karo.
+proto-construction-TileFlesh-name = et karo
+proto-construction-TileSteel-description = Dört çelik istasyon karosu.
+proto-construction-TileSteel-name = çelik karo
+proto-construction-TileWhite-description = Dört beyaz istasyon karosu.
+proto-construction-TileWhite-name = beyaz karo
+proto-construction-TileWood-description = Dört parça ahşap istasyon zemini.
+proto-construction-TileWood-name = ahşap zemin
+proto-construction-TileWoodLarge-description = Dört parça ahşap istasyon zemini.
+proto-construction-TileWoodLarge-name = geniş ahşap zemin

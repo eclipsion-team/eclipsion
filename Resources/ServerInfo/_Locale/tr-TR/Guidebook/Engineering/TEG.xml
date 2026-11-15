@@ -1,0 +1,223 @@
+<Document>
+  # Termoelektrik Motor (TEG)
+
+  TEG, sıcak ve soğuk gazlar arasında ısı alışverişi yaparak güç üretir. İstasyonda sıcak gaz genellikle plazma yakılarak elde edilir; uzaydaki bir dizi ısı değiştirici boru da dolaştırılan gazları soğutmak için ısıyı dışarı yayar.
+
+  TEG büyük ölçüde atmosfer borularına dayanır. Onun gerçekten özel olan tek bileşeni jeneratör çekirdeği ve sirkülatörlerdir; geri kalanı hazır atmosfer ekipmanıdır. Kesin düzen istasyona göre önemli ölçüde değişebilse de genel bileşenlerin ve kurulumun genellikle aynı olduğunu unutma.
+
+  ## Jeneratör
+
+  Ana jeneratörün kendisi 3 büyük parçadan oluşan bir makinedir: merkezî jeneratör ve iki "sirkülatör", şu düzende:
+
+  <Box>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="180" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TegCenter" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TegCirculator" Caption="" Margin="0"/>
+  </Box>
+
+  Sirkülatörler sıcak ya da soğuk bir gaz alır ve ısı alışverişi için onu makineden geçirir. Gaz daha sonra sirkülatörün diğer ucundan çıkar. Jeneratör asıl gücü üretir ve onu bir YG kablosu üzerinden verir.
+
+  Sirkülatörlerin [color=#a4885c]yönlü[/color] olduğunu unutma: gazın yalnızca tek yönde geçmesine izin verirler. Bu yönü oyunda sirkülatörün kendisini inceleyerek görebilirsin. Giriş ve çıkış arasında bir basınç farkı gerekir, bu yüzden genellikle pompalar bulunur ve açılmaları gerekir.
+
+  Hangi tarafın sıcak ya da soğuk olması gerektiği konusunda bir tercih yoktur, aralarında yalnızca sıcaklık farkı olması gerekir. İki "döngüdeki" gazlar asla karışmaz, [color=#a4885c]aralarında yalnızca enerji alışverişi olur[/color]. Sıcak taraf soğur, soğuk taraf ısınır.
+
+  ## Borular
+
+  Burada dert edilmesi gereken 2 büyük boru ağı var: [color=red]Sıcak Döngü[/color] (gazın ısı için yakılacağı yer) ve [color=cyan]Soğuk Döngü[/color] (dolaştırılan, ısınmış atık gazın uzaya atılacağı ya da yeniden soğutulacağı yer). TEG üzerinden ikisi arasında yalnızca ısı aktarılması gerektiğinden [color=#a4885c][bold]iki boru ağının KARIŞMADIĞINDAN[/bold][/color] emin ol.
+
+  # Sıcak Döngü
+
+  Eminim bilge biri bir zamanlar şöyle demiştir: bir şeyi ısıtmanın en iyi yolu onu ateşe vermektir. Bağlama göre bu pek bilgece olmayabilir, ama neyse ki mühendislik departmanında bunu bilgece yapmak için gereken her şey var.
+
+  Yukarıda belirtildiği gibi gazları ısıtmak (ya da soğutmak) için izlenebilecek pek çok farklı düzen vardır; rehberin bu kısmı, TEG kurulurken sıcak döngü için sık görülen 2 yaygın yöntemi ele alacak: [color=#a4885c]Boru Yakma[/color] ve [color=red]Yakma Odası[/color].
+
+  Not: Plazma yangınları örneğin Trityum yangınlarına kıyasla görece serin yanar. Bir çıkarım düzeneğinden (96/4 O2/Plazma oranıyla) Trityum çıkarıp güç için gerçekten cehennemi sıcaklıklar elde etmek üzere Oksijenle tepkimeye sokmak mantıklı olabilir. Gerçi bu sadece bir öneri; annen değilim.
+
+  ## Boru Yakma
+
+  Saf yöntem olarak da bilinir; verimlilik hedefleniyorsa genellikle önerilmez. Ancak istasyonu çalıştırmak için tek ihtiyacın birazcık güçse ve yakma odası kurmaya üşeniyorsan bu yöntem iş görür.
+
+  [color=#444444]YAPILACAK: Gelecekteki bir atmos yeniden düzenlemesinde atmos borularına basınç/sıcaklık sınırları geldiğinde bu bölümü kaldır.[/color]
+
+  Boru yakmaların çoğu (hepsi değilse) şu genel düzeni izler:
+  <Box>
+    Gaz girişi -> Yüksek basınç pompası -> Boru bölümü (ısıtıcılı) -> Düşük basınç pompası -> Sirkülatör
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasMixer" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPressurePump" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPressurePump" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="90" Caption="" Margin="-3"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasThermoMachineHeaterEnabled" Caption="" Rotation="180" Margin="0"/>
+  </Box>
+  - Gaz girişi gayet açıktır; yakılacak O2-Plazma karışımını buraya verirsin. En sıcak yanma için Oksijenin Plazmaya 2:1 (67/33) oranı önerilir.
+  - Yüksek basınç pompasının 2 amacı vardır; birincisi, yanmanın besleme borusuna geri tepmesini önler, ki bu pek çok sebepten.. kötü olur. İkincisi, sonraki boru bölümünde pozitif basıncı korur; bu, özellikle sıcak gazlar genleştiği için yanmanın sürmesine izin vermek açısından önemlidir.
+  - Boru bölümü yanmanın gerçekten gerçekleştiği yerdir; başlatmak için sıcaklığı Plazmanın tutuşma sıcaklığına çıkarmak üzere bir ısıtıcı kullanılabilir. Ardından, sağlanan Basınç ve Mol yeterince yüksek kaldığı sürece tepkime kendi kendini sürdürmelidir. [color=#a4885c]Uyarı[/color]; ısıtıcıyı kaldırmak istersen bu aşırı ısınmış gazın bir kısmını da yanında götürür ve onu bağladığın sonraki boru ağına aktarır. Gerekiyorsa gazı bir uzay menfeziyle uzaya boşaltmak en iyisidir.
+  - Düşük basınç pompası (basıncı giriş pompasından [italic]biraz daha düşük[/italic] olmalıdır), gazın [italic]tamamının[/italic] sirkülatörden geçmesini engeller; aksi takdirde bir yanmayı sürdürmek için gereken Mol kaybedilebilir.
+  - Sirkülatör, üretilen bu ısının soğuk döngüye aktığı yerdir; sonrasında atık gazları uzaya boşaltabilirsin.
+
+  Not: Burada basınç pompaları kullanılır, çünkü (karşılaştırıldığında daha hızlı olan akış hızına göre değil) basınca göre pompalasalar da istasyondaki sınırlı Plazma kaynağı söz konusu olduğunda kontrol etmeleri biraz daha kolaydır. Ancak gösterilen adımlar hacim pompalarıyla da izlenebilir.
+
+  ## Yakma Odası
+
+  Yakma odası gazları ısıtmak için tercih edilen yöntemdir ve başka amaçlar için de yaygın olarak kullanılır. (bkz: Trityum üretimi)
+
+  İstasyonların çoğunda (hepsinde değilse) yakma odası, muhtemelen iletimi önlemek için ana atmosfer bloğundan 1 karo genişliğinde, basıncı boşaltılmış bir ızgarayla ayrılmıştır. Odalar 3(+1) önemli parçadan oluşur:
+  - Hava Enjektörü/Pasif Menfez
+  - Uzay Menfezi
+  - Temizleyici Dizisi
+
+  İşte örnek bir düzenin bir katmanı: (temizleyicileri birbirine bağlamak için aşağıdaki temizleyicilerin altına boru döşenebilir ve döşenmesi de gerekir!)
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="BlastDoorOpen" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasVentScrubber" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasVentScrubber" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasVentScrubber" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPassiveVent" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasVentScrubber" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasVentScrubber" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+
+  Hava enjektörü (ya da Pasif Menfez) yakma odasına hava enjekte eder (ya da havanın akmasına izin verir). Basınçları yüksek tutmak için ikisinin de önüne bir pompa eklenmelidir.
+  Pasif menfez ile hava enjektörü arasında dikkate değer bir fark vardır; hava enjektörü yalnızca [color=#a4885c]9MPa[/color]'ya kadar hava enjekte etmeye devam edebilir, bu da iyi bir yanmayla çok kolay ulaşılabilecek bir değerdir. İdeal olarak hava enjektörünü bir hacim pompasına bağlı bir pasif menfezle değiştir.
+
+  Uzay menfezi (yakma odasının bir tarafında uzaya açılan bir patlama kapısı olarak belirlenir) atık gazların dışarı atılıp yok edilmesini sağlar. Basıncı kontrol altında tutmak ya da fazla giriş gazını uzaya boşaltmak için bunu ara sıra aç.
+
+  Temizleyici dizisi tüm yanmış gazları süzer ve TEG'e gönderir. Değerli plazma da süzüleceğinden temizleyicilerde varsayılan ayarları kullanmanın kötü bir fikir olduğunu unutma.
+  Bunun yerine tüm temizleyicileri yakındaki bir hava alarmına bağlamak için bir ağ yapılandırıcısı kullan ve hava alarmının temizleyici ayarlarını Oksijen ve Plazma dışında her şeyi temizleyecek ve havayı da sifonlayacak şekilde ayarla. Bu, mümkün olduğunca fazla ısının toplanıp TEG'e gönderilmesini sağlar.
+
+  Bunların sıcak döngüyü kurmanın pek çok yolundan yalnızca ikisi olduğunu unutma; [color=#a4885c]gerektiği gibi düzenekleri karıştırıp eşleştirmekten çekinme![/color] Basınç pompaları yerine hacim pompaları, ısı toplamak için radyatör döngüleri, hatta söz konusu ısıyı sağlamak için bir Piroklastik anomali! Sınır gökyüzü!
+
+  # Soğuk Döngü
+
+  Sıcak Döngü'de olduğu gibi, TEG'i çalıştırmak için Soğuk Döngü'nün de kurulması gerekir. Ancak Soğuk Döngü genellikle Sıcak Döngü'den çok daha düşük teknolojilidir; gerçekte Soğuk Döngü'nün yalnızca "görece" daha soğuk olması yeterlidir -- hey, oda sıcaklığı teknik olarak güneşin yüzeyinden daha soğuktur, değil mi?
+
+  Soğuk Döngü için kullanıldığını göreceğin 3 ana yöntem vardır: [color=#a4885c]Su Soğutucu[/color] (bkz: Liltenhead'in TEG videosu), [color=cyan]Soğutucu Dizisi[/color] ve [color=#a4885c]Dondurucu Döngüsü[/color].
+
+  ## Su Soğutucu
+
+  Boru Yakma kadar saf bir yöntemdir; bu sadece işe yaramaz bir gazı (bu durumda Su Buharı) alıp TEG'den geçirerek uzaya akıtmaktan ibarettir. Verimlilik ve kalıcı gaz kaybı pahasına sudan ucuz ve basittir.
+
+  Bunu kurmak o kadar basit ki Hamlet bile becerebilir. Sadece bir gazın (burada Su Buharı) çıkışını al, TEG'in Soğuk tarafından geçir ve sonra uzaya boşalt.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPressurePump" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPassiveVent" Rotation="270" Caption="" Margin="-1"/>
+  </Box>
+
+  [color=#444444]YAPILACAK: Gelecekteki bir atmos yeniden düzenlemesinde gaz madencileri kaldırıldığında bu bölümü kaldır.[/color]
+
+  ## Soğutucu Dizisi
+
+  Bu, pek çok istasyonda göreceğin Soğuk Döngü için varsayılan yöntemdir. Orta karmaşıklıkta olduğu ve hiçbir kaynak kaybı olmadığı için TEG'i soğutmanın ana yöntemi bu [color=#a4885c]olmalıdır[/color]. Ancak şu an çoğu istasyonun ısı değiştiricileri bir şekilde yanlış bağlanmış (ya da yanlış borulama öneriyor), bu da verimi büyük ölçüde düşürüyor. [color=#444444](Çok sağ ol, NT!)[/color]
+
+  Isı değiştiricileri düzgün kullanmak için (çoğu istasyonda gördüğün gibi seri değil) [color=#a4885c]paralel[/color] kurulmaları gerekir. Isı değiştiricilerden sonra azami basınçta bir gaz pompası, öncesine ise bir hacim pompası konmalıdır.
+  Hacim pompasının akış hızı şu formülle ayarlanmalıdır:
+  <Box>
+    [color=cyan]( 200 / ısı değiştirici sayısı )[/color] L/s.
+  </Box>
+
+  Basitçe söylemek gerekirse Soğutucu Dizisi 3 büyük parçadan oluşur: Bir giriş bağlantı portu, birkaç pompa ve uzaydaki ısı değiştirici dizisi. Şöyle kurulabilir:
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="0" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="HeatExchanger" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="0" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="270" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="0" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ReinforcedWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPressurePump" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasVolumePump" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="270" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="TegCenter" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPort" Rotation="180" Caption="" Margin="-1"/>
+  </Box>
+
+  - Bağlantı Portu: Isı kapasitesi yüksek bir gaz vermek için bunu kullan; çoğu zaman Plazma ya da Frezon kullanılır, çünkü ikisinin de özgül ısı kapasitesi çok yüksektir (gerçi neredeyse her gaz iş görür). (Evet, Plazma =/= Sıcak. Onu soğutabilirsin ve gerçekten iyi bir ısı aktarım ortamı olarak davranır.)
+  - Giriş/Çıkış Pompaları: Gazın hem Sirkülatörden hem de Isı Değiştirici dizisinden akmaya devam etmesini sağlamak için kullanılır. Gaz soğuyup ısındıkça (ve Değiştiriciden geçtikçe), akmaya devam etmesi için basınç uygulanmalıdır.
+  - Isı Değiştirici: Temelde uzaydaki bir avuç ısı değiştirici borudan ibarettir. İçindeki gazı soğuttuğu dışında söylenecek pek bir şey yok. Isı değiştiricilerin [color=#a4885c]kaplamaya değil, iskelet örgüsüne yerleştirildiğinden[/color] emin ol! Aksi takdirde ısı değiştiriciler altlarındaki uzaya doğrudan açık olmadığından ısı alışverişi verimi büyük ölçüde düşer.
+
+  ## Dondurucu Döngüsü
+
+  Çoğu zaman bu yöntemin verimli TEG düzeneklerinde kullanıldığını görürsün. Temelde Soğutucu dizisinin aynısıdır, ama Isı Değiştiricilerin yerine bir dondurucu kullanılır. Dondurucu güç kullansa da bu, TEG'in üretebileceğinin yalnızca küçük bir kısmıdır ve şu an varsayılan Soğutucu dizisinden daha iyidir; buyur.
+
+  Sadece Soğutucu dizisinin adımlarını izle, ama Isı Değiştiricilerin yerine bir dondurucu kullan. Şöyle:
+  <Box>
+    <GuideEntityEmbed Entity="GasPort" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="0" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezerEnabled" Caption="" Rotation="0" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasVolumePump" Rotation="270" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="0" Caption="" Margin="-1"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="180" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Rotation="90" Caption="" Margin="-1"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Rotation="270" Caption="" Margin="-1"/>
+  </Box>
+
+  Bir kez daha, azami verim için döngüde Plazma ya da Frezon kullan (gerçi neredeyse her gaz iş görür).
+</Document>

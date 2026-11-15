@@ -1,0 +1,10 @@
+ent-WeaponPistolUniversal = mk 32 "Universal"
+    .desc = Makul saldırı yetenekleri olan pahalı ve sağlam bir tabanca. 8.3×33mm mühimmat kullanır.
+ent-WeaponPistolUniversalEmpty = mk 32 "Universal"
+    .desc = Makul saldırı yetenekleri olan pahalı ve sağlam bir tabanca. 8.3×33mm mühimmat kullanır.
+ent-WeaponPistolUniversalNonLethal = mk 32 "Universal"
+    .desc = Makul saldırı yetenekleri olan pahalı ve sağlam bir tabanca. 8.3×33mm mühimmat kullanır.
+ent-WeaponPistolUniversalSecurity = mk 32 "Universal"
+    .desc = Makul saldırı yetenekleri olan pahalı ve sağlam bir tabanca. 8.3×33mm mühimmat kullanır. El korumasındaki seri numarası bu silahın bir NT Güvenlik Görevlisine ait olduğunu gösteriyor.
+ent-WeaponPistolUniversalSecurityNonLethal = mk 32 "Universal"
+    .desc = Makul saldırı yetenekleri olan pahalı ve sağlam bir tabanca. 8.3×33mm mühimmat kullanır. El korumasındaki seri numarası bu silahın bir NT Güvenlik Görevlisine ait olduğunu gösteriyor.

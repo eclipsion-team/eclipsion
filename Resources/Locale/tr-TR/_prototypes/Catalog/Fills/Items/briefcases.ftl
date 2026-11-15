@@ -1,0 +1,14 @@
+ent-BriefcaseBrownFilled = kahverengi evrak çantası
+    .desc = Eşyaları elinde taşımak için kullanışlı.
+ent-BriefcaseSyndieLobbyingBundleFilled = kahverengi evrak çantası
+    .desc = Eşyaları elinde taşımak için kullanışlı.
+ent-BriefcaseSyndieLobbyingBundlePlasmamanFilled = kahverengi evrak çantası
+    .desc = Eşyaları elinde taşımak için kullanışlı.
+ent-BriefcaseSyndieSniperBundleFilled = kahverengi evrak çantası
+    .desc = Eşyaları elinde taşımak için kullanışlı.
+ent-BriefcaseThiefBribingBundleFilled = kahverengi evrak çantası
+    .desc = Eşyaları elinde taşımak için kullanışlı.
+ent-BriefcaseThiefBribingBundlePlasmamanFilled = kahverengi evrak çantası
+    .desc = Eşyaları elinde taşımak için kullanışlı.
+ent-ClothingOuterCoatJensenFilled = jensen paltosu
+    .desc = Bir jensen paltosu.

@@ -1,0 +1,17 @@
+ent-DrinkDetFlask = müfettişin matarası
+    .desc = Müfettişe ait, deri kayışlı ve altın rozetli metal bir matara.
+ent-DrinkFlask = kaptanın matarası
+    .desc = Kaptana ait metal bir matara
+ent-DrinkFlaskBar = bar matarası
+    .desc = Barmenin sıklıkla ödünç verdiği metal bir matara. Geri vermeyi unutma!
+ent-DrinkFlaskOld = matara
+ent-DrinkHosFlask = GŞ'nin matarası
+    .desc = Çalışkan bir GŞ'ye yakışır metal bir matara.
+ent-DrinkLithiumFlask = lityum matara
+    .desc = Üzerinde Lityum Atomu sembolü olan bir matara.
+ent-DrinkMREFlask = K.Y.H. matarası
+    .desc = Askerler için en iyi içeriklerle dolu eski bir askeri matara
+ent-DrinkShinyFlask = parlak matara
+    .desc = Parlak metal bir matara. Üzerine bir Yunan sembolü kazınmış gibi görünüyor.
+ent-DrinkVacuumFlask = termos
+    .desc = 1892'den beri içeceklerini mükemmel sıcaklıkta tutuyor.

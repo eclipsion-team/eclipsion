@@ -1,0 +1,12 @@
+voidborn-power-examined-other = {CAPITALIZE($target)} {$powerType} görünüyor.
+voidborn-power-examined-self = {$power}/{$powerMax} enerjim var, {$powerType} durumdayım.
+voidborn-power-5 = enerjik
+voidborn-power-4 = harika
+voidborn-power-3 = iyi
+voidborn-power-2 = idare eder
+voidborn-power-1 = bitkin
+voidborn-power-0 = tükenmiş
+examine-mindbroken-voidborn-message = {CAPITALIZE($entity)} bir karagöz gibi görünüyor.
+identity-eye-voidborn = {$color} gözlü
+voidborn-blackeye = Gücümün tükendiğini hissediyorum...
+voidborn-tired = Buna enerjim yok.

@@ -1,0 +1,9 @@
+ent-BoxLethalshot18g = 18.5g saçma kutusu
+    .desc = 18 kalibre pompalılar için tasarlanmış, saçma fişekleriyle dolu bir kutu.
+ent-MagazineClip18g = 6'lık tarak (18.5g Boş)
+ent-MagazineClip18gBuck = 6'lık tarak (18.5g)
+ent-PelletShotgun18g = saçma (18.5g iri saçma)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-PelletShotgunSpread18g = saçma (18.5g iri saçma)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-ShellShotgun18g = av fişeği (18.5g)

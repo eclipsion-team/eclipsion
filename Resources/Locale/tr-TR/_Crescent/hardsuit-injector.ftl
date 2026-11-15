@@ -1,0 +1,14 @@
+hardsuit-injector-slot-one = enjektör yuvası 1
+hardsuit-injector-slot-two = enjektör yuvası 2
+hardsuit-injector-invalid-source = Bu yuvaya yalnızca uyumlu medipenler, hipospreyler ve kimya şişeleri sığar.
+hardsuit-injector-set-dose-verb = Yuva {$slot} dozunu ayarla ({$amount}u)
+hardsuit-injector-dose-dialog-title = Zırhlı giysi enjektör yuvası {$slot}
+hardsuit-injector-dose-dialog-prompt = Birim cinsinden doz ({$min}–{$max})
+hardsuit-injector-invalid-dose = Doz {$min}u ile {$max}u arasında olmalı.
+hardsuit-injector-dose-set = Enjektör yuvası {$slot} artık {$amount}u olarak ayarlı.
+hardsuit-injector-empty = O enjektör yuvası boş ya da içeriği tükenmiş.
+hardsuit-injector-cannot-inject = Zırhlı giysi şu anda sana enjeksiyon yapamıyor.
+hardsuit-injector-injected = Zırhlı giysi sana {$source} enjekte ediyor ({$amount}u).
+hardsuit-injector-auto-injected = Zırhlı giysin kritik durumunu algılıyor ve {$source} enjekte ediyor ({$amount}u)!
+hardsuit-injector-examine-loaded = Enjektör yuvası {$slot} {$source} içeriyor; dozu {$amount}u olarak ayarlı.
+hardsuit-injector-examine-empty = Enjektör yuvası {$slot} boş.

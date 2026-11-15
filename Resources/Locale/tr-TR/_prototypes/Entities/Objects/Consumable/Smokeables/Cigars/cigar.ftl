@@ -1,0 +1,12 @@
+ent-Cigar = puro
+    .desc = Kahverengi bir rulo tütün ve... eh, tam emin değilsin.
+ent-CigarGold = birinci sınıf Havana purosu
+    .desc = Yalnızca en iyilerin en iyisine yakışan bir puro.
+ent-CigarGoldSpent = birinci sınıf Havana purosu
+    .desc = Yalnızca en iyilerin en iyisine yakışan bir puro.
+ent-CigarRobust = Cohiba Robusto purosu
+    .desc = Bir purodan bundan fazlasını isteyemezsin.
+ent-CigarRobustSpent = Cohiba Robusto purosu
+    .desc = Bir purodan bundan fazlasını isteyemezsin.
+ent-CigarSpent = puro
+    .desc = Kahverengi bir rulo tütün ve... eh, tam emin değilsin.

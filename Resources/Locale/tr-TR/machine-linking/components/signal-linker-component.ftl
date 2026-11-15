@@ -1,0 +1,13 @@
+signal-linker-component-saved = {$machine} bağlantısı başarıyla kaydedildi!
+signal-linker-component-linked-port = {$machine1}:{$port1}, {$machine2}:{$port2} ile başarıyla bağlandı!
+signal-linker-component-unlinked-port = {$machine1}:{$port1} ile {$machine2}:{$port2} arasındaki bağlantı başarıyla kaldırıldı!
+signal-linker-component-connection-refused = {$machine} bağlantıyı reddetti!
+signal-linker-component-max-connections-receiver = Alıcıda maksimum bağlantı sayısına ulaşıldı!
+signal-linker-component-max-connections-transmitter = Vericide maksimum bağlantı sayısına ulaşıldı!
+signal-linker-component-type-mismatch = Portun türü kayıtlı portun türüyle eşleşmiyor!
+signal-linker-component-out-of-range = Bağlantı menzil dışında!
+signal-linking-verb-text-link-default = Varsayılan portları bağla
+signal-linking-verb-success = Tüm varsayılan {$machine} bağlantıları kuruldu.
+signal-linking-verb-fail = Tüm varsayılan {$machine} bağlantıları kurulamadı.
+signal-linking-verb-disabled-no-transmitter = Önce bir verici ile etkileşime gir, sonra varsayılan portları bağla.
+signal-linking-verb-disabled-no-receiver = Önce bir alıcı ile etkileşime gir, sonra varsayılan portları bağla.

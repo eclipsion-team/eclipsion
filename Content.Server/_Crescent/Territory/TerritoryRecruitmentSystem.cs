@@ -180,29 +180,34 @@ public sealed class TerritoryRecruitmentSystem : EntitySystem
         if (territory.Owner is not { } owner)
             return 0;
 
-        var level = _levels.GetLevel(territory.Level);
-        var limit = kind == TerritoryRecruitKind.Escort ? level?.EscortSoldiers ?? 0 : level?.GarrisonSoldiers ?? 0;
-        var room = limit - _garrison.CountSoldiers(territory.RegionId, owner, kind);
-
+        // escorts only go by the player's own two, so everyone gets theirs
         if (kind == TerritoryRecruitKind.Escort)
-            room = Math.Min(room, SquadRoom(actor, console));
+            return SquadRoom(actor, console);
 
-        return Math.Max(0, room);
+        var limit = _levels.GetLevel(territory.Level)?.GarrisonSoldiers ?? 0;
+        return Math.Max(0, limit - _garrison.CountSoldiers(territory.RegionId, owner, kind));
     }
 
     // how many more escorts this player can take: squad space and the per-player cap
     private int SquadRoom(EntityUid actor, TerritoryRecruitmentConsoleComponent console)
     {
+        // the ones in their squad, and ones they called and dismissed that nobody else took
+        // or you could buy two, dismiss, buy two more and stack up an army
         var escorts = 0;
-        if (TryComp<NpcSquadLeaderComponent>(actor, out var leader))
+        var soldiers = EntityQueryEnumerator<TerritoryGarrisonSoldierComponent>();
+        while (soldiers.MoveNext(out var uid, out var soldier))
         {
-            foreach (var member in leader.Members)
+            if (!soldier.Escort || string.IsNullOrEmpty(soldier.RegionId) || _mobState.IsDead(uid))
+                continue;
+
+            if (TryComp<NpcSquadMemberComponent>(uid, out var member))
             {
-                if (TryComp<TerritoryGarrisonSoldierComponent>(member, out var soldier) && soldier.Escort &&
-                    !string.IsNullOrEmpty(soldier.RegionId) && !_mobState.IsDead(member))
-                {
+                if (member.Leader == actor)
                     escorts++;
-                }
+            }
+            else if (soldier.Recruiter == actor)
+            {
+                escorts++;
             }
         }
 
@@ -235,7 +240,7 @@ public sealed class TerritoryRecruitmentSystem : EntitySystem
 
         var level = _levels.GetLevel(territory.Level);
         state.GarrisonLimit = level?.GarrisonSoldiers ?? 0;
-        state.EscortLimit = level?.EscortSoldiers ?? 0;
+        state.EscortLimit = console.Comp.EscortsPerPlayer;
 
         // an independent hires mercenaries for their squad and keeps no garrison
         state.Mercenaries = PersistentTerritoryFactions.IsIndependent(territory.Owner);
@@ -254,11 +259,11 @@ public sealed class TerritoryRecruitmentSystem : EntitySystem
         }
 
         state.Garrison = _garrison.CountSoldiers(territory.RegionId, owner, TerritoryRecruitKind.Garrison);
-        state.Escorts = _garrison.CountSoldiers(territory.RegionId, owner, TerritoryRecruitKind.Escort);
 
         if (viewer is { } player)
         {
             state.SquadRoom = SquadRoom(player, console.Comp);
+            state.Escorts = console.Comp.EscortsPerPlayer - state.SquadRoom;
             state.Payment = _payment.GetState(player, owner, console.Comp.TreasuryShare);
         }
 

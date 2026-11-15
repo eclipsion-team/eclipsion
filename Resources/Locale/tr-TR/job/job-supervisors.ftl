@@ -1,0 +1,15 @@
+job-supervisors-centcom = Merkez Komutanlığı
+job-supervisors-captain = kaptan
+job-supervisors-hop = personel şefi
+job-supervisors-hos = güvenlik şefi
+job-supervisors-ce = baş mühendis
+job-supervisors-cmo = baş tıp görevlisi
+job-supervisors-rd = mistagog
+job-supervisors-qm = lojistik subayı
+job-supervisors-service = aşçılar, botanikçiler, barmen ve personel şefi
+job-supervisors-engineering = istasyon mühendisleri, atmosfer teknisyenleri ve baş mühendis
+job-supervisors-medicine = doktorlar, kimyagerler ve baş tıp görevlisi
+job-supervisors-security = güvenlik görevlileri, gardiyan ve güvenlik şefi
+job-supervisors-science = bilim insanları ve mistagog
+job-supervisors-hire = seni kim işe alırsa
+job-supervisors-everyone = kesinlikle herkes

@@ -1,0 +1,16 @@
+ent-ClothingNeckCrucifixColor = haç
+    .desc = Bir ipe takılmış küçük bir haç. Genellikle Hristiyan inancıyla ilişkilendirilir ve bu dinin temel sembolüdür.
+ent-ClothingNeckCrucifixColorSaintPeter = Aziz Petrus haçı
+    .desc = Bir ipe takılmış küçük bir haç. Ters çevrilmiş olması onu Aziz Petrus'un haçı yapar.
+ent-ClothingNeckCrucifixGold = altın haç
+    .desc = Bir ipe takılmış küçük, altın bir haç. Genellikle Hristiyan inancıyla ilişkilendirilir ve bu dinin temel sembolüdür.
+ent-ClothingNeckCrucifixGoldSaintPeter = altın Aziz Petrus haçı
+    .desc = Bir ipe takılmış küçük, altın bir haç. Ters çevrilmiş olması onu Aziz Petrus'un haçı yapar.
+ent-ClothingNeckCrucifixSilver = gümüş haç
+    .desc = Bir ipe takılmış küçük, gümüş bir haç. Genellikle Hristiyan inancıyla ilişkilendirilir ve bu dinin temel sembolüdür.
+ent-ClothingNeckCrucifixSilverSaintPeter = gümüş Aziz Petrus haçı
+    .desc = Bir ipe takılmış küçük, gümüş bir haç. Ters çevrilmiş olması onu Aziz Petrus'un haçı yapar.
+ent-ClothingNeckScapular = skapular
+    .desc = Takan kişiye Hristiyan bir yaşam sürme bağlılığını hatırlatmaya yarayan bir Hristiyan giysisi.
+ent-ClothingNeckTallit = tallit
+    .desc = Yahudilerin dua şalı olarak taktığı saçaklı bir giysi.

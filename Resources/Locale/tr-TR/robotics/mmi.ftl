@@ -1,0 +1,11 @@
+positronic-brain-installed = Sinirsel aktivite tespit edildi.
+positronic-brain-off = Sinirsel aktivite tespit edilmedi.
+positronic-brain-still-searching = Sentetik nöron çözümlemesi sürüyor...
+positronic-brain-searching = Sentetik nöron çözümlemesi başlatılıyor...
+positronic-brain-role-name = pozitronik beyin
+positronic-brain-role-description = İstasyon mürettebatına hizmet et.
+positronic-brain-wipe-device-verb-text = Beyni Sil
+positronic-brain-wiped-device = Sinirsel aktivite sonlandırıldı.
+positronic-brain-stop-searching-verb-text = Aramayı durdur
+positronic-brain-stopped-searching = Nöron çözümlemesi durduruldu.
+positronic-brain-slot-component-slot-name-brain = Beyin

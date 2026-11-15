@@ -1,0 +1,12 @@
+moods-ui-menu-title = Ruh Hâllerin
+moods-ui-shared-mood = Ortak
+thaven-moods-update-notify = Ruh hâllerinde bir değişim hissediyorsun!
+thaven-moods-ui-verb = Ruh Hâllerini Düzenle
+thaven-moods-admin-ui-title = Ruh Hâllerini Düzenle
+thaven-moods-admin-ui-new-mood = Yeni Ruh Hâli
+thaven-moods-admin-ui-save = Kaydet
+thaven-mood-admin-ui-move-up = Yukarı Taşı
+thaven-mood-admin-ui-move-down = Aşağı Taşı
+thaven-mood-admin-ui-delete = Sil
+admin-trick-add-random-mood-description = Bu varlığa rastgele bir ruh hâli ekle.
+admin-trick-give-moods-description = Bu varlığa ruh hâlleri ver.

@@ -1,0 +1,57 @@
+<Document>
+[head=2][color=#e8b04b]Yakın Dövüş[/color][/head]
+
+Hullrot: Eclipsion'da yakın dövüş basit bir tıklama yarışı değildir. Savuruşlar, savuşturmalar, dayanıklılık ve konum, hepsi önemlidir; kılıcını iyi kullanan biri, paniğe kapılmış silahlı birini yenebilir. Bu sayfa bir yakın dövüşü gerçekten nasıl kazanacağını anlatır.
+
+[color=#d9776c]Saldırmadan ya da savuşturmadan önce eylem çubuğundan Muharebe Modu'nu aç.[/color]
+
+[head=3][color=#e8b04b]Üç saldırı[/color][/head]
+
+- [color=#6ab7d6][keybind="Use"/][/color] senin [bold]geniş, kararlı saldırındır[/bold]. Bir yayı süpürür ve müttefikler dahil içindeki her şeye isabet eder; bu yüzden onu bir düşmana ya da nesneye yönelt ve savuruşa yer bırak.
+- [color=#6ab7d6][keybind="UseSecondary"/][/color] senin [bold]savuşturman ya da bloğundur[/bold]. Gelen bir saldırıyı karşılamak için gardını kaldırır; zamanlama her şeydir.
+- [color=#6ab7d6][keybind="MouseMiddle"/][/color] bir [bold]hafif saldırıdır[/bold]. Bir yayı süpürmek yerine tek hedefe vurur, yani düşmanının yanında duran bir müttefike isabet etmez; ama yaklaşık iki saniyede bir kullanılabilir. Çıplak yumruk her zaman hafif savrulur, bu yüzden bu yalnızca elde silah varken geçerlidir.
+
+[head=3][color=#e8b04b]Savuşturma, bloklama ve karşı hamle[/color][/head]
+
+Savuşturmak için [bold]elinde bir yakın dövüş silahı[/bold] olmalı. Çıplak yumrukla da, ateşli silahla da olmaz.
+
+Gardın yaklaşık yarım saniye açık kalır ve bunun [bold]ilk beşte bir saniyesi[/bold] kusursuz zaman aralığıdır. Hangisini yakaladığın tüm karşılaşmayı belirler:
+
+- [color=#8fc98a]Kusursuz bir savuşturma[/color] hiç hasar almaz, sana dayanıklılık geri verir, saldırganı sendeletip yavaşlatır ve bir [bold]karşı hamle[/bold] fırsatı açar. Sonraki bir saniye kadar içinde vurursan o darbe [color=#8fc98a]iki katından fazla hasarla[/color] iner. Fırsat açıldığında bir uyarı çıkar.
+- Sıradan bir [color=#6ab7d6]blok[/color] yine hasarı durdurur ve onu kısa süre sendeletir, ama sana biraz dayanıklılığa mal olur ve karşı hamle kazandırmaz.
+- [color=#d9776c]Kaçırılan bir savuşturma[/color] dayanıklılığa mal olur ve seni bir süre yeniden savuşturamaz hâlde bırakır.
+
+Kusursuz bir savuşturma ayrıca [bold]saldırgana dönük olmanı[/bold] gerektirir. Darbeden kaçma, darbeye dön.
+
+Rakibinin savuruşlarını izle ve ritmini öğren. Döngüyle değil, [bold]tepki olarak[/bold] savuştur. Birden fazla saldırgana karşı bir seferde yalnızca bir darbe karşılanabilir, bu yüzden kuşatılmamaya çalış.
+
+[head=3][color=#e8b04b]Dayanıklılık[/color][/head]
+
+Her kararlı savuruş [color=#e8b04b]dayanıklılık[/color] harcar ve isabet ettirmek aşağı yukarı o kadarını geri verir. Seni tüketen saldırmak değil, [color=#d9776c]ıskalamaktır[/color].
+
+- Boşluğa gelişigüzel savurmak, dayanıklılığını bitirip gardını kaybetmenin en hızlı yoludur.
+- Bloklar biraz, başarısız savuşturmalar daha fazla harcar; kusursuz bir savuşturma ise geri öder.
+- [bold]Rakibinin[/bold] dayanıklılığını tüketmek bir kazanma yoludur. Onu savurup ıskalamaya zorla, sonra sendelemesini cezalandır.
+
+[head=3][color=#e8b04b]Yakın dövüş silahlarını kavramak[/color][/head]
+
+Zweihander ve diğer ağır kılıçlar gibi büyük silahlar [bold]iki elle[/bold] kavrandığında çok daha etkilidir. Birini tutarken kavramak için [color=#6ab7d6][keybind="ActivateItemInHand"/][/color] tuşuna bas. Boş bir ele ihtiyacın var, yani aynı anda hem silah kavrayıp hem kalkan ya da tabanca tutamazsın.
+
+Kukri, cop ve hançer gibi hafif silahlar tek elle kullanılabilir; böylece bir yan silahı ya da kalkanı hazır tutabilirsin.
+
+[head=3][color=#e8b04b]İnfazlar[/color][/head]
+
+Aktif bir düşmanı anında infaz edemezsin. Hedef önce normal muharebeyle etkisiz hâle getirilmelidir.
+
+Silah elindeyken, bağlam menüsünü açmak için etkisiz hedefin üzerinde [color=#6ab7d6][keybind="UIRightClick"/][/color] tuşuna bas, eylem menüsünü açmak için girdiye yeniden sağ tıkla ve [bold]İnfaz Et[/bold]'i seç. İnfazlar bir bekleme süresiyle yürür, seni bölen her şey onu iptal eder.
+
+[color=#d9776c]Kuralları unutma.[/color] Yere düşmüş bir düşmanı infaz etmek hizipler arası aktif muharebede [color=#8fc98a]serbesttir[/color], ama [bold]kendi hizbinden[/bold] birini raunttan çıkarmak yasaktır. Ayrıntılar için [textlink="Rol Yapma Kuralları" link="RoleplayRules"]'na bak.
+
+[head=3][color=#e8b04b]Pratik ipuçları[/color][/head]
+
+- Hareket etmeye devam et. Duran bir hedefi vurmak da kuşatmak da kolaydır.
+- Düşmanlarla hepsiyle birden değil, teker teker dövüşmek için kapı aralıklarını ve köşeleri kullan.
+- Boştaki elindeki bir kalkan, diğer elinle savururken darbeleri emebilir.
+- Açık alanda silahlı çatışmaya bıçakla gitme. Önce siperden siper mesafeyi kapat.
+- Dayanıklılık çubuğunu sağlığın kadar yakından izle.
+</Document>

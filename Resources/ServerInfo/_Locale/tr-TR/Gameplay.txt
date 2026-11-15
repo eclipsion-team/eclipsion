@@ -1,0 +1,21 @@
+[color=#ffffff]Karakter İçi ve Karakter Dışı[/color]
+
+Rol yapmaya yeniysen bu bölümü oku. Değilsen geçebilirsin.
+
+Bu, özünde bir rol yapma oyunudur. Katılmadan önce lobide oluşturduğun bir karakteri oynarsın. Bir rauntta olduğun sürece [bold]IC[/bold] (In Character, karakter içi) olursun: karakterin yalnızca kendi gördüğünü ve duyduğunu bilir ve o ortamdaki gerçek bir insan gibi davranır. Önceki rauntlardan ya da oyun dışından bildiğin her şeyi unut.
+
+[bold]OOC[/bold] (Out Of Character, karakter dışı) oyun dünyasının dışındaki her şeydir - OOC sohbeti, Discord ya da arkadaşlarınla konuşmak. OOC bilgiyi raunta taşıma, raunt devam ederken de raunttaki olayları OOC'ye getirme. Oyun içinde avantaj sağlamak için dışarıdan bilgi kullanmak [bold]metagaming[/bold] sayılır ve yasaklanmana yol açar. Örnek: Discord'daki bir arkadaşın sana bir düşmanın nerede saklandığını söyler ve sen doğrudan oraya gidersin. Birinin metagaming yaptığını düşünüyorsan ahelp ile bildir.
+
+[color=#ffffff]Çatışma ve Savaş[/color]
+
+Burada raunt başında belirlenen gizli "antagonistler" yok. Taypan savaş hâlindeki bir sınır bölgesi: her hizbin kendi hedefleri var ve aralarındaki çatışma beklenir, hatta teşvik edilir. Düşman bir hizple savaşmak için özel izne ihtiyacın yok - ama bu sıkıntıdan değil, hikâyeden doğmalı.
+
+Bir oyuncuyu öldürmek bir çatışmayı hızla bitirir, ama önce bunu anlamlı kılmaya çalış. Canlı bir rehine neredeyse her zaman bir cesetten daha değerlidir ve her rauntu ölüm maçına çevirmek herkes için sıkıcı hâle gelir.
+
+En önemli iki kural var ve ikisi de Rol Yapma Kuralları'nda (Rehber, Numpad 0) ayrıntılı anlatılıyor:
+
+ - Önceden yönetici onayı almadan asla kendi hizbinin liderliğine karşı gelme ([bold]isyan[/bold]).
+
+ - Hiçbir koşulda kendi hizbinden birini [bold]rauntan kalıcı olarak çıkarma[/bold] - yani bir bedeni bir daha diriltilemeyecek şekilde yok etme. Aktif çatışmadaki düşman hizipler arasında buna izin var.
+
+Oynamadan önce Rehber'in Kurallar bölümünü oku. Emin olmadığında ahelp ile bir yöneticiye sor.

@@ -1,0 +1,1 @@
+ent-NFAshtray = kül tablası

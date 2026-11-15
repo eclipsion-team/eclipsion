@@ -1,0 +1,14 @@
+ent-RMCAirPumpPortable = taşınabilir hava pompası
+    .desc = Havayı hareket ettirebilen taşınabilir bir pompa.
+ent-RMCAirPumpStationary = sabit hava pompası
+    .desc = Büyük ve sağlamca sabitlenmiş.
+ent-RMCAirScrubberPortable = taşınabilir hava temizleyici
+    .desc = Filtreler, taşınabilir şekilde!
+ent-RMCAirScrubberStationary = sabit hava temizleyici
+    .desc = Büyük ve sağlamca sabitlenmiş.
+ent-RMCRadiator = radyatör
+    .desc = Bir radyatör. Odayı sıcak suyla konveksiyon yoluyla ısıtır.
+ent-RMCRadiatorRed = radyatör
+    .desc = Bir radyatör. Odayı sıcak suyla konveksiyon yoluyla ısıtır. Bunun kırmızı bir kolu var.
+ent-RMCSpaceHeater = alan ısıtıcı
+    .desc = Elektrikli bir ısıtıcı. Odayı elektrikle ışınım yoluyla ısıtır.

@@ -1,0 +1,14 @@
+ent-ShuttersFrame = kepenk çerçevesi
+    .desc = Kepenk inşa etmek için bir çerçeve.
+ent-ShuttersNormal = kepenk
+    .desc = Bu kepengin arkasında ne olabileceğini düşünmek bile insanı ürpertiyor.
+ent-ShuttersNormalOpen = kepenk
+    .desc = Bu kepengin arkasında ne olabileceğini düşünmek bile insanı ürpertiyor.
+ent-ShuttersRadiation = radyasyon kepengi
+    .desc = Radyasyonu engelleyen kurşun plakalardan yapılmış, nispeten kırılgan bir kepenk takımı.
+ent-ShuttersRadiationOpen = radyasyon kepengi
+    .desc = Radyasyonu engelleyen kurşun plakalardan yapılmış, nispeten kırılgan bir kepenk takımı.
+ent-ShuttersWindow = pencere kepengi
+    .desc = Arkadaşlarının patlamasını izlemek için En İyi (TM) yer!
+ent-ShuttersWindowOpen = pencere kepengi
+    .desc = Arkadaşlarının patlamasını izlemek için En İyi (TM) yer!

@@ -1,0 +1,16 @@
+ent-ClothingBackpackBloodCultLootA = tarikatçı teçhizat paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackBloodCultLootB = tarikatçı teçhizat paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackBloodCultLootC = tarikatçı teçhizat paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackBloodCultLootD = tarikatçı teçhizat paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackBloodCultZealotLootA = tarikatçı teçhizat paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackBloodCultZealotLootB = tarikatçı teçhizat paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackBloodCultZealotLootC = tarikatçı teçhizat paketi
+    .desc = Ganimet kutusu mu? Burada mı?
+ent-ClothingBackpackBloodCultZealotLootD = tarikatçı teçhizat paketi
+    .desc = Ganimet kutusu mu? Burada mı?

@@ -119,5 +119,6 @@
     neck: ClothingNeckTieRed
     outerClothing: ClothingOuterShinoharaExecSuitJacket
     id: ExecutivePDA
+    pocket1: TradePassportIssued
     ears: ClothingHeadsetShinohara
     back: ClothingBackpackSHISatchel

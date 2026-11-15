@@ -2,6 +2,7 @@ using Content.Shared.Construction.Conditions;
 using Content.Shared.Whitelist;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Construction.Prototypes;
 
@@ -20,13 +21,25 @@ public sealed partial class ConstructionPrototype : IPrototype
     ///     Friendly name displayed in the construction GUI.
     /// </summary>
     [DataField("name")]
-    public string Name = string.Empty;
+    private string _name = string.Empty;
+
+    public string Name
+    {
+        get => ProtoLoc.Get("construction", ID, "name", _name);
+        set => _name = value;
+    }
 
     /// <summary>
     ///     "Useful" description displayed in the construction GUI.
     /// </summary>
     [DataField("description")]
-    public string Description = string.Empty;
+    private string _description = string.Empty;
+
+    public string Description
+    {
+        get => ProtoLoc.Get("construction", ID, "description", _description);
+        set => _description = value;
+    }
 
     /// <summary>
     ///     The <see cref="ConstructionGraphPrototype"/> this construction will be using.

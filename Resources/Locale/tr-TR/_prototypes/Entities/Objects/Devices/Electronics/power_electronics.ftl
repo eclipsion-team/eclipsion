@@ -1,0 +1,10 @@
+ent-APCElectronics = APC elektroniği
+    .desc = APC yapımında kullanılan devre.
+ent-SolarTrackerElectronics = güneş takipçisi elektroniği
+    .desc = Kapının iki tarafı arasındaki basınç, sıcaklık ve gaz yoğunluğu farklarını algılamak için kullanılan gelişmiş devre kartı.
+ent-WallmountGeneratorAPUElectronics = duvar tipi APU elektroniği
+    .desc = Duvar tipi bir APU yapmak için kullanılan devre.
+ent-WallmountGeneratorElectronics = duvar tipi jeneratör elektroniği
+    .desc = Duvar tipi bir jeneratör yapmak için kullanılan devre.
+ent-WallmountSubstationElectronics = duvar tipi trafo elektroniği
+    .desc = Duvar tipi bir trafo yapmak için kullanılan devre.

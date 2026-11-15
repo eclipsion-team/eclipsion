@@ -1,0 +1,12 @@
+space-villain-game-player-attack-message = {$enemyName} düşmanına {$attackAmount} hasarla saldırıyorsun!
+space-villain-game-player-heal-message = {$magicPointAmount} büyü kullanarak {$healAmount} hasar iyileştiriyorsun!
+space-villain-game-player-recharge-message = {$regainedPoints} puan geri kazanıyorsun
+space-villain-game-player-wins-message = Kazandın!
+space-villain-game-enemy-dies-message = {$enemyName} ölüyor.
+space-villain-game-player-loses-message = Kaybettin!
+space-villain-game-enemy-cheers-message = {$enemyName} sevinç çığlığı atıyor.
+space-villain-game-enemy-dies-with-player-message = {$enemyName} ölüyor, ama seni de yanında götürüyor.
+space-villain-game-enemy-throws-bomb-message = {$enemyName} bir bomba fırlatıyor ve seni {$damageReceived} hasarla patlatıyor!
+space-villain-game-enemy-steals-player-power-message = {$enemyName} gücünden {$stolenAmount} çalıyor!
+space-villain-game-enemy-heals-message = {$enemyName} {$healedAmount} can iyileşiyor!
+space-villain-game-enemy-attacks-message = {$enemyName} sana {$damageDealt} hasarla saldırıyor!

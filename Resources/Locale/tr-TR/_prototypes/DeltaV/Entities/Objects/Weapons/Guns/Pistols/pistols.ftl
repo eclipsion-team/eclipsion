@@ -1,0 +1,14 @@
+ent-WeaponPistolFlintlockCrafted = çakmaklı tabanca
+    .desc = Eski bir çakmaklı tabanca; 1800'lerin çete savaşları gibi hissettiriyor. Misket fişeği kullanır.
+ent-WeaponPistolPollock = Pollock
+    .desc = Kompakt ve seri üretim bir muharebe tabancası. 9x19mm PSTF mühimmatı kullanır.
+ent-WeaponPistolPollockNonlethalSecurity = Pollock
+    .desc = Kompakt ve seri üretim bir muharebe tabancası. 9x19mm PSTF mühimmatı kullanır. El korumasındaki seri numarası bu silahın bir NT Güvenlik Görevlisine ait olduğunu gösteriyor.
+ent-WeaponPistolPollockSecurity = Pollock
+    .desc = Kompakt ve seri üretim bir muharebe tabancası. 9x19mm PSTF mühimmatı kullanır. El korumasındaki seri numarası bu silahın bir NT Güvenlik Görevlisine ait olduğunu gösteriyor.
+ent-WeaponPistolPsiBreaker = psi-kırıcı
+    .desc = Mermer desenli kabzası olan küçük, gösterişli bir tabanca. Hiçbir taktik avantaj sağlamaz. .38 special mühimmatı kullanır.
+ent-WeaponPistolViperWood = TFCF Anaconda 9x19mm
+    .desc = Tam otomatik atış modlu, küçük, düşük güçlü bir tabanca. 9x19mm PSTF mühimmatı kullanır.
+ent-WeaponPistolViperWoodSecurity = viper
+    .desc = Hoş cilalı ahşap kabzalı, küçük, düşük güçlü bir tabanca. 9x19mm PSTF mühimmatı kullanır. El korumasındaki seri numarası bu silahın bir NT Güvenlik Görevlisine ait olduğunu gösteriyor.

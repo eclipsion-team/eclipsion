@@ -1,0 +1,16 @@
+proto-quickPhrase-AccessPhrase-group = Komuta
+proto-quickPhrase-AccessPhrase-tab = Konular
+proto-quickPhrase-EncryptionKeyPhrase-group = Komuta
+proto-quickPhrase-EncryptionKeyPhrase-tab = Konular
+proto-quickPhrase-IdCardPhrase-group = Komuta
+proto-quickPhrase-IdCardPhrase-tab = Konular
+proto-quickPhrase-ImplantPhrase-group = Komuta
+proto-quickPhrase-ImplantPhrase-tab = Konular
+proto-quickPhrase-NukeDiskPhrase-group = Komuta
+proto-quickPhrase-NukeDiskPhrase-tab = Konular
+proto-quickPhrase-PDAPhrase-group = Komuta
+proto-quickPhrase-PDAPhrase-tab = Konular
+proto-quickPhrase-PinpointerPhrase-group = Komuta
+proto-quickPhrase-PinpointerPhrase-tab = Konular
+proto-quickPhrase-StampPhrase-group = Komuta
+proto-quickPhrase-StampPhrase-tab = Konular

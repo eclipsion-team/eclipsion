@@ -1,0 +1,100 @@
+<Document>
+## EVREN BİLGİSİ
+Gözden düşmüş askerlerden ve ziyan edilemeyecek kadar deneyimli mahkûmlardan oluşan bir DSM ceza alayı, Taypan sektöründe düzenli bir devriye yürütüyor.
+Birden kütle tarayıcıları devasa bir NCWL savaş filosu imzası algılıyor. Başarısız bir devrimin son kalıntıları. Cezadan kurtulman için altın biletin.
+Talihsiz bir iletişim arızası yardım çağırmalarını engelliyor ve devrimin son korlarını söndürerek onurlarını geri kazanmaya karar veriyorlar.
+
+## HEDEF
+Her tarafın amacı, her filonun savaş gemilerinde bulunan, bundan sonra hedef olarak anılacak 3 Klonlayıcı Veritabanını yok etmektir.
+
+<Box>
+<GuideEntityEmbed Entity="UnionfallShipNodeNCWL" Caption="NCWL's Cloner Database"/>
+<GuideEntityEmbed Entity="UnionfallShipNodeDSM" Caption="DSM's Cloner Database"/>
+</Box>
+
+Onları doğrudan ve yoğun gemi ateşiyle ya da oraya bizzat gidip onlarla etkileşerek sabotaj yaparak yok edebilirsin.
+Sabotaj 10 saniye sürer ve hedefi 60 saniye içinde patlayacak şekilde ayarlar. Etkisiz hâle de getirilebilir.
+
+## DÖNÜŞÜM CEPHESİ / HAZIRLIK SÜRESİ
+
+Rauntun başında ana amiral gemin (ve düşmanınki) yok edilemez, hareket ettirilemez koruyucu bir çemberin içinde hapistir.
+Toplam 20 dakika sonra şiddetli Dönüşüm cephesi geçer ve koruyucu alan dağılır. Bu zamana kadar iki takım da bir avcı filosu ve düzenli timler oluşturmuş olmalıdır.
+
+## NE YAPMALISIN?
+
+1. Amirinle (Sancaktar Şövalye ya da Büyük Kâhya) buluş ve konuşmasını dinle.
+<Box>
+<GuideEntityEmbed Entity="ClothingHeadHatImperialBeret" Caption="look for this hat"/>
+<GuideEntityEmbed Entity="ClothingOuterHardsuitImperialCommand" Caption="and this hardsuit"/>
+</Box>
+2a. Mevcut bir gemi mürettebatına katıl ve gemilerine bin. Kenetlenmiş Raider'ları ya da Janissary'leri bulmak için bir kütle tarayıcı kullan.
+<Box>
+<GuideEntityEmbed Entity="HandHeldMassScannerEE" Caption="either use the scanner in your bag"/>
+<GuideEntityEmbed Entity="ComputerRadar" Caption="or find this console"/>
+</Box>
+
+YA DA
+
+2b. Bir otomattan gemi LPC'si al
+<Box>
+<GuideEntityEmbed Entity="NCWLConscriptShipVendory" Caption="vendor looks like this"/>
+<GuideEntityEmbed Entity="ShipVoucherUnionfallKhopesh" Caption="you want this thing"/>
+</Box>
+3. Onu bir tersane konsoluna tak
+<Box>
+<GuideEntityEmbed Entity="UnionfallClementineMothershipComputer" Caption="console looks like this"/>
+</Box>
+4. Nereye kenetlendiğini bulmak için bir kütle tarayıcı kullan
+<Box>
+<GuideEntityEmbed Entity="HandHeldMassScannerEE" Caption="either use the scanner in your bag"/>
+<GuideEntityEmbed Entity="ComputerRadar" Caption="or find this console"/>
+</Box>
+5. Konsolun kilidini açmak için kimlik kartını (PDA'nın içinde) kullan
+6. "Kenetlenme" bölümüne git ve sonraki gemiye yer açmak için kenetlenmeden ayrıl
+
+Bariyer düştüğünde emirlere uy ve filo bütünlüğünü korumak için elinden geleni yap. Bol şans.
+
+## DSM SAVAŞ GEMİSİ LİSTESİ
+
+1. DSM Laelaps (iki gemi)
+- Her durumda makul iş çıkarmak için tasarlanmış genel amaçlı savaş gemisi.
+- 1 pilot, 1 topçu ve 1 doldurucu gerektirir.
+- Ön: 2x 120mm top, 2x plazma atıcı
+- Borda: 3x "Needler" ağır otomatik silah, 1x "Jeong" sürü roketi platformu
+- Nokta Savunma: 4x "Operator" makineli taret
+- Ön silahlar uzun menzilli taciz için iyi donatılmıştır, ama yakın mesafe düellosuna pek uygun değildir
+- Yana monte otomatik silahlar ağır zırhı yok etmek için mükemmeldir. Jeong atar, gövde çöktükten sonra içeriyi yok etmek için iyidir.
+- Operator taretler ultra hafifleri yok etmek ve avcıları taciz etmek için iyi, çok yönlü silahlardır.
+
+## DSM AVCI LİSTESİ
+
+1. DSM Conquest
+- EMP silahı ve plazma atıcıya sahip ultra hafif bir enerji tacizcisi.
+- Son derece kırılgandır. Her boyuttaki gemiyi etkisiz bırakmada ve yavaş yavaş aşındırmada üstündür.
+- EMP silahı güç şebekesini emer ve elektroniği devre dışı bırakır; plazma atıcı ise hayal kırıklığı yaratan bir hasar çıkarır. Bir arkadaş getir.
+- ATMOSFER TUTMAZ!
+
+2. DSM Valor
+- "Idna" çift torpido atar ve bir plazma atıcıya sahip ultra hafif bir enerji bombardıman uçağı.
+- Son derece kırılgandır. Vur-kaç saldırılarında ya da geri çekilen gemileri bitirmede üstündür.
+- Idna torpidoları güdümlüdür ve muazzam hasar verir. Onları akıllıca kullan!
+- ATMOSFER TUTMAZ!
+
+3. DSM Ibis
+- Ana hat avcısı. Makul zırhlı. "Idna" çift torpido atar ve çift plazma atıcıyla donatılmış.
+- Yan kanatlar iyi koruma ve tampon sağlar. Ön kokpit savunmasızdır.
+- Idna torpidoları ani hasar sağlarken plazma atıcılar iyi sürekli hasar sunar.
+
+3. DSM Raider
+- Gizlilik için IFF gizleyiciye sahip, silahsız, zırhlı bir asker nakliyesi.
+- Azami hızı çok iyi. Ana kullanımı gemilere gizlice yaklaşmak, kenetlenmek ve çıkarma çatışmasında mürettebatı öldürmektir.
+- IFF gizleyici etkinleştirildiğinde imzanı Harita ekranından (sıradan bir asteroit gibi görünür) ve isim etiketini gemi ekranından gizler.
+- Ön kepenkler dışında iyi zırhlıdır. İdeal olarak vurulma.
+
+4. DSM Imparator
+- Patlayıcı 120mm top, vulcan minigun ve iki Nokta Savunma Tareti'ne sahip özel bir topçu botu.
+- Bir pilot VE bir doldurucu gerektirir. Doldurucunun NS taretlerini kontrol eden bir hedefleme konsoluna erişimi vardır.
+- Küçük, hareketli ve büyük gemileri taciz etmek için yapılmış. Bu senaryoda topu isabet ettirebildiği her gemiyi harap eder.
+- Plastitanyum zırh diğer seçeneklerden üstün savunma sunar.
+
+</Document>

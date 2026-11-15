@@ -1,0 +1,9 @@
+deployable-turret-component-activating = Konuşlanıyor...
+deployable-turret-component-deactivating = Devre dışı kalıyor...
+deployable-turret-component-activate = Etkinleştir
+deployable-turret-component-deactivate = Devre Dışı Bırak
+deployable-turret-component-access-denied = Erişim reddedildi
+deployable-turret-component-no-ammo = Silah sistemleri tükendi
+deployable-turret-component-is-broken = Taret ağır hasarlı ve onarılması gerekiyor
+deployable-turret-component-cant-access-wires = Taret aktifken bakım paneline ulaşamazsın
+station-ai-turret-is-attacking-warning = {CAPITALIZE($source)} düşman bir hedefle çatışmaya girdi.

@@ -1,0 +1,11 @@
+advertisement-magivend-1 = MagiVend ile büyüleri usulüne uygun savur!
+advertisement-magivend-2 = Kendi Houdini'n ol! MagiVend kullan!
+advertisement-magivend-3 = FJKLFJSD
+advertisement-magivend-4 = AJKFLBJAKL
+advertisement-magivend-5 = >MFW
+advertisement-magivend-6 = HONK!
+advertisement-magivend-7 = EI NATH
+advertisement-magivend-8 = İstasyonu yok et!
+advertisement-magivend-9 = Uzay-zamanı büken donanım!
+advertisement-magivend-10 = 1234 DELİLER LOL!
+advertisement-magivend-11 = NAR'SIE, YÜKSEL!!!

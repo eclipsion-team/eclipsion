@@ -1,0 +1,10 @@
+ent-InflatableDoorStack = şişme kapı
+    .desc = Etkinleştirildiğinde hızla büyük bir küp şekline genişleyen katlanmış bir zar.
+ent-InflatableDoorStack1 = şişme kapı
+    .desc = Etkinleştirildiğinde hızla büyük bir küp şekline genişleyen katlanmış bir zar.
+ent-InflatableWallStack = şişme barikat
+    .desc = Etkinleştirildiğinde hızla büyük bir küp şekline genişleyen katlanmış bir zar.
+ent-InflatableWallStack1 = şişme barikat
+    .desc = Etkinleştirildiğinde hızla büyük bir küp şekline genişleyen katlanmış bir zar.
+ent-InflatableWallStack5 = şişme barikat
+    .desc = Etkinleştirildiğinde hızla büyük bir küp şekline genişleyen katlanmış bir zar.

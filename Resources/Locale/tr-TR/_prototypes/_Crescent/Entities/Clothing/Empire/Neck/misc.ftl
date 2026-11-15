@@ -1,0 +1,14 @@
+ent-ClothingNeckCloakImperialAdjutant = yaverin omuz pelerini
+    .desc = İmparatorluk renkleriyle süslenmiş, Yaver tarafından giyilmek üzere yapılmış.
+ent-ClothingNeckCloakImperialCapelet = süslü kısa pelerin
+    .desc = İmparatorluk renkleriyle süslenmiş, İmparatorluk subayları tarafından giyilmek üzere yapılmış.
+ent-ClothingNeckCloakImperialGovernor = lord amiralin omuz pelerini
+    .desc = İmparatorluk renkleriyle süslenmiş, beratın Lord Amirali tarafından giyilmek üzere yapılmış.
+ent-ClothingNeckCloakInspector = advocati omuz pelerini
+    .desc = Advocati Kolordusu renkleriyle süslenmiş, artık kullanılmayan eski bir tasarım.
+ent-ClothingNeckImperialBow = soylu hanım fiyonku
+    .desc = Zarif bir soylu hanım fiyonku.
+ent-ClothingNeckImperialBowJeweled = mücevherli soylu hanım fiyonku
+    .desc = Mücevherlerle bezenmiş zarif bir soylu hanım fiyonku.
+ent-ClothingNeckImperialGreatcoat = deri kaput
+    .desc = Korkutucu bir duruşa sahip olanlar için yapılmış, hakiki deriden hantal bir kaput.

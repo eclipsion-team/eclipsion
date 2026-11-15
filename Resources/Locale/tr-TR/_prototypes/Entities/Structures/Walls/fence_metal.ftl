@@ -1,0 +1,10 @@
+ent-FenceMetalBroken = kırık tel örgü çit
+    .desc = Biri cansız bir nesneye gerçekten çok sinirlenmiş.
+ent-FenceMetalCorner = tel örgü çit
+    .desc = Muhtemelen çok önemli bir şeyi çevreleyen metal bir çit parçası.
+ent-FenceMetalEnd = tel örgü çit
+    .desc = Muhtemelen çok önemli bir şeyi çevreleyen metal bir çit parçası.
+ent-FenceMetalGate = tel örgü çit kapısı
+    .desc = Üzerinden atlamak yerine kapıyı kullanabilirsin--KORKAKSAN tabii.
+ent-FenceMetalStraight = tel örgü çit
+    .desc = Muhtemelen çok önemli bir şeyi çevreleyen metal bir çit parçası.

@@ -1,0 +1,9 @@
+comp-gas-mixer-ui-mixer-status = Durum:
+comp-gas-mixer-ui-status-enabled = Açık
+comp-gas-mixer-ui-status-disabled = Kapalı
+comp-gas-mixer-ui-mixer-output-pressure = Çıkış Basıncı (kPa):
+comp-gas-mixer-ui-mixer-node-primary = Ana Port:
+comp-gas-mixer-ui-mixer-node-side = Yan Port:
+comp-gas-mixer-ui-mixer-set = Ayarla
+comp-gas-mixer-ui-mixer-max = Maks
+comp-gas-mixer-ui-needs-anchor = Önce sabitle!

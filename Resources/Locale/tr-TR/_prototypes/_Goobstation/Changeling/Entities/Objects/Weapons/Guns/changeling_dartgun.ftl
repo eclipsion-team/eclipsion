@@ -1,0 +1,12 @@
+ent-ChangelingDart = organik dart
+    .desc = Kemikten oluşmuş iğne inceliğinde bir dart.
+ent-ChangelingDartBlind = kör edici organik dart
+    .desc = Kemikten oluşmuş iğne inceliğinde bir dart.
+ent-ChangelingDartCryo = kriyojenik organik dart
+    .desc = Kemikten oluşmuş iğne inceliğinde bir dart.
+ent-ChangelingDartLethargic = uyuşturucu organik dart
+    .desc = Kemikten oluşmuş iğne inceliğinde bir dart.
+ent-ChangelingDartMute = susturucu organik dart
+    .desc = Kemikten oluşmuş iğne inceliğinde bir dart.
+ent-DartGunChangeling = menzilli iğne
+    .desc = Hedeflere organik dart atabilen reaktif iğnesi.

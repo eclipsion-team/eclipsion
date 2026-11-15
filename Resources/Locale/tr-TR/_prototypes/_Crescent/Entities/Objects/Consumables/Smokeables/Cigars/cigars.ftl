@@ -1,0 +1,12 @@
+ent-CigarFreeport = Freeport purosu
+    .desc = Yüksek kaliteli tütün ve... bulunabilen başka her neyse ondan oluşan siyah bir rulo.
+ent-CigarFreeportSpent = Freeport purosu
+    .desc = Yüksek kaliteli tütün ve... bulunabilen başka her neyse ondan oluşan siyah bir rulo.
+ent-CigarNCWL = ithal Chengridz purosu
+    .desc = Elde sarılmış bir Chengridz purosu; saf yaprak ve saf statü, her nefesi çoğu insanın maaşından değerli.
+ent-CigarNCWLSpent = ithal Chengridz purosu
+    .desc = Elde sarılmış bir Chengridz purosu; saf yaprak ve saf statü, her nefesi çoğu insanın maaşından değerli.
+ent-CigarRoyal = İmparatorluk purosu
+    .desc = Taypan'ın gerçek yerlilerinin üst tabakasına yakışan bir puro.
+ent-CigarRoyalSpent = İmparatorluk purosu
+    .desc = Taypan'ın gerçek yerlilerinin üst tabakasına yakışan bir puro.

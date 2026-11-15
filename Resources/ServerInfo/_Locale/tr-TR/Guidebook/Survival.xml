@@ -1,0 +1,34 @@
+<Document>
+# Hayatta Kalma
+
+Sana zarar verecek durumlardan kaçınmak genellikle akıllıcadır, çünkü kapına nükleer ajanlar dayandığında tıbbi ekip seni ancak bir yere kadar iyileştirebilir.
+
+## Durumunu belirlemek
+PDA'nda hem gemi adı hem de geminde şu anda aktif olan mürettebatın listesi, gerekirse adını hatırlatan bir not ve vardiya için atandığın meslek bulunur; bu da durumu hızla değerlendirmeni sağlar.
+
+## Acil Tedavi
+Ciddi bir acil durumda uzun vadeli hayatta kalmanı güvenceye almak için yapabileceğin birkaç şey var:
+
+- Kritik duruma düşüyorsan acil durum kutundaki acil medipeni kullan; hiçbir şey yapamaz hâle düşmemeni sağlar. Acil medipenler yerde kritik durumda yatan insanları ayıltmak ve zehirlerle vb. başa çıkmak için sahip olduğun süreyi uzatmak için de kullanılabilir.
+<Box>
+<GuideEntityEmbed Entity="EmergencyMedipen"/>
+<GuideEntityEmbed Entity="SpaceMedipen"/>
+</Box>
+- Acil durum kutunda, uzaya savrulma durumunda daha uzun hayatta kalmana yardım edebilecek bir solunum maskesi ve oksijen tüpü bulunur. Balçık insanlardan biriysen, senin için oksijenin yerini azotun aldığını ve acil durum tüpünde bundan başlamadığını unutma.
+<Box>
+<GuideEntityEmbed Entity="ClothingMaskBreath"/>
+<GuideEntityEmbed Entity="EmergencyOxygenTankFilled"/>
+</Box>
+- Aktif olarak kan kaybediyorsan ya da sadece hazırlıklı olmak istiyorsan, kumaş eşyaları bir bıçakla ya da başka keskin bir nesneyle kesip çıkan kumaşla kanamayı durdurmak için gazlı bez yapabilirsin.
+<Box>
+<GuideEntityEmbed Entity="Gauze"/>
+<GuideEntityEmbed Entity="MaterialCloth"/>
+</Box>
+- Gerçek bir sağlık tarayıcısı yoksa, kendini incelemek ve ayrıntılı incelemeyi kullanmak hangi yaraların olduğunu anlamanın iyi bir yoludur.
+- Kör oluyorsan, bulunabiliyorsa havuç bu sorunu tedavi etmenin bir başka yoludur (körlüğü tedavi etmek için kullanılan kimya ilacı Okulin içerir).
+- İyi hazırlanmış yemekler (otomattan alınmamış pişmiş yiyecekler) genel sağlığın için çok daha iyidir ve küçük yaraların daha hızlı iyileşmesine yardım edebilir.
+- Basit yatak istirahati hastalıkların çoğunu iyileştirir ve yaraların kendi kendine kapanmasını sağlar. Bunun için en iyisi tıbbi yataklardır; steril bir yüzey ve hasarlı tüm vücut bölümleri için destek sağlarlar, ama her yatak iş görür. Oturmak bile, az da olsa yardımcı olur.
+- Bir yatakta gerçekten uyumak iyileşme hızını daha da artırır.
+- Fasulye, kırmızı et ya da başka bir şekilde proteinle dolu yemekler, ağır kan kaybından sonra vücudunun durumuna muazzam yardım eder. Yine de bir doktora gidip tedavi olman önerilir.
+
+</Document>

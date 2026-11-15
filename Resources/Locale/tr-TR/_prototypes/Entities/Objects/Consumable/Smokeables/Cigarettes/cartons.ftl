@@ -1,0 +1,10 @@
+ent-CigCartonBlack = Nomads kartonu
+    .desc = 6 paket Nomads içeren bir karton.
+ent-CigCartonBlue = AcmeCo kartonu
+    .desc = 6 paket AcmeCo içeren bir karton.
+ent-CigCartonGreen = Spessman's Smokes kartonu
+    .desc = 6 paket Spessman's Smokes içeren bir karton.
+ent-CigCartonMixed = Dan'in ıslatılmış sigaraları
+    .desc = 3 paket Dan'in ıslatılmış sigarasını içeren bir karton.
+ent-CigCartonRed = DromedaryCo kartonu
+    .desc = 6 paket Dromedaryco içeren bir karton.

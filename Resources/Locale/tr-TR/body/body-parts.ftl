@@ -1,0 +1,16 @@
+body-part-Head = baş
+body-part-Torso = gövde
+body-part-Groin = kasık
+body-part-LeftArm = sol kol
+body-part-LeftHand = sol el
+body-part-RightArm = sağ kol
+body-part-RightHand = sağ el
+body-part-LeftLeg = sol bacak
+body-part-LeftFoot = sol ayak
+body-part-RightLeg = sağ bacak
+body-part-RightFoot = sağ ayak
+body-part-Hands = eller
+body-part-Arms = kollar
+body-part-Legs = bacaklar
+body-part-Feet = ayaklar
+body-part-All = beden

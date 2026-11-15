@@ -70,7 +70,7 @@ public sealed class CMAutomatedVendorBui : BoundUserInterface
                         var hoverColor = CMAutomatedVendorPanel.DefaultBorderColor;
                         if (section.TakeAll != null || section.TakeOne != null)
                         {
-                            name = $"Mandatory: {name}";
+                            name = Loc.GetString("hrtr-vendor-mandatory", ("name", name));
                             color = Color.FromHex("#251A0C");
                             borderColor = Color.FromHex("#805300");
                             hoverColor = Color.FromHex("#805300");
@@ -78,7 +78,7 @@ public sealed class CMAutomatedVendorBui : BoundUserInterface
                         else if (entry.Recommended)
                         {
                             uiEntry.Panel.Button.Label.Text = $"★ {uiEntry.Panel.Button.Label.Text}";
-                            name = $"Recommended: {name}";
+                            name = Loc.GetString("hrtr-vendor-recommended", ("name", name));
                             color = Color.FromHex("#102919");
                             borderColor = Color.FromHex("#3A9B52");
                             hoverColor = Color.FromHex("#3A9B52");
@@ -242,7 +242,7 @@ public sealed class CMAutomatedVendorBui : BoundUserInterface
             }
         }
 
-        _window.PointsLabel.Text = anyEntryWithPoints ? $"Points Remaining: {userPoints}" : string.Empty;
+        _window.PointsLabel.Text = anyEntryWithPoints ? Loc.GetString("hrtr-vendor-points", ("points", userPoints)) : string.Empty;
     }
 
     protected override void ReceiveMessage(BoundUserInterfaceMessage message)
@@ -268,7 +268,7 @@ public sealed class CMAutomatedVendorBui : BoundUserInterface
             {
                 if (takeAll == null || !takeAll.Contains((section.TakeAll, entry.Id)))
                 {
-                    name.AddText(" (TAKE ALL)");
+                    name.AddText(Loc.GetString("hrtr-vendor-take-all"));
                     break;
                 }
             }
@@ -278,20 +278,20 @@ public sealed class CMAutomatedVendorBui : BoundUserInterface
             var takeOne = user?.TakeOne;
             if (takeOne == null || !takeOne.Contains(section.TakeOne))
             {
-                name.AddText(" (TAKE ONE)");
+                name.AddText(Loc.GetString("hrtr-vendor-take-one"));
             }
         }
         else if (section.Choices is { } choices)
         {
             if (user == null)
             {
-                name.AddText($" (CHOOSE {choices.Amount})");
+                name.AddText(Loc.GetString("hrtr-vendor-choose", ("count", choices.Amount)));
             }
             else
             {
                 var left = choices.Amount - user.Choices.GetValueOrDefault(choices.Id);
                 if (left > 0)
-                    name.AddText($" (CHOOSE {left})");
+                    name.AddText(Loc.GetString("hrtr-vendor-choose", ("count", left)));
             }
         }
 

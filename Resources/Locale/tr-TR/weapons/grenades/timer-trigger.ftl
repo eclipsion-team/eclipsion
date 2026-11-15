@@ -1,0 +1,10 @@
+verb-trigger-timer-set = {$time} Saniye
+verb-trigger-timer-set-current = {$time} Saniye (mevcut)
+verb-trigger-timer-cycle = Gecikme Süresini Değiştir
+examine-trigger-timer = Zamanlayıcı {$time} saniyeye ayarlı.
+popup-trigger-timer-set = Zamanlayıcı {$time} saniyeye ayarlandı.
+verb-start-detonation = Patlatmayı başlat
+verb-toggle-start-on-stick = Otomatik etkinleştirmeyi aç/kapat
+popup-start-on-stick-off = Cihaz artık yerleştirildiğinde otomatik olarak etkinleşmeyecek
+popup-start-on-stick-on = Cihaz artık yerleştirildiğinde otomatik olarak etkinleşecek
+trigger-activated = {THE($device)} etkinleştiriyorsun.

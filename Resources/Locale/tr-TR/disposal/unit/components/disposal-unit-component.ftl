@@ -1,0 +1,15 @@
+ui-disposal-unit-title = Atık Birimi
+ui-disposal-unit-label-state = Durum:
+ui-disposal-unit-label-pressure = Basınç:
+ui-disposal-unit-label-status = Hazır
+ui-disposal-unit-button-flush = Boşalt
+ui-disposal-unit-button-eject = İçindekileri Çıkar
+ui-disposal-unit-button-power = Güç
+disposal-flush-verb-get-data-text = Boşalt
+disposal-self-insert-verb-get-data-text = İçine atla
+disposal-eject-verb-get-data-text = İçindekileri çıkar
+disposal-unit-no-hands = Ellerin yok!
+disposal-unit-state-Ready = Hazır
+disposal-unit-state-Flushed = Basınçlandırılıyor
+disposal-unit-state-Pressurizing = Basınçlandırılıyor
+disposal-unit-being-inserted = {CAPITALIZE($user)} seni zorla bir atık bacasına sokmaya çalışıyor!

@@ -1,0 +1,11 @@
+ent-MobCivilian = sivil
+    .desc = Sefil bir sır yığını.
+ent-MobCluwne = kişi
+    .desc = Biçim değiştirmiş bir talihsiz.
+ent-MobSalvager = kurtarıcı
+ent-MobSpirate = uzay korsanı
+    .desc = Yarr!
+ent-MobSyndicateFootsoldier = Sendika piyadesi
+ent-MobSyndicateFootsoldierPilot = Sendika mekik pilotu
+ent-SalvageHumanCorpse = kimliği belirsiz ceset
+    .desc = Sanırım ölmüş.

@@ -1,0 +1,16 @@
+ent-BananiumDoor = bananyum kapı
+    .desc = Bir kapı, nereye çıkacak acaba?
+ent-GoldDoor = altın kapı
+    .desc = Bir kapı, nereye çıkacak acaba?
+ent-MetalDoor = metal kapı
+    .desc = Bir kapı, nereye çıkacak acaba?
+ent-PaperDoor = kâğıt kapı
+    .desc = Bir kapı, nereye çıkacak acaba?
+ent-PlasmaDoor = plazma kapı
+    .desc = Bir kapı, nereye çıkacak acaba?
+ent-SilverDoor = gümüş kapı
+    .desc = Bir kapı, nereye çıkacak acaba?
+ent-WebDoor = ağ kapı
+    .desc = Örümceklerin diyarına... ya da boşluğa açılmış bir odaya çıkan bir kapı.
+ent-WoodDoor = tahta kapı
+    .desc = Bir kapı, nereye çıkacak acaba?

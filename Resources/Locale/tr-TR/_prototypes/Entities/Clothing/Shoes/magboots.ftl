@@ -1,0 +1,14 @@
+ent-ActionToggleMagboots = Manyetik Botları Aç/Kapat
+    .desc = Manyetik botları açar ve kapatır.
+ent-ClothingShoesBootsMag = manyetik bot
+    .desc = Kullanıcının araca güvenle bağlı kalmasını sağlamak için genellikle araç dışı faaliyetlerde kullanılan manyetik botlar.
+ent-ClothingShoesBootsMagAdv = gelişmiş manyetik bot
+    .desc = Takanı yavaşlatmayan, son teknoloji manyetik botlar.
+ent-ClothingShoesBootsMagBlinding = göz kamaştırıcı hız manyetik botları
+    .desc = Senin gibi bir getir-götürcüye pek yakışır.
+ent-ClothingShoesBootsMagEng = mühendislik manyetik botu
+    .desc = Hızlı mühendislik müdahaleleri için daha hafif malzemelerle yapılmış pahalı manyetik botlar.
+ent-ClothingShoesBootsMagSec = ağır muharebe manyetik botu
+    .desc = Ek korumalı ve kullanışlı bir yan silah kayışı olan ağır hizmet tipi manyetik botlar.
+ent-ClothingShoesBootsMagSyndie = kan kırmızısı manyetik bot
+    .desc = Güçlü manyetik çekişi ve entegre iticileri olan, tersine mühendislikle üretilmiş manyetik botlar.

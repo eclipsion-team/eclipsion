@@ -1,0 +1,5 @@
+ent-CartridgeLightRifle = fişek (5.56x45mm)
+ent-CartridgeLightRifleIncendiary = fişek (5.56x45mm ejderha nefesi)
+ent-CartridgeLightRiflePractice = fişek (5.56x45mm kauçuk uçlu)
+ent-CartridgeLightRifleShrapnel = fişek (5.56x45mm şarapnel)
+ent-CartridgeLightRifleUranium = fişek (5.56x45mm nükleod uçlu)

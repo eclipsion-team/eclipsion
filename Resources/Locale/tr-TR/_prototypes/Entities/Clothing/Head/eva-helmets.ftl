@@ -1,0 +1,10 @@
+ent-ClothingHeadHelmetAncient = NTSRA boşluk kaskı
+    .desc = CentCom'un NTSRA şubesi tarafından tasarlanmış antika bir uzay kaskı.
+ent-ClothingHeadHelmetCosmonaut = kozmonot kaskı
+    .desc = Antika tasarım, ama gelişmiş üretim.
+ent-ClothingHeadHelmetEVA = EVA kaskı
+    .desc = Araç dışı faaliyetler için tasarlanmış eski ama altın değerinde bir kask. Güvenlik görevlilerini paranoyak yapmasıyla ünlüdür.
+ent-ClothingHeadHelmetEVALarge = EVA kaskı
+    .desc = Araç dışı faaliyetler için tasarlanmış eski ama altın değerinde bir kask.
+ent-ClothingHeadHelmetSyndicate = Sendika EVA kaskı
+    .desc = Sade, şık bir EVA kaskı. Azami mütevazı uzay belalılığı için tasarlanmış.

@@ -1,0 +1,10 @@
+ent-ClothingHeadHelmetCMMMachinist = makinistin bareti
+    .desc = Çalışan makinistler için plastik bir baret.
+ent-ClothingHeadHelmetCMMOrdnanceman = cephanecinin bareti
+    .desc = Bir mühimmat taşıyıcısı için plastik bir baret.
+ent-ClothingHeadHelmetHardsuitCMMEnsign = minuteman'ın devriye giysisi
+    .desc = Sancaktar kaskı. Bir Minuteman tasarımı.
+ent-ClothingHeadHelmetHardsuitCMMPatrol = minuteman'ın devriye giysisi
+    .desc = Kırılgan kafatasın için uzaya dayanıklı koruma. Bir Minuteman tasarımı.
+ent-ClothingHeadHelmetHardsuitMidshipman = asteğmen kaskı
+    .desc = Kırılgan kafatasın için uzaya dayanıklı koruma. Bir Minuteman tasarımı.

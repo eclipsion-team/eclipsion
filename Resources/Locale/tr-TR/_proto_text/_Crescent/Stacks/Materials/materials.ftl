@@ -1,0 +1,9 @@
+proto-stack-BananiumOreUnprocessed-name = işlenmemiş bananyum cevheri
+proto-stack-CoalUnprocessed-name = antrasit
+proto-stack-DiamondOreUnprocessed-name = doğal elmas
+proto-stack-GoldOreUnprocessed-name = doğal altın
+proto-stack-PlasmaOreUnprocessed-name = doğal foron
+proto-stack-SilverOreUnprocessed-name = arjantit
+proto-stack-SpaceQuartzUnprocessed-name = kuvars
+proto-stack-SteelOreUnprocessed-name = hematit
+proto-stack-UraniumOreUnprocessed-name = uraninit

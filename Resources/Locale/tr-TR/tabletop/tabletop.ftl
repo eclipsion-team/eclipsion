@@ -1,0 +1,11 @@
+tabletop-verb-play-game = Oyun Oyna
+tabletop-verb-dump-pieces = Taşları Boşalt
+tabletop-default-board-name = Masa Oyunu
+tabletop-error-remove-non-hologram = Yerleşik bir taşı kaldıramazsın!
+tabletop-added-piece = Tahta parlak bir şekilde ışıldıyor!
+tabletop-chess-board-name = Satranç
+tabletop-chess-flip = Çevir
+tabletop-parchis-board-name = Parchís
+tabletop-backgammon-board-name = Tavla
+tabletop-checkers-board-name = Dama
+tabletop-battlemap-board-name = Savaş Haritası

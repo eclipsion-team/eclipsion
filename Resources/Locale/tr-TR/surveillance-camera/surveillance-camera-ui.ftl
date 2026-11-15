@@ -1,0 +1,11 @@
+surveillance-camera-monitor-ui-window = Kamera monitörü
+surveillance-camera-monitor-ui-refresh-cameras = Kameraları yenile
+surveillance-camera-monitor-ui-refresh-subnets = Alt ağları yenile
+surveillance-camera-monitor-ui-disconnect = Bağlantıyı kes
+surveillance-camera-monitor-ui-status = {$status} {$address}
+surveillance-camera-monitor-ui-status-connecting = Bağlanıyor:
+surveillance-camera-monitor-ui-status-connected = Bağlı:
+surveillance-camera-monitor-ui-status-disconnected = Bağlantı kesildi
+surveillance-camera-monitor-ui-no-subnets = Alt Ağ Yok
+surveillance-camera-setup = Kurulum
+surveillance-camera-setup-ui-set = Ayarla

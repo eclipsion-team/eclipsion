@@ -37,8 +37,8 @@ public sealed partial class FactionRequirement : CharacterRequirement
         // The reason is always populated: CharacterRequirementsSystem applies Inverted itself, so
         // returning null here left inverted requirements failing with no explanation in the UI.
         reason = Inverted
-            ? $"Your faction must NOT be {FactionID}."
-            : $"Your faction must be {FactionID}.";
+            ? Loc.GetString("hrtr-req-faction-not", ("faction", FactionID))
+            : Loc.GetString("hrtr-req-faction", ("faction", FactionID));
 
         return profile.Faction == FactionID;
     }
@@ -66,7 +66,7 @@ public sealed partial class WealthRequirement : CharacterRequirement
     {
         if (profile.BankBalance > Above || profile.BankBalance < Below)
         {
-            reason = $"Your bank balance must be between {Below} and {Above} !";
+            reason = Loc.GetString("hrtr-req-bank", ("min", Below), ("max", Above));
             return false;
         }
 

@@ -1,0 +1,14 @@
+ent-BoxMagazineUniversalMagnum = 8.3×33mm Evrensel şarjör kutusu
+    .desc = 8.3×33mm şarjörlerle dolu bir kutu.
+ent-BoxMagazineUniversalMagnumPractice = 8.3×33mm Evrensel (tatbikat) şarjör kutusu
+    .desc = 8.3×33mm tatbikat şarjörleriyle dolu bir kutu.
+ent-BoxMagazineUniversalMagnumRubber = 8.3×33mm Evrensel (plastik mermi) şarjör kutusu
+    .desc = 8.3×33mm plastik mermi şarjörleriyle dolu bir kutu.
+ent-BoxRoundsAntiMateriel = 15.2x169mm mermi paketi
+    .desc = 15.2x169mm mermilerle dolu bir kutu.
+ent-BoxShellSoulbreaker = ruh kırıcı fişek kutusu
+    .desc = İsyan pompalıları için tasarlanmış, anti-psionik ruh kırıcı fişeklerle dolu bir kutu.
+ent-BoxSpeedLoaderLightRifle = {"."}30 tüfek hızlı doldurucu kutusu
+    .desc = {"."}30 tüfek hızlı doldurucularıyla dolu bir kutu.
+ent-BoxSpeedLoaderRifle = 7.62x51 USM hızlı doldurucu kutusu
+    .desc = 7.62x51 USM hızlı doldurucularıyla dolu bir kutu.

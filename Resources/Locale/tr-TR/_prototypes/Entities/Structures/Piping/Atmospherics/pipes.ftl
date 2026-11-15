@@ -1,0 +1,12 @@
+ent-GasPipeBend = pipo
+    .desc = Gaz tutar.
+ent-GasPipeBroken = kırık boru
+    .desc = Eskiden gaz tutardı.
+ent-GasPipeFourway = pipo
+    .desc = Gaz tutar.
+ent-GasPipeHalf = pipo
+    .desc = Gaz tutar.
+ent-GasPipeStraight = pipo
+    .desc = Gaz tutar.
+ent-GasPipeTJunction = pipo
+    .desc = Gaz tutar.

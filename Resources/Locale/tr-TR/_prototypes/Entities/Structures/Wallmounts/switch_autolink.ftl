@@ -1,0 +1,10 @@
+ent-SignalButtonBridge = köprü pencereleri düğmesi
+    .desc = Bir şeyi etkinleştirmek için bir düğme.
+ent-SignalButtonExt1 = dış düğme 1
+    .desc = Bir şeyi etkinleştirmek için bir düğme.
+ent-SignalButtonExt2 = dış düğme 2
+    .desc = Bir şeyi etkinleştirmek için bir düğme.
+ent-SignalButtonExt3 = dış düğme 3
+    .desc = Bir şeyi etkinleştirmek için bir düğme.
+ent-SignalButtonWindows = dış pencereler düğmesi
+    .desc = Bir şeyi etkinleştirmek için bir düğme.

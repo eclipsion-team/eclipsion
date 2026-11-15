@@ -1,0 +1,3 @@
+gift-packin-contains = Bu hediyenin içinde bir {$name} var gibi görünüyor.
+christmas-tree-got-gift = Biraz karıştırdıktan sonra üzerinde adının yazdığı bir hediye buluyorsun!
+christmas-tree-no-gift = Ağacın altında senin için bir hediye yok...

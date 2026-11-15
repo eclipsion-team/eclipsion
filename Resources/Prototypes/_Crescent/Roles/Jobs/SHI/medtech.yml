@@ -75,6 +75,7 @@
     jumpsuit: ClothingUniformJumpsuitShinoharaDoctor
     shoes: ClothingShoesBootsJack
     id: MedtechPDA
+    pocket1: TradePassportIssued
     eyes: ClothingEyesGlassesChemical
     ears: ClothingHeadsetShinohara
     gloves: ClothingHandsGlovesLatex

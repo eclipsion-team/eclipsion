@@ -1,0 +1,13 @@
+ammonia-smell = Keskin bir koku var!
+perishable-1 = [color=green]{ CAPITALIZE(POSS-ADJ($target)) } cesedi hâlâ taze görünüyor.[/color]
+perishable-2 = [color=orangered]{ CAPITALIZE(POSS-ADJ($target)) } cesedi biraz taze görünüyor.[/color]
+perishable-3 = [color=red]{ CAPITALIZE(POSS-ADJ($target)) } cesedi pek taze görünmüyor.[/color]
+perishable-1-nonmob = [color=green]{ CAPITALIZE(SUBJECT($target)) } hâlâ taze görünüyor.[/color]
+perishable-2-nonmob = [color=orangered]{ CAPITALIZE(SUBJECT($target)) } biraz taze görünüyor.[/color]
+perishable-3-nonmob = [color=red]{ CAPITALIZE(SUBJECT($target)) } pek taze görünmüyor.[/color]
+rotting-rotting = [color=orange]{ CAPITALIZE(POSS-ADJ($target)) } cesedi çürüyor![/color]
+rotting-bloated = [color=orangered]{ CAPITALIZE(POSS-ADJ($target)) } cesedi şişmiş![/color]
+rotting-extremely-bloated = [color=red]{ CAPITALIZE(POSS-ADJ($target)) } cesedi aşırı şişmiş![/color]
+rotting-rotting-nonmob = [color=orange]{ CAPITALIZE(SUBJECT($target)) } çürüyor![/color]
+rotting-bloated-nonmob = [color=orangered]{ CAPITALIZE(SUBJECT($target)) } şişmiş![/color]
+rotting-extremely-bloated-nonmob = [color=red]{ CAPITALIZE(SUBJECT($target)) } aşırı şişmiş![/color]

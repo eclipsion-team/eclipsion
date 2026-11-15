@@ -1,0 +1,16 @@
+ent-GlowstickBase = yeşil ışık çubuğu
+    .desc = Partiler ve acil durumlar için kullanışlı.
+ent-GlowstickBlue = mavi ışık çubuğu
+    .desc = Partiler ve acil durumlar için kullanışlı.
+ent-GlowstickPurple = mor ışık çubuğu
+    .desc = Partiler ve acil durumlar için kullanışlı.
+ent-GlowstickRed = kırmızı ışık çubuğu
+    .desc = Partiler ve acil durumlar için kullanışlı.
+ent-GlowstickYellow = sarı ışık çubuğu
+    .desc = Partiler ve acil durumlar için kullanışlı.
+ent-LightBehaviourTest1 = ışık darbesi testi
+ent-LightBehaviourTest2 = renk döngüsü testi
+ent-LightBehaviourTest3 = çok davranışlı ışık testi
+ent-LightBehaviourTest4 = ışık belirme testi
+ent-LightBehaviourTest5 = ışık darbe yarıçapı testi
+ent-LightBehaviourTest6 = ışık rastgele yarıçap testi

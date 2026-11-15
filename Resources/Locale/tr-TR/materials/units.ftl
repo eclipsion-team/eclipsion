@@ -1,0 +1,10 @@
+materials-unit-sheet = levha
+materials-unit-bar = külçe
+materials-unit-plank = tahta
+materials-unit-roll = rulo
+materials-unit-piece = parça
+materials-unit-bunch = demet
+materials-unit-slab = dilim
+materials-unit-web = ağ
+materials-unit-chunk = topak
+materials-unit-bill = banknot

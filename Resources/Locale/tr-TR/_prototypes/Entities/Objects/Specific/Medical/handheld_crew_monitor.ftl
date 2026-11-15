@@ -1,0 +1,12 @@
+ent-HandheldCrewMonitor = el tipi mürettebat monitörü
+    .desc = Giysi sensörlerinin durumunu gösteren el tipi bir mürettebat monitörü.
+ent-HandheldCrewMonitorEmpty = el tipi mürettebat monitörü
+    .desc = Giysi sensörlerinin durumunu gösteren el tipi bir mürettebat monitörü.
+ent-SpyCrewMonitor = casus monitörü
+    .desc = Mürettebat izleme sunucularına bağlanabilen bir casus cihazı.
+ent-SpyCrewMonitorEmpty = casus monitörü
+    .desc = Mürettebat izleme sunucularına bağlanabilen bir casus cihazı.
+ent-SyndiCrewMonitor = Sendika mürettebat monitörü
+    .desc = Mürettebat monitörünün Sendika sürümü; sunucudan bilgi yakalar.
+ent-SyndiCrewMonitorEmpty = Sendika mürettebat monitörü
+    .desc = Mürettebat monitörünün Sendika sürümü; sunucudan bilgi yakalar.

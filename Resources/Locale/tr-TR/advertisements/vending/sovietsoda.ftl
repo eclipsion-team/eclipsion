@@ -1,0 +1,9 @@
+advertisement-sovietsoda-1 = Yoldaş ve vatan için.
+advertisement-sovietsoda-2 = Bugünkü beslenme kotanı doldurdun mu?
+advertisement-sovietsoda-3 = Çok güzel!
+advertisement-sovietsoda-4 = Biz basit insanlarız, yediğimiz tek şey bu.
+advertisement-sovietsoda-5 = İnsan varsa sorun vardır. İnsan yoksa sorun da yoktur.
+advertisement-sovietsoda-6 = Günlük hayat için yeterince iyiyse bizim için de yeterince iyidir!
+thankyou-sovietsoda-1 = Afiyet olsun, yoldaş!
+thankyou-sovietsoda-2 = Şimdi işine dön.
+thankyou-sovietsoda-3 = Alacağın tek şey bu.

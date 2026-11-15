@@ -1,0 +1,11 @@
+traitor-death-match-redemption-component-interact-using-main-message = Makine vızıldıyor ve şunu gösteriyor: {$secondMessage}
+traitor-death-match-redemption-component-interact-using-no-mind-message = "KİMLİK DOĞRULAMA BAŞARISIZ (0045)"
+traitor-death-match-redemption-component-interact-using-no-user-mind-message = "KİMLİK DOĞRULAMA BAŞARISIZ (0052)"
+traitor-death-match-redemption-component-interact-using-no-pda-message = VERİLEN PDA BİR PDA DEĞİL (0058)"
+traitor-death-match-redemption-component-interact-using-no-pda-owner-message ="VERİLEN PDA'NIN SAHİBİ YOK (0064)"
+traitor-death-match-redemption-component-interact-using-pda-different-user-message = "VERİLEN PDA KULLANICIYA AİT (0070)"
+traitor-death-match-redemption-component-interact-using-no-pda-in-pocket-message = "KİMLİK KARTI CEBİNDE KULLANICI PDA'SI YOK (0083)"
+traitor-death-match-redemption-component-interact-using-tampering-detected = "KURCALAMA TESPİT EDİLDİ (0101)"
+traitor-death-match-redemption-component-interact-using-user-no-uplink-account-message = "KULLANICI PDA'SININ UPLINK HESABI YOK (0102)"
+traitor-death-match-redemption-component-interact-using-victim-no-uplink-account-message = "KULLANICI PDA'SININ UPLINK HESABI YOK (0108)"
+traitor-death-match-redemption-component-interact-using-success-message = Makine mutlu küçük bir melodi çalıyor ve şunu gösteriyor: "BAŞARILI: {$tcAmount} TC AKTARILDI"

@@ -1,5 +1,6 @@
 ﻿using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Stacks;
 
@@ -14,8 +15,14 @@ public sealed partial class StackPrototype : IPrototype
     ///     Human-readable name for this stack type e.g. "Steel"
     /// </summary>
     /// <remarks>This is a localization string ID.</remarks>
-    [DataField]
-    public string Name { get; private set; } = string.Empty;
+    [DataField("name")]
+    private string _name = string.Empty;
+
+    public string Name
+    {
+        get => ProtoLoc.Get("stack", ID, "name", _name);
+        private set => _name = value;
+    }
 
     /// <summary>
     ///     An icon that will be used to represent this stack type.

@@ -1,0 +1,2 @@
+proto-vessel-Chelubey-description = Taypan'daki Birlik filosunun eskimiş Amiral Gemisi. DONANIM: 4x Yurt Muhafızı 95mm 'Warden' Orta Füze Sistemi, 2x 330mm 'Catapult' Seyir Füzesi Platformu, 1x Yurt Muhafızı "Rook" 300mm Kuşatma Bataryası, 4x Yurt Muhafızı 90mm 'Overlord' Saldırı Bataryası, 4x Yurt Muhafızı 50mm 'Bastion' Ağır Otomatik Top KALKAN: Errant HIZ: 20 m/s
+proto-vessel-Chelubey-name = NCWL Chelubey

@@ -1,0 +1,14 @@
+oracle-demand-1 = Bir adet {$item} talep ediyorum! Nedenini sorgulama!
+oracle-demand-2 = Bilgi karşılığında bana bir adet {$item} getirmelisin!
+oracle-demand-3 = Bir adet {$item} karşılığında sana ilahi bir armağan bahşedeceğim!
+oracle-demand-4 = Lütfumdan tek bir damla bile almak istiyorsan bana bir adet {$item} getir!
+oracle-demand-5 = Cahil değilsen bana bir adet {$item} getirirsin!
+oracle-demand-6 = Arkonların senden bir isteği var: bir adet {$item}!
+oracle-demand-7 = Daha yüksek bir varoluş hâline yükselmek, gnosise ulaşmak için zavallı cismani bedenleriniz bana bir adet {$item} getirmeli!
+oracle-demand-8 = İlahi ışık kıvılcımının o kapta geçirdiği süreyi uzatmak istiyorsan bana bir adet {$item} getirmelisin!
+oracle-demand-9 = Bana bir adet {$item} getirin ya da cehaletinizde debelenin, solucanlar!
+oracle-demand-10 = Bu sahte varoluşun peçesini delmek istiyorsan bana bir adet {$item} getirmelisin!
+oracle-demand-11 = Bana bir adet {$item} getirmezsen, bu maddi cehennemde gireceğin bir sonraki kabın işkence ettiğiniz o maymunlardan biri olmasını sağlarım!
+oracle-demand-12 = Bir adet {$item}, ilahiliğe giden yolda bir adım.
+oracle-current-item = Şu an istenen eşya: {$item}
+oracle-previous-item = Son istenen eşya, hâlâ kabul ediliyor: {$item}

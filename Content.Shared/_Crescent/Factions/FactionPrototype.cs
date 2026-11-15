@@ -2,6 +2,7 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 using Robust.Shared.Utility;
 using System.ComponentModel.DataAnnotations;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Roles;
 
@@ -10,12 +11,24 @@ public sealed partial class FactionPrototype : IPrototype
 {
     [IdDataField] public string ID { get; private set; } = default!;
 
-    [DataField("name", required: true)] public string Name = default!;
+    [DataField("name", required: true)] private string _name = default!;
+
+    public string Name
+    {
+        get => ProtoLoc.Get("faction", ID, "name", _name);
+        set => _name = value;
+    }
 
     /// <summary>
     ///     Used to add certain conditions to the faction like spawn restrictions. Text is red.
     /// </summary>
-    [DataField("descriptionPrefix")] public string DescriptionPrefix = default!;
+    [DataField("descriptionPrefix")] private string _descriptionPrefix = default!;
+
+    public string DescriptionPrefix
+    {
+        get => ProtoLoc.Get("faction", ID, "descriptionPrefix", _descriptionPrefix);
+        set => _descriptionPrefix = value;
+    }
 
     /// <summary>
     ///     Used to set the color of the faction button. Default is dark gray.
@@ -29,7 +42,13 @@ public sealed partial class FactionPrototype : IPrototype
     /// </summary>
     [DataField("uiAccent")] public Color? UiAccent;
 
-    [DataField("description", required: true)] public string Description = default!;
+    [DataField("description", required: true)] private string _description = default!;
+
+    public string Description
+    {
+        get => ProtoLoc.Get("faction", ID, "description", _description);
+        set => _description = value;
+    }
 
     [DataField("icon", required: true)] public SpriteSpecifier Icon = SpriteSpecifier.Invalid;
 

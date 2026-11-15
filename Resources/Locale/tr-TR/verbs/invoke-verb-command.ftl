@@ -1,0 +1,9 @@
+invoke-verb-command-description = Oyuncu varlığıyla bir varlık üzerinde verilen adda bir fiili çağırır
+invoke-verb-command-help = invokeverb <playerUid | "self"> <targetUid> <verbName | "interaction" | "activation" | "alternative">
+invoke-verb-command-invalid-args = invokeverb 2 argüman alır.
+invoke-verb-command-invalid-player-uid = Oyuncu uid'i ayrıştırılamadı ya da "self" verilmedi.
+invoke-verb-command-invalid-target-uid = Hedef uid ayrıştırılamadı.
+invoke-verb-command-invalid-player-entity = Verilen oyuncu uid'i geçerli bir varlığa karşılık gelmiyor.
+invoke-verb-command-invalid-target-entity = Verilen hedef uid geçerli bir varlığa karşılık gelmiyor.
+invoke-verb-command-success = '{ $verb }' fiili, kullanıcı { $player } olarak { $target } üzerinde çağrıldı.
+invoke-verb-command-verb-not-found = { $target } üzerinde { $verb } fiili bulunamadı.

@@ -1,0 +1,16 @@
+ent-WardrobeBlackFilled = siyah gardırop
+    .desc = Şık siyah kıyafetlerle dolu bir gardırop.
+ent-WardrobeBlueFilled = mavi gardırop
+    .desc = Şık mavi kıyafetlerle dolu bir gardırop.
+ent-WardrobeGreenFilled = yeşil gardırop
+    .desc = Şık yeşil kıyafetlerle dolu bir gardırop.
+ent-WardrobeGreyFilled = gri gardırop
+    .desc = Bir gri kıyafet seliyle dolu bir gardırop.
+ent-WardrobeMixedFilled = karışık gardırop
+    .desc = Rengârenk kıyafetlerin karışımıyla dolu bir gardırop.
+ent-WardrobePinkFilled = pembe gardırop
+    .desc = Muhteşem pembe kıyafetlerle dolu bir gardırop.
+ent-WardrobeWhiteFilled = beyaz gardırop
+    .desc = Şık beyaz kıyafetlerle dolu bir gardırop.
+ent-WardrobeYellowFilled = sarı gardırop
+    .desc = Şık sarı kıyafetlerle dolu bir gardırop.

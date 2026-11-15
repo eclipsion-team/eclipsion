@@ -1,0 +1,10 @@
+ent-HeadVox = vox kafası
+ent-LeftArmVox = sol vox kolu
+ent-LeftFootVox = sol vox ayağı
+ent-LeftHandVox = sol vox eli
+ent-LeftLegVox = sol vox bacağı
+ent-RightArmVox = sağ vox kolu
+ent-RightFootVox = sağ vox ayağı
+ent-RightHandVox = sağ vox eli
+ent-RightLegVox = sağ vox bacağı
+ent-TorsoVox = vox gövdesi

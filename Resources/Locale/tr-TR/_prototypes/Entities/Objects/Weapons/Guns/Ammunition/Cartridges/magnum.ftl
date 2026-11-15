@@ -1,0 +1,7 @@
+ent-CartridgeMagnum = fişek (.327)
+ent-CartridgeMagnumAP = fişek (.327 zırh delici)
+ent-CartridgeMagnumIncendiary = fişek (.327 yakıcı)
+ent-CartridgeMagnumPractice = fişek (.327 tatbikat)
+ent-CartridgeMagnumRubber = fişek (.327 plastik mermi)
+ent-CartridgeMagnumShrapnel = fişek (.327 şarapnel)
+ent-CartridgeMagnumUranium = fişek (.327 uranyum)

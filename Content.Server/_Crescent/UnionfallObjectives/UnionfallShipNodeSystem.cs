@@ -149,14 +149,14 @@ public sealed class UnionfallShipNodeSystem : EntitySystem
         {
             component.IsBeingCaptured = true;
             _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallPointCapture"), Filter.Broadcast(),
-                "A " + component.OwningFaction + " cloner database has been rigged to explode! It will detonate in " + float.Round(component.CurrentCaptureProgress).ToString() + " seconds.");
+                Loc.GetString("hrtr-unionfall-cloner-rigged", ("faction", component.OwningFaction ?? string.Empty), ("seconds", float.Round(component.CurrentCaptureProgress).ToString())));
         }
         else if (component.OwningFaction == faction)
         {
             component.IsBeingCaptured = false;
             component.CurrentCaptureProgress = component.TimeToCapture;
             _announcer.SendAnnouncement(_announcer.GetAnnouncementId("unionfallPointCapture"), Filter.Broadcast(),
-                "The " + component.OwningFaction + " cloner database has been defused.");
+                Loc.GetString("hrtr-unionfall-cloner-defused", ("faction", component.OwningFaction ?? string.Empty)));
         }
     }
 
@@ -179,8 +179,8 @@ public sealed class UnionfallShipNodeSystem : EntitySystem
 
             isRoundEnding = true;
             _announcer.SendAnnouncement(_announcer.GetAnnouncementId("Fallback"), Filter.Broadcast(),
-                loser + " has lost all of their warships and cloner databases. They are doomed to a slow death in Taypan.");
-            _gameTicker.EndRound("All of " + loser + "'s cloner databases have been destroyed. ROUND OVER");
+                Loc.GetString("hrtr-unionfall-faction-lost", ("faction", loser ?? string.Empty)));
+            _gameTicker.EndRound(Loc.GetString("hrtr-unionfall-round-over", ("faction", loser ?? string.Empty)));
             capturepoint.CurrentCaptureProgress = 999999;
             // An admin may restart by hand during the countdown; the timer must not then restart the next round too.
             var roundId = _gameTicker.RoundId;
@@ -193,7 +193,7 @@ public sealed class UnionfallShipNodeSystem : EntitySystem
         else
         {
             _announcer.SendAnnouncement(_announcer.GetAnnouncementId("Fallback"), Filter.Broadcast(),
-                "A " + capturepoint.OwningFaction + " cloner database has been destroyed! | REMAINING FOR DSM: " + dsm + " | REMAINING FOR NCWL: " + ncwl);
+                Loc.GetString("hrtr-unionfall-cloner-destroyed", ("faction", capturepoint.OwningFaction ?? string.Empty), ("dsm", dsm), ("ncwl", ncwl)));
         }
     }
 }

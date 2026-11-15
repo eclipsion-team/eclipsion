@@ -3,6 +3,7 @@ using System.Numerics;
 using Content.Server._Crescent.NpcSquad;
 using Content.Server._Crescent.Territory;
 using Content.Shared._Crescent.HullrotFaction;
+using Content.Shared._Crescent.NpcSquad;
 using Content.Shared._Crescent.Territory;
 using Content.Shared.CaptureFlag;
 using Content.Shared.Damage;
@@ -181,6 +182,10 @@ public sealed class TerritoryIndependentTest
             Assert.That(squad.IsEnemy(merc, attacker), Is.True, "A mercenary let its hirer be attacked.");
             Assert.That(squad.IsEnemy(merc, bystander), Is.False,
                 "Pointing someone out set a mercenary on more than that one person.");
+
+            var iff = server.System<NpcIffSystem>();
+            Assert.That(iff.ShouldPassThrough(merc, bystander), Is.True, "A mercenary's round hit someone standing in the way.");
+            Assert.That(iff.ShouldPassThrough(merc, pointed), Is.False, "A mercenary's round went through who it was set on.");
         });
 
         await pair.CleanReturnAsync();

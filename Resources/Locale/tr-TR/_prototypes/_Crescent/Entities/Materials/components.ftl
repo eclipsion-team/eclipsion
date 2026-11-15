@@ -1,0 +1,12 @@
+ent-StarshipElectronics = mekik elektroniği
+    .desc = Çeşitli elektronik parçalar; narin ve karmaşık.
+ent-StarshipElectronics1 = mekik elektroniği
+    .desc = Çeşitli elektronik parçalar; narin ve karmaşık.
+ent-StarshipEngineComponents = mekik motor bileşenleri
+    .desc = Karışık minerallerden ya da onarılmış hurdadan üretilmiş çeşitli motor bileşenleri.
+ent-StarshipEngineComponents1 = mekik motor bileşenleri
+    .desc = Karışık minerallerden ya da onarılmış hurdadan üretilmiş çeşitli motor bileşenleri.
+ent-StarshipHull = mekik gövde parçaları
+    .desc = Mekikler için yığılmış, ayıklanmış gövde kaplaması. Güçlü bir titreşimli plastaçelik alaşımı.
+ent-StarshipHull1 = mekik gövde parçaları
+    .desc = Mekikler için yığılmış, ayıklanmış gövde kaplaması. Güçlü bir titreşimli plastaçelik alaşımı.

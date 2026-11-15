@@ -1,0 +1,14 @@
+proto-rank-RatRankKnightJunior-name = Şövalye
+proto-rank-RatRankKnightJunior-prefix = Sir
+proto-rank-RatRankKnightLead-name = Şövalye Büyük Üstadı
+proto-rank-RatRankKnightLead-prefix = Yüce Şövalye
+proto-rank-RatRankKnightMiddle-name = Sancaktar Şövalye
+proto-rank-RatRankKnightMiddle-prefix = Sire
+proto-rank-RatRankKnightSenior-name = Şövalye Üstadı
+proto-rank-RatRankKnightSenior-prefix = Üstat Şövalye
+proto-rank-RatRankTemplarJunior-name = İnfazcı
+proto-rank-RatRankTemplarJunior-prefix = İnfazcı
+proto-rank-RatRankTemplarMiddle-name = Praetor
+proto-rank-RatRankTemplarMiddle-prefix = Praetor
+proto-rank-RatRankTemplarSenior-name = Ordinatör
+proto-rank-RatRankTemplarSenior-prefix = Ordinatör

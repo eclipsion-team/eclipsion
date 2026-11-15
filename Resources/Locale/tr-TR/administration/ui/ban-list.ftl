@@ -1,0 +1,17 @@
+ban-list-bans = Yasaklar
+ban-list-role-bans = Rol Yasakları
+ban-list-header-ids = Kimlikler
+ban-list-header-reason = Neden
+ban-list-header-role = Rol
+ban-list-header-time = Yasak zamanı
+ban-list-header-expires = Bitiş
+ban-list-header-banning-admin = Yasaklayan yönetici
+ban-list-title = {$player} için yasaklar
+ban-list-view = Görüntüle
+ban-list-id = Kimlik: {$id}
+ban-list-ip = IP: {$ip}
+ban-list-hwid = HWID: {$hwid}
+ban-list-guid = GUID: {$guid}
+ban-list-permanent = KALICI
+ban-list-unbanned = Yasak kaldırıldı: {$date}
+ban-list-unbanned-by = Kaldıran: {$unbanner}

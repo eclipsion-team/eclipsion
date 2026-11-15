@@ -1,0 +1,14 @@
+ent-AAAHardpointFixed = Silah Yuvası Sabit/Evrensel
+ent-AAAHardpointFixedLarge = Silah Yuvası Sabit/Büyük
+ent-AAAHardpointFixedMedium = Silah Yuvası Sabit/Orta
+ent-AAAHardpointFixedSmall = Silah Yuvası Sabit/Küçük
+ent-AAAHardpointLargeBallistic = Silah Yuvası Büyük/Balistik
+ent-AAAHardpointLargeEnergy = Silah Yuvası Büyük/Enerji
+ent-AAAHardpointLargeMissile = Silah Yuvası Büyük/Füze
+ent-AAAHardpointLargeUniversal = Silah Yuvası Büyük/Evrensel
+ent-AAAHardpointMediumBallistic = Silah Yuvası Orta/Balistik
+ent-AAAHardpointMediumEnergy = Silah Yuvası Orta/Enerji
+ent-AAAHardpointSmallBallistic = Silah Yuvası Küçük/Balistik
+ent-AAAHardpointSmallEnergy = Silah Yuvası Küçük/Enerji
+ent-AAAHardpointSmallMissile = Silah Yuvası Küçük/Füze
+ent-AAAardpointMediumMissile = Silah Yuvası Orta/Füze

@@ -1,0 +1,10 @@
+cmd-changestocksprice-desc = Bir şirketin hisse fiyatını belirtilen sayıya değiştirir.
+cmd-changestocksprice-help = changestockprice <Şirket indeksi> <Yeni fiyat> [İstasyon UID]
+cmd-changestocksprice-invalid-company = Komut çalıştırılamadı! Geçersiz şirket indeksi ya da yeni fiyat izin verilen sınırı aşıyor.
+cmd-changestocksprice-invalid-station = Belirtilen istasyon için borsa bulunamadı
+cmd-changestocksprice-no-stations = Borsası olan istasyon bulunamadı
+cmd-addstockscompany-desc = Borsaya yeni bir şirket ekler.
+cmd-addstockscompany-help = addstockscompany <Görünen ad> <Taban fiyat> [İstasyon UID]
+cmd-addstockscompany-failure = Şirket borsaya eklenemedi.
+cmd-addstockscompany-invalid-station = Belirtilen istasyon için borsa bulunamadı
+cmd-addstockscompany-no-stations = Borsası olan istasyon bulunamadı

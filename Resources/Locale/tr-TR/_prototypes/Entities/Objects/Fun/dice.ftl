@@ -1,0 +1,14 @@
+ent-PercentileDie = yüzdelik zar
+    .desc = On yüzlü bir zar. d100 atışları için golf topundan daha iyi çalışır.
+ent-d10Dice = d10
+    .desc = On yüzlü bir zar. Yüzdeler için kullanışlı.
+ent-d12Dice = d12
+    .desc = On iki yüzlü bir zar. Üzerinde bir ihmal havası var.
+ent-d20Dice = d20
+    .desc = Yirmi yüzlü bir zar. Oyun yöneticisine fırlatmak için tercih edilen zar.
+ent-d4Dice = d4
+    .desc = Dört yüzlü bir zar. İneklerin çivi tuzağı.
+ent-d6Dice = d6
+    .desc = Altı yüzlü bir zar. Basit ve iş görür.
+ent-d8Dice = d8
+    .desc = Sekiz yüzlü bir zar. Kendini... şanslı hissettiriyor.

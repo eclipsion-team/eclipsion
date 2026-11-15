@@ -1,0 +1,6 @@
+ent-CartridgeHeavyRifle = fişek (12.7×99mm USM)
+ent-MagazineBoxHeavyRifle = mühimmat kutusu (12.7x99mm USM)
+ent-MagazineHeavyRifle = 16'lık ağır şarjör (12.7×99mm USM)
+ent-MagazineHeavyRifleBoxmag = 50'lik kutu şarjör (12.7x99mm USM)
+ent-MagazineSmallHeavyRifle = 6'lık ağır şarjör (12.7×99mm USM)
+ent-SpeedLoader127x99 = hızlı doldurucu (12.7x99mm USM)

@@ -1,0 +1,16 @@
+ent-SignDirectionalCB1 = kargo bölmesi bir tabelası
+    .desc = Kargo bölmesi birin hangi yönde olduğunu gösteren bir yön tabelası.
+ent-SignDirectionalCB2 = kargo bölmesi iki tabelası
+    .desc = Kargo bölmesi ikinin hangi yönde olduğunu gösteren bir yön tabelası.
+ent-SignDirectionalCB3 = kargo bölmesi üç tabelası
+    .desc = Kargo bölmesi üçün hangi yönde olduğunu gösteren bir yön tabelası.
+ent-SignDirectionalCB4 = kargo bölmesi dört tabelası
+    .desc = Kargo bölmesi dördün hangi yönde olduğunu gösteren bir yön tabelası.
+ent-SignDirectionalNFSD = nfsd karakolu tabelası
+    .desc = Bir NFSD karakolunun hangi yönde olduğunu gösteren bir yön tabelası.
+ent-SignDirectionalShop = dükkânlar tabelası
+    .desc = Dükkânların hangi yönde olduğunu gösteren bir yön tabelası.
+ent-SignDirectionalSr = it tabelası
+    .desc = İstasyon temsilcisinin ofisinin hangi yönde olduğunu gösteren bir yön tabelası.
+ent-SignDirectionalVending = otomatlar tabelası
+    .desc = Otomatların hangi yönde olduğunu gösteren bir yön tabelası.

@@ -1,0 +1,16 @@
+ent-BulletMagnum = mermi (.327)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletMagnumAP = mermi (.327 zırh delici)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletMagnumIncendiary = mermi (.327 yakıcı)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletMagnumPractice = mermi (.327 tatbikat)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletMagnumRubber = mermi (.327 plastik mermi)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletMagnumShrapnel = mermi (.327 şarapnel)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletMagnumShrapnelSpread = mermi (.327 şarapnel)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletMagnumUranium = mermi (.327 ZD-SU)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!

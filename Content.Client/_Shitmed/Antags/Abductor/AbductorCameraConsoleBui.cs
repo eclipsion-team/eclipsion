@@ -38,7 +38,7 @@ public sealed class AbductorCameraConsoleBui : BoundUserInterface
         if (_window != null) return;
         _window = new AbductorCameraConsoleWindow();
         _window.OnClose += Close;
-        _window.Title = "Intercepted cameras.";
+        _window.Title = Loc.GetString("hrtr-abductor-cameras");
 
         _window.StationsButton.OnPressed += _ =>
         {

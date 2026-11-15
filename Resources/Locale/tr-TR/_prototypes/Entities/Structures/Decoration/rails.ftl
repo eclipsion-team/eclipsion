@@ -1,0 +1,9 @@
+ent-Rails = demiryolu
+ent-RailsJunctionLeftBottom = demiryolu
+ent-RailsJunctionLeftTop = demiryolu
+ent-RailsJunctionRightBottom = demiryolu
+ent-RailsJunctionRightTop = demiryolu
+ent-RailsTurnNE = demiryolu
+ent-RailsTurnNW = demiryolu
+ent-RailsTurnSE = demiryolu
+ent-RailsTurnWS = demiryolu

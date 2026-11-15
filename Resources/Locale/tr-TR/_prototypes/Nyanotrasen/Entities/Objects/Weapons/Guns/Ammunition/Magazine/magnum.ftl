@@ -1,0 +1,7 @@
+ent-MagazineUniversalMagnum = mk 32 'Universal' şarjör (8.3×33mm)
+ent-MagazineUniversalMagnumEmpty = mk 32 'Universal' şarjör (8.3×33mm herhangi)
+ent-MagazineUniversalMagnumIncendiary = mk 32 'Universal' şarjör (8.3×33mm yakıcı)
+ent-MagazineUniversalMagnumPractice = mk 32 'Universal' şarjör (8.3×33mm tatbikat)
+ent-MagazineUniversalMagnumRubber = mk 32 'Universal' şarjör (8.3×33mm plastik mermi)
+ent-MagazineUniversalMagnumShrapnel = mk 32 'Universal' şarjör (8.3×33mm şarapnel)
+ent-MagazineUniversalMagnumUranium = mk 32 'Universal' şarjör (8.3×33mm uranyum)

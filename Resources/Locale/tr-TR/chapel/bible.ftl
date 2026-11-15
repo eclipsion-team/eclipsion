@@ -1,0 +1,15 @@
+bible-heal-success-self = {THE($target)} kişisine {THE($bible)} ile vuruyorsun ve yaraları kutsal bir ışık parlamasıyla kapanıyor!
+bible-heal-success-others = {CAPITALIZE(THE($user))}, {THE($target)} kişisine {THE($bible)} ile vuruyor ve yaraları kutsal bir ışık parlamasıyla kapanıyor!
+bible-heal-success-none-self = {THE($target)} kişisine {THE($bible)} ile vuruyorsun, ama iyileştirebileceğin bir yarası yok!
+bible-heal-success-none-others = {CAPITALIZE(THE($user))}, {THE($target)} kişisine {THE($bible)} ile vuruyor!
+bible-heal-fail-self = {THE($target)} kişisine {THE($bible)} ile vuruyorsun; acınası bir pat sesiyle iniyor ve onu sersemletiyor!
+bible-heal-fail-others = {CAPITALIZE(THE($user))}, {THE($target)} kişisine {THE($bible)} ile vuruyor; acınası bir pat sesiyle iniyor ve onu sersemletiyor!
+bible-sizzle = Kitap ellerinde cızırdıyor!
+bible-summon-verb = Hizmetkâr ruh çağır
+bible-summon-verb-desc = Sana yardım edecek ve bir ruh içine yerleştiğinde insan benzeri zekâ kazanacak bir hizmetkâr ruh çağır.
+bible-summon-requested = Gönüllü bir ruh ortaya çıktığında hizmetkâr ruhun gelecek.
+bible-summon-respawn-ready = {CAPITALIZE(THE($book))} ruhani güçle dalgalanıyor. Sakini yeniden evinde.
+necro-heal-success-self = {THE($target)} kişisine {THE($bible)} ile vuruyorsun ve eti eriyerek çarpılıyor!
+necro-heal-success-others = {CAPITALIZE(THE($user))}, {THE($target)} kişisine {THE($bible)} ile vuruyor ve eti eriyerek çarpılıyor!
+necro-heal-fail-self = {THE($target)} kişisine {THE($bible)} ile vuruyorsun; acınası bir pat sesiyle iniyor ve onu cezalandıramıyor.
+necro-heal-fail-others = {CAPITALIZE(THE($user))}, {THE($target)} kişisine {THE($bible)} ile vuruyor; acınası bir pat sesiyle iniyor ve onu cezalandıramıyor.

@@ -1,0 +1,10 @@
+ent-Sink = lavabo
+    .desc = Musluklar mümkün olan en yüksek torkla sıkılmış ama hâlâ damlattığı biliniyor.
+ent-SinkEmpty = lavabo
+    .desc = Musluklar mümkün olan en yüksek torkla sıkılmış ama hâlâ damlattığı biliniyor.
+ent-SinkStemless = lavabo
+    .desc = Musluklar mümkün olan en yüksek torkla sıkılmış ama hâlâ damlattığı biliniyor.
+ent-SinkStemlessWater = lavabo
+    .desc = Musluklar mümkün olan en yüksek torkla sıkılmış ama hâlâ damlattığı biliniyor.
+ent-SinkWide = geniş lavabo
+    .desc = Musluklar mümkün olan en yüksek torkla sıkılmış ama hâlâ damlattığı biliniyor.

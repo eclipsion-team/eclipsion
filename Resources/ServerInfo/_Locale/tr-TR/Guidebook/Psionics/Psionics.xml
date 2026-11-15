@@ -1,0 +1,58 @@
+<Document>
+# Psionik
+
+[color=#a4885c]Psionik[/color], birkaç bilinçli türde görülen nadir, ölçülebilir bir nörolojik olgudur. Dönüşüm'den kaynaklanmaz: Crescent dışında da kayıtlı psionlar vardır ve bilinen en eski vakalar sektöre yerleşilmesinden öncesine dayanır.
+
+Modern araştırmacılar olguyu [color=#a4885c]noetik rezonans[/color] üzerinden açıklar, ama hiçbir hizbin eksiksiz bir kuramı yoktur. Bilimsel, ruhani ve pratik yorumlar, hiçbiri psioniğin nihayetinde ne olduğunu kanıtlamadan faydalı teknikler üretebilir.
+
+## Güç ölçeği
+
+- [color=#a4885c]Potentia[/color] ham psionik potansiyeli ölçer.
+- [color=#ff4500]Yükseltme (kα)[/color] yansıtılan gücü ölçer.
+- [color=#87cefa]Sönümleme (kδ)[/color] denetimi, zapt etmeyi ve kontrolsüz taşmaya direnci ölçer.
+
+Güç kullanmak yerel Işıltı'ya katkıda bulunur. Daha yüksek Yükseltme genellikle daha güçlü etkiler ve daha fazla Işıltı üretirken, Sönümleme taşmayı azaltır. Psionlar kendiliğinden süper silah değildir: eğitim, tıbbi gözetim, sıradan takım arkadaşları ve koruma yine önemlidir; olgun karşı önlemler yetenekli bir hedefi yalıtabilir, bastırabilir, uyuşturabilir, tüketebilir ya da öldürebilir.
+
+## Psionik potansiyel
+
+Bir büyücü özelliğine sahip karakterlerin bir psionik yetenek ağacı vardır. Çoğu, psionik seviye 1'de ve bir gelişim puanıyla başlar. Ağacı incelemek ve bir güç açmak için [bold]Psionik Gelişim[/bold] eylemini kullan. Aktif bir güç açmak eylem çubuğuna kendi düğmesini ekler.
+
+Gizli Psişikler altı ana disiplinin tümünü inceleyebilir: Ateş, Peçe, Yaşam, Zihin, Kinetik ve Savunma. Açtıkları ilk kök kalıcı ana disiplinleri olur ve diğer beşini kilitler. Uzman özellikleri yalnızca ilişkili disiplinlerini gösterir. Sonraki her düğüm, bir önceki düğümü, listelenen psionik seviyeyi ve bir gelişim puanını gerektirir.
+
+[color=#a4885c]Tekrarlama[/color] ayrı bir ileri daldır ve ana disiplin değildir, yani birini seçmek onu kilitlemez. İlk düğümü psionik seviye 2 gerektirir ve dal Durağanlık Alanı, Yeniden Dokuma ve Tekrarlama Darbesi olarak ilerler.
+
+Doğallar, doğuştan telepatik bir sese sahip nadir bireylerdir. Her psionik varlığın telepatisi yoktur ve insan gibi görünen bir ses kimliğin kanıtı değildir.
+
+Telepati bir mesaja [bold]=[/bold] işaretiyle başlanarak kullanılır. Kullanıcının canlı ve bilinçli olması gerekir, ama sıradan dilsizlik buna engel olmaz. Telepatik mesajlar anonimdir, bu yüzden onlara dikkatle güven.
+
+## Psionik gelişim
+
+Potentia bir sonraki psionik seviyeye doğru ilerlemeyi ölçer. İlk hassasiyet, bazı güçlü halüsinojenler ve noetik olaylar Potentia kazandırabilir. Eşiği aşmak gereken Potentia'yı harcar, psionik seviyeyi bir artırır ve bir gelişim puanı verir; rastgele bir güç seçmez.
+
+Sonraki Seviye Eşiği = Temel Güç Maliyeti × 2^(mevcut psionik seviye - 1)
+
+Standart seviye 1 bir psion için ardışık eşikler 100, 200, 400 ve 800 Potentia'dır. Bir Psiko-Tarihçi Telepati ile, harcanmamış puan olmadan ve 75'lik daha düşük bir temel maliyetle başlar; bu da Zihin disiplininde daha hızlı ilerlemeyi sağlar. Gelişim tıbben asla önemsiz değildir; nöbetler, istikrarsızlık, istenmeyen ilgi ve hizip denetimi akla yatkın sonuçlardır.
+
+## Hiziplerin yaklaşımları
+
+- [bold]İlahi Sol Mandası.[/bold] Sorular Hanedanı, gözetimli hizmet için faydalı psionları kayda alır, değerlendirir, lisanslar ve izler.
+- [bold]İşçi Sendikası ve NCWL.[/bold] Psionlar eğitimli kadrolara ve tıbbi gözetime girer. Devrimci doktrin yetenekli bir insanı özel mülk gibi görmeyi reddeder, ama konuşlandırmayı yine askerî otorite denetler.
+- [bold]Shinohara Heavy Industries.[/bold] Psionlar; sözleşmeleri, risk sınıflandırmaları, tıbbi dosyaları ve piyasa değeri olan nadir uzmanlardır.
+- [bold]TFCF.[/bold] GSC muharebe ve çıkarma uzmanlarını kullanır; Interdyne klinik desteği üstlenir; Cyberdawn istihbarat ve karşı önlemler geliştirir; SAW faydalı yetenekleri kurtarma ve gemi işlerinde kullanır.
+- [bold]Taypani-Atyria Paktı.[/bold] Arabet, Crescent'in en köklü resmî psionik geleneğini korur; yetenekli insanlar ise dört ailenin hepsinde görülür.
+- [bold]Gliess Santo.[/bold] Yetenek bir silah gibi düzenlenir: ona sahip olmak tek başına suç değildir, ama yasal bir sebep olmadan zararlı kullanmak suçtur.
+- [bold]Aziz'in Milisleri.[/bold] Milis psionları sahaya sürmek yerine avlar; hükûmet lisanslarını da kurumsal sözleşmeleri de reddeder.
+
+## Noetik varlıklar
+
+Epistemik gelenekler, tekrar eden noetik tezahürler için [color=#a4885c]Sophia[/color] ve [color=#a4885c]Kâhin[/color] gibi adlar kullanır. Araştırmacılar, psionlar ve inananlar bunların bağımsız varlıklar mı, arayüzler mi, kolektif yansımalar mı yoksa başka bir şey mi olduğu konusunda anlaşamaz. Gözlemlenebilir oyun etkileri bu tartışmayı çözmez.
+
+<Box>
+<GuideEntityEmbed Entity="SophicScribe" Caption="a manifestation called Sophia"/>
+<GuideEntityEmbed Entity="Oracle" Caption="a manifestation called Oracle"/>
+</Box>
+
+## Psionik karşıtı uygulama
+
+Bastırma olgun bir alandır. Özel mühimmat, ilaçlar, kısıtlayıcılar, sensör teknikleri, sıfırlayıcı özellikler ya da ekipman ve eğitimli karşı-psionik personel, yetenekli bir hedefin avantajını azaltır. En güvenilir karşılık birleşik silahlardır: yeteneği tanımla, ihtiyaç duyduğu koşulları engelle ve hedef kısıtlıyken sıradan güç uygula.
+</Document>

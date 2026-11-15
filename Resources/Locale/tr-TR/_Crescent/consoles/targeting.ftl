@@ -1,0 +1,11 @@
+targeting-rejection-shuttle-console = Bunu ve bir mekik konsolunu aynı anda kullanamazsın.
+targeting-console-window-title = HEDEFLEME KONSOLU
+targeting-console-panel-fire-control = ATEŞ KONTROLÜ
+targeting-console-panel-ammo = MÜHİMMAT
+targeting-console-panel-groups = GRUPLAR
+targeting-console-status = GRUP { $group } // TOPLAR { $cannons } // MÜHİMMAT { $ammo }/{ $capacity } // KALKAN { $shield }
+targeting-console-status-no-group = ---
+targeting-console-status-shield-none = ---
+targeting-console-status-shield-down = KAPALI { $time }sn
+targeting-console-status-shield-up = %{ $percent }
+targeting-console-alert-dry = ! MÜHİMMAT YOK !

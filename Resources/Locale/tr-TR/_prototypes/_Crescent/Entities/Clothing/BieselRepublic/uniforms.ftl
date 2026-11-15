@@ -1,0 +1,10 @@
+ent-ClothingUniformJumpsuitTCAFArmsman = TCAF Er üniforması
+    .desc = Tau-Ceti Silahlı Kuvvetleri'nin mevcut ve eski piyadelerinin giydiği bir üniforma
+ent-ClothingUniformJumpsuitTCFLLegate = TCFL Legate üniforması
+    .desc = Tau-Ceti Yabancı Lejyonu'nun subaylarının giydiği bir üniforma
+ent-ClothingUniformJumpsuitTCFLPilot = TCFL pilot üniforması
+    .desc = Tau-Ceti Yabancı Lejyonu'nun mevcut ve eski pilotlarının giydiği bir üniforma
+ent-ClothingUniformJumpsuitTCFLSentinel = TCFL Nöbetçi üniforması
+    .desc = Tau-Ceti Yabancı Lejyonu'nun astsubaylarının giydiği bir üniforma
+ent-ClothingUniformJumpsuitTCFLVolunteer = TCFL gönüllü üniforması
+    .desc = Tau-Ceti Yabancı Lejyonu'nun erlerinin giydiği bir üniforma. Irk, tür ya da inanç fark etmeksizin herkesi kabul eden tamamen gönüllü bir hizmet olarak TCFL'nin her üyesi bu seviyeden başlar.

@@ -37,8 +37,7 @@ public sealed class KsInstrumentPanel : Control
 
     public KsInstrumentPanel()
     {
-        _titleFont = IoCManager.Resolve<IResourceCache>()
-            .GetFont(KsInstrumentSheetlet.FontPath, KsInstrumentSheetlet.FontSizeBody);
+        _titleFont = KsInstrumentSheetlet.GetFont(IoCManager.Resolve<IResourceCache>(), KsInstrumentSheetlet.FontSizeBody);
     }
 
     protected override Vector2 MeasureOverride(Vector2 availableSize)

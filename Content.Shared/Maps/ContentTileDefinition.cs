@@ -9,6 +9,7 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Array;
 using Robust.Shared.Serialization;
 using Robust.Shared.Utility;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Maps
 {
@@ -31,7 +32,13 @@ namespace Content.Shared.Maps
         public ushort TileId { get; private set; }
 
         [DataField("name")]
-        public string Name { get; private set; } = "";
+        private string _name = "";
+
+        public string Name
+        {
+            get => ProtoLoc.Get("tile", ID, "name", _name);
+            private set => _name = value;
+        }
         [DataField("sprite")] public ResPath? Sprite { get; private set; }
         /* SPCR/MLGTASTICa 2025
          The base name of the DecalPrototypes for directionals.

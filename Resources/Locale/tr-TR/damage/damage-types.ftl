@@ -1,0 +1,14 @@
+damage-type-asphyxiation = Boğulma
+damage-type-bloodloss = Kan Kaybı
+damage-type-blunt = Künt
+damage-type-cellular = Hücresel
+damage-type-caustic = Aşındırıcı
+damage-type-cold = Soğuk
+damage-type-heat = Isı
+damage-type-piercing = Delici
+damage-type-poison = Zehir
+damage-type-radiation = Radyasyon
+damage-type-shock = Şok
+damage-type-slash = Kesik
+damage-type-structural = Yapısal
+damage-type-holy = Kutsal

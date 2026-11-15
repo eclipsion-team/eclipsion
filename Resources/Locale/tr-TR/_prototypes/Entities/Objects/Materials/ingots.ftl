@@ -1,0 +1,12 @@
+ent-IngotGold = altın külçe
+    .desc = Nanotrasen logosu damgalı ağır bir metal külçe.
+ent-IngotGold1 = altın külçe
+    .desc = Nanotrasen logosu damgalı ağır bir metal külçe.
+ent-IngotSilver = gümüş külçe
+    .desc = Nanotrasen logosu damgalı ağır bir metal külçe.
+ent-IngotSilver1 = gümüş külçe
+    .desc = Nanotrasen logosu damgalı ağır bir metal külçe.
+ent-IngotTungsten = tungsten-karbür külçe
+    .desc = Nanotrasen logosu damgalı ağır bir metal külçe.
+ent-IngotTungsten1 = tungsten-karbür külçe
+    .desc = Nanotrasen logosu damgalı ağır bir metal külçe.

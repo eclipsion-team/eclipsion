@@ -1,0 +1,13 @@
+advertisement-lawdrobe-1 = İTİRAZ EDİYORUM! Hukukun üstünlüğünü kendin için al!
+advertisement-lawdrobe-2 = Senin kurallarına uyana kadar güvenliğin başının etini ye!
+advertisement-lawdrobe-3 = Yeni bir dava mı geldi? Git onları hapisten çıkar!
+advertisement-lawdrobe-4 = Günde bir donut güvenliği uzak tutar!
+advertisement-lawdrobe-5 = Kimse yasaların üstünde değildir!
+advertisement-lawdrobe-6 = Hayır memur bey, aramaya rıza göstermiyorum!
+advertisement-lawdrobe-7 = Uzay uyuşturucusu enjekte etmek iz bırakmaz!
+advertisement-lawdrobe-8 = Siz ya da bir yakınınız Nanotrasen yüzünden zarar mı gördü? Ne yazık!
+thankyou-lawdrobe-1 = O kıyafetle her davayı kazanabilirsin!
+thankyou-lawdrobe-2 = Müvekkiline de bir tane al!
+thankyou-lawdrobe-3 = Kazan ya da kaybet, her iki durumda da paranı alırsın!
+thankyou-lawdrobe-4 = Unutma: Ancak yakalanırsan yasa dışıdır!
+thankyou-lawdrobe-5 = İTİRAZ EDİYORUM! O kıyafet mahkeme için fazla havalı!

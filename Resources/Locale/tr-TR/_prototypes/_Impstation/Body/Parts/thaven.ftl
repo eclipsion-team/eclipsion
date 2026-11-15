@@ -1,0 +1,10 @@
+ent-HeadThaven = thaven kafası
+ent-LeftArmThaven = sol thaven kolu
+ent-LeftFootThaven = sol thaven ayağı
+ent-LeftHandThaven = sol thaven eli
+ent-LeftLegThaven = sol thaven bacağı
+ent-RightArmThaven = sağ thaven kolu
+ent-RightFootThaven = sağ thaven ayağı
+ent-RightHandThaven = sağ thaven eli
+ent-RightLegThaven = sağ thaven bacağı
+ent-TorsoThaven = thaven gövdesi

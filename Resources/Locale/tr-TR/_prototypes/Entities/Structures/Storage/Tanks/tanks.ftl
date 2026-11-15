@@ -1,0 +1,16 @@
+ent-GenericTank = depolama tankı
+    .desc = Bir sıvı depolama tankı.
+ent-WaterCooler = su sebili
+    .desc = Durup vakit öldürmek için iyi bir yer gibi görünüyor. Yanında kâğıt bardak stoğu var.
+ent-WaterTank = su tankı
+    .desc = Bir su tankı. Yüksek miktarda su depolamak için kullanılır.
+ent-WaterTankFull = su tankı
+    .desc = Bir su tankı. Yüksek miktarda su depolamak için kullanılır.
+ent-WaterTankHighCapacity = yüksek kapasiteli su tankı
+    .desc = Devasa miktarda su tutmak için yapılmış yüksek basınçlı bir su tankı.
+ent-WeldingFuelTank = yakıt tankı
+    .desc = Bir yakıt tankı. Yüksek miktarda yakıt depolamak için kullanılır.
+ent-WeldingFuelTankFull = yakıt tankı
+    .desc = Bir yakıt tankı. Yüksek miktarda yakıt depolamak için kullanılır.
+ent-WeldingFuelTankHighCapacity = yüksek kapasiteli yakıt tankı
+    .desc = Devasa miktarda kaynak yakıtı tutmak için yapılmış yüksek basınçlı bir yakıt tankı.

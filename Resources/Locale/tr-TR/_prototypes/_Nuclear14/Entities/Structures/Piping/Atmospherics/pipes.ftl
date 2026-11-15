@@ -1,0 +1,10 @@
+ent-N14GasPipeBend = pipo
+    .desc = Gaz tutar.
+ent-N14GasPipeEnd = pipo
+    .desc = Gaz tutar.
+ent-N14GasPipeFourway = pipo
+    .desc = Gaz tutar.
+ent-N14GasPipeStraight = pipo
+    .desc = Gaz tutar.
+ent-N14GasPipeTJunction = pipo
+    .desc = Gaz tutar.

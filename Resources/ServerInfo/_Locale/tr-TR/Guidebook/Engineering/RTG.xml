@@ -1,0 +1,20 @@
+<Document>
+  # Radyoizotop Termoelektrik Jeneratörü (RTG)
+
+  <Box>
+    <GuideEntityEmbed Entity="GeneratorRTG" Caption="RTG" />
+  </Box>
+
+  Radyoizotop Termoelektrik Jeneratörü (RTG) ile güç üretmek, güneş panelleriyle güç üretmeye benzer.
+  RTG'ler yalnızca [color=#a4885c]10kW[/color] güç sağlar, ama bunu bedavaya ve tüm raunt boyunca sağlarlar.
+  Kısacası bir RTG'yi güç şebekene bağlarsan sana [color=#a4885c]bedava güç[/color] verir.
+  Ancak bunlara yalnızca kurtarma ekibinin bir seferde bulmasıyla ulaşılabilir. Bir tane getirirlerse onlara teşekkür etmeyi unutma!
+
+  <Box>
+    <GuideEntityEmbed Entity="GeneratorRTGDamaged" Caption="Hasarlı RTG" />
+  </Box>
+  Bazen RTG'ler hasarlı çıkar.
+  Hasarlı RTG'ler normal olanlar gibi davranır, ama [color=yellow]radyoaktiftirler[/color].
+  Bu daha tehlikeli oldukları anlamına gelir; ama işin iyi tarafı, o radyasyonu daha fazla güce dönüştürmek için yanlarına radyasyon toplayıcılar koyabilirsin.
+  RTG(ler)i koyacak güvenli bir yer bulabildiğin sürece, güç yine bedava olduğundan bu genellikle daha değerlidir.
+</Document>

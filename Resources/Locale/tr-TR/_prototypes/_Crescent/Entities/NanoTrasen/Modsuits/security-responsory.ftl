@@ -1,0 +1,12 @@
+ent-ClothingModsuitBootsResponsorySecurity = Güvenlik Müdahale mod giysisi botları
+    .desc = Güvenlik Müdahale mod giysisi için son teknoloji bir çift manyetik bot. Giysiye güç verildiği sürece takanı yavaşlatmazlar.
+ent-ClothingModsuitChestplateResponsorySecurity = Güvenlik Müdahale mod giysisi göğüslüğü
+    .desc = NanoTrasen tarafından Güvenlik Müdahale Mod giysisi için tasarlanmış son teknoloji bir göğüslük. Ekipman yükünü azaltmak için güçlü servolar içerir.
+ent-ClothingModsuitGauntletsResponsorySecurity = Güvenlik Müdahale mod giysisi zırh eldivenleri
+    .desc = Güvenlik Müdahale mod giysisi için yapılmış bir çift zırh eldiveni.
+ent-ClothingModsuitHelmetResponsorySecurity = Güvenlik Müdahale mod giysisi kaskı
+    .desc = NanoTrasen tarafından Güvenlik Müdahale mod giysisi için tasarlanmış son teknoloji bir kask. Dahili HUD içerir.
+ent-ClothingModsuitResponsorySecurity = Güvenlik Müdahale mod giysisi kontrolü
+    .desc = Bir Güvenlik Müdahale mod giysisinin ana kontrolcüsü.
+ent-SuitStorageResponsorySecurity = giysi saklama ünitesi
+    .desc = Uzay giysilerini saklamak için yapılmış süslü, yüksek teknolojili bir saklama ünitesi.

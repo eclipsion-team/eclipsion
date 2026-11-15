@@ -1,0 +1,15 @@
+<Document>
+  # Atyrialılar
+
+  <Box>
+    <GuideEntityEmbed Entity="MobMoth" Caption=""/>
+  </Box>
+
+  Pamuk, kumaş ve kıyafet yiyebilirler, ama başkalarının "yenebilir" sayacağı yiyeceklerin neredeyse hiçbirini yiyemezler. İnsanlardan biraz daha düşük sıcaklık aralığını tercih ederler.
+  Böcek Kanları normal kan gibi Demir'den metabolize edilemez.
+
+  Kanatları, istasyonda yerçekimi yoksa onlara daha iyi ivmelenme sağlar, ama uzayda süzülürken ekipman olmadan yine de hareket edemezler.
+
+  [color=#1e90ff]%30 daha az Soğuk hasarı[/color] ama [color=#ffa500]%30 daha fazla Sıcak hasarı alırlar ve daha kolay alev alırlar[/color].
+
+</Document>

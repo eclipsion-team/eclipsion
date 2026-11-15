@@ -1,0 +1,12 @@
+ent-ClothingModsuitBootsResponsoryMedical = Tıbbi Müdahale mod giysisi botları
+    .desc = Tıbbi Müdahale mod giysisi için son teknoloji bir çift manyetik bot. Giysiye güç verildiği sürece takanı yavaşlatmazlar.
+ent-ClothingModsuitChestplateResponsoryMedical = Tıbbi Müdahale mod giysisi göğüslüğü
+    .desc = NanoTrasen tarafından Tıbbi Müdahale Mod giysisi için tasarlanmış son teknoloji bir göğüslük. Ekipman yükünü azaltmak için güçlü servolar içerir.
+ent-ClothingModsuitGauntletsResponsoryMedical = Tıbbi Müdahale mod giysisi zırh eldivenleri
+    .desc = Tıbbi Müdahale mod giysisi için yapılmış bir çift zırh eldiveni.
+ent-ClothingModsuitHelmetResponsoryMedical = Tıbbi Müdahale mod giysisi kaskı
+    .desc = NanoTrasen tarafından Tıbbi Müdahale mod giysisi için tasarlanmış son teknoloji bir kask. Dahili HUD içerir.
+ent-ClothingModsuitResponsoryMedical = Tıbbi Müdahale mod giysisi kontrolü
+    .desc = Bir Tıbbi Müdahale mod giysisinin ana kontrolcüsü.
+ent-SuitStorageResponsoryMedical = giysi saklama ünitesi
+    .desc = Uzay giysilerini saklamak için yapılmış süslü, yüksek teknolojili bir saklama ünitesi.

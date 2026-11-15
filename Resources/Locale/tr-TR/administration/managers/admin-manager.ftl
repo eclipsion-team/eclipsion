@@ -1,0 +1,13 @@
+admin-manager-self-de-admin-message = {$exAdminName} kendi yöneticiliğini bıraktı.
+admin-manager-self-re-admin-message = {$newAdminName} yöneticiliğini geri aldı.
+admin-manager-became-normal-player-message = Artık normal bir oyuncusun.
+admin-manager-became-admin-message = Artık bir yöneticisin.
+admin-manager-no-longer-admin-message = Artık yönetici değilsin.
+admin-manager-admin-permissions-updated-message = Yönetici izinlerin güncellendi.
+admin-manager-admin-logout-message = Yönetici çıkışı: {$name}
+admin-manager-admin-login-message = Yönetici girişi: {$name}
+admin-manager-admin-data-host-title = Sunucu Sahibi
+admin-manager-stealthed-message = Artık gizli bir yöneticisin.
+admin-manager-unstealthed-message = Artık gizli değilsin.
+admin-manager-self-enable-stealth = {$stealthAdminName} artık gizli.
+admin-manager-self-disable-stealth = {$exStealthAdminName} artık gizli değil.

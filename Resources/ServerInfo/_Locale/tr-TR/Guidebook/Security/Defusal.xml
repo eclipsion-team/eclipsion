@@ -1,0 +1,73 @@
+<Document>
+  # Büyük Bomba İmhası
+  Demek büyük bir bomba buldun ve bipliyor. Bu bombaların infilak etmesi uzun sürer ve gövdede büyük bir delik açarlar. Sadece okumaya devam et, kimse patlamayacak.
+
+  ## Teçhizat
+  İmha için iki temel alete ihtiyacın var, ancak kabloları tanımlama açısından bir çok amaçlı alet son derece faydalıdır.
+  <Box>
+    <GuideEntityEmbed Entity="Wirecutter"/>
+    <GuideEntityEmbed Entity="Screwdriver"/>
+    <GuideEntityEmbed Entity="Multitool"/>
+  </Box>
+
+  Koruyucu ekipman olarak bir [color=yellow]bomba giysisi[/color] ya da başka herhangi bir koruyucu ekipman paramparça olmamana yardım edebilir.
+  <Box>
+    <GuideEntityEmbed Entity="ClothingHeadHelmetBombSuit"/>
+    <GuideEntityEmbed Entity="ClothingOuterSuitBomb"/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitRd"/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitAtmos"/>
+  </Box>
+
+  ## Sert bombalar
+  İmha ederken karşılaşacağın iki yaygın bomba türü aşağıda listelenmiştir. Bir eğitim bombası gövdeye yalnızca küçük hasar verir ve genellikle seni öldürmez. Ancak bir Sendika bombası gövdede büyük bir delik açar ve koruyucu teçhizat giymiyorsan seni paramparça eder.
+  <Box>
+    <GuideEntityEmbed Entity="SyndicateBomb"/>
+    <GuideEntityEmbed Entity="TrainingBomb"/>
+  </Box>
+
+  ## Kurma
+  Bir bombayı kurmak için ya [color=yellow]sağ tıklayıp[/color] [color=yellow]Geri sayımı başlat[/color]'a tıklayabilir ya da bombaya [color=yellow]alt-tık[/color] yapabilirsin. Biplemeye başlar.
+
+  ## Süre
+  Bir bombanın en az 90, en fazla 300 olmak üzere sınırlı bir süresi vardır. İlerle kablosu kesilmediyse süreyi bombayı inceleyerek görebilirsin. Süre sıfıra ulaştığında bomba infilak eder.
+
+  ## Cıvatalar
+  Varsayılan olarak bir bomba kurulduğunda kendini yere cıvatalar. Cıvataları devre dışı bırakmak için BOLT kablosunu bulup kesmelisin; ardından onu İngiliz anahtarıyla sökebilir ve uzaya fırlatabilirsin.
+
+  ## Kablolar
+  Bir bombayı imha etmek için kablolarına erişmelisin. Erişim panelini açmak için bir [color=yellow]tornavida[/color] kullanabilirsin. İçinde pek çok türde kablo bulacaksın. Standart bir Sendika bombasında yaklaşık [color=yellow]10 kablo[/color] vardır; 3'ü sahte kablodur, [color=red]3'ü infilaka yol açar[/color], bahsedilmeyen geri kalanlar ise aşağıda (BOOM kablolarıyla birlikte) bulunabilir. Her kabloyla 3 işlem yapabilirsin. Şunları yapabilirsin:
+  - Bir çok amaçlı aletle [color=yellow]kabloya darbe ver[/color]; bu çoğu kabloyu güvenle tanımlamana yardım edebilir.
+  - Bir tel kesiciyle [color=red]kabloyu kes[/color]; bu çeşitli etkileri tetikleyebilir, sebepsiz kesme konusunda temkinli ol!
+  - Bir tel kesiciyle [color=green]kabloyu onar[/color]; bomba tek kullanımlık değilse bu bazı işlevlerini geri getirebilir.
+
+  Şimdi kablo türlerine geçelim.
+
+  ## Kablo Türleri
+  [color=#a4885c]Etkinleştirme Kablosu (LIVE)[/color]
+  - [color=yellow]Kabloya darbe ver[/color]: Kabloya darbe vermek kablonun ötmesine ve bombanın 30 saniye gecikmesine yol açar.
+  - [color=red]Kabloyu kes[/color]: Kabloyu kesmek bomba aktifse onu imha eder, değilse sayacı başlatır.
+  - [color=green]Kabloyu onar[/color]: Hiçbir şey.
+
+  [color=#a4885c]İlerle Kablosu (PRCD)[/color]
+  - [color=yellow]Kabloya darbe ver[/color]: Kabloya darbe vermek süreyi 15 saniye ileri alır.
+  - [color=red]Kabloyu kes[/color]: Kabloyu kesmek incelemede süre göstergesini devre dışı bırakır.
+  - [color=green]Kabloyu onar[/color]: Hiçbir şey.
+
+  [color=#a4885c]Gecikme Kablosu (DLAY)[/color]
+  - [color=yellow]Kabloya darbe ver[/color]: Gecikme kablosuna darbe vermek bombayı 30 saniye geciktirir.
+  - [color=red]Kabloyu kes[/color]: Hiçbir şey.
+  - [color=green]Kabloyu onar[/color]: Hiçbir şey.
+
+  [color=#a4885c]Patlama Kablosu (BOOM)[/color]
+  - [color=yellow]Kabloya darbe ver[/color]: [color=red]Bomba kuruluysa patlar![/color]
+  - [color=red]Kabloyu kes[/color]: [color=red]Bomba kuruluysa patlar![/color] Değilse bombayı devre dışı bırakır.
+  - [color=green]Kabloyu onar[/color]: Daha önce devre dışı bırakıldıysa bombayı yeniden etkinleştirir.
+
+  [color=#a4885c]Cıvata Kablosu (BOLT)[/color]
+  - [color=yellow]Kabloya darbe ver[/color]: Kabloya darbe vermek cıvataların dönmesine yol açar.
+  - [color=red]Kabloyu kes[/color]: Kabloyu kesmek cıvataları devre dışı bırakır, onu uzaya fırlat!
+  - [color=green]Kabloyu onar[/color]: Kabloyu onarmak cıvataları yeniden etkinleştirir.
+
+  [color=#a4885c]Sahte Kablo[/color]
+  - Sahte kablolar hiçbir şey yapmaz. Onlara serbestçe darbe verebilir, kesebilir ve onarabilirsin; bombayı hiç etkilemezler.
+</Document>

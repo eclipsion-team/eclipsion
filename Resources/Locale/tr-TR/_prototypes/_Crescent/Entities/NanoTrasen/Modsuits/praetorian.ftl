@@ -1,0 +1,12 @@
+ent-ClothingModsuitBootsPraetorian = Praetorian mod giysisi botları
+    .desc = Praetorian mod giysisi için son teknoloji bir çift manyetik bot. Giysiye güç verildiği sürece takanı yavaşlatmazlar.
+ent-ClothingModsuitChestplatePraetorian = Praetorian mod giysisi göğüslüğü
+    .desc = NanoTrasen tarafından Praetorian Mod giysisi için tasarlanmış son teknoloji bir göğüslük. Ekipman yükünü azaltmak için güçlü servolar içerir.
+ent-ClothingModsuitGauntletsPraetorian = Praetorian mod giysisi zırh eldivenleri
+    .desc = Praetorian mod giysisi için yapılmış bir çift zırh eldiveni.
+ent-ClothingModsuitHelmetPraetorian = Praetorian mod giysisi kaskı
+    .desc = NanoTrasen tarafından Praetorian mod giysisi için tasarlanmış son teknoloji bir kask.
+ent-ClothingModsuitPraetorian = Praetorian mod giysisi kontrolü
+    .desc = Bir Praetorian mod giysisinin ana kontrolcüsü.
+ent-SuitStoragePraetorian = giysi saklama ünitesi
+    .desc = Uzay giysilerini saklamak için yapılmış süslü, yüksek teknolojili bir saklama ünitesi.

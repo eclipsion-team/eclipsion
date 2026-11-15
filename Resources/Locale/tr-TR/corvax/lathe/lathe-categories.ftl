@@ -1,0 +1,10 @@
+lathe-category-reports = Raporlar
+lathe-category-statements = Beyanlar
+lathe-category-inquiries-and-appeals = Sorgular ve itirazlar
+lathe-category-complaints = Şikâyetler
+lathe-category-permissions = İzinler
+lathe-category-orders-and-instructions = Emirler ve talimatlar
+lathe-category-orders = Emirler
+lathe-category-evidence = Deliller
+lathe-category-conclusions-and-decisions = Sonuçlar ve kararlar
+lathe-category-error = Hata

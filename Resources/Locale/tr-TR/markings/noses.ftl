@@ -1,0 +1,10 @@
+marking-HumanNoseSchnozz = Koca Burun
+marking-HumanNoseSchnozz-schnozz = Burun
+marking-HumanNoseNubby = Küt Burun
+marking-HumanNoseNubby-nubby = Burun
+marking-HumanNoseDroop = Sarkık Burun
+marking-HumanNoseDroop-droop = Burun
+marking-HumanNoseBlob = Yumru Burun
+marking-HumanNoseBlob-blob = Burun
+marking-HumanNoseUppie = Kalkık Burun
+marking-HumanNoseUppie-uppie = Burun

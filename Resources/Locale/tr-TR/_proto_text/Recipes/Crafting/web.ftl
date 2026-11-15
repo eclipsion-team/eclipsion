@@ -1,0 +1,14 @@
+proto-construction-ClothingOuterWinterWeb-description = Şaşırtıcı derecede sıcak ve dayanıklı.
+proto-construction-ClothingOuterWinterWeb-name = ağ kış kabanı
+proto-construction-ClothingShoesBootsWinterWeb-description = Sıkı dokunmuş ağ soğuğa karşı korumalı
+proto-construction-ClothingShoesBootsWinterWeb-name = ağ kış botu
+proto-construction-ClothingUniformJumpskirtWeb-description = En azından bir şey.
+proto-construction-ClothingUniformJumpskirtWeb-name = ağ etekli tulumu
+proto-construction-ClothingUniformJumpsuitWeb-description = En azından bir şey.
+proto-construction-ClothingUniformJumpsuitWeb-name = ağ tulumu
+proto-construction-SilkWovenCloth-description = Garip bir şekilde tıpkı kumaş gibi hissettiriyor.
+proto-construction-SilkWovenCloth-name = dokuma ipek kumaş
+proto-construction-TileWeb-description = Güzel ve pürüzsüz.
+proto-construction-TileWeb-name = ağ karosu
+proto-construction-WebShield-description = Birkaç darbeyi kaldıracak kadar kalın ama ısıyı muhtemelen kaldıramaz.
+proto-construction-WebShield-name = ağ kalkan

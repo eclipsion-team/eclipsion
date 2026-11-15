@@ -549,6 +549,7 @@ public sealed class PersistentPoiProductionSystem : EntitySystem
         {
             Machine = GetNetEntity(uid),
             Name = Name(uid),
+            Prototype = MetaData(uid).EntityPrototype is { } proto && proto.Name == Name(uid) ? proto.ID : null,
             Enabled = machine.Enabled,
             Status = machine.Status,
             Power = machine.PowerRatio,

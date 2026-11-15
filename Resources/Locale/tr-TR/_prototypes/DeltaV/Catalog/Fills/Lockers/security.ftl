@@ -1,0 +1,12 @@
+ent-GunSafeAdjutantShotgun = adjutant kasası
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-GunSafeEnergyGun = enerji silahı kasası
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-GunSafeEnergyGunMini = minyatür enerji silahı kasası
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-GunSafePistolUniversal = mk32 kasası
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-GunSafeSniperGrand = mark 1 tüfek kasası
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-GunSafeVulcanRifle = vulcan kasası
+    .desc = Standart bir Nanotrasen saklama ünitesi.

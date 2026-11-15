@@ -1,0 +1,9 @@
+advertisement-nutrimax-1 = Bitkileri severiz!
+advertisement-nutrimax-2 = Biraz istemez misin?
+advertisement-nutrimax-3 = Gelmiş geçmiş en yeşil parmaklar.
+advertisement-nutrimax-4 = Büyük bitkileri severiz.
+advertisement-nutrimax-5 = Yumuşak toprak...
+advertisement-nutrimax-6 = Artık kova dahil!
+advertisement-nutrimax-7 = Bitki ne kadar büyükse o kadar iyi!
+thankyou-nutrimax-1 = Ekmeye başla!
+thankyou-nutrimax-2 = Biraz toprakla oyna!

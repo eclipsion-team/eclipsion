@@ -56,13 +56,13 @@ public sealed partial class GuidebookWindow : FancyWindow, ILinkClickHandler
         EntryContainer.Visible = true;
         SearchBar.Text = "";
         EntryContainer.RemoveAllChildren();
-        using var file = _resourceManager.ContentFileReadText(entry.Text);
+        using var file = _resourceManager.ContentFileReadText(GuideLocalization.Localize(entry.Text));
 
         SearchContainer.Visible = entry.FilterEnabled;
 
         if (!_parsingMan.TryAddMarkup(EntryContainer, file.ReadToEnd()))
         {
-            EntryContainer.AddChild(new Label() { Text = "ERROR: Failed to parse document." });
+            EntryContainer.AddChild(new Label() { Text = Loc.GetString("hrtr-guidebook-parse-error") });
             Logger.GetSawmill("guidebook.window").Error($"Failed to parse contents of guide document {entry.Id}.");
         }
     }

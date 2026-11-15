@@ -1,0 +1,14 @@
+ent-Dart = dart
+    .desc = dart oynamak için hafif fırlatma oku. Göze gelmesin!
+ent-DartBlue = dart
+    .desc = dart oynamak için hafif fırlatma oku. Göze gelmesin!
+ent-DartPurple = dart
+    .desc = dart oynamak için hafif fırlatma oku. Göze gelmesin!
+ent-DartYellow = dart
+    .desc = dart oynamak için hafif fırlatma oku. Göze gelmesin!
+ent-HypoDart = dart
+    .desc = dart oynamak için hafif fırlatma oku. Göze gelmesin!
+ent-HypoDartBox = hipodart kutusu
+    .desc = Bir hipodart içeren küçük bir kutu. Ambalaj açılınca parçalanır, geride hiçbir delil kalmaz.
+ent-TargetDarts = dart tahtası
+    .desc = Dart oynamak için bir hedef.

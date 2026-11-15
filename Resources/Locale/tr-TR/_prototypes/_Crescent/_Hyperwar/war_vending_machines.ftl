@@ -1,0 +1,16 @@
+ent-DSMConscriptAmmoVendory = DSM artık teçhizat otomatı
+    .desc = Silahların için mühimmat. Sadece kötülerini basar.
+ent-DSMConscriptGearVendory = DSM artık ekipman otomatı
+    .desc = Giymen için çeşitli kostümler.
+ent-DSMConscriptShipVendory = DSM artık LPC otomatı
+    .desc = Kadim filo artıkları, artık içinde öleceğin tabutlar. Uzay aracını almak için bir LPC'yi tersane konsoluna tak.
+ent-DSMConscriptWarVendory = DSM er savaş otomatı
+    .desc = Fıçının dibini alıyorsun. Bol şans.
+ent-NCWLConscriptAmmoVendory = NCWL artık teçhizat otomatı
+    .desc = Silahların için yiyecek. Devrim için ateş.
+ent-NCWLConscriptGearVendory = NCWL artık ekipman otomatı
+    .desc = Boşluk için uzay giysileri, kalp için zırh.
+ent-NCWLConscriptShipVendory = NCWL artık LPC otomatı
+    .desc = Bir yangını tutuşturan kıvılcımlar. Uzay aracını almak için bir LPC'yi tersane konsoluna tak.
+ent-NCWLConscriptWarVendory = NCWL er savaş otomatı
+    .desc = Fıçının dibini alıyorsun. Bol şans.

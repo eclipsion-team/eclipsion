@@ -1,0 +1,8 @@
+marking-ZetaEMWhiskers = Bıyık (E.M. Bıyıkları)
+marking-ZetaSpiderWhiskers = Bıyık (Örümcek Bıyıkları)
+marking-ZetaTwirlable = Bıyık (Burgulu)
+marking-ZetaVoluminous = Sakal (Hacimli)
+marking-ZetaWalrus = Bıyık (Mors, Zeta)
+marking-ZetaWizardous = Sakal (Büyücü)
+marking-ZetaWorkinMan = Sakal (Emekçi Adam)
+marking-ZetaOnTheChin = Sakal (Çenede)

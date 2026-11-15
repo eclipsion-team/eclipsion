@@ -1,0 +1,14 @@
+ent-GyroscopeNfsdMachineCircuitboard = nfsd jiroskop makine kartı
+ent-GyroscopeSecurityMachineCircuitboard = güvenlik jiroskop makine kartı
+ent-NfsdTechFabCircuitboard = nfsd teknofab makine kartı
+    .desc = Bir nfsd teknofabı için makine baskı devre kartı.
+ent-SalvageTechFabCircuitboardNF = kurtarma teknofab makine kartı
+    .desc = Bir kurtarma teknofabı için makine baskı devre kartı
+ent-ShredderMachineCircuitboard = öğütücü makine kartı
+    .desc = Bir kâğıt öğütücü için makine baskı devre kartı.
+ent-SmallGyroscopeMachineCircuitboard = küçük jiroskop makine kartı
+ent-SmallGyroscopeNfsdMachineCircuitboard = küçük nfsd jiroskop makine kartı
+ent-SmallGyroscopeSecurityMachineCircuitboard = küçük güvenlik jiroskop makine kartı
+ent-SmallThrusterMachineCircuitboard = küçük itici makine kartı
+ent-ThrusterNfsdMachineCircuitboard = nfsd itici makine kartı
+ent-ThrusterSecurityMachineCircuitboard = güvenlik itici makine kartı

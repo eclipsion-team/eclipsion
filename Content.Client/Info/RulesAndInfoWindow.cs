@@ -64,7 +64,9 @@ namespace Content.Client.Info
 
         private static Control MakeSection(string title, string path, bool markup, IResourceManager res)
         {
-            return new InfoSection(title, res.ContentFileReadAllText($"/ServerInfo/{path}"), markup);
+            // Eclipsion - russian/turkish copy from /ServerInfo/_Locale when there is one
+            var file = Content.Client.Guidebook.GuideLocalization.Localize(new Robust.Shared.Utility.ResPath($"/ServerInfo/{path}"));
+            return new InfoSection(title, res.ContentFileReadAllText(file), markup);
         }
 
     }

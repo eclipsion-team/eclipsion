@@ -1,0 +1,14 @@
+station-event-bluespace-vault-start-announcement = Otonom zırhlı bir kasa nakliyecisi FTL hatası yaptı ve yakında yakınlara varacak. Güvenli şekilde iadesi için sektörünüz ödüllendirilecek.
+station-event-bluespace-vault-end-announcement = Kasayı sektörünüzden başarıyla aldık ve yakınınızdaki sınır istasyonlarına buna göre ödeme yaptık.
+station-event-bluespace-cache-start-announcement = Bir İmparatorluk nakliyecisi FTL'den yakalandı ve yakında yakınlara varacak. Birlik ödül karşılığında alana kadar zırhlı silah zulasını koruyun.
+station-event-bluespace-cache-end-announcement = İmparatorluk silah zulasını sektörünüzden başarıyla aldık ve yakınınızdaki sınır istasyonlarına buna göre ödeme yaptık.
+station-event-bluespace-asteroid-start-announcement = Uzun menzilli taramalar sektöre alışılmadık derecede büyük bir asteroidin girdiğini gösteriyor. NCWL, maksimum kâr potansiyeli için maden arayıcılarına operasyonlarını yönlendirmelerini tavsiye ediyor.
+station-event-bluespace-asteroid-end-announcement = Birlik FTL trafik düzenine uygun olarak, çarpışma olmaması için asteroit dağıtıldı.
+station-event-bluespace-ship-start-announcement = Alışılmadık bir FTL imzası tespit ettik; uzun menzilli taramalar bilinmeyen bir gemiye işaret ediyor. Birlik, çevresindeki maden arayıcılarının güvenliğini teyit edemiyor, dikkatli olun.
+station-event-bluespace-ship-end-announcement = NCWL FTL trafik düzenine uygun olarak, çarpışma olmaması için bilinmeyen gemi dağıtıldı.
+station-event-bluespace-syndicate-ftl-interception-start-announcement = Tüm müsait NanoTrasen personelinin dikkatine! NanoTrasen Deniz Komutanlığı bir İmparatorluk korvetinin FTL atlayışını bozdu; derin uzay tarayıcılarımıza göre gemi ya sektörünüzde gerçek uzaya çoktan girdi ya da girmek üzere. Kod: Önle, Sil, Kır, Dağla.
+station-event-bluespace-syndicate-ftl-interception-end-announcement = NanoTrasen FTL trafik düzenine uygun olarak, çarpışma olmaması için Sendika Gemisi dağıtıldı.
+station-event-bluespace-wizardfederation-scout-start-announcement = Tüm müsait personelin dikkatine! Birlik Deniz Komutanlığı sektörünüzde, Aziz'in Milisleri'ne ait korvet sınıfı bir geminin yakında varacağına işaret eden imzaya sahip bir Mavi Uzay Anomalisi tespit etti. Kod: Önle, Gözaltına Al, Hapset. Davetsiz misafirleri tutuklayın ve sorgu için Chengridz'e nakledilmeye hazırlayın.
+station-event-bluespace-wizardfederation-scout-end-announcement = NCWL FTL trafik düzenine uygun olarak, çarpışma olmaması için akıncı gemisi dağıtıldı.
+station-event-bluespace-shinohara-ded = Tüm müsait deniz kuvvetlerinin dikkatine! Bir Shinohara araştırma karakolunun IFF susturucusunda feci bir arıza oldu ve şimdi bir SOS sinyali yayınlıyor; Birlik Komutanlığı yardım için rota değiştirilmesini tavsiye ediyor.
+station-event-bluespace-shinohara-ded-end = Birlik hava trafik düzenine uygun olarak, Shinohara karakolu güvenli bir yere çekildi.

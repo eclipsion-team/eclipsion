@@ -1,0 +1,11 @@
+cmd-tippy-desc = Palyaço Tippy olarak bir mesaj yayınlar.
+cmd-tippy-help = tippy <kullanıcı | all> <mesaj> [varlık prototipi] [konuşma süresi] [kayma süresi] [paytak yürüme aralığı]
+cmd-tippy-auto-1 = <kullanıcı | all>
+cmd-tippy-auto-2 = mesaj
+cmd-tippy-auto-3 = varlık prototipi
+cmd-tippy-auto-4 = konuşma süresi, saniye
+cmd-tippy-auto-5 = kayma süresi, saniye
+cmd-tippy-auto-6 = paytak yürüme aralığı, saniye
+cmd-tippy-error-no-user = Kullanıcı bulunamadı.
+cmd-tippy-error-no-prototype = Prototip bulunamadı: {$proto}
+cmd-tip-desc = Rastgele bir oyun ipucu oluşturur.

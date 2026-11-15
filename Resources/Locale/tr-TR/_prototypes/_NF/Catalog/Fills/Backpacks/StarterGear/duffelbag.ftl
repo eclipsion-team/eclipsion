@@ -1,0 +1,16 @@
+ent-ClothingBackpackDuffelMercenaryFilled = paralı asker spor çantası
+    .desc = Pek çok tehlikeli yerde bulunmuş, güvenilir bir muharebe spor çantası.
+ent-ClothingBackpackDuffelNfsdBrownDetectiveFilled = nfsd spor çantası
+    .desc = Ekstra güvenlik eşyalarını taşımak için büyük bir spor çantası.
+ent-ClothingBackpackDuffelNfsdBrownFilled = nfsd spor çantası
+    .desc = Ekstra güvenlik eşyalarını taşımak için büyük bir spor çantası.
+ent-ClothingBackpackDuffelNfsdBrownRadioFilled = nfsd spor çantası
+    .desc = Ekstra güvenlik eşyalarını taşımak için büyük bir spor çantası.
+ent-ClothingBackpackDuffelNfsdBrownSheriffFilled = nfsd spor çantası
+    .desc = Ekstra güvenlik eşyalarını taşımak için büyük bir spor çantası.
+ent-ClothingBackpackDuffelNfsdCreamFilled = nfsd spor çantası
+    .desc = Ekstra güvenlik eşyalarını taşımak için büyük bir spor çantası.
+ent-ClothingBackpackDuffelPilotFilled = pilot spor çantası
+    .desc = Gerçek bir As için üretilmiş bir spor çantası.
+ent-ClothingBackpackDuffelSrFilled = spor çantası
+    .desc = Ekstra eşyaları taşımak için büyük bir spor çantası.

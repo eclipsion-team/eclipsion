@@ -1,0 +1,11 @@
+admin-menu-title = Yönetici Menüsü
+admin-menu-admin-tab = Yönetici
+admin-menu-adminbus-tab = Yönetici İstismarı
+admin-menu-atmos-tab = Atmosfer
+admin-menu-round-tab = Raunt
+admin-menu-server-tab = Sunucu
+admin-menu-panic-bunker-tab = Panik Sığınağı
+admin-menu-baby-jail-tab = Bebek Hapishanesi
+admin-menu-players-tab = Oyuncular
+admin-menu-objects-tab = Nesneler
+admin-menu-economy-tab = Ekonomi

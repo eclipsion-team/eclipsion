@@ -1,0 +1,3 @@
+reagent-name-binglejuice = bingle suyu
+reagent-desc-binglejuice = Bing bong.
+reagent-popup-binglejuice = Bu düşünce bir noktada aklından geçmiş olmalı. Fazla derine indiğin düşüncesi…

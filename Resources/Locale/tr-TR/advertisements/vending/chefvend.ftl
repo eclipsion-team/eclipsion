@@ -1,0 +1,13 @@
+advertisement-chefvend-1 = Yumurtalarımızın en az yüzde altmışı kırılmamış, garanti!
+advertisement-chefvend-2 = Pirinç, pirinç, bebeğim.
+advertisement-chefvend-3 = Üstüne biraz tereyağı sür!
+advertisement-chefvend-4 = Tuzunu hak ediyor musun? Biz ediyoruz.
+advertisement-chefvend-5 = Mmm, et.
+advertisement-chefvend-6 = Unun gücünü kullanın.
+advertisement-chefvend-7 = Galaksi çapında ünlü, ödüllü barbekü sosumuzla müşterilerinize en iyi aşçının kim olduğunu gösterin.
+advertisement-chefvend-8 = Ben güzel, eski usul çiğ yumurtaya bayılırım.
+advertisement-chefvend-9 = Güzel, eski usul çiğ yumurtaların tadını çıkarın!
+thankyou-chefvend-1 = Pişirme vakti!
+thankyou-chefvend-2 = Kaliteli malzemelerimize güvendiğiniz için teşekkürler!
+thankyou-chefvend-3 = Bu, canlarının çektiğini verecektir!
+thankyou-chefvend-4 = Git o hamburgerleri yap!

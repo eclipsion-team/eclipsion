@@ -1,6 +1,7 @@
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Array;
 using Robust.Shared.Utility;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Cargo.Prototypes
 {
@@ -33,7 +34,7 @@ namespace Content.Shared.Cargo.Prototypes
             get
             {
                 if (_name.Trim().Length != 0)
-                    return _name;
+                    return ProtoLoc.Get("cargoProduct", ID, "name", _name);
 
                 if (IoCManager.Resolve<IPrototypeManager>().TryIndex(Product, out EntityPrototype? prototype))
                 {
@@ -53,7 +54,7 @@ namespace Content.Shared.Cargo.Prototypes
             get
             {
                 if (_description.Trim().Length != 0)
-                    return _description;
+                    return ProtoLoc.Get("cargoProduct", ID, "description", _description);
 
                 if (IoCManager.Resolve<IPrototypeManager>().TryIndex(Product, out EntityPrototype? prototype))
                 {

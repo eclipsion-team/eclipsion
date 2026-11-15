@@ -1,0 +1,14 @@
+surgery-verb-text = Ameliyata başla
+surgery-verb-message = Bu varlık üzerinde ameliyata başla.
+surgery-ui-window-title = Ameliyat
+surgery-ui-window-require = Gerektirir
+surgery-ui-window-parts = < Parçalar
+surgery-ui-window-surgeries = < Ameliyatlar
+surgery-ui-window-steps = < Adımlar
+surgery-ui-window-steps-error-skills = Cerrahi becerin yok.
+surgery-ui-window-steps-error-table = Bunun için bir ameliyat masasına ihtiyacın var.
+surgery-ui-window-steps-error-armor = Zırhını çıkarman gerekiyor!
+surgery-ui-window-steps-error-tools = Eksik aletler.
+surgery-error-laying = Yatıyor olması gerekiyor!
+surgery-error-self-surgery = Kendi üzerinde ameliyat yapamazsın!
+surgery-part-damage-evaded = {$user} kıl payı kurtuldu!

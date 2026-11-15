@@ -1,0 +1,12 @@
+ent-WeaponRackCaptain = silah rafı
+    .desc = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+ent-WeaponRackMeleeCaptain = yakın dövüş silahı rafı
+    .desc = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+ent-WeaponRackMeleeWallmountedCaptain = yakın dövüş silahı rafı
+    .desc = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+ent-WeaponRackPistolBaseCaptain = tabanca rafı
+    .desc = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+ent-WeaponRackPistolWallmountedCaptain = tabanca rafı
+    .desc = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+ent-WeaponRackWallmountedCaptain = silah rafı
+    .desc = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.

@@ -1,0 +1,10 @@
+ent-ClothingUniformRandomArmlessNoSkirt = renkli kolsuz tulum
+    .desc = En son moda trendlerine göre sinir ağları tarafından üretilmiş.
+ent-ClothingUniformRandomPunkCroptop = punk crop top tulum
+    .desc = En son moda trendlerine göre sinir ağları tarafından üretilmiş.
+ent-ClothingUniformRandomPunkCroptopShorts = punk crop top kısa tulum
+    .desc = En son moda trendlerine göre sinir ağları tarafından üretilmiş.
+ent-ClothingUniformRandomPunkTanktop = punk atlet tulum
+    .desc = En son moda trendlerine göre sinir ağları tarafından üretilmiş.
+ent-ClothingUniformRandomPunkTanktopShorts = punk atlet kısa tulum
+    .desc = En son moda trendlerine göre sinir ağları tarafından üretilmiş.

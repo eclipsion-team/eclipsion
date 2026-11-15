@@ -1,0 +1,39 @@
+<Document>
+  # Sabıka Kayıtları
+  Sabıka kayıtları konsolu her istasyonun güvenlik departmanında bulunur; mürettebat listesindeki herkesin suç geçmişini ve durumunu takip edip yönetmeye yarar.
+
+  <Box>
+  <GuideEntityEmbed Entity="ComputerCriminalRecords"/>
+  </Box>
+
+  Konsolun arayüzünü herkes açabilir, ama yalnızca Güvenlik erişimi olanlar bir şeyi değiştirebilir.
+
+  Arayüz şu öğelerden oluşur:
+  - Yanında mürettebat üyelerini adlarına, parmak izlerine ya da DNA'larına göre filtrelemeni sağlayan bir filtre bulunan bir arama çubuğu.
+
+  - Listedeki tüm mürettebat üyelerinin listesi; girdilerden birini seçmek o mürettebat üyesinin sabıka kayıtlarını gösterir. Liste arama çubuğuna göre filtrelenir, genel bir bakış istiyorsan boş olduğundan emin ol!
+
+  - Sabıka kayıtlarının kendisi
+
+  Kayıt bölümünde şunları yapabilirsin:
+    - Bir mürettebat üyesinin adı, parmak izleri ve DNA'sı gibi güvenlikle ilgili bilgilerini görmek.
+
+    - Güvenlik durumunu [color=gray]Yok[/color], [color=yellow]Aranıyor[/color] ve [color=red]Gözaltında[/color] arasında değiştirmek. Aranıyor olarak ayarlarken bir gerekçe yazman istenir.
+
+    - Aranıyorlarsa verilen gerekçeyi durum menüsünün altında görebilirsin.
+
+    - Biri tutuklandığında, artık yakalanması gerekmediğini herkesin bilmesi için konsoldaki durumunu güncelle.
+
+    - Cezasını çektikten sonra onu serbest bırak ve kimse kaçak bir mahkûm olduğunu düşünmesin diye durumunu Yok olarak güncelle.
+
+    - Kontrol etmek ya da değiştirmek için Suç Geçmişi penceresini açmak.
+
+  Suç Geçmişi penceresi birinin suçlarını listeler ve birden fazla yolla değiştirilebilir:
+    - Otomatik olarak, sadece birinin durumunu tutuklu olarak ayarlayarak. Gerekçe "TUTUKLANDI:" önekiyle eklenir, böylece otomatik girdiler kolayca görülür.
+
+    - "Ekle"ye tıklayıp giriş kutusuna bir şey yazarak yeni bir satır eklemek. Bir kayıt eklerken suçunu ve cezasını belirtmeyi unutma; konsol vardiya saatini otomatik olarak ekler, senin eklemene gerek yok!
+
+    - İstenmeyen bir geçmiş satırını seçip kaldırmak için "Sil"e tıklamak. Kayıtları palyaçonun çalıntı kimlik maskaralıklarından temiz tutmak için mükemmel.
+
+  Artık hep olmak istediğin masa başı memuru olabilirsin.
+</Document>

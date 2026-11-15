@@ -1,0 +1,10 @@
+ent-BulletAbsolution = odaklanmış katı ışık atımı
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletCurse = iyon ışını
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletDamnation = ağır katı ışık atımı
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletKineticShuttle = TemelMermi
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletRetribution = uçucu katı ışık atımı
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!

@@ -1,6 +1,7 @@
 using Content.Shared.FixedPoint;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Store;
 
@@ -23,7 +24,13 @@ public sealed partial class CurrencyPrototype : IPrototype
     /// that which is displayed to the user.
     /// </summary>
     [DataField("displayName")]
-    public string DisplayName { get; private set; } = string.Empty;
+    private string _displayName = string.Empty;
+
+    public string DisplayName
+    {
+        get => ProtoLoc.Get("currency", ID, "displayName", _displayName);
+        private set => _displayName = value;
+    }
 
     /// <summary>
     /// The physical entity of the currency

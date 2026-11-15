@@ -1,0 +1,9 @@
+decal-placer-window-title = Çıkartma Yerleştirici
+decal-placer-window-use-color = Özel Renk
+decal-placer-window-rotation = Döndürme
+decal-placer-window-zindex = Çizim Derinliği
+decal-placer-window-enable-auto = Otomatik Ayarları Kullan
+decal-placer-window-enable-snap = Karoya Hizala
+decal-placer-window-enable-cleanable = Temizlenebilir
+decal-placer-window-palette = Palet
+palette-color-picker-window-title = Paletler

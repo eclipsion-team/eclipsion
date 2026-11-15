@@ -1,0 +1,10 @@
+ent-AirlockExternalGlassShuttleTransit = dış hava kilidi
+    .desc = İki uzay aracını birbirine bağlamak için gereklidir.
+ent-AirlockMercenary = hava kilidi
+    .desc = Açılır, kapanır, belki de seni ezer.
+ent-AirlockMercenaryGlass = camlı hava kilidi
+    .desc = Açılır, kapanır, belki de seni ezer.
+ent-AirlockNfsd = hava kilidi
+    .desc = Açılır, kapanır, belki de seni ezer.
+ent-AirlockNfsdGlass = camlı hava kilidi
+    .desc = Açılır, kapanır, belki de seni ezer.

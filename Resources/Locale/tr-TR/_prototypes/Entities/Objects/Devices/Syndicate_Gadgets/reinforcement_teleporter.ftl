@@ -1,0 +1,12 @@
+ent-ReinforcementRadioSyndicate = Sendika takviye telsizi
+    .desc = Şüpheli kalitede bir Sendika ajanını anında çağır! Yalnızca temel ekipman sağlanır.
+ent-ReinforcementRadioSyndicateAncestor = Sendika genetik ata takviye telsizi
+    .desc = Sana yardım etmesi için seçtiğin özel eğitimli bir atayı çağırır.
+ent-ReinforcementRadioSyndicateAncestorNukeops = Sendika genetik ata takviye telsizi
+    .desc = Sana yardım etmesi için seçtiğin özel eğitimli bir atayı çağırır.
+ent-ReinforcementRadioSyndicateCyborgAssault = Sendika saldırı siborgu takviye telsizi
+    .desc = İyi silahlanmış bir saldırı siborgunu anında çağır!
+ent-ReinforcementRadioSyndicateNukeops = Sendika takviye telsizi
+    .desc = Şüpheli kalitede bir Sendika ajanını anında çağır! Yalnızca temel ekipman sağlanır.
+ent-ReinforcementRadioSyndicateSyndiCat = sendikedi takviye telsizi
+    .desc = Sana yardım etmesi için mikrobombalı, sadakatle eğitilmiş bir kedi çağırır.

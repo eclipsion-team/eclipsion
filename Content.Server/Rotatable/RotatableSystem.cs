@@ -57,7 +57,7 @@ namespace Content.Server.Rotatable
                 Act = () => EntityManager.GetComponent<TransformComponent>(uid).LocalRotation = Angle.Zero,
                 Category = VerbCategory.Rotate,
                 Icon = new SpriteSpecifier.Texture(new ("/Textures/Interface/VerbIcons/refresh.svg.192dpi.png")),
-                Text = "Reset",
+                Text = Loc.GetString("hrtr-rotate-reset"),
                 Priority = -2, // show CCW, then CW, then reset
                 CloseMenu = false,
             };

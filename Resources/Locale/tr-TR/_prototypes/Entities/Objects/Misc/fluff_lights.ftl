@@ -1,0 +1,12 @@
+ent-Floodlight = projektör
+    .desc = Üzerine güçlü ışıklar monte edilmiş bir direk.
+ent-FloodlightBroken = bozuk projektör
+    .desc = Üzerine güçlü ışıklar monte edilmiş bir direk. Bozuk.
+ent-Lamp = lamba
+    .desc = Işık yayan bir cihaz.
+ent-LampBanana = muz lamba
+    .desc = Muz şeklinde ışık yayan bir cihaz.
+ent-LampGold = masa lambası
+    .desc = Bir masada harika görünecek ışık yayan bir cihaz.
+ent-LampInterrogator = sorgu lambası
+    .desc = Kötü polis için ultra parlak lamba

@@ -1,0 +1,12 @@
+ent-RMCStructureLattice = yapısal örgü
+    .desc = İnşaat demiri gibi, ama uzayda.
+ent-RMCStructureLatticeB = yapısal örgü
+    .desc = İnşaat demiri gibi, ama uzayda.
+ent-RMCStructureLatticeC = yapısal örgü
+    .desc = İnşaat demiri gibi, ama uzayda.
+ent-RMCStructureLatticeDouble = yapısal örgü
+    .desc = İnşaat demiri gibi, ama uzayda.
+ent-RMCStructureLatticeDoubleB = yapısal örgü
+    .desc = İnşaat demiri gibi, ama uzayda.
+ent-RMCStructureLatticeDoubleC = yapısal örgü
+    .desc = İnşaat demiri gibi, ama uzayda.

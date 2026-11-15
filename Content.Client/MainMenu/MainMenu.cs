@@ -136,7 +136,7 @@ namespace Content.Client.MainMenu
             }
             catch (ArgumentException e)
             {
-                _userInterfaceManager.Popup($"Unable to connect: {e.Message}", "Connection error.");
+                _userInterfaceManager.Popup(Loc.GetString("hrtr-mainmenu-unable-connect", ("error", e.Message)), Loc.GetString("hrtr-mainmenu-connection-error"));
                 Logger.GetSawmill("connection").Warning(e.ToString());
                 _netManager.ConnectFailed -= _onConnectFailed;
                 _setConnectingState(false);

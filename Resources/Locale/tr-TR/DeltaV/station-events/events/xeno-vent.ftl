@@ -1,0 +1,2 @@
+station-event-xeno-vents-announcement = İstasyonda düşmanca uzaylı yaban hayatı görüldüğü doğrulandı. Personelin silahlanması, kapılara barikat kurması ve gerekirse kendini savunması tavsiye edilir. Güvenliğin tehdidi en kısa sürede ortadan kaldırması tavsiye edilir.
+station-event-xeno-vents-weak-announcement = İstasyonda düşmanca uzaylı yaban hayatına ait şüpheli izler tespit edildi. Personelin silahlanması, kapılara barikat kurması ve gerekirse kendini savunması tavsiye edilir. Güvenliğin tehdidi en kısa sürede ortadan kaldırması tavsiye edilir.

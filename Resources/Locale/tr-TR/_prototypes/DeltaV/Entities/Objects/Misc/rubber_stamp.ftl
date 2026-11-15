@@ -1,0 +1,12 @@
+ent-RubberStampAdminAssistant = idari asistan lastik mührü
+    .desc = Önemli belgeleri mühürlemek için bir lastik mühür.
+ent-RubberStampChiefJustice = başyargıç mührü
+    .desc = Önemli belgeleri mühürlemek için bir lastik mühür.
+ent-RubberStampCorporateLiaison = İrtibat Görevlisinin lastik mührü
+    .desc = Önemli belgeleri mühürlemek için bir lastik mühür.
+ent-RubberStampLawyer = avukatın lastik mührü
+    .desc = Önemli belgeleri mühürlemek için bir lastik mühür.
+ent-RubberStampNotary = noter mührü
+    .desc = Önemli belgeleri işaretlemek için cilalı bronzdan yapılmış eski moda bir mühür.
+ent-RubberStampPsychologist = psikoloğun lastik mührü
+    .desc = Önemli belgeleri mühürlemek için bir lastik mühür.

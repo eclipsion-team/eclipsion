@@ -1,0 +1,14 @@
+reagent-name-oxygen = oksijen
+reagent-desc-oxygen = Oksitleyici, renksiz bir gaz.
+reagent-name-plasma = plazma
+reagent-desc-plasma = Acayip, uzay büyüsü peri tozu. Muhtemelen bunu yememelisin, ama ikimiz de yiyeceğini biliyoruz.
+reagent-name-tritium = trityum
+reagent-desc-tritium = Radyoaktif uzay büyüsü peri tozu.
+reagent-name-carbon-dioxide = karbondioksit
+reagent-desc-carbon-dioxide = Bunun ne olduğu hakkında gerçekten hiçbir fikrin yok.
+reagent-name-nitrogen = azot
+reagent-desc-nitrogen = Renksiz, kokusuz, tepkimeye girmeyen bir gaz. Son derece kararlı.
+reagent-name-nitrous-oxide = diazot monoksit
+reagent-desc-nitrous-oxide = Yorgunken her şeyin daha komik geldiğini bilirsin ya? İşte...
+reagent-name-frezon = frezon
+reagent-desc-frezon = Son derece etkili bir soğutucu.. ve halüsinojenik.

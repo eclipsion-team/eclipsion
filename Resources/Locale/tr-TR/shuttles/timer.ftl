@@ -1,0 +1,11 @@
+shuttle-timer-eta = VARIŞ
+shuttle-timer-etd = KALKIŞ
+shuttle-timer-shuttle-time = MekikZamanı
+shuttle-timer-source-time = KaynakZamanı
+shuttle-timer-dest-time = HedefZamanı
+shuttle-timer-shuttle-map = MekikHaritası
+shuttle-timer-source-map = KaynakHaritası
+shuttle-timer-dest-map = HedefHaritası
+shuttle-timer-docked = Kenetli
+shuttle-timer-bye = GÜLE GÜLE!
+shuttle-timer-kill = ÖLDÜR

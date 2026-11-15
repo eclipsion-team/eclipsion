@@ -1,0 +1,10 @@
+ent-HeadMonkey = maymun kafası
+ent-LeftArmMonkey = sol maymun kolu
+ent-LeftFootMonkey = sol maymun ayağı
+ent-LeftHandMonkey = sol maymun eli
+ent-LeftLegMonkey = sol maymun bacağı
+ent-RightArmMonkey = sağ maymun kolu
+ent-RightFootMonkey = sağ maymun ayağı
+ent-RightHandMonkey = sağ maymun eli
+ent-RightLegMonkey = sağ maymun bacağı
+ent-TorsoMonkey = maymun gövdesi

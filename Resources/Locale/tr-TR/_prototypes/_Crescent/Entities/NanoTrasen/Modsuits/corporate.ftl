@@ -1,0 +1,12 @@
+ent-ClothingModsuitBootsCorporate = Kurumsal mod giysisi botları
+    .desc = Kurumsal mod giysisi için son teknoloji bir çift manyetik bot. Giysiye güç verildiği sürece takanı yavaşlatmazlar.
+ent-ClothingModsuitChestplateCorporate = Kurumsal mod giysisi göğüslüğü
+    .desc = NanoTrasen tarafından Kurumsal Mod giysisi için tasarlanmış son teknoloji bir göğüslük. Ekipman yükünü azaltmak için güçlü servolar içerir.
+ent-ClothingModsuitCorporate = Kurumsal mod giysisi kontrolü
+    .desc = Bir Kurumsal mod giysisinin ana kontrolcüsü.
+ent-ClothingModsuitGauntletsCorporate = Kurumsal mod giysisi zırh eldivenleri
+    .desc = Kurumsal mod giysisi için yapılmış bir çift zırh eldiveni.
+ent-ClothingModsuitHelmetCorporate = Kurumsal mod giysisi kaskı
+    .desc = NanoTrasen tarafından Kurumsal mod giysisi için tasarlanmış son teknoloji bir kask. Dahili HUD içerir.
+ent-SuitStorageCorporate = giysi saklama ünitesi
+    .desc = Uzay giysilerini saklamak için yapılmış süslü, yüksek teknolojili bir saklama ünitesi.

@@ -1,0 +1,10 @@
+ent-DebugGyroscopeNfsd = jiroskop
+    .desc = Bir mekiğin hareket etmesini sağlayan bir itici.
+ent-DebugThrusterNfsd = itici
+    .desc = Bir mekiğin hareket etmesini sağlayan bir itici.
+ent-GyroscopeNfsd = jiroskop
+    .desc = Mekiğin potansiyel açısal dönüşünü artırır.
+ent-SmallGyroscopeNfsd = küçük jiroskop
+    .desc = Mekiğin potansiyel açısal dönüşünü artırır.
+ent-ThrusterNfsd = itici
+    .desc = Bir mekiğin hareket etmesini sağlayan bir itici.

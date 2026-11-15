@@ -1,0 +1,14 @@
+ent-MobRandomCargoCorpse = kimliği belirsiz ceset
+    .desc = Sanırım ölmüş.
+ent-MobRandomCommandCorpse = kimliği belirsiz ceset
+    .desc = Sanırım ölmüş.
+ent-MobRandomEngineerCorpse = kimliği belirsiz ceset
+    .desc = Sanırım ölmüş.
+ent-MobRandomMedicCorpse = kimliği belirsiz ceset
+    .desc = Sanırım ölmüş.
+ent-MobRandomScienceCorpse = kimliği belirsiz ceset
+    .desc = Sanırım ölmüş.
+ent-MobRandomSecurityCorpse = kimliği belirsiz ceset
+    .desc = Sanırım ölmüş.
+ent-MobRandomServiceCorpse = kimliği belirsiz ceset
+    .desc = Sanırım ölmüş.

@@ -1,0 +1,15 @@
+interaction-PinchSelf-name = Kendini çimdikle
+interaction-PinchSelf-description = Etrafında dönen cehennemin bir rüya olmadığından emin olmana yardım ettiği söylenir.
+interaction-PinchSelf-success-self-popup = Kendini çimdikliyorsun... Ay!
+interaction-PinchSelf-success-others-popup = {THE($user)} kendini çimdikliyor... Acıtmış gibi görünüyor!
+interaction-PinchSelf-fail-self-popup = Bir şekilde kendini çimdikleyemiyorsun. Senin için daha iyi.
+interaction-PinchSelf-delayed-self-popup = Kendini çimdikliyorsun...
+interaction-PinchSelf-message-1 = Ayy!!
+interaction-PinchSelf-message-2 = Aaaah!!
+interaction-PinchSelf-message-3 = Uf!!
+interaction-MakeSleepSelf-name = Uyu
+interaction-MakeSleepSelf-description = Kendini uyut.
+interaction-MakeSleepSelf-delayed-self-popup = Uykuya dalmaya çalışıyorsun...
+interaction-MakeSleepSelf-fail-self-popup = Şu anda uyuyamazsın.
+interaction-MakeSleepSelf-success-self-popup = Kendini uyutuyorsun.
+interaction-MakeSleepSelf-success-others-popup = {THE($user)} uykuya dalıyor.

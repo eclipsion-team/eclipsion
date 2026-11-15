@@ -1,0 +1,9 @@
+generic-reagent-effect-burning-insides = İçinin yandığını hissediyorsun!
+generic-reagent-effect-burning-eyes = Gözlerin hafifçe yanmaya başlıyor.
+generic-reagent-effect-burning-eyes-a-bit = Gözlerin biraz yanıyor.
+generic-reagent-effect-tearing-up = Gözlerin sulanmaya başlıyor.
+generic-reagent-effect-nauseous = Midenin bulandığını hissediyorsun.
+generic-reagent-effect-parched = Susuzluktan kavruluyorsun.
+generic-reagent-effect-thirsty = Susadığını hissediyorsun.
+generic-reagent-effect-sick = Onu tükettikten sonra kendini hasta hissediyorsun...
+generic-reagent-effect-slicing-insides = Bağırsaklarında inanılmaz keskin bir ağrı hissediyorsun!

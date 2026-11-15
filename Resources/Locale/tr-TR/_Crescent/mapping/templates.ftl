@@ -1,0 +1,12 @@
+mapping-template-hullrot = Hullrot
+mapping-template-hullrottiles = Hullrot
+mapping-template-hullrothull = Gövde ve Duvarlar
+mapping-template-hullrotwindows = Pencereler
+mapping-template-hullrotfactionwalls = Fraksiyon Gövdeleri
+mapping-template-hullrotpower = Güç
+mapping-template-hullrotlights = Aydınlatma
+mapping-template-hullrotatmos = Atmos
+mapping-template-hullrotdoors = Kapılar ve Kontroller
+mapping-template-hullrotship = Gemi Sistemleri
+mapping-template-hullrotinterior = İç Mekân
+mapping-template-hullrotlogistics = Kargo ve Atık Bertaraf

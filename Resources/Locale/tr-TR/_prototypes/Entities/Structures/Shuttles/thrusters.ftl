@@ -1,0 +1,12 @@
+ent-DebugGyroscope = itici
+    .desc = Bir mekiğin hareket etmesini sağlayan bir itici.
+ent-DebugThruster = itici
+    .desc = Bir mekiğin hareket etmesini sağlayan bir itici.
+ent-Gyroscope = jiroskop
+    .desc = Mekiğin potansiyel açısal dönüşünü artırır.
+ent-GyroscopeUnanchored = jiroskop
+    .desc = Mekiğin potansiyel açısal dönüşünü artırır.
+ent-Thruster = itici
+    .desc = Bir mekiğin hareket etmesini sağlayan bir itici.
+ent-ThrusterUnanchored = itici
+    .desc = Bir mekiğin hareket etmesini sağlayan bir itici.

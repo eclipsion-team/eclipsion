@@ -1,0 +1,21 @@
+<Document>
+  # Mühendislik
+
+  Mühendislik; inşaat işi, onarım işi, tesadüfen güç de üreten bir ölüm makinesinin bakımı ve istasyonda solunabilir hava olduğundan emin olmanın bir karışımıdır.
+
+  ## Aletler
+  <Box>
+  <GuideEntityEmbed Entity="Wrench"/>
+  <GuideEntityEmbed Entity="Crowbar"/>
+  <GuideEntityEmbed Entity="Screwdriver"/>
+  <GuideEntityEmbed Entity="Wirecutter"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="Welder"/>
+  <GuideEntityEmbed Entity="Multitool"/>
+  <GuideEntityEmbed Entity="NetworkConfigurator"/>
+  </Box>
+  Temel alet takımın küçük bir alet çeşitliliğinden oluşur. Mühendissen belinde her birinden birer tane içeren bir kemer olmalı; değilsen muhtemelen bunları bakım tünellerinde ve alet deposunda, çeşitli alet kutularında ve otomatlarda bulabilirsin.
+
+  Çoğu işin nasıl yapılacağı incelendiğinde açıklanır; örneğin bir duvar inşa ediyorsan, ona biraz daha yakından bakarsan sana sonraki adımı söyler.
+</Document>

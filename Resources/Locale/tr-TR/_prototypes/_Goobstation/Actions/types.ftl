@@ -1,0 +1,10 @@
+ent-ActionActivateBerserkerImplant = action-berserker-name
+    .desc = action-berserker-desc
+ent-ActionActivateBluespaceLifeline = Mavi Uzay Can Simidini Etkinleştir
+    .desc = Mavi uzay can simidi implantını etkinleştirerek seni bu istasyondan çok çok uzağa ışınlar. Geri dönemeyeceksin.
+ent-ActionHorn = Honk!
+    .desc = Ezeceğin her kimse ona korna çal.
+ent-ActionSiren = Siren
+    .desc = Kurbanını varlığından haberdar et.
+ent-ActionToggleSandevistan = action-sandevistan-name
+    .desc = action-sandevistan-desc

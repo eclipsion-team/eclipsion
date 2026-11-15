@@ -1,0 +1,29 @@
+<Document>
+  # Kargo Ödülleri
+  [textlink="Lojistik" link="Cargo"] canı istediğinde eşya satarak her zaman para kazanabilir. Ancak neyi ve ne zaman sattığın konusunda daha seçici olarak daha da fazla para kazanmanın yolları vardır. Bunlardan biri [color=#a4885c]ödüllerdir[/color].
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerCargoBounty"/>
+  </Box>
+  Her istasyonun herkese açık, sabit sayıda ödülü vardır. Bunlar, aşağıdaki bilgileri gösteren [color=#a4885c]kargo ödül bilgisayarından[/color] kontrol edilebilir:
+  - Ödülü tamamlamak için hangi eşyaların gerektiği
+  - Ödülü tamamlamak için ne kadar para alacağın
+  - Ödülün süresi dolmadan önce ne kadar zaman kaldığı
+
+  Tüm eşyaları zamanında ve düşük maliyetle edinebildiğini varsayarsak, ödülü tamamlayıp eşyaları geleneksel yoldan satmaktan çok daha yüksek bir ödeme alabilirsin.
+
+  ## Ödülleri Tamamlamak
+  <Box>
+    <GuideEntityEmbed Entity="PaperCargoBountyManifest"/>
+    <GuideEntityEmbed Entity="CrateGenericSteel"/>
+    <GuideEntityEmbed Entity="CargoPallet"/>
+  </Box>
+  Bir ödül için gereken eşyaları topladıktan sonra onu tamamlamak basit bir süreçtir:
+  - Tüm eşyaları sandığın içine koy ve [bold]kapat![/bold]
+  - Kargo ödül bilgisayarındaki ilgili girdinin [color=#a4885c]etiket bas[/color] düğmesine tıklayarak ödül manifesto etiketini al.
+  - Etiketi eşyaları içeren sandığa yapıştır.
+  - Sandığı kargo mekiğine taşı.
+  - Sat.
+
+  İşte bu kadar! Bu adımları izledikten sonra ödül bilgisayardan kaybolmalı ve yerini yenisi almalı.
+</Document>

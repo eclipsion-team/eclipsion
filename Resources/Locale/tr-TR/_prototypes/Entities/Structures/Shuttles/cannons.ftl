@@ -1,0 +1,14 @@
+ent-ShuttleGunDuster = EXP-2100g "Duster"
+    .desc = Güçlü, sabit bir bomba atar. Kullanmak için kartuş gerekir.
+ent-ShuttleGunFriendship = EXP-320g "Friendship"
+    .desc = 2 bomba alan küçük, sabit bir bomba atar.
+ent-ShuttleGunGrapple = gemi kanca topu
+    .desc = Başka bir mekiği bağlayıp çeken bir kanca fırlatır.
+ent-ShuttleGunKinetic = PTK-800 "Madde Buharlaştırıcı"
+    .desc = Kurtarma için sabit maden tareti. Kendi kendine yavaş yavaş yük biriktirir; asteroit kazısı için son derece etkilidir.
+ent-ShuttleGunPerforator = LSE-1200c "Perforator"
+    .desc = Gelişmiş sabit lazer ünitesi. Elektroniği yok eder ve sağlık için son derece tehlikelidir! Ateş etmek için güç kafesi kullanır.
+ent-ShuttleGunPirateCannon = korsan gemisi topu
+    .desc = Kabum!
+ent-ShuttleGunSvalinnMachineGun = LSE-400c "Svalinn makineli tüfeği"
+    .desc = Temel sabit lazer ünitesi. Canlı hedeflere ve elektroniğe karşı etkili. Ateş etmek için normal piller kullanır ve son derece yüksek atış hızı vardır

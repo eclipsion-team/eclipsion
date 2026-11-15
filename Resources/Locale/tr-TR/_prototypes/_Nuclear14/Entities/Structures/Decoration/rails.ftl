@@ -1,0 +1,9 @@
+ent-N14Rails = demiryolu
+ent-N14RailsJunctionLeftBottom = demiryolu
+ent-N14RailsJunctionLeftTop = demiryolu
+ent-N14RailsJunctionRightBottom = demiryolu
+ent-N14RailsJunctionRightTop = demiryolu
+ent-N14RailsTurnNE = demiryolu
+ent-N14RailsTurnNW = demiryolu
+ent-N14RailsTurnSE = demiryolu
+ent-N14RailsTurnWS = demiryolu

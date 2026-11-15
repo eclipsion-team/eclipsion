@@ -1,0 +1,6 @@
+ent-SpeedLoaderSpecial = hızlı doldurucu (.38 special)
+ent-SpeedLoaderSpecialHoly = hızlı doldurucu (.38 special kutsal)
+ent-SpeedLoaderSpecialMindbreaker = hızlı doldurucu (.38 special zihin kırıcı)
+ent-SpeedLoaderSpecialPractice = hızlı doldurucu (.38 special tatbikat)
+ent-SpeedLoaderSpecialRubber = hızlı doldurucu (.38 special plastik mermi)
+ent-SpeedLoaderSpecialUranium = hızlı doldurucu (.38 special uranyum)

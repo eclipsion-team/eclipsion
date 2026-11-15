@@ -1,0 +1,16 @@
+ui-vote-initiator-server = Sunucu
+ui-vote-restart-title = Rauntu yeniden başlat
+ui-vote-restart-succeeded = Yeniden başlatma oylaması kabul edildi.
+ui-vote-restart-failed = Yeniden başlatma oylaması reddedildi ({ TOSTRING($ratio, "P0") } gerekli).
+ui-vote-restart-fail-not-enough-ghost-players = Yeniden başlatma oylaması başarısız: Yeniden başlatma oylaması başlatmak için en az %{ $ghostPlayerRequirement } hayalet oyuncu gerekli. Şu anda yeterli hayalet oyuncu yok.
+ui-vote-restart-yes = Evet
+ui-vote-restart-no = Hayır
+ui-vote-restart-abstain = Çekimser
+ui-vote-gamemode-title = Sonraki oyun modu
+ui-vote-gamemode-tie = Oyun modu oylamasında beraberlik! Seçiliyor... { $picked }
+ui-vote-gamemode-win = Oyun modu oylamasını { $winner } kazandı!
+ui-vote-map-title = Sonraki harita
+ui-vote-map-tie = Harita oylamasında beraberlik! Seçiliyor... { $picked }
+ui-vote-map-win = Harita oylamasını { $winner } kazandı!
+ui-vote-map-notlobby = Harita oylaması yalnızca raunt öncesi lobide geçerlidir!
+ui-vote-map-notlobby-time = Harita oylaması yalnızca { $time } kala raunt öncesi lobide geçerlidir!

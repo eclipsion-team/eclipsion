@@ -8,6 +8,7 @@ using Content.Shared.CCVar;
 using Content.Shared.Localizations;
 using Linguini.Syntax.Ast;
 using Robust.Shared.Configuration;
+using Robust.Shared.Network;
 using Robust.Shared.Player;
 using Linguini.Syntax.Parser;
 using Robust.Shared.ContentPack;
@@ -65,6 +66,8 @@ public sealed class RelocalizeSystem : EntitySystem
         public List<(Hole, string)> Groups = new();
     }
 
+    private long _giveUpAt;
+
     public bool Ready => _state == 2;
 
     private readonly Dictionary<string, CultureInfo> _cultures = new();
@@ -72,9 +75,17 @@ public sealed class RelocalizeSystem : EntitySystem
     // null for english or a language we don't have
     public CultureInfo? CultureOf(ICommonSession session)
     {
-        var name = _netCfg.GetClientCVar(session.Channel, CCVars.PlayerLanguage);
+        return CultureOf(session.Channel);
+    }
+
+    public CultureInfo? CultureOf(INetChannel channel)
+    {
+        var name = _netCfg.GetClientCVar(channel, CCVars.PlayerLanguage);
         if (name == _loc.DefaultCulture?.Name)
             return null;
+
+        // someone needs it, start building so it's ready by the time texts come
+        StartBuild();
 
         if (_cultures.TryGetValue(name, out var culture))
             return culture;
@@ -101,19 +112,19 @@ public sealed class RelocalizeSystem : EntitySystem
 
         try
         {
-            _loc.DefaultCulture = culture;
+            ContentLocalizationManager.SetDefaultCulture(_loc, culture);
             return make();
         }
         finally
         {
-            _loc.DefaultCulture = old;
+            ContentLocalizationManager.SetDefaultCulture(_loc, old);
         }
     }
 
-    public bool TryRelocalize(string text, CultureInfo culture, out string result)
+    public bool TryRelocalize(string text, CultureInfo culture, out string result, int maxLength = MaxLength)
     {
         result = text;
-        if (culture.Name == Source || string.IsNullOrWhiteSpace(text) || text.Length > MaxLength)
+        if (culture.Name == Source || string.IsNullOrWhiteSpace(text) || text.Length > maxLength)
             return false;
 
         StartBuild();
@@ -132,6 +143,8 @@ public sealed class RelocalizeSystem : EntitySystem
             _cache.Clear();
 
         string? done = null;
+        // each regex has its own timeout but a long text can have a lot of candidates
+        _giveUpAt = System.Diagnostics.Stopwatch.GetTimestamp() + System.Diagnostics.Stopwatch.Frequency / 10;
         try
         {
             done = Translate(text, culture, 0);
@@ -203,6 +216,8 @@ public sealed class RelocalizeSystem : EntitySystem
                 continue;
             if (!targets.ContainsKey(entry.Key))
                 continue;
+            if (System.Diagnostics.Stopwatch.GetTimestamp() > _giveUpAt)
+                return null;
 
             entry.Rx ??= MakeRegex(entry);
             var m = entry.Rx.Match(text);
@@ -268,13 +283,13 @@ public sealed class RelocalizeSystem : EntitySystem
         var old = _loc.DefaultCulture;
         try
         {
-            _loc.DefaultCulture = culture;
+            ContentLocalizationManager.SetDefaultCulture(_loc, culture);
             return _loc.TryGetString(best.Key, out var res, args.ToArray()) ? res : null;
         }
         finally
         {
             if (old != null)
-                _loc.DefaultCulture = old;
+                ContentLocalizationManager.SetDefaultCulture(_loc, old);
         }
     }
 

@@ -1,0 +1,5 @@
+ent-MagazineBoxAntiMateriel = mühimmat kutusu (15.2×169mm)
+ent-MagazineBoxAntiMaterielBig = mühimmat kutusu (15.2×169mm)
+ent-MagazineBoxAntiMaterielIncendiary = mühimmat kutusu (15.2×169mm yakıcı)
+ent-MagazineBoxAntiMaterielShrapnel = mühimmat kutusu (15.2×169mm şarapnel)
+ent-MagazineBoxAntiMaterielUranium = mühimmat kutusu (15.2×169mm seyreltilmiş uranyum)

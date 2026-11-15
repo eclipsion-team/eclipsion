@@ -1,0 +1,41 @@
+<Document>
+# Anomali Araştırması
+
+Anomali Araştırması, çeşitli eşsiz anomalilerin zapt edilmesi ve manipülasyonuna odaklanan bir Epistemik alt departmanıdır.
+
+## Ekipman
+<Box>
+<GuideEntityEmbed Entity="AnomalyScanner"/>
+<GuideEntityEmbed Entity="MachineAnomalyVessel"/>
+<GuideEntityEmbed Entity="MachineAPE"/>
+</Box>
+
+Tarayıcılar, kaplar ve A.P.E.'ler anomalilerin zapt edilmesi ve gözlemlenmesinde kullanılır.
+
+<Box>
+<GuideEntityEmbed Entity="MachineAnomalyGenerator"/>
+</Box>
+
+Anomali jeneratörü, plazma karşılığında istasyonun bir yerinde rastgele bir anomali üretebilir.
+
+## Anomaliler
+Anomaliler istasyonda beliren sabit nesnelerdir. Taşınamazlar; konumları neresi olursa olsun etraflarından çalışılması gerekir.
+
+<Box>
+<GuideEntityEmbed Entity="AnomalyPyroclastic"/>
+</Box>
+
+Her anomalinin üç ana değeri vardır; ikisi anomali taramalarında görülebilir:
+
+- [color=#a4885c]Şiddet:[/color] Bir anomalinin tehlikesine karşılık gelen sayısal bir değerdir.
+- [color=#a4885c]İstikrar:[/color] Sönümleniyor, kararlı ya da büyüyor olarak gösterilir; etkilerin ne sıklıkla ve ne kadar yaygın olacağıdır.
+- [color=#a4885c]Sağlık:[/color] Sağlık gizli bir değerdir. Bir anomaliye [color=#a4885c]zapt parçacıkları[/color] kullandığında azalır. Çok fazla kullanırsan anomali kaybolur.
+
+## Darbeler ve Süperkritik Olaylar
+Anomalilerin en tehlikeli etkileri [color=#a4885c]darbeler[/color] ve [color=#a4885c]süperkritik olaylar[/color] sırasında görülür.
+
+Darbeler, anormal etkilerin yarı düzenli patlamalarıdır. Orta derecede tehlikelidirler ve bir anomalinin hem şiddetine hem de istikrarına göre ölçeklenirler.
+
+Süperkritik olaylar ancak bir anomali %100 şiddete ulaşırsa görülür. Bu olursa anomali şişer ve ardından felaket boyutunda bir olayla kaybolur. Bunlardan ne pahasına olursa olsun kaçınılmalıdır!
+
+</Document>

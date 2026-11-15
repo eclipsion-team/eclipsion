@@ -1,0 +1,14 @@
+ent-ActionReligiousCallCommonHands = Ortak Ellere Çağrı
+    .desc = Etrafındaki yoldaşlara seslen. Her gerçek inanan cevap verecek.
+ent-ActionReligiousCallFourSaints = Dört Azize Yakar
+    .desc = Etrafındaki Azizlere Yeminlilere seslen. Her gerçek inanan cevap verecek.
+ent-ActionReligiousCallGoldenLedger = Altın Defteri Çağır
+    .desc = Etrafındaki imzacılara seslen. Her gerçek inanan cevap verecek.
+ent-ActionReligiousCallInfernalExchange = Cehennemi Takası Çağır
+    .desc = Etrafındaki pazarlıkçılara seslen. Her gerçek inanan cevap verecek.
+ent-ActionReligiousCallLastWatch = Son Nöbeti Çağır
+    .desc = Etrafındaki kanun adamlarına seslen. Her gerçek inanan cevap verecek.
+ent-ActionReligiousCallUnbrokenPattern = Avı İlan Et
+    .desc = Etrafındaki Avcılara seslen. Her gerçek inanan cevap verecek.
+ent-ActionReligiousCallVeiledMother = Ana'nın Ailesini Çağır
+    .desc = Etrafındaki Ana'nın çocuklarına seslen. Her gerçek inanan cevap verecek.

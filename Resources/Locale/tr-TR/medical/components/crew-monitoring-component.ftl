@@ -1,0 +1,12 @@
+crew-monitoring-user-interface-title = Mürettebat İzleme Konsolu
+crew-monitoring-user-interface-name = Ad
+crew-monitoring-user-interface-job = Meslek
+crew-monitoring-user-interface-status = Durum
+crew-monitoring-user-interface-location = Konum
+crew-monitoring-user-interface-alive = Canlı
+crew-monitoring-user-interface-dead = Ölü
+crew-monitoring-user-interface-no-info = Yok
+crew-monitoring-user-interface-no-server = Sunucu bulunamadı
+crew-monitoring-user-interface-no-department = Bilinmiyor
+crew-monitoring-user-interface-flavor-left = Acil bir durumda derhâl istasyon tıp personeliyle iletişime geç
+crew-monitoring-user-interface-flavor-right = v1.7

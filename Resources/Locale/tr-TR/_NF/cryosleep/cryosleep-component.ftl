@@ -1,0 +1,17 @@
+cryopod-examine-empty = Boş
+cryopod-examine-occupied = Dolu
+accept-cryo-window-accept-button = Kabul Et
+accept-cryo-window-deny-button = İptal
+accept-cryo-window-prompt-text-part = Kriyo uykusuna girip vardiyanı bitirmek istiyor musun?
+accept-cryo-window-title = Kriyo Uyku Odası
+cryo-wakeup-window-title = Uyanış
+cryo-wakeup-window-accept-button = Kabul Et
+cryo-wakeup-window-deny-button = İptal
+cryo-wakeup-window-rules = Kriyo uykusundan dönmeye çalışacaksın! Uyuduğun andan beri olan hiçbir şeyi bilmiyorsun. Bunu kabul edip devam ediyor musun?
+cryo-wakeup-result-occupied = Kriyo kapsülü dolu! Biraz beklemeyi dene.
+cryo-wakeup-result-no-cryopod = Kriyo kapsülü kayboldu! Eyvah.
+cryo-wakeup-result-no-body = Kriyo uykusunda bir bedenin yok!
+cryo-wakeup-result-disabled = Bu sunucuda kriyo uykusundan dönüş devre dışı.
+cryopod-refuse-dead = {$cryopod} ölü hastaları kabul etmiyor.
+cryopod-refuse-organic = {$cryopod} aynı anda 1'den fazla bilinçli varlığı kabul etmiyor.
+cryopod-wake-up = {$entity} kriyo uykusundan dönüyor!

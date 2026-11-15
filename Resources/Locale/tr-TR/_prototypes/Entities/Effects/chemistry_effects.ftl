@@ -1,0 +1,9 @@
+ent-AluminiumMetalFoam = alüminyum metal köpük
+ent-Foam = köpük
+ent-FoamedAluminiumMetal = köpüklenmiş alüminyum metal
+    .desc = Gövde gediklerini kapatmak için.
+ent-FoamedIronMetal = köpüklenmiş demir metal
+    .desc = Gövde gediklerini kapatmak için.
+ent-IronMetalFoam = demir metal köpük
+ent-MetalFoam = metal köpük
+ent-Smoke = duman

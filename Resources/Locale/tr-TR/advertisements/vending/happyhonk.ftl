@@ -1,0 +1,14 @@
+advertisement-happyhonk-1 = Honk! Honk! Neden bugün bir Mutlu Honk Menüsü sipariş etmiyorsun?
+advertisement-happyhonk-2 = Palyaçolar bir sarılmayı hak eder; birini görürsen takdirini göstermeyi unutma.
+advertisement-happyhonk-3 = Altın Honker'ı bulursan tanrılara dua et, çok şanslı birisin.
+advertisement-happyhonk-4 = Mutlu Honk: hem yemek, hem fırsat, hem de seni sevinçten çığlık attıracak plastik bir oyuncak.
+advertisement-happyhonk-5 = Siyah beyaz ve her yeri kırmızı olan nedir? Mim, ve kafasına aldığı künt darbeden öldü.
+advertisement-happyhonk-6 = Seni tutuklamak için kaç güvenlik görevlisi gerekir? Üç; biri seni döverek öldürmek, biri kelepçelemek, biri de cesedini bakım tüneline atmak için.
+advertisement-happyhonk-7 = Mutlu Honk, Mutlu Honk menü kutularımıza konan yemeğin kalitesinden sorumlu değildir.
+advertisement-happyhonk-8 = Neden sınırlı sayıdaki Mim Mutlu Honk Menümüzü istemiyorsun?
+advertisement-happyhonk-9 = Mutlu Honk, Honk! co.'nun ticari markasıdır ve Robust Nukie Food corp.'tan çok daha üstündür.
+advertisement-happyhonk-10 = Mutlu Honk menülerimiz kesinlikle harika bir sürpriz sunar!
+thankyou-happyhonk-1 = Honk!
+thankyou-happyhonk-2 = Honk honk!
+thankyou-happyhonk-3 = Git eğlenceyi paylaş! Honk!
+thankyou-happyhonk-4 = Git insanları kaydır! Honk!

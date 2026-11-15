@@ -1,0 +1,42 @@
+<Document>
+# Otodoktor Mk.XIV
+
+Terk edilmiş KC13'ten kurtarılan tasarımlarla yapılan bu güçlü mekanik cerrah, neredeyse her şeyi yapacak şekilde programlanabilir.
+
+UYARI: Bu cihazın çalıştırılması uygun tıbbi sertifika ve yerleşik tıbbi protokollere uyum gerektirir.
+
+Başlamak için bir çok amaçlı aletle onu yakındaki bir ameliyat masasına bağla; üzerinde uyuyan bir hasta algıladığında ameliyata hazırsın!
+
+Ameliyattan önce bir programın ihtiyaç duyduğu eşyaları depolama tepsilerine koy. Otodoktor senin kirli, kan lekeli zemininden eşya alamaz.
+
+# Bu şeye o şeyi nasıl yaptırırım yardım
+
+Bir otodoktor ünitesinin, program tamamlanana kadar sırayla yürütülen adımlardan oluşan bir program listesi vardır.
+
+Bu adımlar sırasında herhangi bir sorun çıkarsa, programın güvenliği kapatılmadıkça işlemi derhâl iptal eder.
+
+Başlamak için "organ hırsızlığı" gibi akılda kalıcı bir adla yeni bir program oluştur. Farklı türde adımlar eklemek için "ADIM EKLE"ye bas:
+- AMELİYAT YAP, işin kendisi. Herhangi bir vücut bölümünü hedefleyip herhangi bir ameliyatı tamamlayabilir. Uyumlu ameliyatların seçildiğinden emin olmak programcıya kalmıştır; birinin ayağına beyin takmak kötü bir fikirdir.
+  Göğüs kafesini açmak gibi ön koşulları eklemene gerek yok, bunlar otomatik olarak yapılır.
+- EŞYA AL, eşya tepsilerinde tam o adda bir eşya arar ve ameliyatlarda kullanmak üzere alır. Aynı eşyadan birden fazlasını ayırt etmek için bir el etiketleyicisi kullan.
+- ORGAN AL, her türlü organı almak için bir kısayoldur.
+- PARÇA AL, her türlü vücut bölümünü almak için bir kısayoldur.
+- EŞYA SAKLA, tutulan eşyayı (doluysa hariç) eşya tepsilerine koyar. Hastadan bir eşya çıkardıktan sonra bunu yapmalısın, yoksa sonraki işlemler yere düşer!
+- ETİKET KOY, tutulan eşyaya kısa bir etiket verir. Belirli bir organın gerektiği organ nakillerinde son derece faydalıdır.
+- BEKLE, devam etmeden önce bir süre bekler.
+
+Neyi bekliyorsun yoldaş? Bugün savaş suçu işle!
+
+# Ek program kullanımı
+
+- Bir programın güvenliğini kapatmak, tüm programı iptal etmek yerine başarısız adımları atlamasını sağlar.
+  Bunu yalnızca ne yaptığını biliyorsan yap!
+- Bir adımı seçmek, her zaman sona eklemek yerine onu kaldırmanı ya da önüne yeni bir adım eklemeni sağlar.
+
+# Dikkat Edilecekler
+
+- Makinenin GÜVENLİK telini hiçbir koşulda kesme; otomatik personelin tıbbi lisansı geçersiz olur.
+  Güvenli çalışma için anestezi ZORUNLUDUR ve bu gerekliliği kapatmak hastalara karşı son derece etik dışıdır.
+- Bacakları ya da kolları kesmek ayaklarını ve ellerini yere düşürür. Elle müdahale gerekecektir; onlara ihtiyacın varsa önce onları kes.
+- Depolama tepsileri doluysa eşya saklamak imkânsız olur ve cihaz âdeta kilitlenir.
+</Document>

@@ -1,0 +1,10 @@
+ent-BookNCWLManual1 = Hızlandırılmış Er Eğitimi el kitabı sayı 1
+    .desc = Taypan'a atanan yeni Erlere verilen bir el kitabının ilk bölümü. Bazı kenarlara Kane'in adı yazılmış.
+ent-BookNCWLManual2 = Hızlandırılmış Er Eğitimi el kitabı sayı 2
+    .desc = Taypan'a atanan yeni Erlere verilen bir el kitabının ikinci bölümü. Bazı kenarlara Kane'in adı yazılmış.
+ent-BookOfKane = kane'in kitabı
+    .desc = Yerel hareketi İşçi Birliği desteği Vaucelles'e ulaşmadan önce başlamış lider Kane'e atfedilen konuşmalar ve örgütlenme metinlerinden oluşan bir derleme.
+ent-BookUnionfallDSMGuide = DSM Brifingi (YENİYSEN BENİ OKU)
+    .desc = Önlerindeki görev için brifing olarak her İmparatorluk askerine verilen tozlu bir broşür.
+ent-BookUnionfallNCWLGuide = NCWL Brifingi (YENİYSEN BENİ OKU)
+    .desc = Önlerindeki görev için brifing olarak her Komünara verilen tozlu bir broşür.

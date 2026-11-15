@@ -1,0 +1,12 @@
+ent-ClothingUniformJumpsuitNTAtmos = atmos teknisyeni tulumu
+    .desc = NanoTrasen atmos teknisyenlerinin giydiği bir üniforma
+ent-ClothingUniformJumpsuitNTCargoTech = kargo teknisyeni tulumu
+    .desc = NanoTrasen kargo teknisyenlerinin giydiği bir üniforma
+ent-ClothingUniformJumpsuitNTEngineer = mühendis tulumu
+    .desc = NanoTrasen mühendislerinin giydiği bir üniforma
+ent-ClothingUniformJumpsuitNTEngineeringApprentice = çırak mühendis tulumu
+    .desc = NanoTrasen çırak mühendislerinin giydiği bir üniforma
+ent-ClothingUniformJumpsuitNTMiner = maden işçisi tulumu
+    .desc = NanoTrasen maden işçilerinin giydiği bir üniforma
+ent-ClothingUniformJumpsuitNTRoboticist = robotikçi tulumu
+    .desc = NanoTrasen robotikçilerinin giydiği bir üniforma

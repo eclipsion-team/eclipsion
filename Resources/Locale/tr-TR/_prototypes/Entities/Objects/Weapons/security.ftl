@@ -1,0 +1,10 @@
+ent-Flash = flaş
+    .desc = Kurbanın sersemlemesine ve bir anlığına görme yetisini kaybetmesine yol açan, tetikli ultra parlak bir flaş ampulü. Yandığında işe yaramaz.
+ent-PortableFlasher = taşınabilir flaşör
+    .desc = Yakınlık tetikleyicili ultra parlak bir flaş ampulü; bir alanı yalnızca güvenliğe ait yapmak için kullanışlı.
+ent-SciFlash = flaş
+    .desc = Kurbanın sersemlemesine ve bir anlığına görme yetisini kaybetmesine yol açan, tetikli ultra parlak bir flaş ampulü. Yandığında işe yaramaz.
+ent-Stunbaton = şok copu
+    .desc = İnsanları etkisiz hâle getirmek için bir şok copu. Bununla aktif olarak zarar vermek kötü tavır sayılır.
+ent-Truncheon = cop
+    .desc = Zarar vermek için yapılmış, çelik çivili sert bir cop.

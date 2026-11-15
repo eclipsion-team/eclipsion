@@ -1,0 +1,9 @@
+bark-chicken-1 = Gıdaaak
+bark-chicken-2 = Gıd
+bark-chicken-3 = Gıd Gıd Gıdaak
+bark-chicken-4 = Yem
+bark-chicken-5 = Çimen nerede?
+bark-chicken-6 = Yemem lazım
+bark-chicken-7 = Yumurta
+bark-chicken-8 = Gıd gıd
+bark-chicken-count = 8

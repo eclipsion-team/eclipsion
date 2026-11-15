@@ -1,0 +1,12 @@
+ent-RMCWindowBunker = güçlendirilmiş pencere
+    .desc = Duvar çerçevesi içinde özel çubuk matrisli bir cam pencere. Oldukça sağlam görünüyor. Kırmak için birkaç sağlam darbe gerekebilir.
+ent-RMCWindowChigusa = güçlendirilmiş pencere
+    .desc = Duvar çerçevesi içinde özel çubuk matrisli bir cam pencere. Oldukça sağlam görünüyor. Kırmak için birkaç sağlam darbe gerekebilir.
+ent-RMCWindowFrameBunker = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowFrameChigusa = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowFrameHangar = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowHangar = güçlendirilmiş pencere
+    .desc = Duvar çerçevesi içinde özel çubuk matrisli bir cam pencere. Oldukça sağlam görünüyor. Kırmak için birkaç sağlam darbe gerekebilir.

@@ -1,0 +1,10 @@
+admin-announce-title = Duyuru Yap
+admin-announce-announcement-placeholder = Duyuru metni...
+admin-announce-announcer-placeholder = Duyuran
+admin-announce-announcer-default = Merkez Komutanlık
+admin-announce-button = Duyur
+admin-announce-type-station = İstasyon
+admin-announce-type-server = Sunucu
+admin-announce-keep-open = Açık tut
+admin-announce-hint-sound = <ses>
+admin-announce-hint-voice = <seslendirme>

@@ -1,0 +1,16 @@
+power-storage-control-window-title = Güç depolama kontrolü
+power-storage-control-window-charge = Depolanan enerji
+power-storage-control-window-stored-energy = { POWERJOULES($stored) } / { POWERJOULES($capacity) }
+power-storage-control-window-input-title = Giriş
+power-storage-control-window-output-title = Çıkış
+power-storage-control-window-voltage = Kablo voltajı:
+power-storage-control-window-current-power = Mevcut güç:
+power-storage-control-window-limit = Güç sınırı:
+power-storage-control-window-kilowatts = kW
+power-storage-control-window-power-value = { POWERWATTS($power) }
+power-storage-control-window-maximum = Maksimum: { POWERWATTS($power) }
+power-storage-control-window-enabled = Etkin
+power-storage-control-window-disabled = Devre dışı
+power-storage-control-voltage-high = Yüksek voltaj (HV)
+power-storage-control-voltage-medium = Orta voltaj (MV)
+power-storage-control-voltage-low = Düşük voltaj (LV)

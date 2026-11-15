@@ -1,0 +1,16 @@
+ent-PouchFlare = fişek kesesi
+    .desc = İşaret fişekleri ve ışık çubukları için bir sıra dar kılıf; karanlıkta girmek istemeyeceğin bir koridoru aydınlatmak için.
+ent-PouchGrenade = bomba kesesi
+    .desc = Bombalar için dolgulu halkalar. Dolgu çoğunlukla iyimserlik.
+ent-PouchMagazine = şarjör kesesi
+    .desc = Tüfek şarjörlerini dik tutacak şekilde kesilmiş sertleştirilmiş bir kese; böylece yeniden doldururken şarjör koyduğun gibi çıkar.
+ent-PouchMagazineLarge = büyük şarjör kesesi
+    .desc = Daha derin bir şarjör kesesi. Daha ağır taşınır, daha uzun doldurur.
+ent-PouchMagazinePistol = tabanca şarjörü kesesi
+    .desc = Yan silah şarjörleri ve hızlı doldurucular için boyutlandırılmış, dar halkalı sığ bir kese.
+ent-PouchMedical = ilk yardım kesesi
+    .desc = Bir kişiyi bir kez yamamak için yapılmış, sargı ve ilaçlardan oluşan yassı bir kese.
+ent-PouchMedicalLarge = sağlık kiti kesesi
+    .desc = Sıhhiye erinin kesesi - ikinci bir kişiye yetecek tedaviyi taşıyacak kadar derin.
+ent-PouchUtility = alet kesesi
+    .desc = Genel amaçlı bir kemer kesesi. Ne sığarsa onu tutar, zaten amacı bu.

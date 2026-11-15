@@ -1,0 +1,16 @@
+loadout-description-LoadoutEyesEyepatch = Gözü olmayan moda tutkunları için gözlük.
+loadout-name-LoadoutEyesEyepatchColor = göz bandı (boyanabilir)
+loadout-name-LoadoutEyesEyepatchColorFlipped = göz bandı, ters (boyanabilir)
+loadout-name-LoadoutEyesGlassesHipster = hipster gözlüğü (boyanabilir)
+loadout-name-LoadoutEyesGlassesMonocle = monokl (boyanabilir)
+loadout-name-LoadoutEyesGlassesPanto = panto gözlük (boyanabilir)
+loadout-description-LoadoutEyesBlindfold = Bunu neden isteyesin ki?
+loadout-name-LoadoutEyesBlindfoldColor = göz bağı (boyanabilir)
+loadout-description-LoadoutEyesBlindfoldColor = Bunu neden isteyesin ki? En azından geniş bir renk yelpazesinde geliyor.
+loadout-name-LoadoutEyesGlassesCheapSunglassesAviator = pilot gözlüğü (boyanabilir)
+loadout-name-LoadoutEyesGlassesSunglassesAviator = korumalı pilot gözlüğü (boyanabilir)
+loadout-name-LoadoutItemBlindfoldFake = "göz" bağı
+loadout-description-LoadoutItemBlindfoldFake = Bu ürün reklam edildiği gibi çalışmayabilir.
+loadout-name-LoadoutEyesBlindfoldFakeColor = "göz" bağı (boyanabilir)
+loadout-description-LoadoutEyesBlindfoldFakeColor = Bu ürün reklam edildiği gibi çalışmayabilir.
+loadout-name-LoadoutEyesGlasses = gözlük (boyanabilir)

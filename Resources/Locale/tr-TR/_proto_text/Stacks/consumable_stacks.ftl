@@ -1,0 +1,10 @@
+proto-stack-CigaretteFilter-name = sigara filtresi
+proto-stack-GroundCannabis-name = öğütülmüş kenevir
+proto-stack-GroundCannabisRainbow-name = öğütülmüş gökkuşağı kenevir
+proto-stack-GroundTobacco-name = öğütülmüş tütün
+proto-stack-LeavesCannabisDried-name = kurutulmuş kenevir yaprakları
+proto-stack-LeavesCannabisRainbowDried-name = kurutulmuş gökkuşağı kenevir yaprakları
+proto-stack-LeavesTobaccoDried-name = kurutulmuş tütün yaprakları
+proto-stack-Pancake-name = pankek
+proto-stack-PaperRolling-name = sigara kâğıdı
+proto-stack-PizzaBox-name = pizza kutusu

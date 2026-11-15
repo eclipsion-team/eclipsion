@@ -1,0 +1,10 @@
+ent-HeadHarpy = harpi kafası
+ent-LeftArmHarpy = sol harpi kolu
+ent-LeftFootHarpy = sol harpi ayağı
+ent-LeftHandHarpy = sol harpi eli
+ent-LeftLegHarpy = sol harpi bacağı
+ent-RightArmHarpy = sağ harpi kolu
+ent-RightFootHarpy = sağ harpi ayağı
+ent-RightHandHarpy = sağ harpi eli
+ent-RightLegHarpy = sağ harpi bacağı
+ent-TorsoHarpy = harpi gövdesi

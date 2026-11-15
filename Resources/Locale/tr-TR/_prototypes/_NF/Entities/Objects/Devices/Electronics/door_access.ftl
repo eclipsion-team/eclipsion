@@ -1,0 +1,10 @@
+ent-DoorElectronicsFrontier = kapı elektroniği
+    .desc = Kapılarda ve hava kilitlerinde kullanılan bir elektronik kart
+ent-DoorElectronicsFrontierBridge = kapı elektroniği
+    .desc = Kapılarda ve hava kilitlerinde kullanılan bir elektronik kart
+ent-DoorElectronicsFrontierCommand = kapı elektroniği
+    .desc = Kapılarda ve hava kilitlerinde kullanılan bir elektronik kart
+ent-DoorElectronicsMailCarrier = kapı elektroniği
+    .desc = Kapılarda ve hava kilitlerinde kullanılan bir elektronik kart
+ent-DoorElectronicsMercenary = kapı elektroniği
+    .desc = Kapılarda ve hava kilitlerinde kullanılan bir elektronik kart

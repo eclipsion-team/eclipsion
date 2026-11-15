@@ -1,0 +1,10 @@
+plant-attribute-growth = yaş
+plant-attribute-water = su seviyesi
+plant-attribute-potency = güç
+plant-attribute-weeds = yabani ot seviyesi
+plant-attribute-toxins = toksin seviyesi
+plant-attribute-nutrition = besin seviyesi
+plant-attribute-mutation-level = mutasyon seviyesi
+plant-attribute-pests = zararlı seviyesi
+plant-attribute-mutation-mod = mutasyon çarpanı
+plant-attribute-health = sağlık

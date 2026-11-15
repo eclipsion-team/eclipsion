@@ -1,0 +1,50 @@
+<Document>
+# Kriyojenik
+Kriyojeniği anlamak biraz göz korkutucu olabilir, ama umarım bu şemaya hızlıca göz attıktan sonra onu nasıl çalıştıracağını öğrenirsin! Haydi her parçanın ne yaptığına bakalım:
+
+- Hava girişi: Hava buraya dağıtım hattından ya da bir hava tankından gelir; içerdekilere solunacak bir şey, dondurucuya da soğutacak bir şey verir.
+- Gaz pompası: Ağ basıncını sınırlar, böylece tüptekiler ezilmez.
+- Dondurucu: Havayı ve dolayısıyla tüpteki hastaları soğutur, böylece Kriyoksadon etkinleşebilir.
+- Gaz filtreleri: Döngüden atık gazı (Karbondioksit ve Diazot monoksit) çıkarır.
+- Hava çıkışı: Atık gazlar buraya, ya bir depolama tankına ya da atık ağına gider.
+<Box>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeStraight" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeStraight" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="0"/>
+<GuideEntityEmbed Entity="CryoPod" Caption="cryo pod" Rotation="0"/>
+<GuideEntityEmbed Entity="GasThermoMachineFreezerEnabled" Rotation="0"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="180"/>
+<GuideEntityEmbed Entity="GasFilterFlipped" Rotation="90"/>
+<GuideEntityEmbed Entity="GasFilterFlipped" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180"/>
+<GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180"/>
+<GuideEntityEmbed Entity="GasPipeTJunction" Rotation="270"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="GasPort" Caption="air out" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeTJunction" Rotation="180"/>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="270"/>
+<GuideEntityEmbed Entity="GasPort" Caption="air in" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPressurePump" Rotation="90"/>
+<GuideEntityEmbed Entity="GasPipeBend" Rotation="270"/>
+</Box>
+
+Her ağ böyle görünmez, ama umarım nasıl çalıştığının ana fikrini vermeye yeter.
+
+Önemli bir not: kışlık kıyafetler (ve zırhlı giysiler) kriyojenik tedaviyi daha az etkili ya da tamamen etkisiz kılar. İnsanları kapsüle koymadan önce soğuğa karşı koruyan kıyafetleri çıkardığından emin ol.
+
+## Kapsülü Kullanmak
+Her şey kurulduktan sonra belirli bir ilaca, Kriyoksadon'a ihtiyacın olacak. Kriyoksadon hasta soğutulduğunda tüm hasar türlerini iyileştirir; ya önceden (bir hapla) verilebilir ya da bir beherle doğrudan hücreye yüklenebilir. Hastaların uygun sıcaklığa soğuyana kadar iyileşmeye başlamayacağını unutma; içine beher koymadan önce biraz beklemek faydalı olabilir.
+
+## Ek Bilgi:
+
+Bir gaz pompası için standart basınç 100.325 kpa'dır. Kriyoksadon 170K'nin altında çalışır, ama daha hızlı donma için dondurucuyu 100K'ye ayarlamak standart uygulamadır.
+
+<GuideReagentEmbed Reagent="Cryoxadone"/>
+<GuideReagentEmbed Reagent="Doxarubixadone"/>
+<GuideReagentEmbed Reagent="Dexalin"/>
+
+</Document>

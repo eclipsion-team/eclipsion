@@ -1,0 +1,10 @@
+ent-ClothingHeadHatHoodAcidRaincoat = asit yağmurluğu başlığı
+    .desc = Aside dayanıklı polimerlerden yapılmış, çoğunlukla şeffaf bir yağmurluk başlığı.
+ent-ClothingHeadHatHoodAcidRaincoatBlue = asit yağmurluğu başlığı
+    .desc = Aside dayanıklı polimerlerden yapılmış, çoğunlukla şeffaf bir yağmurluk başlığı.
+ent-ClothingHeadHatHoodAcidRaincoatGreen = asit yağmurluğu başlığı
+    .desc = Aside dayanıklı polimerlerden yapılmış, çoğunlukla şeffaf bir yağmurluk başlığı.
+ent-ClothingHeadHatHoodAcidRaincoatMagenta = asit yağmurluğu başlığı
+    .desc = Aside dayanıklı polimerlerden yapılmış, çoğunlukla şeffaf bir yağmurluk başlığı.
+ent-ClothingHeadHatHoodAcidRaincoatYellow = asit yağmurluğu başlığı
+    .desc = Aside dayanıklı polimerlerden yapılmış, çoğunlukla şeffaf bir yağmurluk başlığı.

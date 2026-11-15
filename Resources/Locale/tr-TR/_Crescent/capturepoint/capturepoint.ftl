@@ -1,0 +1,6 @@
+capturepoint-grace-period-fail = Nokta henüz hazırlanmayı bitirmedi. Daha sonra tekrar dene. Buraya nasıl geldin ki?
+capturepoint-same-faction-fail = Nokta zaten senin fraksiyonun tarafından ele geçiriliyor.
+shipnode-grace-period-fail = Klonlayıcı veritabanı sessizce uğulduyor. Henüz ona dokunman gerekmiyor.
+shipnode-same-faction-fail = Bu kendi fraksiyonunun klonlayıcı veritabanı. Onu savun!
+shipnode-defusing = Etkisizleştiriliyor...
+shipnode-sabotaging = Sabote ediliyor...

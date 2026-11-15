@@ -1,0 +1,15 @@
+food-you-need-to-hold-utensil = Bunu yemek için elinde bir {$utensil} tutman gerekiyor!
+food-nom = Nyam. {$flavors}
+food-swallow = {$food} yutuyorsun. {$flavors}
+food-has-used-storage = İçinde bir eşya saklıyken {$food} yiyemezsin.
+food-system-remove-mask = Önce {$entity} çıkarman gerekiyor.
+food-system-you-cannot-eat-any-more = Daha fazla yiyemezsin!
+food-system-you-cannot-eat-any-more-other = Daha fazla yiyemez!
+food-system-try-use-food-is-empty = {CAPITALIZE(THE($entity))} boş!
+food-system-wrong-utensil = {THE($food)} yemeğini bir {$utensil} ile yiyemezsin.
+food-system-cant-digest = {THE($entity)} sindiremezsin!
+food-system-cant-digest-other = {THE($entity)} sindiremez!
+food-system-verb-eat = Ye
+food-system-force-feed = {CAPITALIZE(THE($user))} sana zorla bir şey yedirmeye çalışıyor!
+food-system-force-feed-success = {CAPITALIZE(THE($user))} sana zorla bir şey yedirdi! {$flavors}
+food-system-force-feed-success-user = {THE($target)} kişisine başarıyla yediriyorsun

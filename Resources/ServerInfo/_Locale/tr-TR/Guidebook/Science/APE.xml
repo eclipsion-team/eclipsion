@@ -1,0 +1,20 @@
+<Document>
+# A.P.E.
+
+Anormal Parçacık Yayıcı, anomalilerle etkileşim kurmak için kullanılan bir makinedir. Bir anomalinin değerlerini değiştirmenin başlıca yoludur.
+
+<Box>
+<GuideEntityEmbed Entity="MachineAPE"/>
+</Box>
+
+A.P.E. üç farklı türde anormal parçacık atabilir: Delta, Epsilon ve Zeta. Her parçacık türünün belirli etkileri vardır:
+
+- [color=#a4885c]Tehlike:[/color] Bir anomalinin şiddetini artırır.
+- [color=#a4885c]Dengesiz:[/color] Bir anomalinin istikrarsızlığını artırır.
+- [color=#a4885c]Zapt:[/color] Sağlık pahasına istikrarı artırır.
+
+Hangi parçacık türünün hangi etkiye karşılık geldiği her anomaliye özgüdür ve anomali taranarak öğrenilebilir.
+
+A.P.E. epistemik erişimi olan herkes tarafından kilitlenebilir; bu da onun sökülmesini, açılıp kapatılmasını ya da parçacık türünün değiştirilmesini engeller.
+
+</Document>

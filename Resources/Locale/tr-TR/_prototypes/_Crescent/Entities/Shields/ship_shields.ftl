@@ -1,0 +1,1 @@
+ent-ShipShield = gemi kalkanı

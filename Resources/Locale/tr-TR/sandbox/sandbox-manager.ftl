@@ -1,0 +1,13 @@
+sandbox-window-title = Kum Havuzu Paneli
+sandbox-window-spawn-entities-button = Varlık Oluştur
+sandbox-window-spawn-tiles-button = Karo Oluştur
+sandbox-window-spawn-decals-button = Çıkartma Oluştur
+sandbox-window-toggle-lights-button = Işıkları Aç/Kapat
+sandbox-window-toggle-fov-button = Görüş Alanını Aç/Kapat
+sandbox-window-toggle-shadows-button = Gölgeleri Aç/Kapat
+sandbox-window-toggle-subfloor-button = Alt Zemini Aç/Kapat
+sandbox-window-toggle-suicide-button = İntihar
+sandbox-window-show-spawns-button = Doğma Noktalarını Göster
+sandbox-window-show-bb-button = BB Göster
+sandbox-window-show-npc-button = NPC Göster
+sandbox-window-link-machines-button = Makineleri bağla

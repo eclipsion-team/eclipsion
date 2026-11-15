@@ -1,0 +1,29 @@
+chat-sign-tajaran-language-message-wrap = [BubbleHeader][Name][italic]{$entityName}[/italic][/Name][/BubbleHeader] [BubbleContent][italic]{$verb} [font="{$fontType}" size={$fontSize}][color={$color}]{$message}[/color][/font][/italic][/BubbleContent]
+chat-sign-tajaran-language-whisper-wrap = [BubbleHeader][Name][italic]{$entityName}[/italic][/Name][/BubbleHeader] [BubbleContent][italic]belli belirsiz {$verb} [font="{$fontType}" size={$fontSize}][color={$color}]{$message}[/color][/font][/italic][/BubbleContent]
+chat-speech-verb-sign-nalrasan-1 = kuyruğunu oynatıyor
+chat-speech-verb-sign-nalrasan-2 = kuyruğunu kısaca oynatıyor
+chat-speech-verb-sign-nalrasan-3 = kuyruğunu art arda birkaç kez hızlıca oynatıyor
+chat-speech-verb-sign-nalrasan-4 = kulaklarını seğirtiyor
+chat-speech-verb-sign-nalrasan-5 = kulaklarını birkaç kez seğirtiyor
+chat-speech-verb-sign-nalrasan-6 = kulaklarını art arda birkaç kez hızlıca seğirtiyor
+chat-speech-verb-sign-nalrasan-7 = kulaklarını döndürüyor
+chat-speech-verb-sign-nalrasan-8 = kulaklarını birkaç kez döndürüyor
+chat-speech-verb-sign-nalrasan-9 = kulaklarını art arda birkaç kez hızlıca döndürüyor
+chat-speech-verb-sign-nalrasan-10 = kulaklarını bir süre döndürüyor
+chat-speech-verb-sign-nalrasan-11 = kuyruğunu sallıyor
+chat-speech-verb-sign-nalrasan-12 = kuyruğunu birkaç kez sallıyor
+chat-speech-verb-sign-nalrasan-13 = kuyruğunu art arda birkaç kez hızlıca sallıyor
+chat-speech-verb-sign-nalrasan-14 = kulaklarını ve kuyruğunu kıpırdatıyor
+chat-speech-verb-sign-nalrasan-15 = kulaklarını ve kuyruğunu kısaca kıpırdatıyor
+chat-speech-verb-sign-nalrasan-16 = kulaklarını ve kuyruğunu bir süre kıpırdatıyor
+chat-speech-verb-sign-nalrasan-17 = kulaklarını ve kuyruğunu art arda birkaç kez hızlıca kıpırdatıyor
+chat-speech-verb-sign-siiktajr-1 = kuyruğunu oynatıp mırlıyor
+chat-speech-verb-sign-siiktajr-2 = kuyruğunu oynatıp miyavlıyor
+chat-speech-verb-sign-siiktajr-3 = kulaklarını seğirtip miyavlıyor
+chat-speech-verb-sign-siiktajr-4 = kulaklarını seğirtip mırnavlıyor
+chat-speech-verb-sign-siiktajr-5 = kulaklarını döndürüp mırlıyor
+chat-speech-verb-sign-siiktajr-6 = kulaklarını döndürüp miyavlıyor
+chat-speech-verb-sign-siiktajr-7 = kuyruğunu sallayıp miyavlıyor
+chat-speech-verb-sign-siiktajr-8 = kuyruğunu sallayıp mırnavlıyor
+chat-speech-verb-sign-siiktajr-9 = kulaklarını ve kuyruğunu kıpırdatıp mırlıyor
+chat-speech-verb-sign-siiktajr-10 = kulaklarını ve kuyruğunu kıpırdatıp miyavlıyor

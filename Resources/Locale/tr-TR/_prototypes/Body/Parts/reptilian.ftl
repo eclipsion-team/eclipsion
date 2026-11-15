@@ -1,0 +1,10 @@
+ent-HeadReptilian = sürüngen kafası
+ent-LeftArmReptilian = sol sürüngen kolu
+ent-LeftFootReptilian = sol sürüngen ayağı
+ent-LeftHandReptilian = sol sürüngen eli
+ent-LeftLegReptilian = sol sürüngen bacağı
+ent-RightArmReptilian = sağ sürüngen kolu
+ent-RightFootReptilian = sağ sürüngen ayağı
+ent-RightHandReptilian = sağ sürüngen eli
+ent-RightLegReptilian = sağ sürüngen bacağı
+ent-TorsoReptilian = sürüngen gövdesi

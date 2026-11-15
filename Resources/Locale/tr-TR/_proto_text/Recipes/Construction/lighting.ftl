@@ -1,0 +1,12 @@
+proto-construction-BlueLight-description = Mavi kristal içeren yüksek güçlü bir floresan tüp
+proto-construction-BlueLight-name = mavi floresan tüp
+proto-construction-CyanLight-description = Camgöbeği kristal içeren yüksek güçlü bir floresan tüp
+proto-construction-CyanLight-name = camgöbeği floresan tüp
+proto-construction-GreenLight-description = Yeşil kristal içeren yüksek güçlü bir floresan tüp
+proto-construction-GreenLight-name = yeşil floresan tüp
+proto-construction-OrangeLight-description = Turuncu kristal içeren yüksek güçlü bir floresan tüp
+proto-construction-OrangeLight-name = turuncu floresan tüp
+proto-construction-PinkLight-description = Pembe kristal içeren yüksek güçlü bir floresan tüp
+proto-construction-PinkLight-name = pembe floresan tüp
+proto-construction-RedLight-description = Kırmızı kristal içeren yüksek güçlü bir floresan tüp
+proto-construction-RedLight-name = kırmızı floresan tüp

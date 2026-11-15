@@ -1,0 +1,76 @@
+<Document>
+  # Hava Kilidi Yükseltmeleri
+  Cüretkâr bazı kişilerin iç kablolarıyla oynayarak bir hava kilidini atlatmaya çalışması nadir değildir.
+
+  Neyse ki olası davetsiz misafirlerin işini zorlaştırmak için hava kilitlerine bazı karşı önlemler takılabilir.
+
+  ## Orta güvenlikli hava kilitleri
+  Sızmaya karşı en temel caydırıcılık biçimi, hava kilidinin iç kablolarına erişimi engelleyecek sabitlenmiş çelik bir kaplama takmaktır.
+
+  Temel bir hava kilidini orta güvenlikli bir hava kilidine yükseltmek için şu malzemelere ihtiyacın var:
+  <Box HorizontalAlignment="Stretch">
+	  <Box>
+		  <GuideEntityEmbed Entity="SheetSteel" Caption="2 çelik levha"/>
+	  </Box>
+	  <Box>
+		  <GuideEntityEmbed Entity="Screwdriver" Caption="Tornavida"/>
+	  </Box>
+	  <Box>
+		  <GuideEntityEmbed Entity="Welder" Caption="Kaynak makinesi"/>
+	  </Box>
+  </Box>
+
+  Temel bir hava kilidini yükseltmek için:
+  -	Hava kilidinin bakım panelini açmak için tornavidayı kullan.
+  -	Çelik levhaları hava kilidine ekle.
+  -	Çelik levhaları kaynakla yerine sabitle.
+  -	Bakım panelini tornavidayla kapat.
+
+  ## Yüksek güvenlikli hava kilitleri
+  İstasyonun daha hassas bölgelerine açılan hava kilitleri için daha güçlü caydırıcılar önerilir. Yüksek güvenlikli hava kilitlerinde iç kabloları korumak için geliştirilmiş zırh kaplama ve elektrikli bir güvenlik ızgarası bulunur.
+
+  Orta güvenlikli bir hava kilidini yüksek güvenlikli bir hava kilidine yükseltmek için şu malzemelere ihtiyacın var:
+  <Box HorizontalAlignment="Stretch">
+	  <Box>
+		  <GuideEntityEmbed Entity="SheetPlasteel" Caption="2 plastaçelik levha"/>
+	  </Box>
+	  <Box>
+		  <GuideEntityEmbed Entity="PartRodMetal" Caption="2 metal çubuk"/>
+	  </Box>
+	  <Box>
+		  <GuideEntityEmbed Entity="Screwdriver" Caption="Tornavida"/>
+	  </Box>
+	  <Box>
+		  <GuideEntityEmbed Entity="Welder" Caption="Kaynak makinesi"/>
+	  </Box>
+  </Box>
+
+  Orta güvenlikli bir hava kilidini yükseltmek için:
+  - Hava kilidinin bakım panelini açmak için tornavidayı kullan.
+  - Plastaçelik levhaları hava kilidine ekle.
+  - Plastaçelik levhaları kaynakla yerine sabitle.
+  - Metal çubukları hava kilidine ekle.
+  - Bakım panelini tornavidayla kapat.
+
+  ## Azami güvenlikli hava kilitleri
+  İstersen yüksek güvenlikli bir hava kilidini azami güvenlikli bir hava kilidine yükseltebilirsin. Azami güvenlikli hava kilitlerinde diğer korumalarının üstüne ek bir plastaçelik kaplama katmanı bulunur.
+
+  Yüksek güvenlikli bir hava kilidini azami güvenlikli bir hava kilidine yükseltmek için şu malzemelere ihtiyacın var:
+  <Box HorizontalAlignment="Stretch">
+	  <Box>
+		  <GuideEntityEmbed Entity="SheetPlasteel" Caption="2 plastaçelik levha"/>
+	  </Box>
+	  <Box>
+		  <GuideEntityEmbed Entity="Screwdriver" Caption="Tornavida"/>
+	  </Box>
+	  <Box>
+		  <GuideEntityEmbed Entity="Welder" Caption="Kaynak makinesi"/>
+	  </Box>
+  </Box>
+
+  Yüksek güvenlikli bir hava kilidini yükseltmek için:
+  -	Hava kilidinin bakım panelini açmak için tornavidayı kullan.
+  -	Plastaçelik levhaları hava kilidine ekle.
+  -	Plastaçelik levhaları kaynakla yerine sabitle.
+  -	Bakım panelini tornavidayla kapat.
+</Document>

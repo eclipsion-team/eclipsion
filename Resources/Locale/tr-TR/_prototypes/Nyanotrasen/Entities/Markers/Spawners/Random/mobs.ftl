@@ -1,0 +1,9 @@
+ent-ArenaSpawner = Arena Oluşturucu
+ent-ArgocyteAISpawner = Argosit Oluşturucu
+ent-CarpSpawnerMundane = NPC Sazan Oluşturucu
+ent-SnakeMobMundane = Kurtarma Yılanı Oluşturucu
+ent-SnakeMobMundane25 = Kurtarma Yılanı Oluşturucu
+ent-SnakeSpawnerMundane = NPC Yılan Oluşturucu
+ent-SpaceCreatureAISpawner = Uzay Yaratığı Oluşturucu
+ent-WatcherAISpawner = Gözcü Oluşturucu
+ent-XenoAISpawner = Ksenomorf Oluşturucu

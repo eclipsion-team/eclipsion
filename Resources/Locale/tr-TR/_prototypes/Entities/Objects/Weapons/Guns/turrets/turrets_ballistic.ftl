@@ -1,0 +1,12 @@
+ent-WeaponTurretHostile = balistik taret
+    .desc = Balistik makineli otomatik taret.
+ent-WeaponTurretNanoTrasen = balistik taret
+    .desc = Balistik makineli otomatik taret.
+ent-WeaponTurretSAN = balistik taret
+    .desc = Sol Deniz Piyadelerine muharebe inişleri sırasında koruma sağlamak için tasarlanmış bir taret. Hedefleri çift bağlantılı bir C-20r ile tehdit eder, ama ucuz atış kontrolcüsü isabetini düşürür.
+ent-WeaponTurretSyndicate = balistik taret
+    .desc = Balistik makineli otomatik taret.
+ent-WeaponTurretSyndicateDisposable = tek kullanımlık balistik taret
+    .desc = Balistik makineli otomatik taret.
+ent-WeaponTurretXeno = ksenomorf tareti
+    .desc = 9mm asit mermileri atar

@@ -38,7 +38,7 @@ public sealed partial class SkillchipSystem : EntitySystem
             var whitelist = new EntityWhitelist();
             whitelist.Components = ["Skillchip"]; // I hate everything about writing this.
             slot.Whitelist = whitelist;
-            slot.Name = $"skillchip slot {i}";
+            slot.Name = Loc.GetString("hrtr-skillchip-slot", ("number", i));
             slot.Swap = false;
 
             _itemSlots.AddItemSlot(skilldeck.Owner, itemSlotName, slot);

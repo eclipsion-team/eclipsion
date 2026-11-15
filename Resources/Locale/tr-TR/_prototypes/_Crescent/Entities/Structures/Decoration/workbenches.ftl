@@ -1,0 +1,12 @@
+ent-Workbench = çalışma tezgâhı
+    .desc = Temel bir çalışma tezgâhı.
+ent-WorkbenchAlchemy = simya seti
+    .desc = Deney ya da uyuşturucu pişirmek için temel bir set.
+ent-WorkbenchHeavy = ağır çalışma tezgâhı
+    .desc = Elle endüstriyel iş için özel yapılmış bir çalışma tezgâhı.
+ent-WorkbenchSamples = numune çalışma tezgâhı
+    .desc = Tuhaf malzeme numunelerinin düzgünce dizildiği bir çalışma tezgâhı.
+ent-WorkbenchTailoring = terzi tezgâhı
+    .desc = Kıyafet ve kumaşı elle dokumak için bir çalışma tezgâhı.
+ent-WorkbenchTools = alet tezgâhı
+    .desc = Etrafa çeşitli aletler saçılmış bir çalışma tezgâhı.

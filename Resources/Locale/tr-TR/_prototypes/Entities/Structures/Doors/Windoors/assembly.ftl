@@ -1,0 +1,14 @@
+ent-WindoorAssembly = pencere kapı düzeneği
+    .desc = Açılır, kapanır ve içinden görebilirsin!
+ent-WindoorAssemblyClockwork = saat işi pencere kapı düzeneği
+    .desc = Açılır, kapanır ve içinden görebilirsin! Bu sağlam görünüyor.
+ent-WindoorAssemblyPlasma = Plazma pencere kapı düzeneği
+    .desc = Açılır, kapanır ve içinden görebilirsin! Bu mo-, hayır, pembe görünüyor. Dur...
+ent-WindoorAssemblySecure = güvenli pencere kapı düzeneği
+    .desc = Açılır, kapanır ve içinden görebilirsin! Bu sağlam görünüyor.
+ent-WindoorAssemblySecurePlasma = Güvenli Plazma pencere kapı düzeneği
+    .desc = Açılır, kapanır ve içinden görebilirsin! Bu sağlam ve pem-, hayır, mor görünüyor. Bir dakika...
+ent-WindoorAssemblySecureUranium = Güvenli Uranyum pencere kapı düzeneği
+    .desc = Açılır, kapanır ve içinden görebilirsin! Bu sağlam ve radyoaktif-limon-yeşili görünüyor!
+ent-WindoorAssemblyUranium = Uranyum pencere kapı düzeneği
+    .desc = Açılır, kapanır ve içinden görebilirsin! Bu hastalıklı bir yeşil görünüyor...

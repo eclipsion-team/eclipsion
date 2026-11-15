@@ -1,5 +1,6 @@
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Factory.Components
 {
@@ -10,7 +11,13 @@ namespace Content.Shared.Factory.Components
         public string ID { get; private set; } = default!;
 
         [DataField("name")]
-        public string name = "";
+        private string _rawName = "";
+
+        public string name
+        {
+            get => ProtoLoc.Get("factoryRecipe", ID, "name", _rawName);
+            set => _rawName = value;
+        }
 
         [DataField("inputs")]
         public Dictionary<string, int> Inputs = new();

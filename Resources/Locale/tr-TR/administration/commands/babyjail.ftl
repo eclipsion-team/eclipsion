@@ -1,0 +1,17 @@
+cmd-babyjail-desc = Sunucuya kimlerin katılabileceğine dair daha sıkı kısıtlamalar getiren bebek hapishanesini açar/kapatır.
+cmd-babyjail-help = Kullanım: babyjail
+babyjail-command-enabled = Bebek hapishanesi etkinleştirildi.
+babyjail-command-disabled = Bebek hapishanesi devre dışı bırakıldı.
+cmd-babyjail_show_reason-desc = Bağlanan istemcilere bebek hapishanesinin onları neden engellediğinin gösterilip gösterilmeyeceğini değiştirir.
+cmd-babyjail_show_reason-help = Kullanım: babyjail_show_reason
+babyjail-command-show-reason-enabled = Bebek hapishanesi artık bağlanmasını engellediği kullanıcılara bir neden gösterecek.
+babyjail-command-show-reason-disabled = Bebek hapishanesi artık bağlanmasını engellediği kullanıcılara neden göstermeyecek.
+cmd-babyjail_max_account_age-desc = Bebek hapishanesi etkinken bağlanmaya izin verilecek bir hesabın sahip olabileceği maksimum hesap yaşını dakika olarak getirir ya da ayarlar.
+cmd-babyjail_max_account_age-help = Kullanım: babyjail_max_account_age <saat>
+babyjail-command-max-account-age-is = Bebek hapishanesi için maksimum hesap yaşı {$hours} saat.
+babyjail-command-max-account-age-set = Bebek hapishanesi için maksimum hesap yaşı {$hours} saat olarak ayarlandı.
+cmd-babyjail_max_overall_hours-desc = Bebek hapishanesi etkinken bağlanmaya izin verilecek bir hesabın sahip olabileceği maksimum genel oyun süresini dakika olarak getirir ya da ayarlar.
+cmd-babyjail_max_overall_hours-help = Kullanım: babyjail_max_overall_hours <saat>
+babyjail-command-max-overall-hours-is = Bebek hapishanesi için maksimum genel oyun süresi {$hours} saat.
+babyjail-command-max-overall-hours-set = Bebek hapishanesi için maksimum genel oyun süresi {$hours} saat olarak ayarlandı.
+babyjail-command-overall-hours-set = Bebek hapishanesi maksimum genel oyun süresi {$hours} saat olarak ayarlandı.

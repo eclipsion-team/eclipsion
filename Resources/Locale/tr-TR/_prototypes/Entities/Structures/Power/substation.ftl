@@ -1,0 +1,10 @@
+ent-BaseSubstationWall = duvar tipi trafo
+    .desc = Kompakt mekikler ve alanlar için tasarlanmış bir trafo.
+ent-BaseSubstationWallFrame = duvar tipi trafo çerçevesi
+    .desc = Yapım için bir trafo çerçevesi
+ent-SubstationBasic = trafo merkezi
+    .desc = Kendisine verilen elektriğin gerilimini düşürür.
+ent-SubstationBasicEmpty = trafo merkezi
+    .desc = Kendisine verilen elektriğin gerilimini düşürür.
+ent-SubstationWallBasic = duvar tipi trafo
+    .desc = Kompakt mekikler ve alanlar için tasarlanmış bir trafo.

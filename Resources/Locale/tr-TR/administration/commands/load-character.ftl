@@ -1,0 +1,11 @@
+loadcharacter-command-description = Şu an seçili karakterini bir varlığa uygular
+loadcharacter-command-help = Kullanım: loadcharacter | loadcharacter <entityUid> | loadcharacter <entityUid> <karakterAdı>
+loadcharacter-command-mismatch = Karakter ile seçilen varlık arasında tür uyuşmazlığı tespit edildi, bu beklenmedik sonuçlar doğurabilir.
+loadcharacter-command-complete = Karakter yüklendi.
+loadcharacter-command-fetching = {$name} için karakter verisi getiriliyor...
+loadcharacter-command-fetching-failed = Karakter verisi getirilemedi!
+loadcharacter-command-failed-fetching = Profil getirilemedi???
+loadcharacter-command-hint-select = Karakter seç
+spawncharacter-command-description = Şu an seçili/belirtilen karakterini oluşturur
+spawncharacter-command-help = Kullanım: spawncharacter | spawncharacter <karakterAdı>
+spawncharacter-command-complete = Karakter oluşturuldu.

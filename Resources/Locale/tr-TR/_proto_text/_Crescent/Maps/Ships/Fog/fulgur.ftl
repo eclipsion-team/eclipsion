@@ -1,0 +1,2 @@
+proto-vessel-Fulgur-description = Tekrarlama aktif alanlardaki NanoTrasen operasyonları için inşa edilmiş uzun menzilli otonom bir füze platformu. Kurtarıldı, yenilendi ve satıldı; orijinal evrakı kurtarma işleminden sağ çıkamadı. DONANIM: 1x 350c "Compakt" hibrit enerji gatling, 2x orta 'Lancer' MRM füze sistemi, 2x TFCF 'Swarmer' kendini çoğaltan füze kovanı, 2x balistik taret, 5x SHI 180c 'Torch' basınçlı gatling KALKAN: Errant HIZ: 30 m/s
+proto-vessel-Fulgur-name = NT Fulgur

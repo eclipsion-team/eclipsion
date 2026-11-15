@@ -1,0 +1,10 @@
+ent-HeadTajaran = Tajaran kafası
+ent-LeftArmTajaran = sol Tajaran kolu
+ent-LeftFootTajaran = sol Tajaran ayağı
+ent-LeftHandTajaran = sol Tajaran eli
+ent-LeftLegTajaran = sol Tajaran bacağı
+ent-RightArmTajaran = sağ Tajaran kolu
+ent-RightFootTajaran = sağ Tajaran ayağı
+ent-RightHandTajaran = sağ Tajaran eli
+ent-RightLegTajaran = sağ Tajaran bacağı
+ent-TorsoTajaran = Tajaran gövdesi

@@ -1,0 +1,9 @@
+jukebox-menu-title = Müzik Kutusu
+jukebox-menu-selectedsong = Seçilen Şarkı:
+jukebox-menu-buttonplay = Çal
+jukebox-menu-buttonpause = Duraklat
+jukebox-menu-buttonstop = Durdur
+jukebox-menu-buttonnext = Sonraki
+jukebox-menu-queue-add = Sıraya Ekle
+jukebox-menu-queue-clear = Temizle
+jukebox-menu-queue-label = Sıra (kaldırmak için tıkla):

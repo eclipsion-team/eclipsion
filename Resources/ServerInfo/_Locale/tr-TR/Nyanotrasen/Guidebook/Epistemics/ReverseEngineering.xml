@@ -1,0 +1,33 @@
+<Document>
+# Tersine Mühendislik
+
+<GuideEntityEmbed Entity="ReverseEngineeringMachine"/>
+
+Tersine mühendislik makinesi, kurtarmanın başka türlü edinilemeyecek güçlü tezgâh tariflerinin kilidini adım adım açmasını sağlar.
+
+Makinenin gücü, madde haznesi ve manipülatörü geliştirilmeden çok sınırlıdır.
+Madde haznesi analiz gücünü artırır, manipülatör ise güvenlik kapalıyken yok olma ihtimalini azaltır.
+
+## Çalıştırma
+
+Makine yalnızca tersine mühendislik yapabileceği eşyaları kabul eder. Şu an bunlar çoğu devre kartı ve makine parçasıdır, ama oldukça çeşitli nesneleri kabul eder.
+
+Ateşli silahları kabul etmez ve asla etmeyecek.
+
+Makineyi kullanmak için bir eşya tak ve soldaki düğmeleri kullan.
+
+- [color=#a4885c]Analiz Et:[/color]
+Bu yeni bir tersine mühendislik denemesi başlatır.
+
+- [color=#a4885c]Güvenlik:[/color]
+Güvenlik kapalıyken daha fazla analiz gücün olur, ama eşyanın yok olma ihtimali vardır.
+
+- [color=#a4885c]Oto-Yoklama:[/color]
+Bu, sonuncusu bittiğinde otomatik olarak yeni bir deneme başlatır.
+
+- [color=#a4885c]Durdur:[/color]
+Mevcut denemeyi durdurur.
+
+- [color=#a4885c]Eşya:[/color]
+Eşyayı çıkarır.
+</Document>

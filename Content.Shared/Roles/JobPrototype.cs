@@ -9,6 +9,7 @@ using Robust.Shared.Maths;
 using Robust.Shared.Prototypes;
 using Content.Shared._Crescent.Ranks;
 using Content.Shared._Crescent.Religion;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Roles
 {
@@ -26,13 +27,25 @@ namespace Content.Shared.Roles
         public ProtoId<PlayTimeTrackerPrototype> PlayTimeTracker { get; private set; } = string.Empty;
 
         [DataField("supervisors")]
-        public string Supervisors { get; private set; } = "nobody";
+        private string _supervisors = "nobody";
+
+        public string Supervisors
+        {
+            get => ProtoLoc.Get("job", ID, "supervisors", _supervisors);
+            private set => _supervisors = value;
+        }
 
         /// <summary>
         ///     The name of this job as displayed to players.
         /// </summary>
         [DataField("name")]
-        public string Name { get; private set; } = string.Empty;
+        private string _name = string.Empty;
+
+        public string Name
+        {
+            get => ProtoLoc.Get("job", ID, "name", _name);
+            private set => _name = value;
+        }
 
         [ViewVariables(VVAccess.ReadOnly)]
         public string LocalizedName => Loc.GetString(Name);
@@ -41,7 +54,13 @@ namespace Content.Shared.Roles
         ///     The name of this job as displayed to players.
         /// </summary>
         [DataField("description")]
-        public string? Description { get; private set; }
+        private string? _description;
+
+        public string? Description
+        {
+            get => ProtoLoc.Get("job", ID, "description", _description);
+            private set => _description = value;
+        }
 
         [ViewVariables(VVAccess.ReadOnly)]
         public string? LocalizedDescription => Description is null ? null : Loc.GetString(Description);

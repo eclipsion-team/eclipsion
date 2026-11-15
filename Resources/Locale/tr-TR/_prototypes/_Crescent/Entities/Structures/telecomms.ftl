@@ -1,0 +1,16 @@
+ent-TelecomServerCMM = telekomünikasyon sunucusu
+    .desc = Güç verildiğinde bir Gliess Santo gövdesi için Minutemen kanalını taşır.
+ent-TelecomServerCivilian = telekomünikasyon sunucusu
+    .desc = Güç verildiğinde açık ve trafik kontrol kanallarını taşır. Tarafsız bölge.
+ent-TelecomServerDSM = telekomünikasyon sunucusu
+    .desc = Güç verildiğinde bir Manda gövdesi için İmparatorluk komuta ve sivil trafiğini taşır.
+ent-TelecomServerNCWL = telekomünikasyon sunucusu
+    .desc = Güç verildiğinde bir Birlik gövdesi için Birlik komuta ve hat trafiğini taşır.
+ent-TelecomServerSHI = telekomünikasyon sunucusu
+    .desc = Güç verildiğinde bir Shinohara gövdesi için kurumsal kanalı taşır.
+ent-TelecomServerSRM = telekomünikasyon sunucusu
+    .desc = Güç verildiğinde bir Milis gövdesi için Av kanalını taşır.
+ent-TelecomServerTAP = telekomünikasyon sunucusu
+    .desc = Güç verildiğinde bir Pakt gövdesi için kervan kanalını taşır.
+ent-TelecomServerTFCF = telekomünikasyon sunucusu
+    .desc = Güç verildiğinde bir Özgür Bölükler gövdesi için her Federasyon üyesi kanalını taşır.

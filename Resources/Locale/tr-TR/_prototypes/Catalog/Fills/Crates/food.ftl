@@ -1,0 +1,16 @@
+ent-CrateFoodBarSupply = barmen malzemeleri sandığı
+    .desc = Palyaçonun bara gözetimsiz girmesine izin verildiyse diye ekstra bar malzemeleri.
+ent-CrateFoodCooking = mutfak malzemeleri sandığı
+    .desc = Botanikçiler ortalıkta yoksa diye ekstra mutfak malzemeleri.
+ent-CrateFoodDinnerware = mutfak sofra takımı sandığı
+    .desc = Palyaçonun kafeteryaya gözetimsiz girmesine izin verildiyse diye ekstra mutfak malzemeleri.
+ent-CrateFoodMRE = K.Y.H. sandığı
+    .desc = Koca bir departmanı doyurmaya yetecek askeri tarz yemek.
+ent-CrateFoodPizza = acil pizza teslimatı
+    .desc = Ödeneği yetersiz departmanlara pizza dağıtarak istasyondaki açlığı bitirmeye katkıda bulun! 4 pizza içerir.
+ent-CrateFoodPizzaLarge = felaket pizza teslimatı
+    .desc = Her şeyin başarısız olduğu o son anda, daha fazla pizzanın her şeyi çözeceği düşüncesiyle teselli bul. 16 pizza içerir.
+ent-CrateFoodSoftdrinks = meşrubat sandığı
+    .desc = Gazoz makinelerini boşaltmak zorunda kalmadan küçük bir partiye eşlik edecek çeşitli gazozlar. 14 gazoz içerir.
+ent-CrateFoodSoftdrinksLarge = toplu meşrubat sandığı
+    .desc = Departmanından ayrılamadığın için doğrudan CentComm'un kendi otomatlarından alınmış bol miktarda gazoz. 28 gazoz içerir.

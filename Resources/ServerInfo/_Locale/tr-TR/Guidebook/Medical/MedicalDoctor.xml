@@ -1,0 +1,74 @@
+<Document>
+# Doktor
+İyileştirme vakti. Ya da en azından iyileştirmeyi deneme vakti. Doktorlar; küçük bir çizik de olsa haşlanmış deri de olsa, mürettebatın istasyonda edindiği her yaranın ve sıyrığın başlıca bakıcılarıdır.
+
+Bu rehber sana mevcut tedavi seçeneklerinin, triyajın ve diğer bakım yollarının temel bir taslağını verecek.
+
+## Temeller
+Birini neyin rahatsız ettiğini anlamanın iki yolu vardır: Tarama yapmak (bir sağlık tarayıcısıyla ya da tıbbi bir PDA'yla) ya da shift-tık ile onu inceleyip kalp simgesine tıklamak.
+
+Mümkünse ikisini de yapmak en iyisidir, çünkü bazı şeyler (zehir ya da radyasyon gibi) incelemede görünmezken diğerleri (kan seviyesi gibi) tarayıcıda görünmez.
+<Box>
+<GuideEntityEmbed Entity="SignExamroom" Caption="examine patient"/>
+<GuideEntityEmbed Entity="MedicalPDA"/>
+<GuideEntityEmbed Entity="MedicalInternPDA" Caption="intern PDA"/>
+<GuideEntityEmbed Entity="HandheldHealthAnalyzer"/>
+</Box>
+
+## İlaç ve Tedavi Seçenekleri
+Daha ileri gitmeden önce hasar türlerini ve onları neyin iyileştireceğini gözden geçirmek muhtemelen iyi bir fikir. Vikide daha kapsamlı bilgi var, ama bunlar yaygın olarak kullanılanlardır.
+
+Önemli bir not: Çoğu ilacın hastana zarar verecek bir aşırı doz seviyesi vardır. Kimyasalların hap hâlinde metabolize olması da zaman alır; hızlı etki istiyorsan şırınga kullan.
+
+- Darbe Hasarı: Bikaridin ya da Ezik Paketi
+- Yanık Hasarı: Dermalin ya da Merhem
+- Toksin (Zehir): Dilovin
+- Toksin (Radyasyon) Hironalin ya da Aritrazin
+- Hava Kaybı: Deksalin ya da İnaprovalin
+- Kan Kaybı: Deksalin (Hastayı incele; solgunsa hâlâ kana ya da demire ihtiyacı vardır.)
+- Kanama: Traneksamik asit ve Gazlı bez (Kanama yanık hasarıyla da dağlanabilir.)
+
+Pek çok istasyonun deposunda kitler bulunur ve tüm sıhhiyecilerin başlangıç kemerinde bazı ekipmanlar vardır.
+
+<Box>
+<GuideEntityEmbed Entity="MedkitFilled"/>
+<GuideEntityEmbed Entity="MedkitBruteFilled" Caption="brute kit"/>
+<GuideEntityEmbed Entity="MedkitRadiationFilled" Caption="radiation kit"/>
+<GuideEntityEmbed Entity="MedkitBurnFilled" Caption="burn kit"/>
+<GuideEntityEmbed Entity="MedkitToxinFilled" Caption="toxin kit"/>
+</Box>
+
+<Box>
+<GuideEntityEmbed Entity="Brutepack"/>
+<GuideEntityEmbed Entity="Ointment"/>
+<GuideEntityEmbed Entity="EmergencyMedipen"/>
+<GuideEntityEmbed Entity="Bloodpack"/>
+<GuideEntityEmbed Entity="Gauze"/>
+</Box>
+
+## Temel Tedavi ve Triyaj
+Hastanı incele ve önemli ayrıntıları not al: Yaşıyor mu? Kanıyor mu? Ne tür hasar var?
+
+Yaşıyorsa elinden gelenin en iyisiyle tedavi et. Hastalar 100 hasarda kritik durumda, 200'de ölü sayılır. Nasıl tedavi edeceğini seçerken bunu aklında tut. Acil Durum Kalemleri ve Epinefrin hastaları stabil tutmak için sıkça kullanılır.
+
+Mümkünse onları tıbbi bir yatağa bağla; tedavi etmek için zamana ihtiyacın varsa bunun yerine bir durağanlık yatağına bağla. Yalnız durağanlıktayken metabolizmanın (ve dolayısıyla iyileştirici kimyasalların) neredeyse durma noktasına yavaşladığını unutma; ilacın etki etmesi için oradan alınmaları gerekir. (Ama Kan Torbaları, Merhem ve Darbe paketleri normal şekilde çalışır.)
+<Box>
+<GuideEntityEmbed Entity="MedicalBed"/>
+<GuideEntityEmbed Entity="StasisBed"/>
+</Box>
+## Ölüm ve Diriltme
+Hepsini kurtaramazsın; bazen ölüm olur. Bedenin durumuna, bir ruhun bulunup bulunmadığına ve bedenin çürümeye başlayıp başlamadığına bağlı olarak yapılabilecek birkaç şey vardır.
+
+1. Bağlı bir ruhları var mı? İncelerken şu ifade görünüyorsa anlarsın: "Ruhu bedenini terk etmiş." Bu görünmüyorsa bedeni bir morg çekmecesinde saklamayı ya da biyokütle için kullanmayı düşün.
+
+2. Beden çürüyor mu? Çürüyorsa ne yazık ki klonlanmaları gerekecek. Çürüyen bir beden defibrilatörle geri getirilemez. (Bkz. Klonlama)
+
+3. Ruhları varsa ve çürümemişlerse onları diriltmek mümkündür. Hava kaybı hariç, toplam hasarı 200'ün altındaki hastaları diriltmek için Defibrilatör kullanılabilir. Kimyasallar ölülerde metabolize olmaz, ama darbe paketleri ve merhem yine de onları yamayabilir. Diriltme için değerlerini yeterince düşürmek için bunları kullan.
+
+<Box>
+<GuideEntityEmbed Entity="Brutepack"/>
+<GuideEntityEmbed Entity="Defibrillator"/>
+<GuideEntityEmbed Entity="Ointment"/>
+</Box>
+
+</Document>

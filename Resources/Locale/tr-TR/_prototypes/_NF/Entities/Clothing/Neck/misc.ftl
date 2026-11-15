@@ -1,0 +1,16 @@
+ent-ClothingNeckCrucifix = haç
+    .desc = Lanet olsun, bu kadar dindar olmak ne güzel.
+ent-ClothingNeckIFFBlue = omuz ışığı ve IFF mavi flaşör
+    .desc = Kask ve omuz flaşörlerinden oluşan görünür LED IFF kiti.
+ent-ClothingNeckIFFCyan = omuz ışığı ve IFF camgöbeği flaşör
+    .desc = Kask ve omuz flaşörlerinden oluşan görünür LED IFF kiti.
+ent-ClothingNeckIFFGreen = omuz ışığı ve IFF yeşil flaşör
+    .desc = Kask ve omuz flaşörlerinden oluşan görünür LED IFF kiti.
+ent-ClothingNeckIFFNeutral = omuz ışığı ve IFF beyaz flaşör
+    .desc = Kask ve omuz flaşörlerinden oluşan görünür LED IFF kiti.
+ent-ClothingNeckIFFOrange = omuz ışığı ve IFF turuncu flaşör
+    .desc = Kask ve omuz flaşörlerinden oluşan görünür LED IFF kiti.
+ent-ClothingNeckIFFPurple = omuz ışığı ve IFF mor flaşör
+    .desc = Kask ve omuz flaşörlerinden oluşan görünür LED IFF kiti.
+ent-ClothingNeckIFFRed = omuz ışığı ve IFF kırmızı flaşör
+    .desc = Kask ve omuz flaşörlerinden oluşan görünür LED IFF kiti.

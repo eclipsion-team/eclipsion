@@ -1,0 +1,13 @@
+admin-verbs-put-player-in-body = Oyuncuyu Bedene Koy
+admin-verbs-put-player-in-body-description = Bağlı herhangi bir oyuncuyu seç ve bu bedene taşı.
+admin-verbs-return-to-body = Bedene Döndür
+admin-verbs-return-to-body-description = Bu oyuncuyu { $body } bedenine geri taşı.
+put-player-in-body-title = Oyuncuyu Bedene Koy
+put-player-in-body-confirm = Seçili oyuncuyu buraya taşı
+put-player-in-body-body-label = Beden: { $body }
+put-player-in-body-occupant-label = Şu anda { $player } tarafından oynanıyor; hayalete dönüştürülecek.
+put-player-in-body-unknown-body = bilinmiyor
+put-player-in-body-success = { $player }, { $body } bedenine taşındı.
+put-player-in-body-body-gone = O beden artık mevcut değil.
+put-player-in-body-player-gone = O oyuncu artık bağlı değil.
+put-player-in-body-occupied = O beden başka bir oturuma bağlı ama zihni yok. Önce onu ayır.

@@ -1,0 +1,10 @@
+examine-trigger-voice = Ekranda şu yazıyor: "{$keyphrase}"
+trigger-voice-uninitialized = Ekranda şu yazıyor: Başlatılmadı...
+verb-trigger-voice-record = Kaydet
+verb-trigger-voice-stop = Durdur
+verb-trigger-voice-clear = Kaydı temizle
+popup-trigger-voice-start-recording = Kayıt başladı
+popup-trigger-voice-stop-recording = Kayıt durdu
+popup-trigger-voice-record-failed-too-long = Mesaj çok uzun, tekrar dene
+popup-trigger-voice-record-failed-too-short = Mesaj çok kısa, tekrar dene
+popup-trigger-voice-recorded = Başarıyla kaydedildi

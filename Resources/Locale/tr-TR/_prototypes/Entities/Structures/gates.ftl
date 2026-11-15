@@ -1,0 +1,16 @@
+ent-EdgeDetector = kenar dedektörü
+    .desc = Yükselen ve düşen kenarları benzersiz darbelere ayırır ve ne kadar asi olduğunu tespit eder.
+ent-LogicGateAnd = mantık kapısı
+    .desc = İki girişi ve bir çıkışı olan bir mantık kapısı. Teknisyenler çalışma modunu tornavidayla değiştirebilir.
+ent-LogicGateNand = mantık kapısı
+    .desc = İki girişi ve bir çıkışı olan bir mantık kapısı. Teknisyenler çalışma modunu tornavidayla değiştirebilir.
+ent-LogicGateNor = mantık kapısı
+    .desc = İki girişi ve bir çıkışı olan bir mantık kapısı. Teknisyenler çalışma modunu tornavidayla değiştirebilir.
+ent-LogicGateOr = mantık kapısı
+    .desc = İki girişi ve bir çıkışı olan bir mantık kapısı. Teknisyenler çalışma modunu tornavidayla değiştirebilir.
+ent-LogicGateXnor = mantık kapısı
+    .desc = İki girişi ve bir çıkışı olan bir mantık kapısı. Teknisyenler çalışma modunu tornavidayla değiştirebilir.
+ent-LogicGateXor = mantık kapısı
+    .desc = İki girişi ve bir çıkışı olan bir mantık kapısı. Teknisyenler çalışma modunu tornavidayla değiştirebilir.
+ent-PowerSensor = güç sensörü
+    .desc = Güç ağındaki değişikliklere yanıt olarak sinyal üretir. Kablo gerilimleri arasında değiştirilebilir.

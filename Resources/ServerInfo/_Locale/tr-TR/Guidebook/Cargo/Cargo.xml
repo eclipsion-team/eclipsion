@@ -1,0 +1,30 @@
+<Document>
+  # Lojistik
+  Daha yaygın olarak sadece Lojistik diye bilinen ikmal departmanı, istasyonun yakıt ve ham madde gibi gerekli kaynaklarla dolu kalmasından sorumludur. Yine de basit mallarla sınırlı değildirler ve istasyon dışından çok çeşitli eşyalar sipariş edebilirler. Özetle, istasyonun geri kalanına ihtiyaç duyduklarını sağlamak Lojistik'in işidir.
+
+  ## Sipariş Vermek
+  <Box>
+    <GuideEntityEmbed Entity="ComputerCargoOrders"/>
+  </Box>
+  Yaptığın her işlem, belirli ürünler için sipariş verebileceğin bir [color=#a4885c]kargo talep bilgisayarında[/color] başlar. Sipariş vermek istasyonun para birimi olan [color=#118C4F]spesos[/color] gerektirir. Sipariş vermek için ihtiyacın olan şeyin yanındaki "talep et" düğmesine tıkla, neden sipariş ettiğine dair uygun bir gerekçe yaz ve talep listesinin altında belirdiğinde "onayla"ya bas.
+
+  ## Pilotluk
+  Siparişler istasyona [color=#a4885c]Ticaret İstasyonu[/color] üzerinden gönderilir, sonra kargo mekiğiyle taşınır; bu mekik, lojistiğin malları ticaret istasyonuyla arasında taşımak için kullandığı, uzaktan kumandalı bir mekiktir. Mekiği hareket ettirmek için önce istasyonda ya da mekiğin kendisinde [color=#a4885c]kargo mekiği bilgisayarını[/color] bulmalısın.
+  <Box>
+    <GuideEntityEmbed Entity="ComputerCargoShuttle"/>
+  </Box>
+  Bilgisayara tıkladıktan sonra mekiğin radar görünümünü görmelisin. Mekiği gidip getirmek için adımlar şunlardır:
+
+  - Önce rıhtıma bağlı tüm hava kilitlerinin bağlantısını kes.
+  - Sonra mekiği bizzat uçurursun. Kontroller oldukça basittir: [color=#028ed9]"W"[/color] ve [color=#028ed9]"S"[/color] ileri ve geri, [color=#028ed9]"A"[/color] ve [color=#028ed9]"D"[/color] sola ve sağa, [color=#028ed9]"Q"[/color] ve [color=#028ed9]"E"[/color] sola ve sağa dönüş; [color=#028ed9]"boşluk"[/color] fren, diğer tuşlara basarken [color=#028ed9]"boşluk"[/color] tuşunu basılı tutmak ise hassas hareket sağlar.
+  - Ardından mekiği [color=#a4885c]Ticaret İstasyonu[/color]'na uçur.
+
+  ## Satış
+  Bir şey sipariş etmek istiyorsun ama paran yok mu? Sadece bir şey satman gerekiyor! İstasyondaki neredeyse her şeyin ekonomik bir değeri vardır ve bir [color=#a4885c]değerleme aleti[/color] bunu sana okuyabilir.
+  <Box>
+    <GuideEntityEmbed Entity="AppraisalTool"/>
+    <GuideEntityEmbed Entity="CargoPallet"/>
+  </Box>
+  Satmaya değer bir şey bulduktan sonra onu kargo mekiğine koy ve [color=#a4885c]Ticaret İstasyonu[/color]'na uçur. Sonra eşyayı sat ve spesoları terminalden al. [textlink="ödülleri" link="CargoBounties"] tamamlayarak ya da [textlink="kurtarmadan" link="Salvage"] gelen değerli eşyaları satarak daha da fazla para kazanabilirsin.
+
+</Document>

@@ -24,6 +24,10 @@ public sealed partial class TerritoryGarrisonSoldierComponent : Component
 
     [DataField]
     public bool Escort;
+
+    // who called this escort in, it stays on their count after they let it go
+    [ViewVariables]
+    public EntityUid? Recruiter;
 }
 
 public sealed class TerritoryAccessSystem : EntitySystem

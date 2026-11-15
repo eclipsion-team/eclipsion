@@ -1,0 +1,10 @@
+ent-CMWindowSolaris = pencere
+    .desc = Duvar çerçevesi içinde bir cam pencere.
+ent-CMWindowSolarisHull = gövde penceresi
+    .desc = Bir cam pencere. İçinden bir ses bunun bir şekilde yok edilemez olduğunu söylüyor.
+ent-CMWindowSolarisReinforced = güçlendirilmiş pencere
+    .desc = Bir cam pencere. İçi taban boyunca birkaç temperli matris çubuğuyla güçlendirilmiş. Oldukça sağlam görünüyor. Kırmak için birkaç sağlam darbe gerekebilir.
+ent-RMCWindowFrameSolaris = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowFrameSolarisReinforced = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.

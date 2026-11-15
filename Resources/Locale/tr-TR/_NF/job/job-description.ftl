@@ -1,0 +1,15 @@
+job-description-bailiff = Atandığın gemide devriye gez, kimsenin cephanelikten bir şey çalmadığından emin ol ve tüm mahkûmların işlemlerinin yapılıp süreleri dolunca bırakıldığından emin ol.
+job-description-cadet-nf = Suçluları tutuklamanın ve hapishaneyi yönetmenin temellerini öğren. Amirlerini dinle ve onlardan yardım istemekten çekinme.
+job-description-contractor = NT uzayının sınırında kârlı sözleşmeleri yerine getir.
+job-description-deputy = Suçluları ve şirketin düşmanlarını yakala, yasayı uygula ve sektörün kargaşaya düşmemesini sağla.
+job-description-detective-nf = Adli aletler kullanarak suç mahallerini incele, suçlunun bulunmasını sağla ve birkaç sigara iç.
+job-description-ertmailcarrier = Hiçbir şey postayı durduramaz.
+job-description-mercenary = Doğru fiyata herkesin isteğini yerine getir. Yasanın sınırlarından kurtulmanın tadını çıkar.
+job-description-pilot = Uzay gemilerini A noktasından B noktasına uçur, korsanları atlat ve asteroitlerden kaç. Sen güneş rüzgârında bir yaprağısın, bırak başkaları nasıl süzüldüğüne hayran kalsın.
+job-description-pirate = Grog iç, emirlere uy, güverteyi sil ve Kaptanına ve kurallarına bağlı kal.
+job-description-pirate-captain = Bir avuç işe yaramazı açık uzayda yönet ve saygıyla, her zaman kurallara uyarak yağmala.
+job-description-pirate-first-mate = Kendinizi içinde bulduğunuz her türlü maceralarda kaptanına yardım et.
+job-description-security-guard = Boş koridorlarda devriye gez, telsizde duyduğun basit melodileri ıslıkla çal, anahtarlığını şıngırdat ve tehlikeyi görünce kaç.
+job-description-sheriff = Departmanını yönet ve verimli tut, muhalefeti bastır ve sektörü güvende tut.
+job-description-stc = İstasyonun etrafındaki uzayı ustalıkla düzenle ve NFSD'nin fazla kenetli kalan gemilere ceza kesmesine yardım et.
+job-description-sr = Kimlik konsolunu kullanarak erişim yeniden atamalarını adil şekilde yap, Sınır karakolunu yönet ve Clippy'yi güvende tut.

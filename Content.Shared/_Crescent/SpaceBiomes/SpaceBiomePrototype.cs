@@ -1,4 +1,5 @@
 using Robust.Shared.Prototypes;
+using Content.Shared.Localizations;
 
 namespace Content.Shared._Crescent.SpaceBiomes;
 
@@ -11,11 +12,23 @@ public sealed partial class SpaceBiomePrototype : IPrototype
     [DataField(required: true)] //can't be automatically validated since parallax prototype is available only for clients
     public string Parallax = "";
 
-    [DataField(required: true)]
-    public string Name = "";
+    [DataField("name", required: true)]
+    private string _name = "";
 
-    [DataField(required: false)]
-    public string Description = "";
+    public string Name
+    {
+        get => ProtoLoc.Get("crescentFactionBiome", ID, "name", _name);
+        set => _name = value;
+    }
+
+    [DataField("description", required: false)]
+    private string _description = "";
+
+    public string Description
+    {
+        get => ProtoLoc.Get("crescentFactionBiome", ID, "description", _description);
+        set => _description = value;
+    }
 
     /// <summary>
     /// Time of interpolation between current parallax and a new one in seconds

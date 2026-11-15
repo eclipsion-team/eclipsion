@@ -1,0 +1,16 @@
+ent-ResearchDisk = araştırma puanı diski (1000)
+    .desc = Ar-Ge sunucusu için 1000 puan içeren bir disk.
+ent-ResearchDisk10000 = araştırma puanı diski (10000)
+    .desc = Ar-Ge sunucusu için 10000 puan içeren bir disk.
+ent-ResearchDisk20000 = araştırma puanı diski (20000)
+    .desc = Ar-Ge sunucusu için 20000 puan içeren bir disk.
+ent-ResearchDisk5000 = araştırma puanı diski (5000)
+    .desc = Ar-Ge sunucusu için 5000 puan içeren bir disk.
+ent-ResearchDisk50000 = araştırma puanı diski (50000)
+    .desc = Ar-Ge sunucusu için 50000 puan içeren bir disk.
+ent-ResearchDiskDebug = araştırma puanı diski
+    .desc = Ar-Ge sunucusu için ihtiyaç duyabileceğin tüm puanları içeren bir disk.
+ent-TechnologyDisk = teknoloji diski
+    .desc = Ar-Ge sunucusu için araştırma teknolojisi içeren bir disk.
+ent-TechnologyDiskRare = teknoloji diski
+    .desc = Ar-Ge sunucusu için araştırma teknolojisi içeren bir disk.

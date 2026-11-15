@@ -1,0 +1,14 @@
+ent-VendingMachineSecCMM = CMM güvenlik otomatı
+    .desc = CMM personeli için güvenlik ekipmanı içeren bir otomat.
+ent-VendingMachineSecDSM = imparatorluk güvenlik otomatı
+    .desc = Hanenin uygulayıcıları için güvenlik ekipmanı içeren bir otomat.
+ent-VendingMachineSecGS = gliess santo güvenlik otomatı
+    .desc = Gliess Santo personeli için güvenlik ekipmanı içeren bir otomat.
+ent-VendingMachineSecNCWL = birlik güvenlik otomatı
+    .desc = Birliğin uygulayıcıları için güvenlik ekipmanı içeren bir otomat.
+ent-VendingMachineSecSHI = shinohara güvenlik otomatı
+    .desc = Shinohara güvenlik personeli için güvenlik ekipmanı içeren bir otomat.
+ent-VendingMachineSecSRM = SRM güvenlik otomatı
+    .desc = SRM personeli için güvenlik ekipmanı içeren bir otomat.
+ent-VendingMachineSecTAP = TAP güvenlik otomatı
+    .desc = TAP personeli için güvenlik ekipmanı içeren bir otomat.

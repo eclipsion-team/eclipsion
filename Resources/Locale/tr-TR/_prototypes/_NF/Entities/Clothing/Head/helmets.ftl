@@ -1,0 +1,12 @@
+ent-ClothingHeadHelmetBombSuitSyndie = Sendika bomba giysisi kaskı
+    .desc = Bir bombanın oluşturduğu basınca ve bombanın saçabileceği parçalara dayanacak şekilde tasarlanmış ağır bir kask.
+ent-ClothingHeadHelmetCultJanitor = tarikat lideri kaskı
+    .desc = Standart güvenlik teçhizatı. Kafayı darbelere karşı korur.
+ent-ClothingHeadHelmetERTMailCarrier = AMT postacı kaskı
+    .desc = Nanotrasen Acil Müdahale Ekibi'nin posta üyelerinin taktığı atmosfer içi kask. Koyu mor vurguları var.
+ent-ClothingHeadHelmetHardsuitSyndieEliteUnremoveable = kan kırmızısı zırhlı giysi kaskı
+    .desc = Özel operasyonlarda çalışmak için tasarlanmış ağır zırhlı bir kask. Gorlex Yağmacılarının malıdır.
+ent-ClothingHeadHelmetHardsuitSyndieUnremoveable = kan kırmızısı zırhlı giysi kaskı
+    .desc = Özel operasyonlarda çalışmak için tasarlanmış ağır zırhlı bir kask. Gorlex Yağmacılarının malıdır.
+ent-ClothingHeadHelmetNfsd = nfsd kaskı
+    .desc = başını korumak için nfsd tarafından verilen bir kask

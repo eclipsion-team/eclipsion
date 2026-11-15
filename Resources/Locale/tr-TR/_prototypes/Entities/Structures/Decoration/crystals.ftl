@@ -1,0 +1,12 @@
+ent-CrystalBlue = kristal
+    .desc = Kristal bir katı.
+ent-CrystalCyan = kristal
+    .desc = Kristal bir katı.
+ent-CrystalGreen = kristal
+    .desc = Kristal bir katı.
+ent-CrystalGrey = kristal
+    .desc = Kristal bir katı.
+ent-CrystalOrange = kristal
+    .desc = Kristal bir katı.
+ent-CrystalPink = kristal
+    .desc = Kristal bir katı.

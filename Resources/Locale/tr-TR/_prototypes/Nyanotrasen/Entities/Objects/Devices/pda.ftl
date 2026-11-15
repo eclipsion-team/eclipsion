@@ -1,0 +1,10 @@
+ent-GladiatorPDA = gladyatör PDA'sı
+    .desc = Şeffaf, böylece içine bir şey kaçırılmadığından emin olabilirsin.
+ent-MailCarrierPDA = kurye PDA'sı
+    .desc = Açılmamış mektup kokuyor.
+ent-MartialArtistPDA = dövüş sanatçısı PDA'sı
+    .desc = Saman kokuyor.
+ent-PrisonGuardPDA = hapishane gardiyanı PDA'sı
+    .desc = Mahkûm kanının lekelerini gizlemek için kırmızı.
+ent-PrisonerPDA = mahkûm PDA'sı
+    .desc = Şeffaf, böylece içine bir şey kaçırılmadığından emin olabilirsin.

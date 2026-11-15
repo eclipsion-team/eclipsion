@@ -1,0 +1,12 @@
+ent-AmeJar = AMM yakıt kavanozu
+    .desc = Bir antimadde reaktöründe kullanılmak üzere antimadde içeren hava geçirmez kavanoz.
+ent-AmeJarEmpty = AMM yakıt kavanozu
+    .desc = Bir antimadde reaktöründe kullanılmak üzere antimadde içeren hava geçirmez kavanoz.
+ent-AmeJarT2 = güçlendirilmiş AMM yakıt kavanozu
+    .desc = 5000 birim kapasiteli güçlendirilmiş bir antimadde muhafaza kavanozu.
+ent-AmeJarT2Empty = güçlendirilmiş AMM yakıt kavanozu
+    .desc = 5000 birim kapasiteli güçlendirilmiş bir antimadde muhafaza kavanozu.
+ent-AmeJarT3 = toplu AMM yakıt kavanozu
+    .desc = 10000 birim kapasiteli, çok katmanlı kalkanlı bir antimadde muhafaza kavanozu.
+ent-AmeJarT3Empty = toplu AMM yakıt kavanozu
+    .desc = 10000 birim kapasiteli, çok katmanlı kalkanlı bir antimadde muhafaza kavanozu.

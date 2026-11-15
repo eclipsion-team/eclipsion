@@ -1,0 +1,14 @@
+department-NCWL = Yeni Crescent İşçi Ligi
+department-TFSC = Taypani Serbest Bölükler Federasyonu
+department-DSM = İlahi Sol Mandası
+department-SRM = Aziz'in Milisleri
+department-SHI = Shinohara Heavy Industries
+department-CMM = Koloni Minutemen'leri
+department-TAP = Taypani-Atyria Paktı
+department-ATH = Taç Sefer Kuvveti
+department-UnionfallNCWL = NCWL Yurt Muhafızı
+department-UnionfallDSM = DSM Ceza Alayı
+department-NCWL-W = NCWL Yurt Muhafızı Kalıntıları
+department-DSM-W = DSM Ceza Tümeni
+department-pf = Gezegen İnişi Ekipleri
+department-Independents = Bağımsızlar

@@ -1,0 +1,12 @@
+ent-WoodenSign = tahta tabela
+    .desc = Bir yeri işaret ediyor.
+ent-WoodenSignRight = tahta tabela
+    .desc = Bir yeri işaret ediyor.
+ent-WoodenSupport = ahşap destek
+    .desc = Kafana kaya düşmeyeceğine dair güvenini artırır.
+ent-WoodenSupportBeam = ahşap destek kirişi
+    .desc = Kafana kaya düşmeyeceğine dair güvenini artırır.
+ent-WoodenSupportWall = ahşap destek duvarı
+    .desc = Eski, çürük bir duvar.
+ent-WoodenSupportWallBroken = ahşap destek duvarı
+    .desc = Eski, çürük bir duvar.

@@ -1,0 +1,11 @@
+penlight-off = Kalem fener kapalı.
+penlight-cannot-examine-self = Kendi gözlerini muayene edemezsin.
+pen-light-exam-title = Kalem Fener
+pen-light-window-entity-eyes-text = {$entityName} durumu:
+pen-light-window-no-patient-data-text = Hasta verisi yok.
+pen-light-window-entity-unknown-text = bilinmiyor
+pen-light-exam-blind-text = Hastanın gözleri camsı ve odaksız. Işığı hiç takip edemiyor.
+pen-light-exam-drunk-text = Işığı hareket ettirmekle hastanın gözlerinin takip etmesi arasında belirgin bir gecikme var.
+pen-light-exam-eyedamage-text = Işık tutulduğunda hastanın gözbebeklerinde belirgin koyu lekeler var.
+pen-light-exam-hallucinating-text = Hastanın gözleri genişlemiş gözbebekleriyle etrafta dolaşıyor. Işığa odaklanmıyor.
+pen-light-exam-healthy-text = Hasta ışığı hiç takılmadan mükemmel şekilde takip ediyor.

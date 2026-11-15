@@ -1,0 +1,17 @@
+admin-ui-panic-bunker-window-title = Panik Sığınağı
+admin-ui-panic-bunker-enabled = Panik Sığınağı Etkin
+admin-ui-panic-bunker-disabled = Panik Sığınağı Devre Dışı
+admin-ui-panic-bunker-tooltip = Panik sığınağı, hesabı çok yeni olan ya da bu sunucuda yeterli genel oyun süresi olmayan oyuncuların katılmasını kısıtlar.
+admin-ui-panic-bunker-disable-automatically = Otomatik Devre Dışı Bırak
+admin-ui-panic-bunker-disable-automatically-tooltip = Bir yönetici bağlandığında panik sığınağını otomatik olarak devre dışı bırakır.
+admin-ui-panic-bunker-enable-automatically = Otomatik Etkinleştir
+admin-ui-panic-bunker-enable-automatically-tooltip = Çevrimiçi yönetici olmadığında panik sığınağını otomatik olarak etkinleştirir.
+admin-ui-panic-bunker-count-deadminned-admins = Yetkisizleri Say
+admin-ui-panic-bunker-count-deadminned-admins-tooltip = Panik sığınağını otomatik etkinleştirirken ve devre dışı bırakırken yetkisini bırakmış yöneticileri say.
+admin-ui-panic-bunker-show-reason = Nedeni Göster
+admin-ui-panic-bunker-show-reason-tooltip = Kullanıcıya panik sığınağının bağlanmasını neden engellediğini göster.
+admin-ui-panic-bunker-min-account-age = Min. Hesap Yaşı
+admin-ui-panic-bunker-min-overall-hours = Min. Genel Oyun Süresi
+admin-ui-panic-bunker-is-enabled = Panik sığınağı şu anda etkin.
+admin-ui-panic-bunker-enabled-admin-alert = Panik sığınağı etkinleştirildi.
+admin-ui-panic-bunker-disabled-admin-alert = Panik sığınağı devre dışı bırakıldı.

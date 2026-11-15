@@ -1,0 +1,12 @@
+ent-ClothingOuterCoatLettermanBlue = mavi kolej ceketi
+    .desc = Sırtına büyük bir '14' dikilmiş mavi bir lise ceketi.
+ent-ClothingOuterCoatLettermanRed = kırmızı kolej ceketi
+    .desc = Sırtına büyük bir '14' dikilmiş kırmızı bir lise ceketi.
+ent-ClothingOuterCoatMNKBlackJacket = MNK siyah ceket
+    .desc = Hafif bir MNK siyah ceket.
+ent-ClothingOuterCoatMNKBlackTopCoat = MNK siyah palto
+    .desc = Sağlam bir MNK siyah palto.
+ent-ClothingOuterCoatMNKWhiteHoodie = MNK beyaz kapüşonlu
+    .desc = Klasik bir MNK yapımı beyaz kapüşonlu.
+ent-ClothingOuterWizardFake = büyücü cübbesi
+    .desc = Bir takım mavi cübbe.

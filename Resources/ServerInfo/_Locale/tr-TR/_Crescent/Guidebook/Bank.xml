@@ -1,0 +1,23 @@
+<Document>
+[head=2][color=#e8b04b]Bankacılık ve Krediler[/color][/head]
+
+Kişisel banka bakiyen mevcut karakterine aittir. Fiziksel [color=#44cc00]krediler[/color] diğer her eşya gibi taşınabilir, takas edilebilir, yatırılabilir ya da kaybedilebilir.
+
+[head=3][color=#e8b04b]Sivil Banka ATM'si Kullanmak[/color][/head]
+
+<Box>
+<GuideEntityEmbed Entity="ComputerBankATM"/>
+<GuideEntityEmbed Entity="SpaceCash1000"/>
+</Box>
+
+- Hesabını açmak için ATM'yi etkinleştir.
+- Para yatırmak için kabul edilen bir deste krediyi ATM'nin nakit yuvasına koy, miktarı gir ve [bold]Yatır[/bold]'a bas. Kullanılmayan krediler yuvada kalır.
+- Para çekmek için bakiyeni aşmayan bir miktar gir ve [bold]Çek[/bold]'e bas. ATM fiziksel kredi verir.
+- Ayrılmadan önce yuvada kalan nakdi al.
+
+[head=3][color=#e8b04b]Güvenli ticaret[/color][/head]
+
+Oyuncular arasındaki anlaşmaların çoğu fiziksel kredi fişleriyle yapılır. Ödemeyi say, mülkü devretmeden önce fiyatta anlaş ve önemli hizip işleri için yazılı sözleşme ya da makbuz tut. Banka bakiyesi, başka bir oyuncuya zaten teslim edilmiş nakdi ya da malı korumaz.
+
+Bir gemi satın almak için [textlink="Gemi Alım Satımı" link="Shipyard"] sayfasıyla devam et.
+</Document>

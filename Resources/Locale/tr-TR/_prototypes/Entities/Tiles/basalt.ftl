@@ -1,0 +1,12 @@
+ent-BasaltFive = bazalt
+    .desc = Kaya
+ent-BasaltFour = bazalt
+    .desc = Kaya
+ent-BasaltOne = bazalt
+    .desc = Kaya
+ent-BasaltRandom = bazalt
+    .desc = Kaya
+ent-BasaltThree = bazalt
+    .desc = Kaya
+ent-BasaltTwo = bazalt
+    .desc = Kaya

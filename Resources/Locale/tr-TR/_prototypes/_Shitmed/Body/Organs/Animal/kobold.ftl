@@ -1,0 +1,10 @@
+ent-HeadKobold = kobold kafası
+ent-LeftArmKobold = sol kobold kolu
+ent-LeftFootKobold = sol kobold ayağı
+ent-LeftHandKobold = sol kobold eli
+ent-LeftLegKobold = sol kobold bacağı
+ent-RightArmKobold = sağ kobold kolu
+ent-RightFootKobold = sağ kobold ayağı
+ent-RightHandKobold = sağ kobold eli
+ent-RightLegKobold = sağ kobold bacağı
+ent-TorsoKobold = kobold gövdesi

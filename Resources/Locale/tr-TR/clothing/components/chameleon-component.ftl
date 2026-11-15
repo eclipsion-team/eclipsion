@@ -1,0 +1,3 @@
+chameleon-component-ui-window-name = Bukalemun Ayarları
+chameleon-component-ui-search-placeholder = Ara...
+chameleon-component-verb-text = Bukalemun

@@ -1,0 +1,13 @@
+ent-SpawnPointBailiff = icra memuru
+ent-SpawnPointContractor = müteahhit
+ent-SpawnPointDetectiveNF = dedektif nf
+ent-SpawnPointERTMailCarrier = ERTmailcarrier
+ent-SpawnPointMercenary = paralı asker
+ent-SpawnPointPilot = pilot
+ent-SpawnPointPirate = korsan
+ent-SpawnPointPirateCaptain = korsan kaptanı
+ent-SpawnPointPirateFirstMate = korsan ikinci kaptanı
+ent-SpawnPointSecurityGuard = güvenlik görevlisi
+ent-SpawnPointSheriff = şerif
+ent-SpawnPointStationRepresentative = istasyon temsilcisi
+ent-SpawnPointStc = stc

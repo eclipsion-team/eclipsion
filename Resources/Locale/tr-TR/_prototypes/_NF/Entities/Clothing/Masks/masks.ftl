@@ -1,0 +1,12 @@
+ent-ClothingMaskArcadia = arcadia savaş maskesi
+    .desc = Arcadia Industries tarafından uzay yolcusu savaşçılar için tasarlanmış, yüze tam oturan yüksek teknolojili bir maske.
+ent-ClothingMaskCultJanitor = tarikat lideri maskesi
+    .desc = Tarza önem veren tarikat liderleri için tasarlanmış, yüze tam oturan heybetli bir solunum maskesi.
+ent-ClothingMaskGasNfsd = nfsd gaz maskesi
+    .desc = Standart nfsd gaz maskesi.
+ent-ClothingMaskGasSheriff = nfsd şerif gaz maskesi
+    .desc = Bir şerife yakışır gaz maskesi.
+ent-ClothingMaskPilot = pilot solunum maskesi
+    .desc = Görünüşe göre takanın asgari konforu için tasarlanmış, yüze tam oturan bir solunum maskesi.
+ent-FaceHuggerPlushie = yüz sarılgan pelüşu
+    .desc = Arkadaşlarını uzaylılarla korkutmak için mükemmel pelüş!

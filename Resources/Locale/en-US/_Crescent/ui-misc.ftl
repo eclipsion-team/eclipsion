@@ -76,3 +76,6 @@ ecl-ui-thief-select = Select
 ecl-ui-actions = Actions
 ecl-ui-stripping = Stripping
 ecl-ui-language-menu-tooltip = Open the Language Menu
+ecl-ammo-no-magazine = No Magazine!
+ecl-gps-error = Error
+ecl-marking-state-color = {$state} color:

@@ -1,0 +1,36 @@
+<Document>
+[head=2][color=#e8b04b]Oyun Modları[/color][/head]
+
+Seçilen oyun modu [bold]hangi hiziplerin ve mesleklerin kullanılabileceğini, hangi istasyon ve gemilerin doğacağını ve ne tür bir raunt oynandığını[/bold] belirler. Karakter hazırlamadan önce lobide seçilen ön ayarı mutlaka kontrol et.
+
+[color=#8fc98a]Yeniden doğma süresi her modda 5 dakikadır.[/color]
+
+[head=3][color=#e8b04b]Serbest Oyun çeşitleri[/color][/head]
+
+Serbest Oyun, ucu açık, 2-4 saatlik bir kum havuzudur. Ticaret, devriye, keşif, diplomasi, baskınlar ve savaş, oyuncular ve raunt olaylarıyla şekillenir. Oylamada birkaç Serbest Oyun haritası çıkar:
+
+- [bold]Serbest Oyun[/bold]: geniş, çok hizipli ön ayar.
+- [bold]Serbest Oyun | DSM & NCWL[/bold]: iki büyük askerî güce odaklanan varsayılan mod.
+- [bold]Serbest Oyun Balreska[/bold]: aynı eşleşme, Birlik'in üssü Nova Balreska'da.
+- [bold]Serbest Oyun | TFCF & SHI[/bold]: Federasyon ve Shinohara sınırda çekişir.
+
+[color=#8fc98a]İlk raunt için varsayılan DSM/NCWL ön ayarını kullan ve Özgür Köylü ya da Birlik İşçisi seç.[/color] TFCF ve Shinohara çeşidinde ana mesleklerin açılması için hizip oyun süresi gerekir.
+
+[head=3][color=#e8b04b]Hipersavaş | NCWL - DSM[/color][/head]
+
+DSM ve NCWL, çevresindeki halka kaldırılmış merkezî asteroit kuşağı için savaşır. SHI ve TFCF kapalıdır. Rauntun başında filo çatışmaları, gemiye çıkarmalar ve kara harekâtı bekle.
+
+[color=#d9776c]Bu savaş odaklı bir ön ayardır, OOC bir ölüm maçı değil.[/color] Hemen savaşla başlayan bir rauntta bile karakterde kal ve [textlink="Rol Yapma Kuralları" link="RoleplayRules"]'ndaki tırmandırma ve raunttan çıkarma şartlarına uy.
+
+[head=3][color=#e8b04b]Birliğin Düşüşü | NCWL - DSM[/color][/head]
+
+Birliğin Düşüşü, kendine ait bir kadrosu olan senaryolu bir savaştır. Clementine'deki NCWL Yurt Muhafızı'nın önünü, Nemesis'teki bir DSM ceza alayı keser.
+
+Standart istasyon meslekleri kapalıdır. İki taraf da özel Harbiyeli, Er, Doktor, Subay, Lider, Gemi Kaptanı ve Gemi Mürettebatı rollerini kullanır.
+
+[head=3][color=#e8b04b]Gezegen İnişi[/color][/head]
+
+Gezegen İnişi, Kont Olywier Rabenau'nun fermanlı topraklarında geçen, karaya odaklı bir senaryodur. Standart istasyon meslekleri kapalıdır; mod kendi İmparatorluk, MVD, işçi, partizan, sağlık, saray, Özgür Köylü, Yeminli ve Silahlı Asker rollerini kullanır.
+
+[color=#6ab7d6]Hipersavaş ve Gezegen İnişi genel oylamada yer almaz; bunları yetkililer başlatır.[/color]
+</Document>

@@ -1,0 +1,12 @@
+ent-ClothingModsuitBootsTCFLLegionnaire = TCFL-Legionnaire mod giysisi botları
+    .desc = Legionnaire mod giysisi için son teknoloji bir çift manyetik bot. Giysiye güç verildiği sürece takanı yavaşlatmazlar.
+ent-ClothingModsuitChestplateTCFLLegionnaire = TCFL-Legionnaire mod giysisi göğüslüğü
+    .desc = NanoTrasen tarafından Legionnaire Mod giysisi için tasarlanmış son teknoloji bir göğüslük. Ekipman yükünü azaltmak için güçlü servolar içerir.
+ent-ClothingModsuitGauntletsTCFLLegionnaire = TCFL-Legionnaire mod giysisi zırh eldivenleri
+    .desc = Legionnaire mod giysisi için yapılmış bir çift zırh eldiveni.
+ent-ClothingModsuitHelmetTCFLLegionnaire = TCFL-Legionnaire mod giysisi kaskı
+    .desc = NanoTrasen tarafından Legionnaire mod giysisi için tasarlanmış son teknoloji bir kask. Dahili HUD içerir.
+ent-ClothingModsuitTCFLLegionnaire = TCFL-Legionnaire mod giysisi kontrolü
+    .desc = Bir Legionnaire mod giysisinin ana kontrolcüsü. Benzeri Tau Ceti Yabancı Lejyonu'nun subayları tarafından giyilir.
+ent-SuitStorageTCFLLegionnaire = giysi saklama ünitesi
+    .desc = Uzay giysilerini saklamak için yapılmış süslü, yüksek teknolojili bir saklama ünitesi.

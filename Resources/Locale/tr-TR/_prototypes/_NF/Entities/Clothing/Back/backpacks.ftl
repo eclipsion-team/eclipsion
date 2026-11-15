@@ -1,0 +1,12 @@
+ent-ClothingBackpackArcadia = arcadia sırt çantası
+    .desc = Arcadia Industries tarafından üretilmiş bir sırt çantası
+ent-ClothingBackpackClippy = Clippy'nin sırt çantası
+    .desc = Gerçek bir Clippy'den yapılmış.
+ent-ClothingBackpackERTMailCarrier = AMT postacı sırt çantası
+    .desc = Acil Müdahale Ekibi Postacılarının taktığı, bol cepli, geniş bir sırt çantası.
+ent-ClothingBackpackNfsdBrown = nfsd sırt çantası
+    .desc = Çok sağlam bir sırt çantası.
+ent-ClothingBackpackNfsdCream = nfsd sırt çantası
+    .desc = Çok sağlam bir sırt çantası.
+ent-ClothingBackpackPilot = pilot sırt çantası
+    .desc = Gerçek bir As için sırt çantası.

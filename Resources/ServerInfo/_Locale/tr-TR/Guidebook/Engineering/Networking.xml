@@ -1,0 +1,24 @@
+<Document>
+  # Ağ Bağlantıları
+  İstasyondaki bazı cihazların birbiriyle iletişim kurması gerekir ve bunu cihaz ağlarını kullanarak yaparlar.
+  Ağ sayesinde makineler ve cihazlar birbirleri arasında her türlü veriyi gönderebilir.
+  Kablosuz ve kablolu ağ gibi kullanılan birden fazla ağ vardır.
+  Her ağ cihazının dinlediği bir frekansı vardır. Örneğin PDA'lar şu frekansı kullanır: [color=green]220.2[/color]
+
+  Not: Aşağıdaki işlemler için Ağ Yapılandırıcısı kullanılması gerekir:
+
+  ## Cihaz Listeleri
+  Bazı cihazların özellikle hangi diğer cihazlarla iletişim kuracağını bilmesi gerekir.
+  <Box>
+    <GuideEntityEmbed Entity="AirAlarm"/>
+  </Box>
+  Örneğin hava alarmları, hangi menfezler, temizleyiciler, sensörler ve yangın kapılarıyla etkileşime gireceklerini söylemeni gerektirir.
+
+  ## Bağlama
+  Temel ya da gelişmiş bir cihazın hangi cihazlara ve nasıl bağlanacağı üzerinde daha ince kontrole ihtiyacı varsa genellikle cihaz bağlamayı kullanır.
+    <Box>
+      <GuideEntityEmbed Entity="SignalSwitch"/>
+      <GuideEntityEmbed Entity="Airlock"/>
+    </Box>
+  Bağlama sayesinde bir cihazın [color=gray]Açık[/color] ya da [color=gray]Kapalı[/color] gibi çıkışlarını, hava kilitlerinin [color=gray]Aç[/color] ya da [color=gray]Kapat[/color] girişleri gibi bir cihazın girişlerine bağlayabilirsin.
+</Document>

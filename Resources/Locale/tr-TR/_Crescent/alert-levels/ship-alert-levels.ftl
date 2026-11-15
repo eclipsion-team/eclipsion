@@ -1,0 +1,15 @@
+alert-level-cruise = Seyir
+alert-level-cruise-announcement = Gemi bilinen bir tehdit olmadan seyir hâlinde. Mürettebat olağan görevlerine dönebilir.
+alert-level-cruise-instructions = Olağan görevlerine devam et.
+alert-level-combat = Muharebe
+alert-level-combat-announcement = Gemi düşman kuvvetlerle çatışıyor ya da çatışmaya hazırlanıyor. Tüm mürettebat muharebe istasyonlarına.
+alert-level-combat-instructions = Muharebe istasyonuna git ve köprünün emirlerine uy.
+alert-level-boarders = Çıkarma
+alert-level-boarders-announcement = Gemide düşman çıkarma ekibi var. Silahlı mürettebat onları püskürtecek; diğer herkes bulunduğu yerde sığınacak.
+alert-level-boarders-instructions = Silahlı mürettebat çıkarma ekibini püskürtür. Diğer herkes bulunduğu yerde sığınır ve kapıları kapalı tutar.
+alert-level-damage = Hasar
+alert-level-damage-announcement = Gemi ciddi hasar aldı. Mühendislik ve hasar kontrol ekipleri derhâl müdahale etmeli.
+alert-level-damage-instructions = Hasar kontrol ekipleri gedik noktalarına müdahale eder. Diğer herkes hasarlı bölümlerden uzak durur.
+alert-level-scuttle = Batırma
+alert-level-scuttle-announcement = Gemi batırılıyor. Tüm mürettebat derhâl gemiyi terk etmeli.
+alert-level-scuttle-instructions = Gemiyi terk et. En yakın kaçış aracına ya da dost gemiye yönel.

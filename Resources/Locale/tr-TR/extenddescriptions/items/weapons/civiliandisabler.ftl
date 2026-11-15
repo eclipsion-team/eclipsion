@@ -1,0 +1,1 @@
+civiliandisabler-extenddescription-security = Bu silahı NanoTrasen istasyonlarında lisanssız bulundurmak ve taşımak yasaldır, ancak bir suçta kullanılırsa silaha eşdeğer bir aksesuar olarak değerlendirilebilir.

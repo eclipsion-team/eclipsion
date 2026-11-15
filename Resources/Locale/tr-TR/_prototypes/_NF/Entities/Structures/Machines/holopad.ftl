@@ -1,0 +1,10 @@
+ent-NFHolopadPoiBase = mavi uzay holopadı
+    .desc = Gemiden gemiye iletişimi sağlamak için holografik görüntü yansıtan, zemine monte bir cihaz.
+ent-NFHolopadPoiBaseAnon = mavi uzay holopadı
+    .desc = Gemiden gemiye iletişimi sağlamak için holografik görüntü yansıtan, zemine monte bir cihaz.
+ent-NFHolopadShip = mavi uzay holopadı
+    .desc = Gemiden gemiye iletişimi sağlamak için holografik görüntü yansıtan, zemine monte bir cihaz.
+ent-NFHolopadShipAntag = mavi uzay holopadı
+    .desc = Gemiden gemiye iletişimi sağlamak için holografik görüntü yansıtan, zemine monte bir cihaz.
+ent-NFHolopadShipAntagAnon = mavi uzay holopadı
+    .desc = Gemiden gemiye iletişimi sağlamak için holografik görüntü yansıtan, zemine monte bir cihaz.

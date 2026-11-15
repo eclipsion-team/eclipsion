@@ -1,0 +1,39 @@
+<Document>
+  # Mekik Yapımı
+
+  Mekik inşası basit ve kolaydır, ama oldukça pahalıdır ve bir saat içinde bitirmek zordur. Elinde epey boş vaktin varsa ve biraz zorlanmak istiyorsan iyi bir uğraştır.
+
+  ## Başlarken
+  <Box>Gerekli parçalar:</Box>
+  <Box>
+  <GuideEntityEmbed Entity="Thruster"/>
+  <GuideEntityEmbed Entity="Gyroscope"/>
+  <GuideEntityEmbed Entity="ComputerShuttle"/>
+  <GuideEntityEmbed Entity="SubstationBasic"/>
+  <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N." />
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="CableHVStack"/>
+  <GuideEntityEmbed Entity="CableMVStack"/>
+  <GuideEntityEmbed Entity="CableApcStack"/>
+  <GuideEntityEmbed Entity="APCBasic"/>
+  </Box>
+
+  <Box>İsteğe bağlı parçalar:</Box>
+  <Box>
+  <GuideEntityEmbed Entity="AirCanister"/>
+  <GuideEntityEmbed Entity="LightTube"/>
+  <GuideEntityEmbed Entity="AirlockGlassShuttle"/>
+  <GuideEntityEmbed Entity="SMESBasic"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="MobCorgiIan"/>
+  <GuideEntityEmbed Entity="NuclearBomb"/>
+  </Box>
+
+  Elinde çelik levhalar ve metal çubuklarla uzaya çık; istasyondan üç ya da daha fazla karo uzaklaştığında, elinde çubuklar varken yakınına ya da altına tıkla. Bu, çelik levhalar ya da zemin karolarıyla kaplamaya dönüştürülebilecek bir iskelet örgüsü yerleştirir. Elinde çubuklar varken kenarın hemen dışına tıklayarak iskelet platformunu genişlet.
+
+  Oradan, istediğin şekli elde ettiğinde iticileri getir ve kenarlara kur. Çalışmaları için dışarıya, uzaya bakmaları gerekir ve memelerinin önünde bir karo varsa ateşlemezler. Uygun bir yere bir jiroskop kur ve gücü ayarlamak için trafonu ve jeneratörünü kullan. Bir OG kablosunun üstüne bir duvar inşa et, ardından gemideki cihazlara güç vermek için onun üstüne bir APC kur.
+
+  Son olarak mekik bilgisayarını uygun bir yere kur ve tüm iticilerinin ve jiroskoplarının güç aldığından emin ol (OG ve AG ağlarını kablolamayı unutma!). Alıyorlarsa tebrikler, çalışan bir mekiğin olmalı! Onu yaşanabilir ve güzel görünümlü yapmak okura ödev olarak bırakılmıştır.
+</Document>

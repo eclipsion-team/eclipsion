@@ -1,0 +1,1 @@
+ent-MobObserverBlob = Blob gözlemcisi

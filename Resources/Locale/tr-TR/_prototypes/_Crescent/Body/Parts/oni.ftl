@@ -1,0 +1,10 @@
+ent-HeadOni = oni kafası
+ent-LeftArmOni = sol oni kolu
+ent-LeftFootOni = sol oni ayağı
+ent-LeftHandOni = sol oni eli
+ent-LeftLegOni = sol oni bacağı
+ent-RightArmOni = sağ oni kolu
+ent-RightFootOni = sağ oni ayağı
+ent-RightHandOni = sağ oni eli
+ent-RightLegOni = sağ oni bacağı
+ent-TorsoOni = oni gövdesi

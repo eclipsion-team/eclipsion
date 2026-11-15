@@ -36,7 +36,9 @@ public sealed partial class StampWidget : PanelContainer
             if (value.StampFont != null && _prototypes.TryIndex<FontPrototype>(value.StampFont, out var font))
             {
 #pragma warning disable CS0618
-                StampedByLabel.FontOverride = new VectorFont(_resCache.GetResource<FontResource>(font.Path), StampFontSize);
+                // Eclipsion - stacked with noto so russian names don't vanish
+                StampedByLabel.FontOverride = Content.Client._Crescent.Translator.FontFallback.Get(font.ID, StampFontSize)
+                    ?? new VectorFont(_resCache.GetResource<FontResource>(font.Path), StampFontSize);
 #pragma warning restore CS0618
             }
 

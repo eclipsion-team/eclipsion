@@ -1,0 +1,6 @@
+ent-CartridgePistol = fişek (9x19mm PSTF)
+ent-CartridgePistolIncendiary = fişek (9x19mm PSTF yakıcı)
+ent-CartridgePistolPractice = fişek (9x19mm PSTF tatbikat)
+ent-CartridgePistolRubber = fişek (9x19mm PSTF plastik mermi)
+ent-CartridgePistolShrapnel = fişek (9x19mm PSTF şarapnel)
+ent-CartridgePistolUranium = fişek (9x19mm PSTF uranyum)

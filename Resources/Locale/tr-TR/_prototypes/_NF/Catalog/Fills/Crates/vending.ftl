@@ -1,0 +1,14 @@
+ent-CrateVendingMachineRestockAmmoFilled = Liberation yenileme sandığı
+    .desc = Liberation otomatı için iki yenileme kutusu içerir.
+ent-CrateVendingMachineRestockAstroVendFilled = AstroVend yenileme sandığı
+    .desc = AstroVend otomatı için iki yenileme kutusu içerir.
+ent-CrateVendingMachineRestockAutoTuneVendFilled = AutoTuneVend yenileme sandığı
+    .desc = AutoTuneVend otomatı için iki yenileme kutusu içerir.
+ent-CrateVendingMachineRestockFlatpackVendFilled = FlatpackVend yenileme sandığı
+    .desc = Bir FlatpackVend otomatı için iki yenileme kutusu içerir.
+ent-CrateVendingMachineRestockLessLethalVendFilled = LessLethalVend yenileme sandığı
+    .desc = LessLethalVend otomatı için iki yenileme kutusu içerir.
+ent-CrateVendingMachineRestockNonLethalVendFilled = NonLethalVend yenileme sandığı
+    .desc = NonLethalVend otomatı için iki yenileme kutusu içerir.
+ent-CrateVendingMachineRestockPottedPlantVendFilled = Plant-O-Matic yenileme sandığı
+    .desc = Plant-O-Matic otomatı için iki yenileme kutusu içerir.

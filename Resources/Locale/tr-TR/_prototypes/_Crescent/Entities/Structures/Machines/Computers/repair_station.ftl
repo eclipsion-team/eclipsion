@@ -1,0 +1,14 @@
+ent-ComputerShipRepairStation = otomatik onarım iskelesi konsolu
+    .desc = Kenetlenmiş bir gövdeyi yapısal planına göre inceler, eksik kaplama ve iskelete küçük bir kârla fiyat verir, sonra hepsini parça parça geri kaynaklar.
+ent-ComputerShipRepairStationAdmin = kuru havuz geçersiz kılma konsolu
+    .desc = Arkasında tersane, sonunda fatura olmayan bir mühendislik konsolu. Erişimindeki her gövdeyi - altındaki güverte dahil - kendisi dosyalayabileceği yapısal bir plana göre inceler ve gövdeyi eski hâline getirir.
+ent-ComputerShipRepairStationCMM = minutemen onarım iskelesi konsolu
+    .desc = Kenetlenmiş bir gövdeyi yapısal planına göre inceler, eksik kaplama ve iskelete filo fiyatlarıyla fiyat verir, sonra hepsini parça parça geri kaynaklar. Donanma standardında çalışır ve buna bir donanma tersanesinin zamanını harcar.
+ent-ComputerShipRepairStationDSM = imparatorluk onarım iskelesi konsolu
+    .desc = Kenetlenmiş bir gövdeyi yapısal planına göre inceler, eksik kaplama ve iskelete filo fiyatlarıyla fiyat verir, sonra hepsini parça parça geri kaynaklar. Donanma standardında çalışır ve buna bir donanma tersanesinin zamanını harcar.
+ent-ComputerShipRepairStationNCWL = birlik onarım iskelesi konsolu
+    .desc = Kenetlenmiş bir gövdeyi yapısal planına göre inceler, eksik kaplama ve iskelete filo fiyatlarıyla fiyat verir, sonra hepsini parça parça geri kaynaklar. Donanma standardında çalışır ve buna bir donanma tersanesinin zamanını harcar.
+ent-ComputerShipRepairStationSHI = shinohara onarım iskelesi konsolu
+    .desc = Kenetlenmiş bir gövdeyi yapısal planına göre inceler, eksik kaplama ve iskelete filo fiyatlarıyla fiyat verir, sonra hepsini parça parça geri kaynaklar. Donanma standardında çalışır ve buna bir donanma tersanesinin zamanını harcar.
+ent-ComputerShipRepairStationTFSC = TFCF onarım iskelesi konsolu
+    .desc = Kenetlenmiş bir gövdeyi yapısal planına göre inceler, eksik kaplama ve iskelete filo fiyatlarıyla fiyat verir, sonra hepsini parça parça geri kaynaklar. Donanma standardında çalışır ve buna bir donanma tersanesinin zamanını harcar.

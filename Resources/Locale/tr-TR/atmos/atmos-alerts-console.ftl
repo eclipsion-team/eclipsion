@@ -1,0 +1,32 @@
+atmos-alerts-window-title = Atmosferik Uyarılar Bilgisayarı
+atmos-alerts-window-station-name = [color=white][font size=14]{$stationName}[/font][/color]
+atmos-alerts-window-unknown-location = Bilinmeyen konum
+atmos-alerts-window-tab-no-alerts = Uyarılar
+atmos-alerts-window-tab-alerts = Uyarılar ({$value})
+atmos-alerts-window-tab-air-alarms = Hava alarmları
+atmos-alerts-window-tab-fire-alarms = Yangın alarmları
+atmos-alerts-window-alarm-label = {CAPITALIZE($name)} ({$address})
+atmos-alerts-window-temperature-label = Sıcaklık
+atmos-alerts-window-temperature-value = {$valueInC} °C ({$valueInK} K)
+atmos-alerts-window-invalid-value = Yok
+atmos-alerts-window-total-mol-label = Toplam mol
+atmos-alerts-window-total-mol-value = {$value} mol
+atmos-alerts-window-pressure-label = Basınç
+atmos-alerts-window-pressure-value = {$value} kPa
+atmos-alerts-window-oxygenation-label = Oksijenlenme
+atmos-alerts-window-oxygenation-value = %{$value}
+atmos-alerts-window-other-gases-label = Mevcut diğer gazlar
+atmos-alerts-window-other-gases-value = {$shorthand} (%{$value})
+atmos-alerts-window-other-gases-value-nil = Yok
+atmos-alerts-window-silence-alerts = Bu alarmın uyarılarını sustur
+atmos-alerts-window-label-alert-types = Uyarı seviyeleri:
+atmos-alerts-window-normal-state = Normal
+atmos-alerts-window-warning-state = Uyarı
+atmos-alerts-window-danger-state = Tehlike!
+atmos-alerts-window-invalid-state = Etkin Değil
+atmos-alerts-window-no-active-alerts = [font size=16][color=white]Etkin uyarı yok -[/color] [color={$color}]Durum normal[/color][/font]
+atmos-alerts-window-no-data-available = Veri yok
+atmos-alerts-window-alerts-being-silenced = Uyarılar susturuluyor...
+atmos-alerts-window-toggle-overlays = Alarm gösterimini aç/kapat
+atmos-alerts-window-flavor-left = Yardım için bir atmosfer teknisyeniyle iletişime geç
+atmos-alerts-window-flavor-right = v1.8

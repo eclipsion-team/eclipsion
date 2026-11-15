@@ -1,0 +1,11 @@
+department-NCWL-description = Crescent Devrimini Chengridz'deki güvenli İşçi Birliği topraklarından dışarıya taşı.
+department-TFSC-description = Federasyon sözleşmeleri, ortak savunma ve bağımsız bölükler aracılığıyla Taypan pazarını açık tut.
+department-DSM-description = Kont Olywier'in fermanını, meşru haklarını ve Taç'a karşı yükümlülüklerini savun.
+department-SRM-description = Avı, Aziz'in Milislerinin dört radikal doktrininden birine göre yürüt.
+department-SHI-description = Altyapıyı, sürekliliği ve ikmali kalıcı kurumsal kâra dönüştür.
+department-CMM-description = Taypani sivillerini, rotalarını ve yerel yetki alanını, hukuku satmadan koru.
+department-TAP-description = Gezgin aile ağları, uzmanlaşmış ticaret, eski yeminler ve psiyonik gelenekle hayatta kal.
+department-ATH-description = Fermanın olağan komuta zincirinin ötesinde, nadir görülen doğrudan bir Taç müdahalesini temsil et.
+department-UnionfallNCWL-description = NCWL Yurt Muhafızı, Nova Belraska'nın yıkılmasından sonra yeni bir yurda kaçıyor.
+department-UnionfallDSM-description = Bir DSM ceza alayı, onurunu geri kazanmak için kaçan NCWL'yi yolda kesiyor.
+department-Independents-description = Hayatta kalmak garanti değil; başını eğik, dostlarını yakın tut.

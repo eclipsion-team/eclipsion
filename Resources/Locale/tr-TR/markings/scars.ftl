@@ -1,0 +1,10 @@
+marking-ScarEyeRight-scar_eye_right = Sağ Göz Yarası
+marking-ScarEyeRight = Göz Yarası (Sağ)
+marking-ScarEyeLeft-scar_eye_left = Sol Göz Yarası
+marking-ScarEyeLeft = Göz Yarası (Sol)
+marking-ScarTopSurgeryShort-scar_top_surgery_short = Göğüs Ameliyatı Yarası
+marking-ScarTopSurgeryShort = Göğüs Ameliyatı Yarası (Kısa)
+marking-ScarTopSurgeryLong-scar_top_surgery_long = Göğüs Ameliyatı Yarası
+marking-ScarTopSurgeryLong = Göğüs Ameliyatı Yarası (Uzun)
+marking-ScarChest-scar_chest = Göğüs Yarası
+marking-ScarChest = Göğüs Yarası

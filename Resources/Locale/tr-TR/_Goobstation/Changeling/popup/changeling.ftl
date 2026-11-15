@@ -1,0 +1,3 @@
+popup-changeling-biomass-deficit-low = Derin kaşınıyor.
+popup-changeling-biomass-deficit-medium = Bir besin kaynağı bulmalıyım...
+popup-changeling-biomass-deficit-high = Yemeliyim... HEMEN!!

@@ -1,4 +1,5 @@
 using Robust.Shared.Prototypes;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Radio;
 
@@ -9,7 +10,13 @@ public sealed partial class RadioChannelPrototype : IPrototype
     /// Human-readable name for the channel.
     /// </summary>
     [DataField("name")]
-    public string Name { get; private set; } = string.Empty;
+    private string _name = string.Empty;
+
+    public string Name
+    {
+        get => ProtoLoc.Get("radioChannel", ID, "name", _name);
+        private set => _name = value;
+    }
 
     [ViewVariables(VVAccess.ReadOnly)]
     public string LocalizedName => Loc.GetString(Name);

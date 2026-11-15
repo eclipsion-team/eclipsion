@@ -1,0 +1,12 @@
+ent-GasPipeSensor = gaz borusu sensörü
+    .desc = Bağlı boru ağındaki gazın durumunu bildirir.
+ent-GasPipeSensorDistribution = gaz borusu sensörü
+    .desc = Bağlı boru ağındaki gazın durumunu bildirir.
+ent-GasPipeSensorMixedAir = gaz borusu sensörü
+    .desc = Bağlı boru ağındaki gazın durumunu bildirir.
+ent-GasPipeSensorTEGCold = gaz borusu sensörü
+    .desc = Bağlı boru ağındaki gazın durumunu bildirir.
+ent-GasPipeSensorTEGHot = gaz borusu sensörü
+    .desc = Bağlı boru ağındaki gazın durumunu bildirir.
+ent-GasPipeSensorWaste = gaz borusu sensörü
+    .desc = Bağlı boru ağındaki gazın durumunu bildirir.

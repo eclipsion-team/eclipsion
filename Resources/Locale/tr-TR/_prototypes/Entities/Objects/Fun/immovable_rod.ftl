@@ -1,0 +1,12 @@
+ent-ImmovableRod = hareket ettirilemez çubuk
+    .desc = Aç olduğunu sezebiliyorsun. Bu genelde kötüye işarettir.
+ent-ImmovableRodDespawn = hareket ettirilemez çubuk
+    .desc = Aç olduğunu sezebiliyorsun. Bu genelde kötüye işarettir.
+ent-ImmovableRodKeepTiles = hareket ettirilemez çubuk
+    .desc = Aç olduğunu sezebiliyorsun. Bu genelde kötüye işarettir.
+ent-ImmovableRodKeepTilesStill = hareket ettirilemez çubuk
+    .desc = Aç olduğunu sezebiliyorsun. Bu genelde kötüye işarettir.
+ent-ImmovableRodSlow = hareket ettirilemez çubuk
+    .desc = Aç olduğunu sezebiliyorsun. Bu genelde kötüye işarettir.
+ent-ImmovableRodWizard = hareket ettirilemez çubuk
+    .desc = Aç olduğunu sezebiliyorsun. Bu genelde kötüye işarettir.

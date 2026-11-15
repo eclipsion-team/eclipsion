@@ -659,7 +659,7 @@ public sealed class PointCannonSystem : EntitySystem
         if (!_playerMan.TryGetSessionByEntity(args.User, out var session))
             return;
 
-        _dialogSys.OpenDialog(session, "Group name", "Name (case insensitive)", (string name) =>
+        _dialogSys.OpenDialog(session, Loc.GetString("hrtr-pointcannon-group-title"), Loc.GetString("hrtr-pointcannon-group-prompt"), (string name) =>
         {
             // ToLowerInvariant, not ToLower: under a Turkish locale a typed "IFF" lowercases to a dotless i
             // and stops matching the group keys, which come from data.

@@ -1,0 +1,10 @@
+ent-ChemicalSynthesisKit = kimyasal sentez kiti
+    .desc = Hevesli kimyagerler için bir başlangıç kiti; tüm suç ihtiyaçların için toksin ve vestin içerir!
+ent-CombatBakeryKit = muharebe fırını kiti
+    .desc = Gizli fırınlanmış silahlardan oluşan bir kit.
+ent-ElectricalDisruptionKit = elektrik bozma kiti
+    .desc = Eşya saklamak için bir karton kutu.
+ent-Observationskit = gözlem kiti
+    .desc = Eşya saklamak için bir karton kutu.
+ent-ThrowingKnivesKit = fırlatma bıçağı kiti
+    .desc = Kurbanlarının bedenine saplamak için birebir, Sendika markalı 4 fırlatma bıçağından oluşan bir set.

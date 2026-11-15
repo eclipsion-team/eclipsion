@@ -1,0 +1,16 @@
+ent-MechHamtr = HAMTR
+    .desc = Doğrudan bir hamsterın beynine bağlanmak için beyin-bilgisayar arayüzü kullanan deneysel bir meka.
+ent-MechHamtrBattery = HAMTR
+    .desc = Doğrudan bir hamsterın beynine bağlanmak için beyin-bilgisayar arayüzü kullanan deneysel bir meka.
+ent-MechHonker = H.O.N.K.
+    .desc = "Tyranny of Honk, INC" tarafından üretilen bu dış iskelet ağır palyaço desteği olarak tasarlanmıştır. Hayatın eğlencesini ve neşesini yaymak için kullanılır. HONK!
+ent-MechHonkerBattery = H.O.N.K.
+    .desc = "Tyranny of Honk, INC" tarafından üretilen bu dış iskelet ağır palyaço desteği olarak tasarlanmıştır. Hayatın eğlencesini ve neşesini yaymak için kullanılır. HONK!
+ent-MechRipley = Ripley APLU
+    .desc = Çok yönlü ve hafif zırhlı Ripley, neredeyse her ağır iş senaryosunda kullanışlıdır. "APLU", Otonom Güç Yükleme Ünitesi anlamına gelir.
+ent-MechRipleyBattery = Ripley APLU
+    .desc = Çok yönlü ve hafif zırhlı Ripley, neredeyse her ağır iş senaryosunda kullanışlıdır. "APLU", Otonom Güç Yükleme Ünitesi anlamına gelir.
+ent-MechVim = Vim
+    .desc = Yeri doldurulamaz istasyon evcil hayvanlarının biraz daha uzun yaşamasını sağlamak için Nanotrasen tarafından geliştirilmiş minyatür bir dış iskelet.
+ent-MechVimBattery = Vim
+    .desc = Yeri doldurulamaz istasyon evcil hayvanlarının biraz daha uzun yaşamasını sağlamak için Nanotrasen tarafından geliştirilmiş minyatür bir dış iskelet.

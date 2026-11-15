@@ -1,0 +1,15 @@
+metabolizer-type-animal = Hayvan
+metabolizer-type-bloodsucker = Kan Emici
+metabolizer-type-dragon = Ejderha
+metabolizer-type-human = İnsan
+metabolizer-type-slime = Balçık
+metabolizer-type-vox = Vox
+metabolizer-type-rat = Sıçan
+metabolizer-type-plant = Bitki
+metabolizer-type-dwarf = Cüce
+metabolizer-type-moth = Güve
+metabolizer-type-arachnid = Araknid
+metabolizer-type-vampiric = Vampirik
+metabolizer-type-liquorlifeline = İçki Can Simidi
+metabolizer-type-voidborn = Boşlukdoğan
+metabolizer-type-plasmaman = Plazma İnsanı

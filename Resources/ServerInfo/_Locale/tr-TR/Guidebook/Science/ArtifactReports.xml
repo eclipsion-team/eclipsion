@@ -1,0 +1,24 @@
+<Document>
+  # Eser Raporları
+  Ksenoarkeoloji oynanışının büyük bir kısmı, bir eser tarandıktan sonra [color=#a4885c]analiz konsolunda[/color] oluşturulan eser raporlarının yorumlanması etrafında döner. Raporlar şu bilgileri içerir:
+
+  - [color=#a4885c]Düğüm Kimliği:[/color] bu eserin düğümüne karşılık gelen eşsiz bir sayısal kimlik. Tekrar eden düğümleri hızla tanımak için bir [color=#a4885c]düğüm tarayıcısıyla[/color] birlikte faydalıdır.
+
+  - [color=#a4885c]Derinlik:[/color] başlangıç düğümünden (derinlik 0) uzaklık. Bir düğümün değeri ve tehlikesi için iyi bir kısaltmadır.
+
+  - [color=#a4885c]Etkinleşme durumu:[/color] bir düğümün geçmişte etkinleştirilip etkinleştirilmediği.
+
+  - [color=#a4885c]Uyaran:[/color] o düğüme özgü uyaran.
+
+  - [color=#a4885c]Tepki:[/color] uyaranın yol açtığı tepki. Bu genellikle belirsizdir, bu yüzden dikkatli olunması önerilir.
+
+  - [color=#a4885c]Kenarlar:[/color] mevcut düğüme bağlı düğüm sayısı. Bunu kullanarak toplam düğüm sayısını hesaplayabilir ve bağlantılarının bir haritasını çıkarabilirsin.
+
+  - [color=#a4885c]Mevcut değer:[/color] bir eserin şu anda değdiği araştırma puanı miktarı. Çıkarım bunu sıfırlar, yeni düğümlerde gezinmek ise artırır.
+
+  Raporlar bir eseri yönlendirmede, özellikle zaten etkinleştirilmiş düğümlerde gezindiğin sonraki aşamalarda faydalı bir araçtır.
+  <Box>
+  <GuideEntityEmbed Entity="PaperArtifactAnalyzer"/>
+  </Box>
+  Bu sürece yardımcı olmak için raporları basmayı, etkinleştirme sırasında ortaya çıkan ayrıntıları not almayı ya da onları yakındaki bir klasörde saklamayı düşün.
+</Document>

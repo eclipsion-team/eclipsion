@@ -1,0 +1,16 @@
+ent-ClothingBlueshieldArmoredCoat = mavikalkanın zırhlı paltosu
+    .desc = İçine plakalar dikilmiş, soğuk kış mevsimleri için bir palto.
+ent-ClothingBlueshieldArmoredCoatOpen = mavikalkanın zırhlı paltosu
+    .desc = İçine plakalar dikilmiş, soğuk kış mevsimleri için bir palto.
+ent-ClothingBlueshieldArmoredCowboyJacket = mavikalkanın zırhlı kovboy ceketi
+    .desc = Vahşi bölgelerde önemli kişileri korumak için bir ceket.
+ent-ClothingBlueshieldArmoredJacket = mavikalkanın zırhlı ceketi
+    .desc = İçine takviye katmanları dikilmiş bir ceket.
+ent-ClothingBlueshieldArmoredKimono = mavikalkanın zırhlı kimonosu
+    .desc = Zaman geliştikçe Mavikalkan da gelişmeli.
+ent-ClothingBlueshieldArmoredMarine = mavikalkanın zırhlı deniz piyadesi yeleği
+    .desc = Mavikalkan'ın deniz piyadeliği zamanlarından kalma bir yelek.
+ent-ClothingBlueshieldArmoredVest = mavikalkanın zırhlı yeleği
+    .desc = İçine takviye katmanları dikilmiş bir yelek.
+ent-ClothingBlueshieldArmourVest = mavikalkanın güvenlik zırhı
+    .desc = Mavikalkan rozetli zırhlı bir yelek

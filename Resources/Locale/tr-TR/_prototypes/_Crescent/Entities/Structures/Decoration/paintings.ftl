@@ -1,0 +1,4 @@
+ent-NCWLVolginPhoto = evmuhafızı amiral opreme'in fotoğrafı
+    .desc = Yerel bir Yurt Muhafızı amiralinin aldatıcı derecede sade, çerçeveli bir fotoğrafı: sert yaka, yıpranmış üniforma ve soluk, okunamaz bir yüzde yorgun, çökük bir bakış. Gözler seni sadece takip etmiyor; izliyor. Doğal olamayacak kadar keskin; bazıları bunların doğrudan Chengridz'deki gözetim yayınlarına bağlı kameralar olduğunu söyler. Söylentiye göre Yurt Muhafızı kaptanları yeni kadetleri, kişisel bir şey konuşmadan önce portreyi ters çevirtmekle taciz eder; şaka mı gerçek mi, kimse emin değil.
+ent-PaintingNCWLVolgin = evmuhafızı tümgeneralinin portresi
+    .desc = Yerel bir Yurt Muhafızı generalinin aldatıcı derecede sade, çerçeveli bir fotoğrafı: sert yaka, yıpranmış üniforma ve soluk, okunamaz bir yüzde yorgun, çökük bir bakış.

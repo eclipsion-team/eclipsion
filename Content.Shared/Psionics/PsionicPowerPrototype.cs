@@ -2,6 +2,7 @@ using Content.Shared.Abilities.Psionics;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.Manager;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Psionics;
 
@@ -17,8 +18,14 @@ public sealed partial class PsionicPowerPrototype : IPrototype
     /// <summary>
     ///     The name of the psionic power.
     /// </summary>
-    [DataField(required: true)]
-    public string Name = default!;
+    [DataField("name", required: true)]
+    private string _name = default!;
+
+    public string Name
+    {
+        get => ProtoLoc.Get("psionicPower", ID, "name", _name);
+        set => _name = value;
+    }
 
     /// <summary>
     ///     What category of psionics does this power come from.

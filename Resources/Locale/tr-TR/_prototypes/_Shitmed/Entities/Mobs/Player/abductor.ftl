@@ -1,0 +1,9 @@
+ent-AbductorAgentSpawner = hayalet rol doğma noktası
+ent-AbductorScientistSpawner = hayalet rol doğma noktası
+ent-LoneAbductorSpawner = hayalet rol doğma noktası
+ent-MobAbductorAgent = kaçırıcı ajan
+ent-MobAbductorScientist = kaçırıcı bilim insanı
+ent-MobLoneAbductor = yalnız kaçırıcı
+ent-SpawnPointAbductorAgent = kaçırıcı ajan oluşturucu
+ent-SpawnPointAbductorScientist = kaçırıcı bilim insanı oluşturucu
+ent-SpawnPointLoneAbductor = yalnız kaçırıcı oluşturucu

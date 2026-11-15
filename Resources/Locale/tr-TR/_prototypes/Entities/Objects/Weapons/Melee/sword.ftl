@@ -1,0 +1,14 @@
+ent-CaptainSabre = kaptanın kılıcı
+    .desc = İstasyonun kaptanına ait bir tören silahı.
+ent-Claymore = claymore
+    .desc = Kadim bir savaş kılıcı.
+ent-Cutlass = pala
+    .desc = Genellikle uzay korsanlarının elinde görülen, uğursuzca kavisli bir kılıç.
+ent-EnergyKatana = enerji katanası
+    .desc = Güçlü bir enerjiyle doldurulmuş bir katana.
+ent-Katana = katana
+    .desc = O kadar da kadim olmayan plastaçelikle yapılmış kadim bir el işi.
+ent-Machete = palası
+    .desc = Büyük, vahşi görünümlü bir bıçak.
+ent-Throngler = Throngler
+    .desc = Biri bunu neden yapsın ki?

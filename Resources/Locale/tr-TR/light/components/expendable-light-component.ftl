@@ -1,0 +1,11 @@
+expendable-light-start-verb = Işığı Yak
+expendable-light-spent-flare-name = kullanılmış işaret fişeği
+expendable-light-spent-flare-desc = Görünüşe göre bu işaret fişeği tükenmiş. Ne yazık.
+expendable-light-burnt-torch-name = yanmış meşale
+expendable-light-burnt-torch-desc = Görünüşe göre bu meşale tükenmiş. Ne yazık.
+expendable-light-spent-green-glowstick-name = kullanılmış yeşil ışık çubuğu
+expendable-light-spent-red-glowstick-name = kullanılmış kırmızı ışık çubuğu
+expendable-light-spent-purple-glowstick-name = kullanılmış mor ışık çubuğu
+expendable-light-spent-yellow-glowstick-name = kullanılmış sarı ışık çubuğu
+expendable-light-spent-blue-glowstick-name = kullanılmış mavi ışık çubuğu
+expendable-light-spent-glowstick-desc = Görünüşe göre bu ışık çubuğu parlamayı bırakmış. Ne trajik.

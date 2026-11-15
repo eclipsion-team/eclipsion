@@ -1,0 +1,10 @@
+ent-MobMagmaHand = magma eli
+    .desc = Dokununca sıcak görünüyor... Elini sıkmasan iyi olur!
+ent-MobWatcherIcewing = buzkanat gözcü
+    .desc = Sanki doğrudan içinden bakıyor gibi.
+ent-MobWatcherLavaland = gözcü
+    .desc = Sanki doğrudan içinden bakıyor gibi.
+ent-MobWatcherMagmawing = magmakanat gözcü
+    .desc = Sanki doğrudan içinden bakıyor gibi.
+ent-MobWatcherPride = onur gözcüsü
+    .desc = Bu nadir alt tür yalnızca Haziran'da ortaya çıkar.

@@ -1,0 +1,6 @@
+ent-CartridgeCaselessRifle = fişek (9x39mm kovansız)
+ent-CartridgeCaselessRifleIncendiary = fişek (9x39mm kovansız yakıcı)
+ent-CartridgeCaselessRiflePractice = fişek (9x39mm kovansız tatbikat)
+ent-CartridgeCaselessRifleRubber = fişek (9x39mm kovansız plastik mermi)
+ent-CartridgeCaselessRifleShrapnel = fişek (9x39mm kovansız şarapnel)
+ent-CartridgeCaselessRifleUranium = fişek (9x39mm kovansız uranyum)

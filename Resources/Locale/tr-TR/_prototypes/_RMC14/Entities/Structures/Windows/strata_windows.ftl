@@ -1,0 +1,10 @@
+ent-RMCWindowFrameStrata = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowFrameStrataReinforced = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowStrata = pencere
+    .desc = Duvar çerçevesi içinde bir cam pencere.
+ent-RMCWindowStrataHull = gövde penceresi
+    .desc = Bir cam pencere. İçinden bakınca ışık yanlış kırılıyor. Oldukça sağlam görünüyor. Buradan geçmenin yolu yok.
+ent-RMCWindowStrataReinforced = güçlendirilmiş pencere
+    .desc = Bir cam pencere. İçinden bakınca ışık yanlış kırılıyor. Oldukça sağlam görünüyor. Kırmak için birkaç sağlam darbe gerekebilir.

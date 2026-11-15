@@ -1,0 +1,117 @@
+<Document>
+## EVREN BİLGİSİ
+Karargâhları Nova Belraska'nın yıkılmasından sonra Taypan'daki NCWL kuvvetleri hayatta kalmak için kaçıyor.
+Sığınakları, savaş için dönüştürülmüş bir kargo şilebi olan Dear Clementine. Bir Gargut topçu taşıyıcısı ve Sasha ağır bombardıman gemisi de onu izliyor.
+Bir DSM savaş filosu varlıklarını tespit ediyor ve önlerini kesmek için harekete geçiyor. Devrimin kaderi bu tek savaşa bağlı.
+
+## HEDEF
+Her tarafın amacı, her filonun savaş gemilerinde bulunan, bundan sonra hedef olarak anılacak 3 Klonlayıcı Veritabanını yok etmektir.
+
+<Box>
+<GuideEntityEmbed Entity="UnionfallShipNodeNCWL" Caption="NCWL's Cloner Database"/>
+<GuideEntityEmbed Entity="UnionfallShipNodeDSM" Caption="DSM's Cloner Database"/>
+</Box>
+
+Onları doğrudan ve yoğun gemi ateşiyle ya da oraya bizzat gidip onlarla etkileşerek sabotaj yaparak yok edebilirsin.
+Sabotaj 10 saniye sürer ve hedefi 60 saniye içinde patlayacak şekilde ayarlar. Etkisiz hâle de getirilebilir.
+
+## DÖNÜŞÜM CEPHESİ / HAZIRLIK SÜRESİ
+
+Rauntun başında ana amiral gemin (ve düşmanınki) yok edilemez, hareket ettirilemez koruyucu bir çemberin içinde hapistir.
+Toplam 20 dakika sonra şiddetli Dönüşüm cephesi geçer ve koruyucu alan dağılır. Bu zamana kadar iki takım da bir avcı filosu ve düzenli timler oluşturmuş olmalıdır.
+
+## NE YAPMALISIN?
+
+1. Amirinle (Komiser ya da Amiral) buluş ve konuşmasını dinle.
+<Box>
+<GuideEntityEmbed Entity="ClothingHeadHatNCWLKommissarHat" Caption="look for this hat"/>
+<GuideEntityEmbed Entity="ClothingOuterArmorNCWLCarapace" Caption="and this coat"/>
+</Box>
+2a. Mevcut bir gemi mürettebatına katıl ve gemilerine bin. Kenetlenmiş Lodka'ları ya da Vanguard'ları bulmak için bir kütle tarayıcı kullan.
+<Box>
+<GuideEntityEmbed Entity="HandHeldMassScannerEE" Caption="either use the scanner in your bag"/>
+<GuideEntityEmbed Entity="ComputerRadar" Caption="or find this console"/>
+</Box>
+
+YA DA
+
+2b. Bir otomattan gemi LPC'si al
+<Box>
+<GuideEntityEmbed Entity="NCWLConscriptShipVendory" Caption="vendor looks like this"/>
+<GuideEntityEmbed Entity="ShipVoucherUnionfallKhopesh" Caption="you want this thing"/>
+</Box>
+3. Onu bir tersane konsoluna tak
+<Box>
+<GuideEntityEmbed Entity="UnionfallClementineMothershipComputer" Caption="console looks like this"/>
+</Box>
+4. Nereye kenetlendiğini bulmak için bir kütle tarayıcı kullan
+<Box>
+<GuideEntityEmbed Entity="HandHeldMassScannerEE" Caption="either use the scanner in your bag"/>
+<GuideEntityEmbed Entity="ComputerRadar" Caption="or find this console"/>
+</Box>
+5. Konsolun kilidini açmak için kimlik kartını (PDA'nın içinde) kullan
+6. "Kenetlenme" bölümüne git ve sonraki gemiye yer açmak için kenetlenmeden ayrıl
+7. Silahlarının dolu ve ateşe hazır olduğundan emin olmak gibi muharebe öncesi kontrolleri yap
+
+Bariyer düştüğünde emirlere uy ve NT karakoluna kenetlenmeye çalış. Bol şans.
+
+## NCWL SAVAŞ GEMİSİ LİSTESİ
+
+1. NCWL Dear Clementine
+- NCWL'nin amiral gemisi. Salt boyutuyla Taypan'daki çoğu gemiyi cüce gibi gösterir. Kalanlarını cephaneliğiyle korkutur.
+- Ön: 1x 320mm hızlandırıcı top
+- Borda: 4x Otomatik havan
+- Nokta Savunma: Fazlasıyla
+- Omurgaya monte 320mm top sektördeki en yıkıcı silahtır. İyi yerleştirilirse tek bir atış çoğu gemiyi etkisiz bırakabilir.
+- Otomatik havanlar sürekli yeniden doldurma gerektirmesi pahasına inanılmaz verim ve yıkım gücü sunar.
+- NSK tek başına zayıftır, ama toplu hâlde ultra hafiflerin yaklaşmasına bile izin vermez.
+
+2. NCWL Gargut
+- Ağır zırhlı ve oda tamponlu bir topçu taşıyıcısı.
+- Ön: 4 * 120mm topçu
+- Ön: 2 * Otomatik havan
+- Çevre: 4 * "Slugspitter" 40mm top
+- Nokta Savunma: Makul
+- 120mm düzeni ya 2 doldurucu ya da tekrarlı atış için yalnızca bir tarafın kullanılmasını gerektirir. Menzildeki yıkım gücü yalnızca 320mm'den sonra gelir.
+- Otomatik havanlar makul yakın mesafe düello gücü sunar.
+- Slugspitter'lar ve NSK taretleri her yönden gelen avcılara karşı ayakta kalabilir, ama en iyi şekilde değil.
+
+3. NCWL Sasha
+- İnce bir gövdede üçlü 230mm "Hephaestus" topları. Başka bir zamandan kalma kadim bir kalıntı.
+- Ön ve bordalar: 230mm "Hephaestus"
+- NSK: Bol
+- 230mm top, hızla yeniden doldurulabilen mermilerle sağlam, uzun menzilli yıkım gücü sunar.
+- NSK avcıları taciz edip ultra hafifleri silebilir, ama düzgün savunmak için yine de eskort gerektirir.
+
+## NCWL GEMİ LİSTESİ
+
+1. NCWL Broadsword
+- Çift Kurosawa atarlı ultra hafif bir füze botu.
+- Son derece kırılgandır. Vur-kaç gemisi olarak kullanıldığında yıkıcıdır.
+- Kurosawa atarları 2 atışlarını harcadıktan sonra elle yeniden doldurulmalıdır.
+- ATMOSFER TUTMAZ!
+
+2. NCWL Khopesh
+- Çift Vulcan minigunlı ultra hafif bir top botu.
+- Son derece kırılgandır. Diğer ultra hafifleri öldürmede, gemileri taciz etmede ve gövde yok edildikten sonra mürettebatı öldürmede üstündür.
+- Vulcan atarların her biri 500 mermi alır.
+- ATMOSFER TUTMAZ!
+
+3. NCWL Lodka
+- Kendini savunacak bir cephaneliğe sahip, silahlı ve zırhlı bir asker nakliyesi.
+- 2 Kurosawa atar ve 4 Nokta Savunma Taretiyle silahlı. Atarlar pilot koltuğundan, NSK'ler hedefleme konsolundan ateşlenir.
+- Önü güçlendirilmiş zırhlı, arkası zayıftır. Yavaş ivmelenmekten muzdariptir.
+
+4. NCWL Vanguard
+- Uzun çatışmalar için yapılmış zırhlı bir avcı. Çift mermi atara sahip.
+- Mermi atarlar az mühimmat alır ve boşaldıktan sonra elle yeniden doldurulmalı (VE KURULMALI!).
+- Önü güçlendirilmiş zırhlı, arkası zayıftır.
+
+5. NCWL Aegis
+- Ortasına bir 120mm bağlanmış, değiştirilmiş bir Vanguard gövdesi.
+- 2 mürettebat gerektirir: 1 pilot ve 1 doldurucu/topçu.
+- 120mm uzun menzilli ve iyi hasarlıdır, ama sürekli yeniden doldurma gerektirir.
+- Doldurucu mermileri doldururken NSK'yi kullanır.
+
+
+</Document>

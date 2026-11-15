@@ -1,0 +1,16 @@
+ent-CopperOre = tetrahedrit
+    .desc = İşlenmemiş bir cevher parçası.
+ent-CopperOre1 = tetrahedrit
+    .desc = İşlenmemiş bir cevher parçası.
+ent-N14AluminiumOre = boksit
+    .desc = İşlenmemiş bir cevher parçası.
+ent-N14AluminiumOre1 = boksit
+    .desc = İşlenmemiş bir cevher parçası.
+ent-N14LeadOre = galen
+    .desc = İşlenmemiş bir cevher parçası.
+ent-N14LeadOre1 = galen
+    .desc = İşlenmemiş bir cevher parçası.
+ent-SulfurOre = kükürt cevheri
+    .desc = İşlenmemiş bir cevher parçası.
+ent-SulfurOre1 = kükürt cevheri
+    .desc = İşlenmemiş bir cevher parçası.

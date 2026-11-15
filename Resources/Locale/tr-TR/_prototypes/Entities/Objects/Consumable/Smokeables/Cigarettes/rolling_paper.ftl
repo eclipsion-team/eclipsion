@@ -1,0 +1,12 @@
+ent-CigaretteFilter = sigara filtresi
+    .desc = El yapımı sigaralar için filtre olarak kullanılan bir şerit sert kâğıt.
+ent-CigaretteFilter1 = sigara filtresi
+    .desc = El yapımı sigaralar için filtre olarak kullanılan bir şerit sert kâğıt.
+ent-PackPaperRolling = sigara kâğıdı paketi
+    .desc = Güzel içilebilirler yapmak için kullanılan bir paket ince kâğıt.
+ent-PackPaperRollingFilters = filtreli sigara kâğıdı paketi
+    .desc = Güzel içilebilirler yapmak için kullanılan bir paket filtre ve ince kâğıt.
+ent-PaperRolling = sigara kâğıdı
+    .desc = Güzel içilebilirler yapmak için kullanılan ince bir kâğıt.
+ent-PaperRolling1 = sigara kâğıdı
+    .desc = Güzel içilebilirler yapmak için kullanılan ince bir kâğıt.

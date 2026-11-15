@@ -47,13 +47,13 @@ public sealed partial class DocumentParsingManager
         if (!_prototype.TryIndex(entryId, out var entry))
             return false;
 
-        using var file = _resourceManager.ContentFileReadText(entry.Text);
+        using var file = _resourceManager.ContentFileReadText(GuideLocalization.Localize(entry.Text));
         return TryAddMarkup(control, file.ReadToEnd(), log);
     }
 
     public bool TryAddMarkup(Control control, GuideEntry entry, bool log = true)
     {
-        using var file = _resourceManager.ContentFileReadText(entry.Text);
+        using var file = _resourceManager.ContentFileReadText(GuideLocalization.Localize(entry.Text));
         return TryAddMarkup(control, file.ReadToEnd(), log);
     }
 

@@ -1,0 +1,23 @@
+ent-CrescentBarricadeMetal = yönlü metal barikat
+    .desc = Sağlam, yönlü bir barikat. Ön yüzü gelen ateşi engellerken savunanlar arkasından ateş edebilir.
+ent-CrescentBarricadePlasteel = yönlü plasçelik barikat
+    .desc = Korumalı bir atış tarafı olan, ağır şekilde güçlendirilmiş yönlü bir barikat.
+ent-CrescentBarricadeWood = yönlü ahşap barikat
+    .desc = Sınırlı siper sağlayan derme çatma, yönlü bir barikat.
+ent-CrescentBarricadeSandbag = kum torbası barikatı
+    .desc = Bel hizasında, sıkıştırılmış kum torbalarından yapılmış yönlü bir duvar.
+ent-CrescentBarbedWire = dikenli tel
+    .desc = Keskin bir tel bobini. Tırmanmayı önlemek için bir barikata tak.
+ent-CrescentBarbedWireDeployed = serilmiş dikenli tel
+    .desc = İçinden zorla geçmeye çalışan herkesi yaralayan ve yavaşlatan, yere serilmiş keskin bir tel bobini.
+ent-CrescentBarricadeUpgradeReinforced = güçlendirilmiş barikat yükseltmesi
+    .desc = Bir barikatın yapısal dayanıklılığını büyük ölçüde artıran ek destekler.
+ent-CrescentBarricadeUpgradeBiohazard = biyolojik tehlike barikat yükseltmesi
+    .desc = Tehlikeli ortamlar için ısıya dayanıklı, sızdırmaz kaplama.
+ent-CrescentBarricadeUpgradeComposite = kompozit barikat yükseltmesi
+    .desc = Patlamaları emmek için tasarlanmış katmanlı kompozit kaplama.
+crescent-barricade-wire-attached = Dikenli teli barikata sabitliyorsun.
+crescent-barricade-wire-removed = Dikenli teli kesip çıkarıyorsun.
+crescent-barricade-wire-cant-climb = Dikenli tel üzerinden tırmanmanı engelliyor!
+crescent-barricade-wire-examine = [color=yellow]Üst kenarını dikenli tel kaplıyor.[/color]
+crescent-barricade-upgrade-applied = Yükseltmeyi barikata sabitliyorsun.

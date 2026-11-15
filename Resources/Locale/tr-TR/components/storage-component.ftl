@@ -1,0 +1,12 @@
+comp-storage-no-item-size = Yok
+comp-storage-cant-insert = Konulamaz.
+comp-storage-too-big = Çok büyük!
+comp-storage-insufficient-capacity = Yer yok!
+comp-storage-invalid-container = Bu oraya girmez!
+comp-storage-anchored-failure = Sabitlenmiş bir eşya konulamaz.
+comp-storage-cant-drop = { THE($entity) } elinden bırakamıyorsun!
+comp-storage-window-title = Depolama Eşyası
+comp-storage-window-weight = { $weight }/{ $maxWeight }, Maks Boyut: {$size}
+comp-storage-window-slots = Yuvalar: { $itemCount }/{ $maxCount }, Maks Boyut: {$size}
+comp-storage-verb-open-storage = Depoyu Aç
+comp-storage-verb-close-storage = Depoyu Kapat

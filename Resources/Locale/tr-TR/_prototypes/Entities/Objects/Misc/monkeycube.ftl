@@ -1,0 +1,14 @@
+ent-KoboldCubeBox = kobold küpü kutusu
+    .desc = Küp içinde yoğunlaştırılmış koboldlar. Sadece su ekleyin!
+ent-KoboldCubeWrapped = kobold küpü
+    .desc = Bir kobold küpü elde etmek için ambalajını aç.
+ent-MonkeyCubeBox = maymun küpü kutusu
+    .desc = Drymate marka maymun küpleri. Sadece su ekleyin!
+ent-MonkeyCubeWrapped = maymun küpü
+    .desc = Bir maymun küpü elde etmek için ambalajını aç.
+ent-SyndicateSpongeBox = maymun küpü kutusu
+    .desc = Drymate marka maymun küpleri. Sadece su ekleyin!
+ent-SyndicateSpongeWrapped = maymun küpü
+    .desc = Bir maymun küpü elde etmek için ambalajını aç.
+ent-VariantCubeBox = karışık küp kutusu
+    .desc = Hem kobold hem maymun küpleri. Sadece su ekleyin!

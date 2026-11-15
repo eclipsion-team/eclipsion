@@ -77,7 +77,7 @@ public sealed partial class PersistentPoiAdministrationPanel : BoxContainer
             : Loc.GetString("persistent-poi-production-ui-holder", ("faction", FactionDisplay.Abbreviation(state.Owner))));
         CapabilityLabel.SetTextIfChanged(state.Capability == null
             ? Loc.GetString("persistent-poi-admin-ui-no-capability")
-            : Loc.GetString("persistent-poi-admin-ui-capability", ("capability", state.Capability)));
+            : Loc.GetString("persistent-poi-admin-ui-capability", ("capability", TerritoryText.Capability(state.CapabilityId, state.Capability))));
 
         // the mainframe renames from its own Command tab
         RenameBox.Visible = !_remote && state.Owner != null;
@@ -268,9 +268,9 @@ public sealed partial class PersistentPoiAdministrationPanel : BoxContainer
             var row = new BoxContainer { Orientation = BoxContainer.LayoutOrientation.Horizontal, SeparationOverride = 8 };
             var complete = cost.Deposited >= cost.Required;
 
-            var material = cost.Material.Length > 0
-                ? cost.Material.Substring(0, 1).ToUpperInvariant() + cost.Material.Substring(1)
-                : cost.Material;
+            var material = TerritoryText.Material(cost.MaterialId, cost.Material);
+            if (material.Length > 0)
+                material = material.Substring(0, 1).ToUpperInvariant() + material.Substring(1);
             row.AddChild(new Label { Text = material, MinWidth = 130, ClipText = true });
             row.AddChild(new ProgressBar
             {

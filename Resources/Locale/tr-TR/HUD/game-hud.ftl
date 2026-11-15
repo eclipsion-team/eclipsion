@@ -1,0 +1,9 @@
+game-hud-open-escape-menu-button-tooltip = Oyun menüsünü aç.
+game-hud-open-guide-menu-button-tooltip = Rehber menüsünü aç.
+game-hud-open-character-menu-button-tooltip = Karakter menüsünü aç.
+game-hud-open-emotes-menu-button-tooltip= İfadeler menüsünü aç.
+game-hud-open-inventory-menu-button-tooltip = Envanter menüsünü aç.
+game-hud-open-crafting-menu-button-tooltip = Üretim menüsünü aç.
+game-hud-open-actions-menu-button-tooltip = Eylemler menüsünü aç.
+game-hud-open-admin-menu-button-tooltip = Yönetici menüsünü aç.
+game-hud-open-sandbox-menu-button-tooltip = Sandbox menüsünü aç.

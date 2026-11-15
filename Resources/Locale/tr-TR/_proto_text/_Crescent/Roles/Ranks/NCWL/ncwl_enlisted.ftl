@@ -1,0 +1,16 @@
+proto-rank-RatRankNCWLEnlistedBased-name = Astsubay
+proto-rank-RatRankNCWLEnlistedBased-prefix = Asb.
+proto-rank-RatRankNCWLEnlistedHigh-name = Başçavuş
+proto-rank-RatRankNCWLEnlistedHigh-prefix = Bşçvş.
+proto-rank-RatRankNCWLEnlistedJunior-name = Onbaşı
+proto-rank-RatRankNCWLEnlistedJunior-prefix = Onbaşı
+proto-rank-RatRankNCWLEnlistedLead-name = Üstçavuş
+proto-rank-RatRankNCWLEnlistedLead-prefix = Üçvş.
+proto-rank-RatRankNCWLEnlistedMiddle-name = Kıdemsiz Çavuş
+proto-rank-RatRankNCWLEnlistedMiddle-prefix = Kdsz. Çvş.
+proto-rank-RatRankNCWLEnlistedNovice-name = Er
+proto-rank-RatRankNCWLEnlistedNovice-prefix = Er
+proto-rank-RatRankNCWLEnlistedSenior-name = Çavuş
+proto-rank-RatRankNCWLEnlistedSenior-prefix = Çavuş
+proto-rank-RatRankNCWLEnlistedTop-name = Kıdemli Astsubay
+proto-rank-RatRankNCWLEnlistedTop-prefix = Kd. Asb.

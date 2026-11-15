@@ -1,0 +1,12 @@
+uplink-reinforcement-radio-nukie-mouse-name = Fare Operatif Takviye Işınlayıcısı
+uplink-reinforcement-radio-nukie-mouse-desc = Sana yardım etmesi için özel eğitimli bir fare operatif çağırır.
+uplink-bionic-syrinx-implanter-name = Biyonik Sirinks İmplantörü
+uplink-bionic-syrinx-implanter-desc = Bir harpinin doğal taklit yeteneğini geliştirerek sesini aklına gelen herhangi birine göre ayarlamanı sağlayan bir implant.
+uplink-syndicate-radio-implanter-name = Sendika Telsiz İmplantörü
+uplink-syndicate-radio-implanter-desc = Sendika telsiz kanalında konuşmanı sağlayan bir kafatası implantı (:t kullan).
+uplink-syndicate-radio-implanter-bundle-name = Sendika Telsiz İmplantörü Paketi
+uplink-syndicate-radio-implanter-bundle-desc = Bir buçuk fiyatına iki implantör! Birini Sendika arkadaşınla paylaş.
+uplink-generic-radio-implanter-name = Genel Telsiz İmplantörü
+uplink-generic-radio-implanter-desc = Tek bir şifreleme anahtarı için mavi uzay bölmesi bulunan bir kafatası implantı (anahtar dahil değil). İstediğin bir anahtarı tak ve herhangi bir kulaklıkla yaptığın gibi onunla konuş.
+uplink-doorjack-name = Hava Kilidi Erişim Geçersiz Kılıcı
+uplink-doorjack-desc = Yalnızca NanoTrasen'in güncellenmiş hava kilitlerini kırmak için tasarlanmış özel bir kriptografik sıralayıcı. Başka hiçbir şeyi kurcalamaz.

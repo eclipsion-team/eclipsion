@@ -1,0 +1,1 @@
+ent-SpawnDungeonRandomHumanCorpse = rastgele ceset

@@ -1,0 +1,10 @@
+ent-ClothingHeadHelmetHeavyAblative = ağır lazer emici kask
+    .desc = Zavodskoi Interstellar tarafından üretilip NT Güvenliğine satılan ağır bir lazer emici kask. Lazer silahlarına karşı eşsiz koruma için hareket kabiliyetinden ödün verir.
+ent-ClothingHeadHelmetHeavyBallistic = ağır balistik kask
+    .desc = Zavodskoi Interstellar tarafından üretilip NT Güvenliğine satılan ağır bir balistik kask. Balistik silahlara karşı eşsiz koruma için hareket kabiliyetinden ödün verir.
+ent-ClothingHeadHelmetHeavyHoS = gelişmiş muharebe kaskı
+    .desc = Zavodskoi Interstellar tarafından üretilip NT Güvenliğine satılan ağır bir güvenlik kaskı. Bu kask NT Komuta Personeli işaretleri taşıyor.
+ent-ClothingHeadHelmetHeavyRiot = ağır isyan kaskı
+    .desc = Zavodskoi Interstellar tarafından üretilip NT Güvenliğine satılan ağır bir isyan kaskı. Künt kuvvete karşı eşsiz koruma için hareket kabiliyetinden ödün verir.
+ent-ClothingHeadHelmetHeavyStandard = ağır güvenlik kaskı
+    .desc = Zavodskoi Interstellar tarafından üretilip NT Güvenliğine satılan ağır bir güvenlik kaskı. Genel tehditlere karşı eşsiz koruma için hareket kabiliyetinden ödün verir.

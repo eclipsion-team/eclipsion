@@ -1,0 +1,9 @@
+defusable-popup-begun = {CAPITALIZE(THE($name))} bip sesiyle canlanıyor; ışığı yanıyor!
+defusable-popup-defuse = {CAPITALIZE(THE($name))} son bir kez bipliyor ve ışığı sonsuza dek sönüyor.
+defusable-popup-boom = {CAPITALIZE(THE($name))} içindeki bomba patlarken gürlüyor!
+defusable-popup-fried = {CAPITALIZE(THE($name))} kıvılcım saçıyor, ama geri sayımı başlatamıyor.
+defusable-popup-cant-anchor = {CAPITALIZE(THE($name))} yere cıvatalanmış görünüyor!
+defusable-popup-wire-bolt-pulse = Cıvatalar bir an yerinde dönüyor.
+defusable-popup-wire-proceed-pulse = {CAPITALIZE(THE($name))} uğursuzca vızıldıyor!
+defusable-popup-wire-proceed-cut = {THE($name)} üzerindeki dijital ekran kapanıyor.
+defusable-popup-wire-chirp = {CAPITALIZE(THE($name))} cıvıldıyor.

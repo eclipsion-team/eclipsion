@@ -1,0 +1,48 @@
+<Document>
+# Epistemik
+
+Genellikle Araştırma ve Geliştirme denen Epistemik, hem yeni teknolojilerin kilidini açmak için araştırma puanı üretmekten hem de bu teknolojileri istasyona yardım edecek yeni eşyaları tezgâhlarda üretmek için kullanmaktan oluşan bir meslektir.
+
+## Teknolojiler
+<Box>
+<GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/>
+<GuideEntityEmbed Entity="ResearchAndDevelopmentServer"/>
+</Box>
+Departmanındaki en önemli şey, açılmış teknolojileri depolayan Ar-Ge sunucusu ve teknolojilerin kilidini açmanı sağlayan Ar-Ge bilgisayarıdır.
+
+Her teknolojinin bir [color=#a4885c]Araştırma Puanı[/color] bedeli vardır ve tezgâhlarda tariflerin kilidini açar. Bazı teknolojilerin araştırılmadan önce açman gereken ön koşulları da vardır.
+
+Farklı teknolojiler hakkındaki bilgiler [textlink="teknoloji rehber sayfasında" link="Technologies"] görüntülenebilir.
+
+## Disiplinler
+Teknolojiler 5 farklı Disipline yayılmıştır:
+<Box>
+<GuideEntityEmbed Entity="Wrench" Caption="Industrial"/>
+<GuideEntityEmbed Entity="Syringe" Caption="Biochemical"/>
+<GuideEntityEmbed Entity="DeviceQuantumSpinInverter" Caption="Experimental"/>
+<GuideEntityEmbed Entity="ComputerTelevision" Caption="Civil Services"/>
+<GuideEntityEmbed Entity="WeaponXrayCannon" Caption="Arsenal"/>
+</Box>
+
+<GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/> Her Disiplin ağacının arkasında ne tür araştırmaların kilitli olduğunu görmek için en yakın Ar-Ge konsolunu kullan.
+
+## Kademeler
+Her Disiplin ağacının en fazla 3 teknoloji kademesi vardır. Başlangıçta açık ve kullanılabilir olan tek kademe 1. kademedir.
+
+Daha ileri gitmek için bir sonrakine geçmeden önce mevcut kademenin [color=brown]%75[/color]'ine kadar araştırma yapman gerekir. Yani K2 araştırmalarını açmak için K1'in %75'ini araştırman gerekir.
+
+Asıl ilginç olan [color=green]Kademe 3[/color]'tür. Bir K3 teknolojisini araştırırsan diğer Disiplin ağaçlarındaki K3 teknolojilerini [color=brown]kilitlersin[/color]. Tabii ki... etrafından dolanmanın başka bir yolunu bulmadıkça; muhtemelen [color=purple]Mistagog[/color]'una sormalısın.
+
+## Tezgâhlar
+<Box>
+<GuideEntityEmbed Entity="Protolathe"/>
+<GuideEntityEmbed Entity="CircuitImprinter"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="ExosuitFabricator"/>
+<GuideEntityEmbed Entity="MedicalTechFab"/>
+<GuideEntityEmbed Entity="SecurityTechFab"/>
+</Box>
+Bir tezgâhta, açtığın tarifleri basabilmesi için bir sunucu seçebilirsin. Tarifler, Lojistik'ten ya da Kurtarma'dan edinilebilecek çeşitli malzemeler (çelik, cam, plastik, altın, plazma) gerektirir.
+
+</Document>

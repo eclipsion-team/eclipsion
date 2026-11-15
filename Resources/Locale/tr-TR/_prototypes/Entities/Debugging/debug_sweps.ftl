@@ -1,0 +1,12 @@
+ent-BulletDebug = bang, öl mermisi
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-CartridgeDebug = bang, öl fişeği
+ent-MagazinePistolDebug = bang, öl şarjörü
+ent-MeleeDebug100 = bang çubuğu 100 hasar
+    .desc = sert vur evet
+ent-MeleeDebug200 = bang çubuğu 200 hasar
+    .desc = sert vur evet
+ent-MeleeDebugGib = bang çubuğu parçalayıcı
+    .desc = sert vur evet
+ent-WeaponPistolDebug = bang, öl
+    .desc = öl

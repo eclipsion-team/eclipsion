@@ -1,0 +1,64 @@
+<Document>
+  # Robotik
+  Epistemik ekibi istasyonun ihtiyaçlarına uygun çeşitli eşsiz robot türleri yapabilir. Başlamak için [color=#a4885c]Robotik[/color] teknolojisini araştırman gerekir.
+
+  ## Dış İskelet Üreticisi
+<Box>
+<GuideEntityEmbed Entity="ExosuitFabricator" Caption="Exosuit Fabricator"/>
+</Box>
+  [color=#a4885c]Dış İskelet Üreticisi[/color], yaratımlarının parçalarının çoğunu basacağın yerdir; örneğin:
+  - [textlink="Siborg" link="Cyborgs"] uzuvları
+  - Meka parçaları ve ekipmanı
+  - Yakınlık sensörleri
+
+  Dış iskelet üreticisini kullanmak istasyondaki diğer tüm tezgâhlarla aynıdır; arayüzü açmak için üreticiye tıkla, sonra basmak istediğin parçanın simgesine tıkla.
+  - Hiç tarif yok mu? Yeni planları kontrol etmek için arayüzdeki [color=#a4885c]senkronize et[/color] düğmesine tıkla. O zaman bile hiçbir şey görünmüyorsa, muhtemelen ilgili teknolojiyi henüz araştırmamışsındır!
+  - Bir tarif gri görünüyorsa büyük ihtimalle malzeme eksikliğindendir. Yeni malzeme ([color=#99A3A4]çelik[/color], [color=#ECF0F1]plastik[/color] ya da [color=#AED6F1]cam[/color]) eklemek için o malzemeyi tutarken üreticiye tıkla.
+
+  Her istasyon varsayılan olarak eksiksiz bir robotik ekipman takımıyla başlar, ama [color=#a4885c]Robotik[/color] teknolojisi mevcutsa başka bir üretici de yapabilirsin; bu, ilgili devre kartını yapmanı sağlar.
+
+  ## Robotlar
+<Box>
+<GuideEntityEmbed Entity="MobCleanBot" Caption="Cleanbot"/>
+<GuideEntityEmbed Entity="MobMedibot" Caption="Medibot"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="MobHonkBot" Caption="Honkbot"/>
+<GuideEntityEmbed Entity="MobMimeBot" Caption="Mimebot"/>
+</Box>
+  [color=#a4885c]Robotlar[/color], temizlik gibi basit işleri yapabilen küçük, basit otomatlardır. Güç hücresi kullanmazlar, ama oldukça kırılgandırlar. Bunları yapmak, bir dış iskelet üreticisinde yapılabilen parçalar gerektirir.
+
+  Bir robot yapmak için [color=#a4885c]İnşaat Menüsü[/color]'nü aç ve "Araç Gereç" kategorisine git (ya da sadece "robot" diye ara); tüm tarif listesine sahip olursun. Robotu birleştirmek için tarifte belirtilen parçaların yakınında olması ve [color=#a4885c]İnşa Et[/color]'e tıklaman gerekir; birkaç saniye sonra yeni yaratılmış silikon hizmetkârın ayaklarının dibinde belirmelidir!
+
+  ## Mekalar
+<Box>
+<GuideEntityEmbed Entity="MechRipley" Caption="Ripley APLU"/>
+<GuideEntityEmbed Entity="MechHonker" Caption="H.O.N.K."/>
+<GuideEntityEmbed Entity="MechHamtr" Caption="HAMTR"/>
+<GuideEntityEmbed Entity="MechVim" Caption="Vim"/>
+</Box>
+  [color=#a4885c]Mekalar[/color], modellerine göre çeşitli işlevleri yerine getirmek üzere tasarlanmış dev metal canavarlardır. Oyuncular tarafından kullanılırlar ve çalışmak için güç hücresine ihtiyaç duyarlar.
+
+  Her meka, yapmak için kendine özgü bir uzuv ve parça takımı gerektirir. Bunlar diğer her parça gibi Dış İskelet Üreticisi'nde üretilebilir; gerekli [color=#a4885c]devre kartları[/color] hariç: onlar normalde [textlink="epistemik" link="Science"] departmanında bulunan bir [color=#a4885c]Devre Kartı Basıcısı[/color]'nda yapılır.
+<Box>
+<GuideEntityEmbed Entity="RipleyCentralElectronics" Caption="Ripley central controls module"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="RipleyPeripheralsElectronics" Caption="Ripley peripherals control module"/>
+</Box>
+
+  Örneğin yukarıdaki iki devre kartı da bir ripley mekası yapmak için gereklidir ve başka bir meka yapmak için kullanılamaz.
+
+  Bir meka yapmaya başlamak için koşum takımını üreticide bas ve uzuvları tak; tüm uzuvlar yerine oturduğunda inşaata nasıl devam edeceğini görmek için onu [color=#a4885c]inceleyebilirsin[/color].
+  - Her meka, şasi birleştirildikten sonra inşa edilmek için kablo, alet kullanımı ve kendine özgü devre kartlarının bir birleşimini gerektirir. Çoğu mekanın iki ya da daha fazla özgün devre kartı vardır. Örneğin [color=#a4885c]Ripley[/color] mekası bir [color=#a4885c]ripley kontrol modülü[/color] kartı ve bir [color=#a4885c]ripley çevre birimleri modülü[/color] kartı gerektirir.
+  - Mekaları yapmak büyük miktarda malzeme gerektirir - eksik malzemeler için bilim insanı arkadaşlarına ve lojistik personeline danışmayı unutma!
+  - Vim dış iskeleti bir çift borg bacağı ve normal ya da Sendika EVA kaskı, ardından bir ses tetikleyici ve bir güç hücresi gerektirir.
+
+  ## Ekipman
+    Bir meka, kendine özel aletleri olmadan pahalı bir metal yığınından başka bir şey değildir. Ekipman diğer her parça gibi üreticide yapılabilir.
+<Box>
+<GuideEntityEmbed Entity="MechEquipmentGrabber" Caption="The Hydraulic Clamp, as an example."/>
+</Box>
+  - Ekipman takmak için ekipman elindeyken mekaya tıkla.
+  - Ekipman kullanmak için istediğin alet takılana kadar "Ekipmanı Değiştir" eylemini uygula.
+</Document>

@@ -1,0 +1,8 @@
+lathe-recipe-Medkit-name = ilk yardım çantası (boş)
+lathe-recipe-MedkitBurn-name = yanık tedavi çantası (boş)
+lathe-recipe-MedkitToxin-name = toksin tedavi çantası (boş)
+lathe-recipe-MedkitO2-name = oksijen yoksunluğu tedavi çantası (boş)
+lathe-recipe-MedkitBrute-name = fiziksel travma tedavi çantası (boş)
+lathe-recipe-MedkitAdvanced-name = gelişmiş ilk yardım çantası (boş)
+lathe-recipe-MedkitRadiation-name = radyasyon tedavi çantası (boş)
+lathe-recipe-MedkitCombat-name = muharebe tıbbi çantası (boş)

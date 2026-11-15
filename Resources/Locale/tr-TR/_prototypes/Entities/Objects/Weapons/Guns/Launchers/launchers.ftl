@@ -1,0 +1,10 @@
+ent-WeaponLauncherAdmemeImmovableRodSlow = hareket ettirilemez çubuk atar
+    .desc = Yavaş hareket ettirilemez çubuklar ateşler.
+ent-WeaponLauncherAdmemeMeteorLarge = meteor atar
+    .desc = Büyük meteorlar ateşler
+ent-WeaponLauncherMultipleRocket = çoklu roket atar
+    .desc = Modifiye edilmiş antika bir roket tahrikli bomba atar.
+ent-WeaponLauncherPirateCannon = korsan topu
+    .desc = Kabum!
+ent-WeaponMailLake = posta RPDS
+    .desc = Hızlı(ca?) Koli Teslim Sistemi

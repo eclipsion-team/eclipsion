@@ -1,0 +1,14 @@
+ent-WeaponEnergyGun = enerji silahı
+    .desc = İki ayarlı temel bir hibrit enerji silahı: etkisizleştir ve öldür.
+ent-WeaponEnergyGunMini = minyatür enerji silahı
+    .desc = Enerji silahının daha küçük kapasiteli hafif bir sürümü.
+ent-WeaponEnergyGunMiniSecurity = minyatür enerji silahı
+    .desc = Enerji silahının daha küçük kapasiteli hafif bir sürümü. El korumasındaki seri numarası bu silahın bir NT Güvenlik Görevlisine ait olduğunu gösteriyor.
+ent-WeaponEnergyGunMultiphase = x-01 çok fazlı enerji silahı
+    .desc = Antika bir lazer silahının pahalı, modern bir yeniden yapımı. Bu silahın birkaç benzersiz atış modu var ama zamanla kendini şarj etme yeteneği yok.
+ent-WeaponEnergyGunPistol = PDW-9 Enerji Tabancası
+    .desc = Yerel sektördeki pek çok milis gücünün kullandığı askeri sınıf bir yan silah.
+ent-WeaponEnergyGunPistolSecurity = PDW-9 Enerji Tabancası
+    .desc = Yerel sektördeki pek çok milis gücünün kullandığı askeri sınıf bir yan silah. El korumasındaki seri numarası bu silahın bir NT Güvenlik Görevlisine ait olduğunu gösteriyor.
+ent-WeaponGunLaserCarbineAutomatic = IK-60 enerji karabinası
+    .desc = 20 atımlık yarı otomatik bir enerji karabinası.

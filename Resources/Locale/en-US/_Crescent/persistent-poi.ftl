@@ -423,20 +423,20 @@ late-join-deploy-home = Home station
 # # Recruitment console
 
 territory-recruit-ui-title = Territorial Recruitment
-territory-recruit-ui-hint = Soldiers come down by drop pod. The garrison holds the territory; an escort joins your squad. How many may stand at once goes by the territory's level; the price goes by the kind of soldier.
+territory-recruit-ui-hint = Soldiers come down by drop pod. The garrison holds the territory, and how many may stand goes by its level. An escort joins your squad, two per person. The price goes by the kind of soldier.
 territory-recruit-ui-role = Soldier:
 territory-recruit-ui-role-option = { $role } - { $price } cr
 territory-recruit-ui-garrison = Garrison - holds the territory
 territory-recruit-ui-escort = Escort - joins your squad, costs more
 territory-recruit-ui-mercenary = Mercenaries - join your squad
-territory-recruit-ui-mercenary-hint = Mercenaries come down by drop pod and join your squad. How many may stand at once goes by the territory's level. Independents keep no garrison.
+territory-recruit-ui-mercenary-hint = Mercenaries come down by drop pod and join your squad, two per person. Independents keep no garrison.
 territory-recruit-ui-mercenary-note = [color=yellow]Mercenaries only attack what you point at, or whoever attacks you or them.[/color]
 territory-recruit-ui-standing = { $count } of { $limit } standing
 territory-recruit-ui-one = Call 1 - { $price } cr
 territory-recruit-ui-fill = Call { $count } - { $price } cr
 territory-recruit-ui-unclaimed = Nobody holds this territory.
 territory-recruit-ui-unpowered = [color=red]No power.[/color] The console needs an APC.
-territory-recruit-ui-squad-full = You can take no more escorts: two per person, pods on the way included.
+territory-recruit-ui-squad-full = You can take no more escorts: two per person, counting pods on the way and ones you dismissed that are still alive.
 territory-recruit-garrison-called = { $count ->
     [one] A { $role } is
    *[other] { $count } x { $role } are
@@ -464,7 +464,7 @@ territory-recruit-no-soldiers = No soldiers answer to this holder.
 territory-recruit-mercenaries-only = Independents keep no garrison. Hire mercenaries to join your squad instead.
 territory-recruit-unpowered = The console has no power.
 territory-recruit-full = As many as the territory's level allows are already standing.
-territory-recruit-squad-full = You can take no more escorts: two per person, pods on the way included.
+territory-recruit-squad-full = You can take no more escorts: two per person, counting pods on the way and ones you dismissed that are still alive.
 
 # # Drone bay
 

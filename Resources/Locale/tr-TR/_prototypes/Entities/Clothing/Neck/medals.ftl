@@ -1,0 +1,16 @@
+ent-ClothingNeckBronzeheart = bronz yürek madalyası
+    .desc = Tehlike karşısında örnek cesaret gösteren mürettebata verilir.
+ent-ClothingNeckCargomedal = lojistik madalyası
+    .desc = Üstün muhasebecilik, cesur kurtarma çalışmaları ya da sadece güler yüzlü bir teknisyen olmak - bu madalya yalnızca lojistik departmanındaki en iyi işler için verilir.
+ent-ClothingNeckClownmedal = yiğitlik madalyası
+    .desc = Ölümün yüzüne gülen, arkadaşlarının moralini yükselten, kendilerini ve dostlarını başarıya taşıyan mürettebata verilir.
+ent-ClothingNeckEngineermedal = mühendis madalyası
+    .desc = Mürettebatın nefes almasını sağlamak, titizlikle kablo yenilemek ve yükseltmek ya da sadece elde bolca malzeme bulundurmak - bu madalya yalnızca mühendislik departmanındaki en iyi işler için verilir.
+ent-ClothingNeckGoldmedal = mürettebatlık altın madalyası
+    .desc = Mükemmel mürettebatlık sergileyen mürettebata verilir.
+ent-ClothingNeckMedicalmedal = tıp madalyası
+    .desc = Kaza yerine ilk ulaşan olmak, en şefkatli hasta başı tavrı ya da sadece hastaların delirmemesini sağlamak - bu madalya yalnızca tıp departmanındaki en iyi işler için verilir.
+ent-ClothingNeckSciencemedal = epistemik madalyası
+    .desc = Modern bilim ve teknolojinin sınırlarını zorlamak, noosferin uçsuz bucaksız genişliklerine dalmak ya da sadece kahve getirmek - bu madalya yalnızca epistemik departmanındaki en iyi işler için verilir.
+ent-ClothingNeckSecuritymedal = güvenlik madalyası
+    .desc = Silahlı teröristleri yakalamak, mürettebatı uzaylı tehditlerden korumak ya da sadece koridorda sohbet etmek - bu madalya yalnızca güvenlik departmanındaki en iyi işler için verilir.

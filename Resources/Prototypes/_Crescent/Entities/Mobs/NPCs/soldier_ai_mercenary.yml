@@ -14,6 +14,8 @@
     factions:
     - Mercenary
   - type: NpcMercenary
+  - type: NpcIff
+    hitsOnlyHostiles: true
   - type: Access
 
 - type: entity
@@ -26,6 +28,8 @@
     factions:
     - Mercenary
   - type: NpcMercenary
+  - type: NpcIff
+    hitsOnlyHostiles: true
   - type: Access
 
 - type: entity
@@ -38,6 +42,8 @@
     factions:
     - Mercenary
   - type: NpcMercenary
+  - type: NpcIff
+    hitsOnlyHostiles: true
   - type: Access
 
 - type: entity
@@ -50,6 +56,8 @@
     factions:
     - Mercenary
   - type: NpcMercenary
+  - type: NpcIff
+    hitsOnlyHostiles: true
   - type: Access
 
 - type: entity
@@ -62,4 +70,6 @@
     factions:
     - Mercenary
   - type: NpcMercenary
+  - type: NpcIff
+    hitsOnlyHostiles: true
   - type: Access

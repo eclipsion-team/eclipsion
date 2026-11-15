@@ -7,3 +7,4 @@ rcd-component-lighting = Освещение
 rcd-component-piping = Трубы
 rcd-component-atmosphericutility = Атмосферное оборудование
 rcd-component-pumps = Насосы и клапаны
+rcd-component-pumpsvalves = Насосы и клапаны

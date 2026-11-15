@@ -1,0 +1,24 @@
+<Document>
+## Anomali Tarayıcısı
+
+Anomali Tarayıcısı, anomaliler hakkında çeşitli bilgiler toplamak için kullanılır. Epistemik departmanındaki dolapların içinde bulunabilirler.
+
+<Box>
+<GuideEntityEmbed Entity="AnomalyScanner"/>
+</Box>
+
+Bir anomaliyi taramak; şiddetini, genel istikrarını, yaklaşık puan çıktısını, parçacık türlerine tepkilerini ve bir sonraki darbeye kalan süreyi gösterir. Özellikle tepki türleri, anomalileri yönlendirmek için A.P.E. ile birlikte kullanılabilir.
+
+## Anomali Kabı
+
+Anomali kabı, anomalilerden puan üreten bir makinedir. Anomali tarayıcısını boş bir kapta kullan; en son taranan anomali kapla eşleşir.
+
+<Box>
+<GuideEntityEmbed Entity="MachineAnomalyVessel"/>
+</Box>
+
+Bir kabın saniyede ürettiği puan miktarı, anomalinin şiddetine, istikrarına ve sağlığına bağlıdır. Bu değerlerin her biri ne kadar yüksekse puan çıktısı da o kadar yüksek olur.
+
+Dikkat et: bir anomali [color=#a4885c]süperkritik[/color] hâle gelirse bağlı olduğu kap patlar. Bu istasyona ve yakındaki ekipmana zarar verebilir.
+
+</Document>

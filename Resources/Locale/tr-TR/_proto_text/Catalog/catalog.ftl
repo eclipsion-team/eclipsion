@@ -1,0 +1,10 @@
+proto-listing-DebugListing-description = debug açıklama
+proto-listing-DebugListing-name = debug ad
+proto-listing-DebugListing2-description = debug açıklama 2
+proto-listing-DebugListing2-name = debug ad 2
+proto-listing-DebugListing3-description = debug açıklama 3
+proto-listing-DebugListing3-name = debug ad 3
+proto-listing-DebugListing4-description = debug açıklama 4
+proto-listing-DebugListing4-name = debug ad 4
+proto-listing-DebugListing5-description = debug açıklama 5
+proto-listing-DebugListing5-name = debug ad 5

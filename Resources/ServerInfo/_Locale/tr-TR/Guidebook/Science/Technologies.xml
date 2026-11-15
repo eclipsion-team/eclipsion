@@ -1,0 +1,23 @@
+<Document>
+# Teknolojiler
+
+Tüm teknolojilerin araştırılması için bir bedeli ve kademe şartı vardır. Onları açmak, çeşitli tezgâhlarda basılabilen bir dizi tarif ekler.
+
+Farklı teknolojiler ve ait oldukları disiplinler aşağıda listelenmiştir.
+
+## Endüstriyel
+<GuideTechDisciplineEmbed Discipline="Industrial"/>
+
+## Biyokimyasal
+<GuideTechDisciplineEmbed Discipline="Biochemical"/>
+
+## Cephanelik
+<GuideTechDisciplineEmbed Discipline="Arsenal"/>
+
+## Deneysel
+<GuideTechDisciplineEmbed Discipline="Experimental"/>
+
+## Sivil Hizmetler
+<GuideTechDisciplineEmbed Discipline="CivilianServices"/>
+
+</Document>

@@ -1,0 +1,43 @@
+<Document>
+[head=2][color=#e8b04b]Buradan Başla: İlk Rauntun[/color][/head]
+
+Hullrot: Eclipsion'a hoş geldin. Katılmadan önce evreni ezberlemen gerekmiyor, ama [textlink="Rol Yapma Kuralları" link="RoleplayRules"]'nı okumalı ve bu kısa kontrol listesini izlemelisin.
+
+[head=3][color=#e8b04b]1. İlk raunt için bir hizip ve meslek seç[/color][/head]
+
+Varsayılan mod [bold]Serbest Oyun | DSM & NCWL[/bold]'dir. İlk raunt için DSM'de [color=#684871]Özgür Köylü[/color] ya da NCWL'de [color=#bf4d00]Birlik İşçisi[/color] gibi sorumluluğu az bir rol seç. Hizbi anlayana kadar komuta, uzmanlık ya da sınırlı kontenjanlı rollerden uzak dur.
+
+Bazı roller türe göre sınırlıdır. Manda'da [color=#684871]Özgür Köylü[/color] yalnızca insanlara açıktır, insan olmayanlar onun yerine [color=#684871]Yeminli[/color] rolünü alır; NCWL rolleri Boşlukdoğanlara kapalıdır. Bir meslek seçilemiyorsa, karşılamadığın şartı okumak için lobide üzerine gel.
+
+Bu rauntta hangi hiziplerin aktif olduğunu görmek için [textlink="Oyun Modları" link="Gamemodes"]'na bak, ardından sana uyan oyun tarzını seçmek için [textlink="Hizipler" link="Factions"] sayfasını kullan.
+
+[head=3][color=#e8b04b]2. Doğduktan sonra yönünü bul[/color][/head]
+
+- Meslek unvanını oku; kimliğini, kulaklığını ve yakındaki tabelaları incele.
+- Ellerini değiştirmek için [color=#6ab7d6][keybind="SwapHands"/][/color], etkileşim için [color=#6ab7d6][keybind="ActivateItemInWorld"/][/color], tanımadığın nesneleri incelemek için [color=#6ab7d6][keybind="ExamineEntity"/][/color] kullan.
+- Envanterini [color=#6ab7d6][keybind="OpenInventoryMenu"/][/color] ile aç. Kimliğini, kulaklığını ya da hayatta kalma ekipmanını geride bırakma.
+- Nereye rapor vermen gerektiğini telsizden sor. Doğrudan amirini takip et ve ona yeni olduğunu söyle.
+
+Standart SS14 arayüzü ve etkileşim ayrıntıları için [textlink="Kontroller" link="Controls"] sayfasına bak.
+
+[head=3][color=#e8b04b]3. Harekete geçmeden önce konuş[/color][/head]
+
+Telsiz mesajı başlatmak için [color=#6ab7d6][keybind="FocusRadioWindow"/][/color] tuşuna bas. Gerektiğinde başa bir kanal ön eki koy; örneğin bir NCWL oyuncusu [color=#6ab7d6]:o Göreve hazırım. Nerede lazımım?[/color] yazabilir.
+
+Hizbinin kanalını bulmak için [textlink="Telsiz" link="Radio"] sayfasını kullan. Açık iletişim, sessizce bir çatışmanın ortasına dalmaktan çok daha faydalıdır.
+
+[head=3][color=#e8b04b]4. Hayatta kal[/color][/head]
+
+- Uzay ve basıncı düşmüş odalar seni hızla öldürebilir. Basınçlı giysin ve çalışan bir hava kaynağın olmadan dış hava kilidini çevirme.
+- Yaralanırsan konumunu bildir ve bir sıhhiyeci bul. Tanımadığın ilaçları kullanma.
+- Normal etkileşim sırasında Muharebe Modu'nu kapalı tut. Yalnızca dövüşmeye niyetliysen eylem çubuğundan aç.
+- Ateşli silah kullanmadan önce onu nasıl kavrayacağını, dolduracağını ve namluya mermi süreceğini [textlink="Özel Kontroller ve Muharebenin Temelleri" link="Tutorial"] sayfasında öğren.
+
+[textlink="Hayatta Kalma" link="Survival"] bölümü hasar, ilaç, tehlikeler ve acil durumları daha ayrıntılı anlatır.
+
+[head=3][color=#e8b04b]5. Yardım iste[/color][/head]
+
+Karakterinin makul olarak yardıma ihtiyaç duyabileceği durumlarda yakındaki oyunculardan karakter içinde yardım iste. Bir kontrol sorunu, kural sorusu, hata ya da yetkili gerektiren bir durum için [color=#6ab7d6][keybind="OpenAHelp"/][/color] ile Yönetici Yardımı'nı aç. Yeni olduğunu söylemek sorun değil, işe yarar bir bilgidir.
+
+[color=#8fc98a]Başarılı bir ilk raunt, her dövüşü kazandığın raunt değildir. Bir mesleği öğren, hizbinle tanış, iletişim kur ve rauntun hikâyesinin ilerlemesine yardım et.[/color]
+</Document>

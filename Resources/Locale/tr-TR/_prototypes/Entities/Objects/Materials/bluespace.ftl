@@ -1,0 +1,16 @@
+ent-MaterialBluespace = mavi uzay kristali
+    .desc = Ham bir malzeme.
+ent-MaterialBluespace1 = mavi uzay kristali
+    .desc = Ham bir malzeme.
+ent-MaterialBluespace3 = mavi uzay kristali
+    .desc = Ham bir malzeme.
+ent-MaterialBluespace5 = mavi uzay kristali
+    .desc = Ham bir malzeme.
+ent-MaterialNormality = normallik kristali
+    .desc = Ham bir malzeme.
+ent-MaterialNormality1 = normallik kristali
+    .desc = Ham bir malzeme.
+ent-MaterialNormality3 = normallik kristali
+    .desc = Ham bir malzeme.
+ent-MaterialNormality5 = normallik kristali
+    .desc = Ham bir malzeme.

@@ -1,0 +1,9 @@
+ent-HeadDummy = manken kafası
+ent-LeftArmDummy = manken sol kolu
+ent-LeftFootDummy = manken sol ayağı
+ent-LeftHandDummy = manken sol eli
+ent-LeftLegDummy = manken sol bacağı
+ent-RightArmDummy = manken sağ kolu
+ent-RightFootDummy = manken sağ ayağı
+ent-RightHandDummy = manken sağ eli
+ent-RightLegDummy = manken sağ bacağı

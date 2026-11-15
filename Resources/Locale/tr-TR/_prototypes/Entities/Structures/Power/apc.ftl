@@ -1,0 +1,14 @@
+ent-APCBasic = APC
+    .desc = Bölgenin elektrik sistemleri için bir kontrol terminali.
+ent-APCConstructed = APC
+    .desc = Bölgenin elektrik sistemleri için bir kontrol terminali.
+ent-APCFrame = APC çerçevesi
+    .desc = Bölgenin elektrik sistemleri için elektroniği eksik bir kontrol terminali.
+ent-APCHighCapacity = APC
+    .desc = Bölgenin elektrik sistemleri için bir kontrol terminali.
+ent-APCHyperCapacity = APC
+    .desc = Bölgenin elektrik sistemleri için bir kontrol terminali.
+ent-APCSuperCapacity = APC
+    .desc = Bölgenin elektrik sistemleri için bir kontrol terminali.
+ent-BaseAPC = APC
+    .desc = Bölgenin elektrik sistemleri için bir kontrol terminali.

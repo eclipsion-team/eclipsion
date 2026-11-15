@@ -78,10 +78,6 @@ public sealed partial class PersistentPoiLevelPrototype : IPrototype
     [DataField]
     public int GarrisonDrones;
 
-    // soldiers the recruitment console sends along with the holder's own people, alive at once
-    [DataField]
-    public int EscortSoldiers;
-
     // drones bought at the drone bay, on top of the garrison's, alive at once
     [DataField]
     public int BayDrones;
@@ -154,6 +150,7 @@ public sealed class PersistentPoiAdministrationState : BoundUserInterfaceState
     public string? CustomName;
 
     public string? Capability;
+    public string? CapabilityId;
 
     public List<PersistentPoiLimitState> Limits = new();
 

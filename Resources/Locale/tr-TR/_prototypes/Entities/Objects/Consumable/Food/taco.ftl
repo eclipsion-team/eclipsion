@@ -1,0 +1,16 @@
+ent-FoodMealSoftTaco = yumuşak taco
+    .desc = Bir ısırık al!
+ent-FoodTacoBeef = dana taco
+    .desc = Çok basit ve sıradan bir dana taco, şimdi peynirli!
+ent-FoodTacoBeefSupreme = süper dana taco
+    .desc = Normal dana taco gibi, ama süper!
+ent-FoodTacoChicken = tavuk taco
+    .desc = Çok basit ve sıradan bir tavuk taco, şimdi peynirli!
+ent-FoodTacoChickenSupreme = süper tavuk taco
+    .desc = Normal tavuk taco gibi, ama süper!
+ent-FoodTacoFish = balık taco
+    .desc = Kulağa biraz iğrenç geliyor ama aslında o kadar da kötü değil.
+ent-FoodTacoRat = fare taco
+    .desc = Evet, tam da öyle görünüyor...
+ent-FoodTacoShell = taco kabuğu
+    .desc = Tutması kolay bir taco kabuğu, ama yere konunca yan yatar.

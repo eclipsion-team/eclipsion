@@ -1,0 +1,13 @@
+health-examinable-carbon-none = Görünürde belirgin bir yara yok.
+health-examinable-carbon-Blunt-25 = [color=red]{ CAPITALIZE(POSS-ADJ($target)) } vücudunda hafif ezikler var.[/color]
+health-examinable-carbon-Blunt-50 = [color=crimson]{ CAPITALIZE(POSS-ADJ($target)) } vücudunun her yerinde büyük morluklar var![/color]
+health-examinable-carbon-Blunt-75 = [color=crimson]{ CAPITALIZE(POSS-ADJ($target)) } vücudu tamamen lezyonlarla kaplı![/color]
+health-examinable-carbon-Slash-10 = [color=red]{ CAPITALIZE(POSS-ADJ($target)) } bazı küçük kesikleri var.[/color]
+health-examinable-carbon-Slash-25 = [color=red]{ CAPITALIZE(POSS-ADJ($target)) } vücudunda yırtıklar var.[/color]
+health-examinable-carbon-Slash-50 = [color=crimson]{ CAPITALIZE(POSS-ADJ($target)) } vücudunun her yerinde derin yarıklar var![/color]
+health-examinable-carbon-Slash-75 = [color=crimson]{ CAPITALIZE(POSS-ADJ($target)) } vücudu tamamen parçalanmış![/color]
+health-examinable-carbon-Piercing-50 = [color=crimson]{ CAPITALIZE(POSS-ADJ($target)) } vücudunun her yerinde derin yaralar var![/color]
+health-examinable-carbon-Heat-25 = [color=orange]{ CAPITALIZE(POSS-ADJ($target)) } vücudunda hafif yanıklar var.[/color]
+health-examinable-carbon-Heat-50 = [color=orange]{ CAPITALIZE(POSS-ADJ($target)) } vücudunda ağır yanıklar var.[/color]
+health-examinable-carbon-Heat-75 = [color=orange]{ CAPITALIZE(POSS-ADJ($target)) } vücudunda ciddi üçüncü derece yanıklar var![/color]
+health-examinable-carbon-Shock-50 = [color=lightgoldenrodyellow]{ CAPITALIZE(POSS-ADJ($target)) } vücudunda elektrik çarpması izleri var![/color]

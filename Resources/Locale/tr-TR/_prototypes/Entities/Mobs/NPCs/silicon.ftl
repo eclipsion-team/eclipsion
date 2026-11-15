@@ -1,0 +1,12 @@
+ent-MobCleanBot = temizlikbot
+    .desc = Artık uzay hademelerini tehdit eden otomasyon sürünmesi.
+ent-MobHonkBot = honkbot
+    .desc = Dehşet verici.
+ent-MobJonkBot = jonkbot
+    .desc = Dehşet verici.
+ent-MobMedibot = medibot
+    .desc = Doktorun yerini tutmaz ama hiç yoktan iyidir.
+ent-MobMimeBot = mimbot
+    .desc = Neden mimbota dostça el sallamıyorsun.
+ent-MobSupplyBot = ikmalbot
+    .desc = Kargo teslim eder!

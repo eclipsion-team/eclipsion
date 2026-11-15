@@ -1,0 +1,10 @@
+reagent-name-bleach = çamaşır suyu
+reagent-desc-bleach = Karoları Uzay Temizleyicisi kadar iyi temizleyebilen ve ayrıca kıyafetleri dekontamine edebilen ağır hizmet tipi bir temizleyici. Yutulduğunda son derece toksiktir.
+reagent-name-space-cleaner = uzay temizleyicisi
+reagent-desc-space-cleaner = Neredeyse her yüzeyi, onu kirletebilecek neredeyse her şeyden temizleyebilir. Hademe muhtemelen yedek dolumlara minnettar olur.
+reagent-name-soap = sabun
+reagent-desc-soap = Yerinde olsam ağzımı bununla temizlemezdim.
+reagent-name-space-lube = uzay kayganlaştırıcısı
+reagent-desc-space-lube = Uzay Kayganlaştırıcısı, son derece karmaşık mekanik ekipmanların bakımı için tasarlanmış yüksek performanslı bir yağlayıcıdır (ve kesinlikle insanları kaydırmak için kullanılmaz).
+reagent-name-space-glue = uzay yapıştırıcısı
+reagent-desc-space-glue = Uzay Yapıştırıcısı, son derece karmaşık mekanik ekipmanların bakımı için tasarlanmış yüksek performanslı bir yapıştırıcıdır (ve kesinlikle insanları yere yapıştırmak için kullanılmaz).

@@ -1,0 +1,10 @@
+comp-gas-filter-ui-filter-status = Durum:
+comp-gas-filter-ui-status-enabled = Açık
+comp-gas-filter-ui-status-disabled = Kapalı
+comp-gas-filter-ui-filter-transfer-rate = Aktarım Hızı (L/sn):
+comp-gas-filter-ui-filter-set-rate = Ayarla
+comp-gas-filter-ui-filter-gas-current = Şu An Filtrelenen:
+comp-gas-filter-ui-filter-gas-select = Filtrelenecek bir gaz seç:
+comp-gas-filter-ui-filter-gas-confirm = Gazı Ayarla
+comp-gas-filter-ui-filter-gas-none = Yok
+comp-gas-filter-ui-needs-anchor = Önce sabitle!

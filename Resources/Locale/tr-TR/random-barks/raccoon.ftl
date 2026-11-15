@@ -1,0 +1,16 @@
+bark-raccoon-1 = Hart hurt
+bark-raccoon-2 = Karıştır
+bark-raccoon-3 = Atıştırma vakti
+bark-raccoon-4 = Yemek nerede
+bark-raccoon-5 = Parlak şey istiyorum
+bark-raccoon-6 = Ooo... bir sürü çöp
+bark-raccoon-7 = Cik!
+bark-raccoon-8 = Yemem lazım
+bark-raccoon-9 = Hemen açım
+bark-raccoon-10 = Ooo, parlak
+bark-raccoon-11 = Daha çok keşfetmeliyim
+bark-raccoon-12 = Yemek bulmalıyım
+bark-raccoon-13 = Nefis
+bark-raccoon-14 = Meraklıyım
+bark-raccoon-15 = Bir insan bana opossum dedi... Ben opossum değilim
+bark-raccoon-count = 15

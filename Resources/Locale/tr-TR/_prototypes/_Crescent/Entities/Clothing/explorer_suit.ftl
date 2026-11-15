@@ -1,0 +1,16 @@
+ent-LavalandEquipmentExplorerHood = kaşif başlığı
+    .desc = Zorlu ortamları keşfetmek için zırhlı bir başlık.
+ent-LavalandEquipmentExplorerHoodReinforced1 = güçlendirilmiş kaşif başlığı
+    .desc = Zorlu ortamları keşfetmek için zırhlı bir başlık. Goliath plakalarıyla hafifçe güçlendirilmiş.
+ent-LavalandEquipmentExplorerHoodReinforced2 = güçlendirilmiş kaşif başlığı
+    .desc = Zorlu ortamları keşfetmek için zırhlı bir başlık. Büyük ölçüde goliath plakalarıyla güçlendirilmiş.
+ent-LavalandEquipmentExplorerHoodReinforced3 = güçlendirilmiş kaşif başlığı
+    .desc = Zorlu ortamları keşfetmek için zırhlı bir başlık. Tamamen goliath plakalarıyla güçlendirilmiş.
+ent-LavalandEquipmentExplorerSuit = kaşif giysisi
+    .desc = Zorlu ortamları keşfetmek için zırhlı bir giysi.
+ent-LavalandEquipmentExplorerSuitReinforced1 = güçlendirilmiş kaşif giysisi
+    .desc = Zorlu ortamları keşfetmek için zırhlı bir giysi. Goliath plakalarıyla hafifçe güçlendirilmiş.
+ent-LavalandEquipmentExplorerSuitReinforced2 = güçlendirilmiş kaşif giysisi
+    .desc = Zorlu ortamları keşfetmek için zırhlı bir giysi. Büyük ölçüde goliath plakalarıyla güçlendirilmiş.
+ent-LavalandEquipmentExplorerSuitReinforced3 = güçlendirilmiş kaşif giysisi
+    .desc = Zorlu ortamları keşfetmek için zırhlı bir giysi. Tamamen goliath plakalarıyla güçlendirilmiş.

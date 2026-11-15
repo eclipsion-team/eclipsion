@@ -1,0 +1,14 @@
+ent-ShellShotgun = av fişeği (12g)
+ent-ShellShotgun0000Buckshot = av fişeği (12g 0000 iri saçma)
+ent-ShellShotgun00Buckshot = av fişeği (12g 00 iri saçma)
+ent-ShellShotgunBeanbag = av fişeği (12g fasulye torbası)
+ent-ShellShotgunBirdshot = av fişeği (12g kuş saçması)
+ent-ShellShotgunFlare = av fişeği (12g işaret fişeği)
+ent-ShellShotgunImprovised = el yapımı av fişeği
+    .desc = Acı veren cam şarapnel atan ev yapımı bir av fişeği. Saçılımı o kadar geniş ki bir ahırın duvarını bile vuramaz.
+ent-ShellShotgunIncendiary = av fişeği (12g ejderha nefesi)
+ent-ShellShotgunLumen = av fişeği (12g Lümen patlaması)
+ent-ShellShotgunPractice = av fişeği (12g plastik mermi)
+ent-ShellShotgunSlug = av fişeği (12g tekli kurşun)
+ent-ShellShotgunUranium = uranyum av fişeği
+ent-ShellTranquilizer = av fişeği (12g sakinleştirici)

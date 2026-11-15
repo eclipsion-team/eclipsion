@@ -850,6 +850,7 @@ public sealed class PersistentPoiProgressionSystem : EntitySystem
                                _proto.TryIndex(capability, out var capabilityProto)
                 ? Loc.GetString(capabilityProto.Name)
                 : null;
+            state.CapabilityId = territory.Capability?.Id;
 
             state.HasDrones = territory.Owner != null && _pickets.HasPickets(grid);
             state.DronesOff = DronesOff(territory);

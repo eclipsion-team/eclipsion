@@ -1,0 +1,12 @@
+ent-CrescentCigaretteBloodeye = sigara
+    .desc = Bir kimyasala batırılmış bir rulo tütün ve nikotin.
+ent-CrescentCigaretteCrash = sigara
+    .desc = Bir kimyasala batırılmış bir rulo tütün ve nikotin.
+ent-CrescentCigaretteLotophagoiOil = sigara
+    .desc = Bir kimyasala batırılmış bir rulo tütün ve nikotin.
+ent-CrescentCigaretteNanotrasen = sigara
+    .desc = Bir rulo tütün ve nikotin.
+ent-CrescentCigaretteSpaceDrugs = sigara
+    .desc = Bir kimyasala batırılmış bir rulo tütün ve nikotin.
+ent-CrescentCigaretteTHC = sigara
+    .desc = Bir kimyasala batırılmış bir rulo tütün ve nikotin.

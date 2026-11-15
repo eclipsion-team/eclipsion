@@ -1,0 +1,11 @@
+ent-MobBingle = bingle
+    .desc = bingle
+ent-MobBinglePrime = bingle
+    .desc = bingle
+ent-MobBingleRandom = bingle
+ent-MobBingleUpgraded = bingle
+    .desc = bingle
+ent-MobTurkle = turkle
+    .desc = Zamana karışıp kaybolmuş yabancı diyarlardan bir bingle. Memleketiyle çok gurur duyuyor gibi.
+ent-MobTurkleUpgraded = bingle
+    .desc = bingle

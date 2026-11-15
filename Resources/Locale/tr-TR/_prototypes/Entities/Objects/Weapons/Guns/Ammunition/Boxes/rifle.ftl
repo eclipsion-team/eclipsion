@@ -1,0 +1,8 @@
+ent-MagazineBoxRifle = mühimmat kutusu (7.62x51mm USM tüfek)
+ent-MagazineBoxRifleBig = mühimmat kutusu (7.62x51mm USM tüfek)
+ent-MagazineBoxRifleBigRubber = mühimmat kutusu (7.62x51mm USM plastik mermi)
+ent-MagazineBoxRifleIncendiary = mühimmat kutusu (7.62x51mm USM yakıcı)
+ent-MagazineBoxRiflePractice = mühimmat kutusu (7.62x51mm USM tatbikat)
+ent-MagazineBoxRifleRubber = mühimmat kutusu (7.62x51mm USM plastik mermi)
+ent-MagazineBoxRifleShrapnel = mühimmat kutusu (7.62x51mm USM şarapnel)
+ent-MagazineBoxRifleUranium = mühimmat kutusu (7.62x51mm USM siyah uçlu)

@@ -1,0 +1,9 @@
+forensic-residue = {LOC($adjective)} kalıntı
+forensic-residue-colored = {LOC($adjective)} {LOC($color)} kalıntı
+residue-unknown = bilinmeyen
+residue-slippery = kaygan
+residue-green = yeşil
+residue-blue = mavi
+residue-red = kırmızı
+residue-grey = gri
+residue-brown = kahverengi

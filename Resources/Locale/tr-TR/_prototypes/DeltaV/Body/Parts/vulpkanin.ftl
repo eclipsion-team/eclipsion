@@ -1,0 +1,10 @@
+ent-HeadVulpkanin = vulpkanin kafası
+ent-LeftArmVulpkanin = sol vulpkanin kolu
+ent-LeftFootVulpkanin = sol vulpkanin ayağı
+ent-LeftHandVulpkanin = sol vulpkanin eli
+ent-LeftLegVulpkanin = sol vulpkanin bacağı
+ent-RightArmVulpkanin = sağ vulpkanin kolu
+ent-RightFootVulpkanin = sağ vulpkanin ayağı
+ent-RightHandVulpkanin = sağ vulpkanin eli
+ent-RightLegVulpkanin = sağ vulpkanin bacağı
+ent-TorsoVulpkanin = vulpkanin gövdesi

@@ -1,0 +1,10 @@
+marking-UnderwearDefault-boxers = İç Çamaşırı
+marking-UnderwearDefault = İç Çamaşırı (Varsayılan)
+marking-UnderwearBriefs-briefs = İç Çamaşırı
+marking-UnderwearBriefs = İç Çamaşırı (Slip)
+marking-UnderwearLowriders-lowriders = İç Çamaşırı
+marking-UnderwearLowriders = İç Çamaşırı (Düşük Bel)
+marking-UnderwearSatin-satin = İç Çamaşırı
+marking-UnderwearSatin = İç Çamaşırı (Saten)
+marking-UnderwearTanga-tanga = İç Çamaşırı
+marking-UnderwearTanga = İç Çamaşırı (Tanga)

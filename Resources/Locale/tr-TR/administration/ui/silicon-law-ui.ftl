@@ -1,0 +1,11 @@
+silicon-law-ui-verb = Yasaları yönet
+silicon-law-ui-title = Silikon yasaları
+silicon-law-ui-new-law = Yeni yasa
+silicon-law-ui-save = Değişiklikleri kaydet
+silicon-law-ui-plus-one = +1
+silicon-law-ui-minus-one = -1
+silicon-law-ui-delete = Sil
+silicon-law-ui-check-corrupted = Bozuk yasa
+silicon-law-ui-check-corrupted-tooltip = Yasa tanımlayıcısının 'bozuk' olarak ayarlanıp ayarlanmayacağı; böylece semboller karışır.
+silicon-law-ui-placeholder = Yasa metnini değiştirmek için buraya yaz...
+silicon-laws-updated = Yasalar güncellendi

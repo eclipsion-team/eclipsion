@@ -141,7 +141,7 @@ public sealed partial class TerritoryCommandPanel : BoxContainer
         TurretsLabel.SetTextIfChanged(Loc.GetString("territory-console-command-turrets", ("turrets", defence.Turrets)));
 
         RemoteFireButton.Disabled = !command || !defence.RemoteFireAvailable;
-        RemoteFireHint.SetTextIfChanged(Loc.GetString(defence.RemoteFireAvailable
+        RemoteFireHint.SetHint(Loc.GetString(defence.RemoteFireAvailable
             ? "territory-console-command-remote-fire-hint"
             : "territory-console-command-remote-fire-unavailable"));
 

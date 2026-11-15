@@ -1,0 +1,12 @@
+ent-ClothingEyesBurlapSack = çuval
+    .desc = mahkûmları uzak yerlere taşımak için kaba ama etkili bir araç.
+ent-ClothingNeckWearableCamera = giyilebilir keşif portu
+    .desc = bir komutanın savaş alanındaki gözleri.
+ent-ClothingNeckWearableCameraCommunardNCWL = komünar giyilebilir keşif portu
+    .desc = binbaşının savaş alanındaki gözleri.
+ent-ClothingNeckWearableCameraImperial = imparatorluk giyilebilir keşif portu
+    .desc = lord amiralin çıkarma operasyonlarındaki gözleri.
+ent-ClothingNeckWearableCameraInterdyne = interdyne giyilebilir keşif portu
+    .desc = Interdyne amirinin çıkarma operasyonlarındaki gözleri.
+ent-ClothingNeckWearableCameraMallcops = eski giyilebilir keşif portu
+    .desc = zar zor çalışan bozuk bir teknoloji, daha düzenli günlerden bir hatıra.

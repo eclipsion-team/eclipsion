@@ -1,0 +1,33 @@
+supermatter-console-window-title = Süpermadde İzleme Konsolu
+supermatter-console-window-station-name = [color=white][font size=14]{$stationName}[/font][/color]
+supermatter-console-window-unknown-location = Bilinmeyen konum
+supermatter-console-window-no-supermatters = [font size=16][color=white]Süpermadde tespit edilmedi[/font]
+supermatter-console-window-label-sm = {CAPITALIZE($name)}
+supermatter-console-window-label-alert-types = Süpermadde durumu:
+supermatter-console-window-error-status = Hata
+supermatter-console-window-inactive-status = Etkin Değil
+supermatter-console-window-normal-status = Normal
+supermatter-console-window-caution-status = Dikkat
+supermatter-console-window-warning-status = Uyarı
+supermatter-console-window-danger-status = Tehlike
+supermatter-console-window-emergency-status = Acil Durum
+supermatter-console-window-delaminating-status = Delaminasyon
+supermatter-console-window-label-integrity = Bütünlük:
+supermatter-console-window-label-integrity-bar = %{$integrity}
+supermatter-console-window-label-power = İç Enerji:
+supermatter-console-window-label-power-bar = {$power} {$prefix}eV
+supermatter-console-window-label-radiation = Radyasyon Yayılımı:
+supermatter-console-window-label-radiation-bar = {$radiation} rad
+supermatter-console-window-label-moles = Emilen Mol:
+supermatter-console-window-label-moles-bar = {$moles} Mol
+supermatter-console-window-label-temperature = Sıcaklık:
+supermatter-console-window-label-temperature-limit = Sıcaklık Sınırı:
+supermatter-console-window-label-temperature-bar = {$temperature} K
+supermatter-console-window-label-waste = Atık Çarpanı:
+supermatter-console-window-label-waste-bar = {$waste} x
+supermatter-console-window-label-absorption = Emilim Oranı:
+supermatter-console-window-label-absorption-bar = %{$absorption}
+supermatter-console-window-label-gas = Bilinmeyen gaz
+supermatter-console-window-label-gas-bar = %{$gas}
+supermatter-console-window-flavor-left = ⚠ Kristale yaklaşmayın
+supermatter-console-window-flavor-right = v1.1

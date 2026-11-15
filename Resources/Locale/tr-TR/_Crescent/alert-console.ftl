@@ -1,0 +1,14 @@
+alert-console-title = Alarm Konsolu
+alert-console-enabled = Sistemi etkinleştir
+alert-console-radius-label = Algılama yarıçapı
+alert-console-channel-label = Fraksiyon kanalı
+alert-console-channel-value = { $channel }
+alert-console-channel-unknown = algılanmadı
+alert-console-cooldown-label = Yeniden alarm bekleme süresi (sn)
+alert-console-cooldown-hint = Her yaklaşma için bir alarm. Bir mekiğin tekrar bildirilmesi için bölgeden çıkması ve bu bekleme süresini doldurması gerekir.
+alert-console-station-msg-label = Fraksiyon kanalı için mesaj
+alert-console-broadcast = Mekiği Genel kanalda da uyar
+alert-console-shuttle-msg-label = Mekik için mesaj (Genel)
+alert-console-save = Kaydet
+alert-console-section-detection = ALGILAMA
+alert-console-section-broadcast = YAYIN

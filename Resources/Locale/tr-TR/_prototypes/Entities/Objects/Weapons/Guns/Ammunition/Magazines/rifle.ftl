@@ -1,0 +1,7 @@
+ent-MagazineRifle = 25'lik şarjör (7.62x51mm USM tüfek)
+ent-MagazineRifleEmpty = 25'lik şarjör (7.62x51mm USM herhangi)
+ent-MagazineRifleIncendiary = 25'lik şarjör (7.62x51mm USM yakıcı)
+ent-MagazineRiflePractice = 25'lik şarjör (7.62x51mm USM tatbikat)
+ent-MagazineRifleRubber = 25'lik şarjör (7.62x51mm USM plastik mermi)
+ent-MagazineRifleShrapnel = 25'lik şarjör (7.62x51mm USM şarapnel)
+ent-MagazineRifleUranium = 25'lik şarjör (7.62x51mm USM siyah uçlu)

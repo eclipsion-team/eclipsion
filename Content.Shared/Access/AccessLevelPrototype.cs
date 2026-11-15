@@ -1,4 +1,5 @@
 using Robust.Shared.Prototypes;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Access
 {
@@ -15,8 +16,14 @@ namespace Content.Shared.Access
         /// <summary>
         ///     The player-visible name of the access level, in the ID card console and such.
         /// </summary>
-        [DataField]
-        public string? Name { get; set; }
+        [DataField("name")]
+        private string? _name;
+
+        public string? Name
+        {
+            get => ProtoLoc.Get("accessLevel", ID, "name", _name);
+            set => _name = value;
+        }
 
         /// <summary>
         ///     Denotes whether this access level is intended to be assignable to a crew ID card.

@@ -1,0 +1,14 @@
+ent-BulletSpecial = mermi (.38 special)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletSpecialHoly = mermi (.38 special kutsal)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletSpecialIncendiary = mermi (.38 special yakıcı)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletSpecialMindbreaker = mermi (.38 special zihin kırıcı)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletSpecialPractice = mermi (.38 special tatbikat)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletSpecialRubber = mermi (.38 special plastik mermi)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletSpecialUranium = mermi (.38 special uranyum)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!

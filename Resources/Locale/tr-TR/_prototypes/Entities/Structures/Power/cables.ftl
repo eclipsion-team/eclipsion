@@ -1,0 +1,12 @@
+ent-CableApcExtension = AG güç kablosu
+    .desc = Makineleri bir APC'ye bağlamak için kullanılan kablo.
+ent-CableApcExtensionUncuttable = AG güç kablosu
+    .desc = Makineleri bir APC'ye bağlamak için kullanılan kablo.
+ent-CableHV = YG güç kablosu
+    .desc = Turuncu yüksek gerilim güç kablosu.
+ent-CableHVUncuttable = YG güç kablosu
+    .desc = Turuncu yüksek gerilim güç kablosu.
+ent-CableMV = OG güç kablosu
+    .desc = Orta gerilim güç kablosu.
+ent-CableMVUncuttable = OG güç kablosu
+    .desc = Orta gerilim güç kablosu.

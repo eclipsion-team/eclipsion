@@ -1,0 +1,51 @@
+<Document>
+# Parça Müdahalesi
+Felinidleri insana, ya da özellikle acımasız hissediyorsan tam tersine böyle dönüştürürsün.
+
+## Anatomi
+Normalde bir bedenin 10 ana parçası vardır. Bunlar:
+
+<Box>
+<GuideEntityEmbed Entity="HeadHuman" Caption="head"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="RightHandHuman" Caption="right hand"/>
+<GuideEntityEmbed Entity="RightArmHuman" Caption="right arm"/>
+<GuideEntityEmbed Entity="TorsoHuman" Caption="torso"/>
+<GuideEntityEmbed Entity="LeftArmHuman" Caption="left arm"/>
+<GuideEntityEmbed Entity="LeftHandHuman" Caption="left hand"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="RightFootHuman" Caption="right foot"/>
+<GuideEntityEmbed Entity="RightLegHuman" Caption="right leg"/>
+<GuideEntityEmbed Entity="LeftLegHuman" Caption="left leg"/>
+<GuideEntityEmbed Entity="LeftFootHuman" Caption="left foot"/>
+</Box>
+
+Bazı türlerin kuyruk, kanat ya da ekstra uzuv gibi daha fazla ya da daha az parçası olabilir, ama göreceğin şeyin kabaca taslağı budur.
+Bir uzvu ayırmak için ona Parça Çıkarma ameliyatını uygulaman gerekir; bu da uzvu hastaya zarar vermeden çıkarır.
+
+Ancak uzvu yeniden takmak istiyorsan, takılmasını istediğin yere Parça Takma ameliyatını uygulaman gerekir.
+Eller kollara, ayaklar bacaklara takılır. Geri kalan her şey gövdeye takılır.
+
+
+## Daha fazla parçayı nereden bulurum?
+
+Normalde hastaların yeni uzuvlara ihtiyaç duyarak geldiğinde eskileri ya eksik ya da onarılamayacak kadar hasarlı olacağından yeni bir tane almaları gerekir.
+Bunun için biraz Biyokütle ile Tıbbi Biyofabrikatörü kullanabilirsin. Tüm türler için Biyosentetik uzuvlar üretebilir.
+
+<Box>
+<GuideEntityEmbed Entity="MedicalBiofabricator" Caption="medical biofabricator"/>
+<GuideEntityEmbed Entity="MedicalBiofabMachineBoard" Caption="biofabricator board"/>
+<GuideEntityEmbed Entity="MaterialBiomass" Caption="biomass"/>
+</Box>
+
+Varsayılan olarak her Baş Tıp Görevlisinin dolabında bir Tıbbi Biyofabrikatör kartı bulunur.
+
+## Hastamın uzvunu yeniden taktım ama
+## çalışmıyor?
+
+Hastan, uzvunun sinirleri ağır hasar görecek kadar hasar almış ve yeniden çalışabilmesi için düzgünce iyileştirilmesi gerekiyor.
+Bunun için Yara Tedavisi ameliyatlarını deneyebilir ya da yaralarına topikal ilaç kullanmalarına izin verebilirsin.
+
+</Document>

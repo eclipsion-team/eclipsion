@@ -1,0 +1,12 @@
+ent-BoxFlashbang = şok bombası kutusu
+    .desc = UYARI: Bu cihazlar son derece tehlikelidir ve tekrarlanan kullanımda körlüğe veya sağırlığa yol açabilir.
+ent-BoxForensicPad = adli ped kutusu
+    .desc = Bir kutu adli ped.
+ent-BoxHandcuff = kelepçe kutusu
+    .desc = Kelepçelerle dolu bir kutu.
+ent-BoxPrisonerHeadset = mahkûm kulaklığı kutusu
+    .desc = Bir kutu mahkûm kulaklığı.
+ent-BoxSechud = güvenlik HUD kutusu
+    .desc = Bir kutu güvenlik gözlüğü.
+ent-BoxZiptie = plastik kelepçe kutusu
+    .desc = Plastik kelepçelerle dolu bir kutu.

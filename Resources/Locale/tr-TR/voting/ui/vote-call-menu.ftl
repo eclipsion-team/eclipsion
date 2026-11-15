@@ -1,0 +1,10 @@
+ui-vote-type-restart = Rauntu yeniden başlat
+ui-vote-type-gamemode = Sonraki oyun modu
+ui-vote-type-map = Sonraki harita
+ui-vote-create-title = Oylama Başlat
+ui-vote-create-button = Oylama Başlat
+ui-vote-type-timeout = Bu oylama çok yakın zamanda başlatıldı ({$remaining})
+ui-vote-type-not-available = Bu oylama türü devre dışı bırakıldı
+ui-vote-fluff = Robust™ Kurcalama Önleme Teknolojisi ile güçlendirilmiştir
+ui-vote-menu-command-description = Oylama menüsünü açar
+ui-vote-menu-command-help-text = Kullanım: votemenu

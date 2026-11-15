@@ -1,0 +1,17 @@
+general-station-record-console-window-title = İstasyon Kayıtları Bilgisayarı
+general-station-record-console-select-record-info = Soldan bir kayıt seç.
+general-station-record-console-empty-state = Kayıt bulunamadı!
+general-station-record-console-no-record-found = Seçilen kişi için kayıt bulunamadı.
+general-station-record-console-record-age = Yaş: {$age}
+general-station-record-console-record-title = Meslek: {$job}
+general-station-record-console-record-species = Tür: {$species}
+general-station-record-console-record-gender = Cinsiyet: {$gender}
+general-station-record-console-record-fingerprint = Parmak izi: {$fingerprint}
+general-station-record-console-record-dna = DNA: {$dna}
+general-station-record-for-filter-line-placeholder = Metni gir ve "Enter"a bas
+general-station-record-name-filter = Kişinin adı
+general-station-record-prints-filter = Parmak izleri
+general-station-record-dna-filter = DNA
+general-station-record-console-search-records = Ara
+general-station-record-console-reset-filters = Sıfırla
+general-station-record-console-delete = Sil

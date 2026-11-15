@@ -1,0 +1,10 @@
+ent-CrateArmoryEnergyGunExpedition = enerji silahı sandığı
+    .desc = Üç enerji silahı içerir. Açmak için Cephanelik erişimi gerekir. Kayıtsız.
+ent-CrateArmoryLaserExpedition = lazer sandığı
+    .desc = Üç standart lazer karabinası içerir. Açmak için Cephanelik erişimi gerekir. Kayıtsız.
+ent-CrateArmoryPistolsExpedition = tabanca sandığı
+    .desc = Dört şarjörlü iki standart NT tabancası içerir. Açmak için Cephanelik erişimi gerekir. Kayıtsız.
+ent-CrateArmorySMGExpedition = HMT sandığı
+    .desc = Dört şarjörlü iki yüksek güçlü HMT içerir. Açmak için Cephanelik erişimi gerekir. Kayıtsız.
+ent-CrateArmoryShotgunExpedition = pompalı tüfek sandığı
+    .desc = Düşmanın mutlaka kurşunla değiştirilmesi gerektiğinde. İki Enforcer Muharebe Pompalısı ve birkaç standart fişek içerir. Açmak için Cephanelik erişimi gerekir. Kayıtsız.

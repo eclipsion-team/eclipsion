@@ -1,0 +1,10 @@
+ent-GasFilter = gaz filtresi
+    .desc = Gazları filtrelemek için çok kullanışlı.
+ent-GasFilterFlipped = gaz filtresi
+    .desc = Gazları filtrelemek için çok kullanışlı.
+ent-GasMixer = gaz karıştırıcı
+    .desc = Gazları karıştırmak için çok kullanışlı.
+ent-GasMixerFlipped = gaz karıştırıcı
+    .desc = Gazları karıştırmak için çok kullanışlı.
+ent-PressureControlledValve = pnömatik vana
+    .desc = Basınçla kontrol edilen vana.

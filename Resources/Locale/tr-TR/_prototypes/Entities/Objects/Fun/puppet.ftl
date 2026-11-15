@@ -1,0 +1,12 @@
+ent-MrChips = mr chips
+    .desc = Bu bir kukla, kukla!
+ent-MrDips = mr dips
+    .desc = Bu bir kukla, kukla!
+ent-PetRock = evcil taş
+    .desc = Yeni ve tek en iyi dostun!
+ent-PetRockCarrier = evcil taş taşıyıcısı
+    .desc = Yeni ve tek en iyi dostunun yuvası!
+ent-PetRockFred = fred
+    .desc = Yeni ve tek en iyi dostun!
+ent-PetRockRoxie = roxie
+    .desc = Yeni ve tek en iyi dostun!

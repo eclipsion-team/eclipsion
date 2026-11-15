@@ -1,0 +1,57 @@
+<Document>
+# Ksenoarkeoloji
+Ksenoarkeoloji, uzaylı eserleri üzerinde araştırma ve deney yapmaya odaklanan bir epistemik alt departmanıdır.
+
+Her vardiyanın başında Bilim departmanının üzerinde deney yapabileceği genellikle en az iki eser bulunur. Kargo departmanıyla konuşarak daha fazlasını satın alabilirsin.
+
+Her eserin yapabildiği eşsiz şeyleri araştırarak Araştırma Puanı kazanır, eserin satış değerini artırır ve departmanına ya da tüm istasyona yardım edebilecek bir iki faydalı yetenek keşfedebilirsin!
+
+## Eser Düğümleri
+<Box>
+<GuideEntityEmbed Entity="ComplexXenoArtifact" Caption=""/>
+<GuideEntityEmbed Entity="SimpleXenoArtifactItem" Caption=""/>
+</Box>
+Eserler rastgele oluşturulmuş bir düğüm ağacından oluşur. Bu düğümlerin, düğümün ne kadar tehlikeli olduğunu gösteren bir "[color=#a4885c]derinliği[/color]" ve "[color=#a4885c]kenar[/color]" denen, kendisine bağlı diğer düğümlerin sayısı vardır,
+
+Eserler her zaman ağacın kökü olan sıfır derinlikte başlar. Ağaçta gezinerek olabildiğince çok düğüm bulmak, onlar üzerinde çalışan bilim insanlarının ana hedefidir. Araştırma Puanı kazanmak ve eserin satış değerini artırmak için düğümlerden bilgi çıkarılır.
+
+Her düğümün iki bileşeni vardır: [color=#a4885c]uyaranı[/color] ve bir [color=#a4885c]tepki[/color].
+
+Uyaran, tepkiyi tetikleyen dış davranıştır. Bunların çeşitli türleri vardır ve daha derin düğümlerin uyaranlarını gerçekleştirmek daha zordur. Bazı uyaranları tetiklemek doğaçlama gerektirir ve ihtiyacın olan her şeyi edinmek için diğer departmanlarla konuşman gerekebilir.
+
+Bazı tepkiler anlık etkilerdir, diğerleri ise kalıcı değişikliklerdir. Bir eser tetiklendiğinde tepki, eserin bağlı olduğu başka bir düğüme rastgele geçmesine yol açar.
+
+Biraz deneysel bilimle bir eserin farklı düğümlerinin nasıl bağlandığını ve düğümleri tekrar tekrar etkinleştirerek aralarında nasıl geçiş yapılacağını kavramaya başlayabilirsin.
+
+Sıfır derinlikte olmayan tüm düğümlerin üst düğümüne çıkan tam olarak bir kenarı vardır. Bir düğümün diğer tüm kenarları bir sonraki derinliğe iner.
+
+## Eser Analizörü ve Analiz Konsolu
+<Box>
+<GuideEntityEmbed Entity="MachineArtifactAnalyzer"/>
+<GuideEntityEmbed Entity="ComputerAnalysisConsole"/>
+</Box>
+Ksenoarkeoloji için kullanacağın ana ekipman [color=#a4885c]eser analizörü[/color] ve [color=#a4885c]analiz konsoludur[/color]. Bunları bir eser hakkında değerli bilgiler içeren raporlar oluşturmak için kullanabilirsin.
+
+Kurmak için onları bir ağ yapılandırıcısıyla bağla ve analizörün üstüne bir eser koy. Her istasyonda bu makinelerden en az biri zaten kuruludur.
+
+Eserin hangi uyarana ihtiyaç duyduğunu ve tepkisinin ne yapacağını keşfetmek için konsolun [color=#a4885c]tara[/color] düğmesini kullan. Tarama otuz saniye sürer.
+
+Tarama sonucunu daha sonra başvurmak üzere kaydetmek için [color=#a4885c]bas[/color] düğmesini kullan.
+
+Yeni bir düğüm keşfettiğinde [color=#a4885c]Çıkar[/color] düğmesini kullanarak eserden puan çıkarabilirsin.
+
+## Eser Birleştirmek
+<GuideEntityEmbed Entity="ArtifactFragment" Caption="Artifact Fragment"/>
+
+Birden fazla eser parçasını toplayıp çalışan bir esere birleştirmek mümkündür. Bunları, genellikle asteroit kazarken ya da Seferlerde bulan Kurtarma'dan isteyebilirsin.
+
+## Gezinme Eğilimi
+<Box>
+  <GuideEntityEmbed Entity="MachineArtifactAnalyzer"/>
+</Box>
+Güç verilmiş bir eser analizörünün üstüne konan eserler, etkinleştirildikten sonra hangi düğüme geçeceklerini etkileyen bir eğilime tabi tutulur. Eğilim eser konsolundan ayarlanabilir.
+
+İki tür eğilim vardır:
+- [color=#a4885c]Yukarı:[/color] başlangıca daha yakın düğümleri tercih eder. Derinliğin azalmasıyla sonuçlanır.
+- [color=#a4885c]Aşağı:[/color] başlangıçtan daha uzak düğümleri tercih eder. Derinliğin artmasıyla sonuçlanır.
+</Document>

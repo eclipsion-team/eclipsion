@@ -1,0 +1,11 @@
+<Document>
+  # İnsanlar
+
+  <Box>
+    <GuideEntityEmbed Entity="MobHumanDummy" Caption=""/>
+  </Box>
+
+  Kime sorduğuna bağlı olarak insanlar ya sıradandır ya da diğer her şeyin kıyaslandığı evrensel standarttır.
+  Özel mekanikleri ya da kayda değer nitelikleri yoktur.
+
+</Document>

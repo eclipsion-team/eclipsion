@@ -1,0 +1,34 @@
+<Document>
+# Kimyasallar
+
+Kimyasallar, tüketildiğinde çeşitli etkilere yol açabilen güçlü bir araçtır. Bazıları bitkilerde bulunabilir, lojistikten satın alınabilir ya da başka kimyasallarla birleştirilerek sentezlenebilir.
+
+Farklı kimyasal türlerini ve etkilerini bilmek, yaralanma ve tehlikeyle başa çıkabilmek için önemlidir.
+
+## Elementler
+<GuideReagentGroupEmbed Group="Elements"/>
+
+## İlaçlar
+<GuideReagentGroupEmbed Group="Medicine"/>
+
+## Narkotikler
+<GuideReagentGroupEmbed Group="Narcotics"/>
+
+## Piroteknikler
+<GuideReagentGroupEmbed Group="Pyrotechnic"/>
+
+## Toksinler
+<GuideReagentGroupEmbed Group="Toxins"/>
+
+## Yiyecekler
+<GuideReagentGroupEmbed Group="Foods"/>
+
+## Botanik
+<GuideReagentGroupEmbed Group="Botanical"/>
+
+## Biyolojik
+<GuideReagentGroupEmbed Group="Biological"/>
+
+## Diğer
+<GuideReagentGroupEmbed Group="Unknown"/>
+</Document>

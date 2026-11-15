@@ -1,0 +1,14 @@
+ent-LockerChemistryFilled = kimyasal dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-LockerMedicalFilled = doktorun dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-LockerMedicineFilled = ilaç dolabı
+    .desc = Ağzına kadar tıbbi ıvır zıvırla dolu.
+ent-LockerParamedicFilled = sıhhiyecinin dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-LockerParamedicFilledHardsuit = sıhhiyecinin dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-LockerWallMedicalDoctorFilled = doktorun duvar dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi, artık duvarlarda.
+ent-LockerWallMedicalFilled = ilaç duvar dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi, artık duvarlarda.

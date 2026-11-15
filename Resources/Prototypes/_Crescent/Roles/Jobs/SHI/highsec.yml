@@ -79,6 +79,7 @@
     eyes: ClothingEyesGlassesSunglasses
     ears: ClothingHeadsetShinohara
     pocket1: WeaponPistolLiquidator
+    pocket2: TradePassportIssued
     back: ClothingBackpackSHISatchel
     belt: ClothingBeltSecurityFilled
   storage:
@@ -154,6 +155,7 @@
     eyes: ClothingEyesGlassesSunglasses
     ears: ClothingHeadsetShinohara
     pocket1: WeaponPistolLiquidator
+    pocket2: TradePassportIssued
     back: ClothingBackpackSHISatchel
     head: ClothingHeadHatShinoharaBeretHOS
     mask: ClothingMaskSHIHOSMask

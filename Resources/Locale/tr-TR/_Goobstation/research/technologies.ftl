@@ -1,0 +1,9 @@
+research-technology-weapon-plasma-rifle = Deneysel plazma tüfeği
+research-technology-medical-defense = Tıbbi Kontrol Teçhizatı
+research-technology-ripley-mkii = Ripley MK-II
+research-technology-clarke = Clarke
+research-technology-gygax = Gygax
+research-technology-durand = Durand
+research-technology-explosive-mech-ammunition = Patlayıcı Meka Mühimmatı
+research-technology-honk-weapons = Bananyum Silahları
+research-technology-modsuits = Modüler Teknolojiler

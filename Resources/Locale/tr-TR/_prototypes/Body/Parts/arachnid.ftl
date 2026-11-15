@@ -1,0 +1,10 @@
+ent-HeadArachnid = araknid kafası
+ent-LeftArmArachnid = sol araknid kolu
+ent-LeftFootArachnid = sol araknid ayağı
+ent-LeftHandArachnid = sol araknid eli
+ent-LeftLegArachnid = sol araknid bacağı
+ent-RightArmArachnid = sağ araknid kolu
+ent-RightFootArachnid = sağ araknid ayağı
+ent-RightHandArachnid = sağ araknid eli
+ent-RightLegArachnid = sağ araknid bacağı
+ent-TorsoArachnid = araknid gövdesi

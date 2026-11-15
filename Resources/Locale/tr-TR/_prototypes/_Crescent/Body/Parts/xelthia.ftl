@@ -1,0 +1,10 @@
+ent-HeadXelthia = xelthia kafası
+ent-LeftArmXelthia = sol xelthia kolu
+ent-LeftFootXelthia = sol xelthia ayağı
+ent-LeftHandXelthia = sol xelthia eli
+ent-LeftLegXelthia = sol xelthia bacağı
+ent-RightArmXelthia = sağ xelthia kolu
+ent-RightFootXelthia = sağ xelthia ayağı
+ent-RightHandXelthia = sağ xelthia eli
+ent-RightLegXelthia = sağ xelthia bacağı
+ent-TorsoXelthia = xelthia gövdesi

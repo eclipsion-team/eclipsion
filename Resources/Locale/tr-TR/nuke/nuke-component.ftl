@@ -1,0 +1,30 @@
+nuke-component-cant-anchor-floor = Sabitleme cıvataları zemine kilitlenemiyor!
+nuke-component-announcement-sender = Nükleer Fisyon Patlayıcısı
+nuke-component-announcement-armed = Dikkat! İstasyonun kendini imha mekanizması {$location} devreye alındı. Patlamaya {$time} saniye kaldı. Bu bir hataysa mekanizma hâlâ etkisiz hâle getirilebilir.
+nuke-component-announcement-unarmed = İstasyonun kendini imha sistemi devre dışı bırakıldı! İyi günler!
+nuke-component-announcement-send-codes = Dikkat! Kendini imha kodları belirlenmiş faks makinelerine gönderildi.
+nuke-component-doafter-warning = Bombayı etkisiz hâle getirmek için kablolar ve düğmelerle uğraşmaya başlıyorsun.. Bu biraz sürebilir.
+nuke-user-interface-title = Nükleer Fisyon Patlayıcısı
+nuke-user-interface-arm-button = KUR
+nuke-user-interface-disarm-button = ETKİSİZLEŞTİR
+nuke-user-interface-anchor-button = SABİTLE
+nuke-user-interface-eject-button = ÇIKAR
+nuke-user-interface-first-status-device-locked = CİHAZ KİLİTLİ
+nuke-user-interface-first-status-input-code = KOD GİR
+nuke-user-interface-first-status-input-time = SÜRE GİR
+nuke-user-interface-first-status-device-ready = CİHAZ HAZIR
+nuke-user-interface-first-status-device-armed = CİHAZ KURULU
+nuke-user-interface-first-status-device-cooldown = DEVRE DIŞI
+nuke-user-interface-status-error = HATA
+nuke-user-interface-second-status-await-disk = DİSK BEKLENİYOR
+nuke-user-interface-second-status-time = SÜRE: {$time}
+nuke-user-interface-second-status-current-code = KOD: {$code}
+nuke-user-interface-second-status-cooldown-time = BEKLE: {$time}
+nuke-label-nanotrasen = NT-{$serial}
+nuke-label-syndicate = SYN-{$serial}
+nuke-codes-message = [color=red]ÇOK GİZLİ![/color]
+nuke-codes-list = {$name} kodu: {$code}
+nuke-codes-fax-paper-name = nükleer kimlik doğrulama kodları
+nuke-slot-component-slot-name-disk = Disk
+nuke-examine-armed = Şey, o [color=red]kırmızı ışık[/color] neden yanıp sönüyor?
+nuke-examine-exploding = Evet... Sanırım artık çok geç dostum.

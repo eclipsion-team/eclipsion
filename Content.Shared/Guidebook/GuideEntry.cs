@@ -1,5 +1,6 @@
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Guidebook;
 
@@ -26,7 +27,13 @@ public partial class GuideEntry
     /// <summary>
     ///     The name of this guide. This gets localized.
     /// </summary>
-    [DataField(required: true)] public string Name = default!;
+    [DataField("name", required: true)] private string _name = default!;
+
+    public string Name
+    {
+        get => ProtoLoc.Get("guideEntry", Id, "name", _name);
+        set => _name = value;
+    }
 
     /// <summary>
     ///     The "children" of this guide for when guides are shown in a tree / table of contents.

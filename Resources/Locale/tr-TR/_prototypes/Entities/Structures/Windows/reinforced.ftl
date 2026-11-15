@@ -1,0 +1,10 @@
+ent-ReinforcedWindow = güçlendirilmiş pencere
+    .desc = Aşağıdaki camı lekeleme.
+ent-ReinforcedWindowDiagonal = güçlendirilmiş pencere
+    .desc = Aşağıdaki camı lekeleme.
+ent-ReinforcedWindowTough = güçlendirilmiş pencere
+    .desc = Aşağıdaki camı lekeleme.
+ent-TintedWindow = renkli pencere
+    .desc = Aşağıdaki camı lekeleme.
+ent-WindowReinforcedDirectional = yönlü güçlendirilmiş pencere
+    .desc = Aşağıdaki camı lekeleme.

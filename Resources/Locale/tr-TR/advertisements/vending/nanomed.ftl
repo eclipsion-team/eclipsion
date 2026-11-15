@@ -1,0 +1,9 @@
+advertisement-nanomed-1 = Git birkaç hayat kurtar!
+advertisement-nanomed-2 = Revirin için en iyi malzemeler.
+advertisement-nanomed-3 = Sadece en iyi aletler.
+advertisement-nanomed-4 = Doğal kimyasallar!
+advertisement-nanomed-5 = Bu malzeme hayat kurtarır.
+advertisement-nanomed-6 = Biraz istemez misin?
+advertisement-nanomed-7 = Ding!
+advertisement-nanomed-8 = İnsanlara aşırı doz vermemeye dikkat et!
+advertisement-nanomed-9 = Git insanlara aşırı doz ver!

@@ -1,0 +1,14 @@
+ent-FitnessPunchingBag = kum torbası
+    .desc = Fitness antrenman torbası.
+ent-FitnessPunchingBagBopClown = palyaço kum torbası
+    .desc = Üzerinde palyaço basılı fitness antrenman torbası.
+ent-FitnessPunchingBagCaptain = kum torbası
+    .desc = Üzerinde kaptan basılı fitness antrenman torbası.
+ent-FitnessPunchingBagSyndicate = kum torbası
+    .desc = Üzerinde Sendika ajanı basılı fitness antrenman torbası.
+ent-FitnessPunchingBagWizard = kum torbası
+    .desc = Üzerinde büyücü basılı fitness antrenman torbası.
+ent-FitnessWeightLifter = ağırlık kaldırma aleti
+    .desc = Bunun üzerine oturursun. Ya isteyerek ya da zorla.
+ent-FitnessWeightsBench1 = ağırlık sehpası
+    .desc = Bunun üzerine oturursun. Ya isteyerek ya da zorla.

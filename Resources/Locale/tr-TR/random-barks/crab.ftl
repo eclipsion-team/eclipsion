@@ -1,0 +1,11 @@
+bark-crab-1 = Kıskaç!
+bark-crab-2 = Şak şak
+bark-crab-3 = Tıkır takır
+bark-crab-4 = Tak tak
+bark-crab-5 = Su
+bark-crab-6 = Şak
+bark-crab-7 = Tak
+bark-crab-8 = Tık
+bark-crab-9 = Tak tak tak
+bark-crab-10 = tık tık tak
+bark-crab-count = 10

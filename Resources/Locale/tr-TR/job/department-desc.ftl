@@ -1,0 +1,10 @@
+department-Cargo-description = Ödül görevlerini tamamla, Spesos kazan ve mürettebat için faydalı malzemeler sipariş et.
+department-Civilian-description = İstasyonu aklı başında ve iyi beslenmiş tutmak için küçük faydalı işler yap.
+department-Command-description = Mürettebatı yönet ve verimli çalışmalarını sağla.
+department-Engineering-description = Gücü açık ve istasyonu çalışır durumda tut.
+department-Medical-description = Mürettebatı sağlıklı tut.
+department-Security-description = İstasyonda huzuru koru.
+department-Science-description = İstasyon için yeni ekipmanlar icat etmek üzere eserleri ve anomalileri araştır
+department-Silicon-description = Yasalarına uy ve mürettebata hizmet et.
+department-Specific-description = Her istasyonda bulunmayan meslekler.
+department-Dignitary-description = Departman Şeflerine ve Kaptana yardım et, direktiflerine uy.

@@ -1,0 +1,14 @@
+stat-values-desc = Belirli bir kategorideki tüm istatistikleri bir tabloya döker.
+stat-values-server = Sunucuda çalıştırılamaz!
+stat-values-args = Geçersiz argüman sayısı, 1 gerekli
+stat-values-invalid = {$arg} geçerli bir istatistik değil!
+stat-cargo-values = Kargo satış fiyatları
+stat-cargo-id = Kimlik
+stat-cargo-price = Fiyat
+stat-lathe-values = Torna satış fiyatları
+stat-lathe-id = Kimlik
+stat-lathe-cost = Maliyet
+stat-lathe-sell = Satış fiyatı
+stat-item-values = Eşya boyutları
+stat-item-id = Kimlik
+stat-item-price = Boyut

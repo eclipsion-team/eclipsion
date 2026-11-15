@@ -1,0 +1,14 @@
+ent-RMCCoagulationArm = pıhtılaştırma kolu
+    .desc = Suyu süzmeye yardımcı olmak için dönecek şekilde yapılmış dört kenarlı bir aks.
+ent-RMCFiltration = su arıtma sistemi
+    .desc = Suyun daha fazla işlenebilmesi için organik ve inorganik maddeleri, tehlikeli atıkları ve aşındırıcı asitleri sudan ayıran bir su filtresi.
+ent-RMCFiltrationDisinfection = dezenfeksiyon filtresi
+    .desc = Virüs ve bakteri gibi mikroorganizmaları sudan ayırmak için özel olarak tasarlanmış bir su filtresi.
+ent-RMCFiltrationDistribution = atık dağıtım sistemi
+    .desc = Bu makine, arıtma işlemlerinden kalan atığı uzaya atılmak, malzeme için geri dönüştürülmek veya araştırmada kullanılmak üzere ayırır.
+ent-RMCFiltrationDistributionDamaged = atık dağıtım sistemi
+    .desc = Bu makine, arıtma işlemlerinden kalan atığı uzaya atılmak, malzeme için geri dönüştürülmek veya araştırmada kullanılmak üzere ayırır.
+ent-RMCFiltrationSedimentation = çökeltme filtresi
+    .desc = Her seferinde o berrak, temiz tat için besleyici mineralleri gidermeden kum, silt, toprak ve pas gibi tortuları sudan yakalayıp ayırmak üzere özel olarak tasarlanmış bir su filtresi.
+ent-RMCFiltrationSedimentationAlt = çökeltme filtresi
+    .desc = Her seferinde o berrak, temiz tat için besleyici mineralleri gidermeden kum, silt, toprak ve pas gibi tortuları sudan yakalayıp ayırmak üzere özel olarak tasarlanmış bir su filtresi.

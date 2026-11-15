@@ -1,0 +1,12 @@
+ent-ClothingOuterCoatHyenhSweater = rahat kazak
+    .desc = Rahat.
+ent-ClothingOuterWinterCoatLong = uzun kış kabanı
+    .desc = Bu şık kabanla bacakların bile sıcak olacak.
+ent-ClothingOuterWinterCoatMail = postacının kış kabanı
+    .desc = Soğuğu uzak tutar ama köpekleri değil.
+ent-ClothingOuterWinterCoatMantis = mantisin kış kabanı
+    .desc = Soğuk vakaları tarzınla çöz.
+ent-ClothingOuterWinterCoatPlaid = ekose kış kabanı
+    .desc = Gerçek yünden yapılmış olabilir.
+ent-ClothingOuterWinterMystagogue = mistagogun kış kabanı
+    .desc = 'Sentetik' hayvan kürklerinden yapılmış ağır bir ceket.

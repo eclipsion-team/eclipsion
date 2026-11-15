@@ -1,0 +1,1 @@
+station-event-kudzu-growth-announcement = Mürettebatın dikkatine, istasyonda mürettebat verimliliğine potansiyel olarak ciddi tehdit oluşturan Tip 2 Biyolojik İstilacı tespit ettik. Onu yok etmenizi tavsiye ediyoruz.

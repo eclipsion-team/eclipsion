@@ -1,0 +1,22 @@
+lathe-menu-title = Torna Menüsü
+lathe-menu-queue = Sıra
+lathe-menu-server-list = Sunucu listesi
+lathe-menu-sync = Eşitle
+lathe-menu-search-designs = Tasarım ara
+lathe-menu-category-all = Tümü
+lathe-menu-search-filter = Filtre:
+lathe-menu-amount = Miktar:
+lathe-menu-reagent-slot-examine = Yanında bir beher yuvası var.
+lathe-reagent-dispense-no-container = {THE($name)} içinden yere sıvı dökülüyor!
+lathe-menu-result-reagent-display = {$reagent} ({$amount}u)
+lathe-menu-material-display = {$material} ({$amount})
+lathe-menu-tooltip-display = {$amount} {$material}
+lathe-menu-description-display = [italic]{$description}[/italic]
+lathe-menu-material-amount = {NATURALFIXED($amount, 2)} {$unit}
+lathe-menu-material-amount-missing = {NATURALFIXED($amount, 2)} {$unit} {$material} ([color=red]{NATURALFIXED($missingAmount, 2)} {$unit} eksik[/color])
+lathe-menu-no-materials-message = Malzeme yüklenmedi.
+lathe-menu-connected-to-silo-message = Malzeme silosuna bağlı.
+lathe-menu-fabricating-message = Üretiliyor...
+lathe-menu-materials-title = Malzemeler
+lathe-menu-queue-title = Üretim Sırası
+lathe-menu-queue-item-count = {$index}. {$name} x{$count}

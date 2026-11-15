@@ -1,0 +1,14 @@
+gravity-generator-window-title = Yerçekimi Jeneratörü
+gravity-generator-window-status = Durum:
+gravity-generator-window-power = Güç:
+gravity-generator-window-eta = Tahmini Süre:
+gravity-generator-window-charge = Şarj:
+gravity-generator-window-status-fully-charged = Tamamen Şarjlı
+gravity-generator-window-status-off = Kapalı
+gravity-generator-window-status-charging = Şarj Oluyor
+gravity-generator-window-status-discharging = Boşalıyor
+gravity-generator-window-power-on = Açık
+gravity-generator-window-power-off = Kapalı
+gravity-generator-window-power-label = { $draw } / { $max } W
+gravity-generator-window-eta-none = Yok
+gravity-generator-window-eta-value = { TOSTRING($left, "m\\:ss") }

@@ -1,0 +1,10 @@
+atmos-plaque-component-desc-zum = Bu plaket Atmos ZUM bölümünün yükselişini anıyor. Atmos ZAS, LINDA ve FEA bölümlerinin geride bıraktığı meşaleyi taşısınlar.
+atmos-plaque-component-desc-fea = Bu plaket Atmos FEA bölümünün çöküşünü anıyor. Onun elinde ölen tüm kömürleşmiş, başı dönmüş ve kırılgan adamlar için.
+atmos-plaque-component-desc-linda =Bu plaket Atmos LINDA bölümünün çöküşünü anıyor. Onun elinde ölen tüm kömürleşmiş, başı dönmüş ve kırılgan adamlar için.
+atmos-plaque-component-desc-zas = Bu plaket Atmos ZAS bölümünün çöküşünü anıyor. Onun elinde ölen tüm kömürleşmiş, başı dönmüş ve kırılgan adamlar için.
+atmos-plaque-component-desc-unset = Ihm
+atmos-plaque-component-name-zum = ZUM Atmosfer Bölümü plaketi
+atmos-plaque-component-name-fea = FEA Atmosfer Bölümü plaketi
+atmos-plaque-component-name-linda = LINDA Atmosfer Bölümü plaketi
+atmos-plaque-component-name-zas = ZAS Atmosfer Bölümü plaketi
+atmos-plaque-component-name-unset = Ihm

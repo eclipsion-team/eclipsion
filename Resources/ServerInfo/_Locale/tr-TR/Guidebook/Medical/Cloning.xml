@@ -1,0 +1,32 @@
+<Document>
+# Klonlama
+
+Modern klonlama bir bedeni yeniden inşa eder ve depolanmış bir sinir desenini işler. Bilincin ölümden sonra devam ettiğini kanıtlayamaz ve bir klon yalnızca şablon kaydedildiğinde içerdiği şeyleri hatırlar. Crescent hukuku genellikle onaylı bir yeniden yapılandırmayı aynı tüzel kişi olarak kabul eder, çünkü unvanlar, borçlar, sözleşmeler, yeminler ve askerî sorumluluklar idari olarak süreklilik göstermelidir.
+
+Şablon tazeliği eşit değildir. Zengin soylular, kıdemli yöneticiler ve değerli uzmanlar korunan kayıtlarını sık sık güncelleyebilir; sıradan bir işçi ise haftaları ya da ayları eksik hâlde uyanabilir. Tekrarlanan yeniden yapılandırma ayrıca anı örtüşmesine, takıntılara, kimlik reddine ve ağır biçimine [bold]Kılıf Psikozu[/bold] denen [bold]kılıf kaymasına[/bold] yol açabilir.
+
+Çapa Kasaları şablonları şiddetli Dönüşüm koşullarında bile koruyabilir, ama yerel bir klonlama ağının yine de güce, biyokütleye, geçerli kayıtlara ve mevcut döngüye göre kalibrasyona ihtiyacı vardır.
+
+## Pratik kullanım
+
+Her şey başarısız olursa hastaların klonlanması gerekir. Bu yalnızca iyileşme imkânsızsa, son çare olarak kullanılmalıdır. Bu çoğunlukla beden çürümeye başladığında ya da aşırı miktarda hasar aldığında olur.
+
+Klonlamanın kendisi görece basittir. (Ağın kurulu olduğunu varsayarsak.) Bir bedeni tarayıcıya sürükle, klonlama konsolunu kontrol et ve klonla! Hücresel hasar almışlarsa ya da çok uzun süre çürümüşlerse sonuçlar... pek hoş olmayabilir.
+
+Bir not: Klonlama her zaman mevcut değildir ve ona güvenmemek en iyisidir. Mevcut değilse Epistemik klonlamayı kurabilir.
+<Box>
+<GuideEntityEmbed Entity="ComputerCloningConsole" Caption="cloning console"/>
+<GuideEntityEmbed Entity="MedicalScanner"/>
+<GuideEntityEmbed Entity="CloningPod"/>
+<GuideEntityEmbed Entity="NetworkConfigurator"/>
+</Box>
+## Biyokütle
+Bir klon oluşturmak biyokütle gerektirir; bu da ürkütücü bir şekilde organik maddenin geri dönüştürülmesini içerir. Ruhu olmayan mürettebat üyeleri, istasyonun evcil hayvanları ya da 'icabına bakılmış' düşman yaratıklar olsun, bir şeyler çoğu zaman geri dönüştürülebilir.
+
+Bir bedeni (imlecinle) biyokütle geri kazanıcısına sürüklemek onu yeniden kullanım için öğütür. Bir mürettebat üyesiyse, bunu yapmadan önce bedenin üzerindekileri çıkarıp departman teçhizatını iade etmek yaygın bir uygulamadır.
+<Box>
+<GuideEntityEmbed Entity="BiomassReclaimer"/>
+<GuideEntityEmbed Entity="MaterialBiomass"/>
+</Box>
+
+</Document>

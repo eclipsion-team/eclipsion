@@ -1,0 +1,10 @@
+ent-BoxHoloclown = holopalyaço kutusu
+    .desc = Bir holopalyaço enjektörü içeren kutu
+ent-BoxHoloparasite = holoparazit kutusu
+    .desc = Bir holoparazit enjektörü içeren kutu
+ent-HoloClownInjector = holopalyaço enjektörü
+    .desc = Kullanıcının bir holopalyaço koruyucusuna ev sahipliği yapmasını sağlayan karmaşık bir el makinesi sanat eseri.
+ent-HoloparasiteInjector = holoparazit enjektörü
+    .desc = Kullanıcının bir holoparazit koruyucusuna ev sahipliği yapmasını sağlayan karmaşık bir el makinesi sanat eseri.
+ent-MagicalLamp = sihirli lamba
+    .desc = Büyücü federasyonu cin ürünleri skandalından sonra bir şekilde maliyetleri kısmak zorunda kaldı.

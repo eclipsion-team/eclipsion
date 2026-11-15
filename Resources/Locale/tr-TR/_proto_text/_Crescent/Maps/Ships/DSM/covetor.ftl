@@ -1,0 +1,2 @@
+proto-vessel-Covetor-description = İyi donatılmış, muhrip boyutunda bir İmparatorluk madencilik, kurtarma ve mühimmat üretim Endüstriyel Platformu. Minyatür bir ultra hafif portal vinci sayesinde daha büyük madencilik veya kaynak toplama operasyonları yürütebilen gemiler üretebilir. Hafif silahlı ve hantal. DONANIM: 1x 300w 'Curse' EMP Projektörü, 4x 150cc 'Retribution' Darbeli Lazer, 2x 20mm 'Screamer' Döner Top KALKAN: Errant HIZ: 30 m/s
+proto-vessel-Covetor-name = DSM Covetor

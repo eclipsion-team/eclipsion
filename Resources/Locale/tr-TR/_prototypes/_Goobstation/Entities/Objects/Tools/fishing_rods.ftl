@@ -1,0 +1,12 @@
+ent-FishingLure = olta yemi
+    .desc = balık gel buraya
+ent-FishingLureMakeshift = olta yemi
+    .desc = balık gel buraya
+ent-FishingRod = olta
+    .desc = Balık tutma vakti!
+ent-FishingRodGolden = altın olta
+    .desc = Sonunda 250 balık tuttun. İşte kupan.
+ent-FishingRodGoon = olta
+    .desc = Balık tutma vakti!
+ent-FishingRodMakeshift = derme çatma olta
+    .desc = Bununla balık tutmak muhtemelen zor olur.

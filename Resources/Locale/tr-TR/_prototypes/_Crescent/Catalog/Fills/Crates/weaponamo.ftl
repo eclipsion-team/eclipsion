@@ -1,0 +1,16 @@
+ent-Crate40mmGrenadeAP = 40mm anti-personel bomba sandığı
+    .desc = 4 yüksek patlayıcı ve 4 misket atışlı 40mm bomba içeren bir sandık
+ent-Crate40mmGrenadeAS = 40mm yapı karşıtı bomba sandığı
+    .desc = 4 termobarik atışlı 40mm bomba içeren bir sandık
+ent-Crate40mmGrenadeAT = 40mm zırh karşıtı bomba sandığı
+    .desc = 4 HEDP atışlı 40mm bomba içeren bir sandık
+ent-Crate40mmGrenadeSup = 40mm destek bombası sandığı
+    .desc = 4 HEDP atışlı 40mm bomba içeren bir sandık
+ent-Crate65mmHammerheadRocket = 65mm akıllı roket sandığı
+    .desc = 3 ısı güdümlü 65mm roket içeren bir sandık
+ent-Crate84mmRecoillessAP = 84mm geri tepmesiz anti-personel mermi sandığı
+    .desc = 2 HE-Parçalanma ve 2 misket atışlı 84mm geri tepmesiz mermi içeren bir sandık
+ent-Crate84mmRecoillessAT = 84mm geri tepmesiz zırh karşıtı mermi sandığı
+    .desc = 2 HEAT ve 1 Tandem HEAT 84mm geri tepmesiz mermi içeren bir sandık
+ent-Crate84mmRecoillessSup = 84mm geri tepmesiz destek mermisi sandığı
+    .desc = 2 Duman ve 2 EMP 84mm geri tepmesiz mermi içeren bir sandık

@@ -1,0 +1,3 @@
+death-gasp-normal = kasılıyor ve yığılıp kalıyor, gözleri ölü ve cansız...
+death-gasp-medium = son yaşam nefesini veriyor; bu, tuhaf bir düzeyde hissedilebiliyor.
+death-gasp-high = ruhu bedeninden yükselirken geriliyor; eski kabını terk edip öteki dünyaya yolculuğuna başlıyor.

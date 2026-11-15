@@ -1,0 +1,14 @@
+ent-PortalArtifact = mavi uzay geçidi
+    .desc = Seni bağlı bir hedefe taşır!
+ent-PortalBlue = mavi uzay geçidi
+    .desc = Seni bağlı bir hedefe taşır!
+ent-PortalGatewayBlue = mavi uzay geçidi
+    .desc = Seni bağlı bir hedefe taşır!
+ent-PortalGatewayOrange = mavi uzay geçidi
+    .desc = Seni bağlı bir hedefe taşır!
+ent-PortalRed = mavi uzay geçidi
+    .desc = Bu daha çok bir kırmızı uzay geçidine benziyor.
+ent-ShadowPortal = gölge yarığı
+    .desc = Kararsız görünüyor.
+ent-ShadowPortalTemp = kararsız gölge yarığı
+    .desc = Şimdiden kapanıyor!

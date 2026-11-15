@@ -1,0 +1,10 @@
+ent-CrossbowBolt = arbalet oku
+    .desc = Bunlardan biri Aslan Yürekli Kral Richard'ı devirmeye yetmişti. Bir Ksenomorf Kraliçesi için de yeter.
+ent-CrossbowBoltBloodDrinker = kan içici ok
+    .desc = Tırtıklı uçlu, jilet gibi keskin bir ok. Tartışmasız etik dışı.
+ent-CrossbowBoltGlassShard = cam kırığı ok
+    .desc = Ucunda cam kırığı olan bir ok.
+ent-CrossbowBoltPlasmaGlassShard = plazma cam kırığı ok
+    .desc = Ucunda plazma cam kırığı olan bir ok.
+ent-CrossbowBoltUraniumGlassShard = uranyum cam kırığı ok
+    .desc = Ucunda uranyum cam kırığı olan bir ok. Tanrı kurbanlarına merhamet etsin, çünkü sen etmeyeceksin.

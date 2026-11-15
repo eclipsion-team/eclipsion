@@ -1,0 +1,9 @@
+comp-climbable-verb-climb = Atla
+comp-climbable-user-climbs = { THE($climbable) } üzerine atlıyorsun!
+comp-climbable-user-climbs-other  = { CAPITALIZE(THE($user)) }, { THE($climbable) } üzerine atlıyor!
+comp-climbable-user-climbs-force = { THE($moved-user) } kişisini zorla { THE($climbable) } üzerine çıkarıyorsun!
+comp-climbable-user-climbs-force-other = { CAPITALIZE(THE($user)) }, { THE($moved-user) } kişisini zorla { THE($climbable) } üzerine çıkarıyor!
+comp-climbable-cant-reach = Oraya uzanamıyorsun!
+comp-climbable-cant-interact = Bunu yapamazsın!
+comp-climbable-cant-climb = Tırmanma yeteneğin yok!
+comp-climbable-target-cant-climb = { CAPITALIZE(THE($moved-user)) } oraya gidemez!

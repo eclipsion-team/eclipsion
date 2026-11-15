@@ -1,0 +1,12 @@
+ent-AmericanPassport = Taypanili vatandaş pasaportu
+    .desc = Bir zamanlar eski Taypan vatandaşlarına verilen pasaport. Bugün pek pratik değeri yok ama sahibinin tarafsızlığını göstermesinin bir yolu olmaya devam ediyor. Yine de bazı ülkeler bu tarafsızlığa iyi gözle bakmıyor.
+ent-AuthorityPassport = Taç Diyarı hizmet pasaportu
+    .desc = Bir bireyin uyruğunu ve kimliğini belirten pasaport.
+ent-ClarizianPassport = Aurevienne diaspora pasaportu
+    .desc = Bir bireyin uyruğunu ve kimliğini belirten pasaport.
+ent-CoalitionPassport = TFCF pasaportu
+    .desc = Bir bireyin uyruğunu ve kimliğini belirten pasaport.
+ent-ImperialPassport = imparatorluk pasaportu
+    .desc = Bir bireyin uyruğunu ve kimliğini belirten pasaport.
+ent-NCWLPassport = İşçi Birliği pasaportu
+    .desc = Bir bireyin uyruğunu ve kimliğini belirten pasaport.

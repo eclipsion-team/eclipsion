@@ -1,0 +1,14 @@
+accent-russian-words-1 = evet
+accent-russian-words-replace-1 = da
+accent-russian-words-2 = hayır
+accent-russian-words-replace-2 = nyet
+accent-russian-words-3 = nine
+accent-russian-words-3-2 = büyükanne
+accent-russian-words-3-3 = babaanne
+accent-russian-words-replace-3 = babuşka
+accent-russian-words-4 = arkadaş
+accent-russian-words-replace-4 = yoldaş
+accent-russian-words-5 = arkadaşlar
+accent-russian-words-replace-5 = yoldaşlar
+accent-russian-words-6 = şerefe
+accent-russian-words-replace-6 = na zdorovye

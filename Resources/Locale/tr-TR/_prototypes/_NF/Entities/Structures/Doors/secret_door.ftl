@@ -1,0 +1,16 @@
+ent-ReinforcedSecretDoorAssembly = gizli güçlendirilmiş kapı montajı
+    .desc = Açılır, kapanır, belki de seni ezer.
+ent-ShuttleSecretDoor = mekik duvarı
+    .desc = Havayı içeride, gri dalgayı dışarıda tutar.
+ent-ShuttleSecretDoorAssembly = gizli mekik kapısı montajı
+    .desc = Açılır, kapanır, belki de seni ezer.
+ent-SolidReinforcedSecretDoor = güçlendirilmiş duvar
+    .desc = Havayı içeride, gri dalgayı dışarıda tutar.
+ent-UraniumSecretDoor = uranyum duvar
+    .desc = Havayı içeride, gri dalgayı dışarıda tutar.
+ent-UraniumSecretDoorAssembly = gizli uranyum kapı montajı
+    .desc = Açılır, kapanır, belki de seni ezer.
+ent-WoodSecretDoor = tahta duvar
+    .desc = Havayı içeride, gri dalgayı dışarıda tutar.
+ent-WoodSecretDoorAssembly = gizli ahşap kapı montajı
+    .desc = Açılır, kapanır, belki de seni ezer.

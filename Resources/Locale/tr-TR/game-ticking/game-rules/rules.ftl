@@ -1,0 +1,3 @@
+rule-restarting-in-seconds = {$seconds} saniye içinde yeniden başlatılıyor.
+rule-time-has-run-out = Süre doldu!
+rule-respawn-in-seconds = {$second} saniye içinde yeniden doğuluyor...

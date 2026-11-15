@@ -1,0 +1,15 @@
+verb-categories-antag = Antag kontrol
+admin-verb-make-traitor = Hedefi bir haine dönüştür.
+admin-verb-make-zombie = Hedefi hemen zombileştirir.
+admin-verb-make-nuclear-operative = Hedefi yalnız bir Nükleer Operatife dönüştür.
+admin-verb-make-pirate = Hedefi bir korsana dönüştür. Bunun oyun kuralını yapılandırmadığını unutma.
+admin-verb-make-head-rev = Hedefi bir Devrimci Lidere dönüştür.
+admin-verb-make-thief = Hedefi bir hırsıza dönüştür.
+admin-verb-text-make-traitor = Hain Yap
+admin-verb-text-make-zombie = Zombi Yap
+admin-verb-text-make-nuclear-operative = Nükleer Operatif Yap
+admin-verb-text-make-pirate = Korsan Yap
+admin-verb-text-make-head-rev = Devrimci Lider Yap
+admin-verb-text-make-thief = Hırsız Yap
+admin-overlay-antag-classic = ANTAG
+admin-verb-text-make-blob = Blob Yap

@@ -1,0 +1,14 @@
+ent-ActionGhostBoo = Böö!
+    .desc = Canın sıkıldığı için mürettebatı korkut!
+ent-ActionToggleFov = Görüş Alanını Aç/Kapat
+    .desc = Oyuncuların ne gördüğünü görmek için görüş alanını açar/kapatır.
+ent-ActionToggleGhostHearing = Hayalet İşitmeyi Aç/Kapat
+    .desc = Tüm mesajları duymak ile yalnızca telsiz ve yakındaki mesajları duymak arasında geçiş yap.
+ent-ActionToggleGhosts = Hayaletleri Aç/Kapat
+    .desc = Diğer hayaletlerin görünürlüğünü aç/kapat.
+ent-ActionToggleLighting = Aydınlatmayı Aç/Kapat
+    .desc = Karanlık alanları daha iyi gözlemlemek için ışık işlemeyi aç/kapat.
+ent-MobObserver = gözlemci
+    .desc = Böö!
+ent-MobTelegnosisObserver = psionik yansıma
+    .desc = Rüya ışığında dans eden bir ruh

@@ -1,0 +1,10 @@
+ent-HeadPlasmaman = plazma insan kafası
+ent-LeftArmPlasmaman = sol plazma insan kolu
+ent-LeftFootPlasmaman = sol plazma insan ayağı
+ent-LeftHandPlasmaman = sol plazma insan eli
+ent-LeftLegPlasmaman = sol plazma insan bacağı
+ent-RightArmPlasmaman = sağ plazma insan kolu
+ent-RightFootPlasmaman = sağ plazma insan ayağı
+ent-RightHandPlasmaman = sağ plazma insan eli
+ent-RightLegPlasmaman = sağ plazma insan bacağı
+ent-TorsoPlasmaman = plazma insan gövdesi

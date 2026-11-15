@@ -1,0 +1,10 @@
+damage-force-say-message-wrap = {$message}-{$suffix}
+damage-force-say-message-wrap-no-suffix = {$message}-
+damage-force-say-1 = AHK!
+damage-force-say-2 = GLORF!
+damage-force-say-3 = UF!
+damage-force-say-4 = AAH!
+damage-force-say-5 = AY!
+damage-force-say-6 = ÖHH!
+damage-force-say-7 = HIRNK!
+damage-force-say-sleep = zzz...

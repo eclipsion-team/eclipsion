@@ -180,7 +180,7 @@ public sealed partial class ShipyardConsoleMenu : FancyWindow
         }
         else
         {
-            DeedTitle.Text = $"None";
+            DeedTitle.Text = Loc.GetString("hrtr-shipyard-no-deed");
         }
     }
 

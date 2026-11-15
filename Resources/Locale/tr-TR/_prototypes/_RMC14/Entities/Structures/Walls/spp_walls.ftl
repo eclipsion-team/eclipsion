@@ -1,0 +1,12 @@
+ent-RMCWallSPPGreyHull = nervürlü gövde duvarları
+    .desc = Kalın ve iri bir metal duvar. Yüzeyi çıplak ve heybetli.
+ent-RMCWallSPPGreyReinforced = güçlendirilmiş duvar
+    .desc = Kalın ve iri bir metal duvar. Yüzeyi çıplak ve heybetli.
+ent-RMCWallSPPHull = nervürlü gövde duvarları
+    .desc = Kalın ve iri bir metal duvar. Yüzeyi çıplak ve heybetli.
+ent-RMCWallSPPReinforced = güçlendirilmiş duvar
+    .desc = Kalın ve iri bir metal duvar. Yüzeyi çıplak ve heybetli.
+ent-RMCWallSPPWhiteHull = nervürlü gövde duvarları
+    .desc = Kalın ve iri bir metal duvar. Yüzeyi çıplak ve heybetli.
+ent-RMCWallSPPWhiteReinforced = güçlendirilmiş duvar
+    .desc = Kalın ve iri bir metal duvar. Yüzeyi çıplak ve heybetli.

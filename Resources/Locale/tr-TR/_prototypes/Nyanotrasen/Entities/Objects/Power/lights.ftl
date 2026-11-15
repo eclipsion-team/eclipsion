@@ -1,0 +1,12 @@
+ent-BlueLightTube = mavi floresan tüp
+    .desc = Sana uzayı hatırlatan orta güçlü, yüksek enerjili bir ampul. Cıva içerebilir.
+ent-ColoredLightTubeBlackLight = siyah ışık tüpü
+    .desc = Renkli bir floresan tüp. Bunlar "siyah ışık" yayar.
+ent-ColoredLightTubeFrostyBlue = mavi floresan tüp
+    .desc = Renkli bir floresan tüp. Bunlar buz gibi mavi bir ton yayar.
+ent-ColoredLightTubeRed = kırmızı floresan tüp
+    .desc = Renkli bir floresan tüp. Bunlar kırmızı bir ton yayar.
+ent-LightBulbMaintenance = akkor ampul
+    .desc = Loş bir ampul.
+ent-LightBulbMaintenanceRed = akkor ampul
+    .desc = Loş bir ampul. Bunlar kırmızı bir ton yayar.

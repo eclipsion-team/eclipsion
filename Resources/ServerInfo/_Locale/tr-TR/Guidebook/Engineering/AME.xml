@@ -1,0 +1,25 @@
+<Document>
+  # Antimadde Motoru (AME)
+
+  AME mevcut en basit motorlardan biridir. Çok karolu yapıyı bir araya getirir, içine biraz yakıt koyarsın ve her şey hazırdır. Ama bu tamamen güvenli olduğu anlamına gelmez; AME'nin aşırı ısınmasıyla uğraşman gerekebilir.
+
+  ## İnşa
+  <Box>Gerekli parçalar:</Box>
+  <Box>
+  <GuideEntityEmbed Entity="AmeController"/>
+  <GuideEntityEmbed Entity="AmePartFlatpack"/>
+  <GuideEntityEmbed Entity="AmeJar"/>
+  </Box>
+
+  Bir AME kurmak için önce kontrolcüyü bir YG kablosunun yakın ucuna İngiliz anahtarıyla sabitle. Çoğu istasyonda buna yardımcı olacak yürüme yolları vardır. Oradan, dört bir yanı 8 parçayla çevrili "merkez" parçaların sayısını en üst düzeye çıkarmaya dikkat ederek inşaata hazırlık için 3x3 ya da daha büyük bir kare AME parçası yerleştirmeye başla.
+
+  Bu bittiğinde her AME parçasını kalkanlamaya dönüştürmek için çok amaçlı alet kullanabilirsin; bu, tamamlanmış bir AME düzeni oluşturmalıdır. Ardından bir yakıt kavanozu tak, yakıt oranını [color=#a4885c]çekirdek sayısının iki katı ya da daha azına[/color] ayarla ve enjeksiyonu aç. Bu oranın üzerindeki her şey sonunda motorun [color=#ff0000]aşırı ısınmasına ve[/color] kısa süre sonra [color=#ff0000]patlamasına[/color] yol açar.
+
+  ## Yakıt Ekonomisi
+  AME çekirdeklerinin yakıt enjeksiyon oranına ideal [color=#a4885c]1:2[/color] oranına ne kadar yakınsan o kadar verimli olursun. Daha fazla çekirdek ama daha düşük yakıt enjeksiyon oranı kullanıyorsan yakıt verimini [color=#a4885c]%50 ve altına[/color] düşürüyorsun.
+  Örneğin [color=#76db91]3 çekirdek ve 6 enjekte edilen yakıt[/color] [color=#76db91]240kW[/color] üretirken, [color=#f0684d]8 çekirdek ve 8 enjekte edilen yakıt[/color] [color=#f0684d]160kW[/color] üretir; enjeksiyon başına 2 yakıt fazla harcarken 80kW daha az üretmiş olursun.
+
+  ## AME'yi Geliştirmek
+
+  AME'yi genellikle ancak daha fazla çekirdek takarak geliştirebilirsin; bu da [color=#a4885c]Lojistik[/color]'ten daha fazla AME paketi sipariş ederek yapılabilir.
+</Document>

@@ -171,6 +171,7 @@ namespace Content.Client.Entry
             _userInterfaceManager.SetDefaultTheme("EclipsionTheme");
             _userInterfaceManager.SetActiveTheme(_configManager.GetCVar(CVars.InterfaceTheme));
             _documentParsingManager.Initialize();
+            Content.Client._Crescent.Translator.FontFallback.Install(); // Eclipsion
             _discordAuth.Initialize();
             _joinQueueManager.Initialize();
 

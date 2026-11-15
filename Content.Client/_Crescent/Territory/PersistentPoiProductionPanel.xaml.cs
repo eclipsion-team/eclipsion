@@ -245,7 +245,7 @@ public sealed partial class PersistentPoiProductionPanel : BoxContainer
             CapabilitySelector.Clear();
             for (var i = 0; i < state.Capabilities.Count; i++)
             {
-                CapabilitySelector.AddItem(state.Capabilities[i].Name, i);
+                CapabilitySelector.AddItem(TerritoryText.Capability(state.Capabilities[i].Id, state.Capabilities[i].Name), i);
             }
 
             _capabilities = state.Capabilities;
@@ -272,7 +272,7 @@ public sealed partial class PersistentPoiProductionPanel : BoxContainer
 
         CapabilityDescription.SetHint(option == null
             ? Loc.GetString("persistent-poi-production-ui-no-capability")
-            : option.Description);
+            : TerritoryText.CapabilityDescription(option.Id, option.Description));
 
         RetoolButton.Disabled = _locked || _pendingCapability == null || _pendingCapability == _currentCapability;
         RetoolButton.Text = _currentCapability == null
@@ -400,7 +400,7 @@ public sealed partial class PersistentPoiProductionPanel : BoxContainer
         {
             _updating = true;
 
-            _name.SetTextIfChanged(state.Name);
+            _name.SetTextIfChanged(TerritoryText.Entity(state.Prototype, state.Name));
             _status.SetTextIfChanged(Loc.GetString(state.Status.GetLocId(),
                 ("percent", (int) MathF.Round(state.Power * 100f))));
             _status.FontColorOverride = StatusColor(state.Status);
@@ -410,7 +410,7 @@ public sealed partial class PersistentPoiProductionPanel : BoxContainer
                 _recipes.Clear();
                 for (var i = 0; i < state.RecipeIds.Count; i++)
                 {
-                    _recipes.AddItem(state.RecipeNames[i], i);
+                    _recipes.AddItem(TerritoryText.Recipe(state.RecipeIds[i], state.RecipeNames[i]), i);
                 }
 
                 _recipeIds = new List<string>(state.RecipeIds);
@@ -424,9 +424,10 @@ public sealed partial class PersistentPoiProductionPanel : BoxContainer
             _recipes.Disabled = _locked || _recipeIds.Count <= 1 || heldBack;
             _recipes.ToolTip = heldBack ? Loc.GetString("persistent-poi-production-ui-remote-recipe-locked") : null;
 
-            _output.SetTextIfChanged(state.Output.Length == 0
+            var output = TerritoryText.Outputs(state.SelectedRecipe, state.Output);
+            _output.SetTextIfChanged(output.Length == 0
                 ? string.Empty
-                : Loc.GetString("persistent-poi-production-ui-output", ("output", state.Output)));
+                : Loc.GetString("persistent-poi-production-ui-output", ("output", output)));
 
             _progress.Value = state.Progress;
             _progressFill.BackgroundColor = state.Status switch

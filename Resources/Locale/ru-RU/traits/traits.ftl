@@ -1,5 +1,7 @@
 trait-name-Blindness = Слепота
-trait-description-Blindness = Вы слепы и не можете видеть дальше пары метров.
+trait-description-Blindness =
+    Вы юридически слепы и не видите ясно дальше нескольких метров перед собой.[color=red]
+    Это нельзя вылечить никаким способом.[/color]
 trait-examined-Blindness = [color=lightblue]{ CAPITALIZE(POSS-ADJ($target)) } глаза стеклянные и расфокусированные. Не похоже, что { SUBJECT($target) } видит вас четко, если вообще видит.[/color]
 trait-name-Narcolepsy = Нарколепсия
 trait-description-Narcolepsy = Вы можете заснуть в случайный момент времени.
@@ -11,9 +13,15 @@ trait-description-SelfAware =
     Вы можете точно оценить тяжесть своих ран и ожогов, как анализатор здоровья,
     и понять, есть ли у вас отравление токсинами или удушье.
 trait-name-LightweightDrunk = Легко пьянеющий
-trait-description-LightweightDrunk = Алкоголь сильнее действует на вас.
+trait-description-LightweightDrunk =
+    Ваше тело заметно сильнее поддаётся алкогольному опьянению.
+    Поэтому алкоголь сильнее влияет на ваше мышление.
+    Примечание: это касается только [color=blue]визуальных эффектов[/color] опьянения и не влияет на порог алкогольного отравления.
 trait-name-HeavyweightDrunk = Толерантность К Алкоголю
-trait-description-HeavyweightDrunk = Алкоголь боится вас.
+trait-description-HeavyweightDrunk =
+    Ваше тело выработало исключительно высокую устойчивость к алкоголю, так что даже напитки вас побаиваются.
+    Поэтому алкоголь гораздо слабее влияет на ваше мышление.
+    Примечание: это касается только [color=blue]визуальных эффектов[/color] опьянения и не влияет на порог алкогольного отравления.
 trait-name-LiquorLifeline = Жизненная Энергия Алкоголя
 trait-description-LiquorLifeline =
     Забудьте про доктора — просто загляните в бар за «этаноловым рецептом»!

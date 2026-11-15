@@ -1,0 +1,9 @@
+ent-SalvageSpawnerEquipment = Kurtarma Ekipmanı Oluşturucu
+ent-SalvageSpawnerEquipmentValuable = Kurtarma Ekipmanı Oluşturucu
+ent-SalvageSpawnerMobMiningAsteroid = Maden Asteroidi Yaratık Oluşturucu
+ent-SalvageSpawnerScrapCommon = Kurtarma Hurdası Oluşturucu
+ent-SalvageSpawnerScrapCommon75 = Kurtarma Hurdası Oluşturucu
+ent-SalvageSpawnerScrapValuable = Kurtarma Hurdası Oluşturucu
+ent-SalvageSpawnerScrapValuable75 = Kurtarma Hurdası Oluşturucu
+ent-SalvageSpawnerTreasure = Kurtarma Hazinesi Oluşturucu
+ent-SalvageSpawnerTreasureValuable = Kurtarma Hazinesi Oluşturucu

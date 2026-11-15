@@ -1,0 +1,16 @@
+proto-construction-smokeableBlunt-description = Kurutulmuş tütün yaprağına sarılmış bir rulo kurutulmuş bitki.
+proto-construction-smokeableBlunt-name = blunt
+proto-construction-smokeableBluntRainbow-description = Kurutulmuş tütün yaprağına sarılmış bir rulo kurutulmuş bitki.
+proto-construction-smokeableBluntRainbow-name = gökkuşağı blunt
+proto-construction-smokeableCigarette-description = Bir rulo tütün ve nikotin.
+proto-construction-smokeableCigarette-name = sigara
+proto-construction-smokeableGroundCannabis-description = Öğütülmüş kenevir, seni bir yolculuğa çıkarmaya hazır.
+proto-construction-smokeableGroundCannabis-name = öğütülmüş kenevir
+proto-construction-smokeableGroundCannabisRainbow-description = Öğütülmüş gökkuşağı kenevir, seni bir yolculuğa çıkarmaya hazır.
+proto-construction-smokeableGroundCannabisRainbow-name = öğütülmüş gökkuşağı kenevir
+proto-construction-smokeableGroundTobacco-description = Öğütülmüş tütün, elle sarılan sigaralar için birebir.
+proto-construction-smokeableGroundTobacco-name = öğütülmüş tütün
+proto-construction-smokeableJoint-description = İnce kâğıda sarılmış bir rulo kurutulmuş bitki.
+proto-construction-smokeableJoint-name = joint
+proto-construction-smokeableJointRainbow-description = İnce kâğıda sarılmış bir rulo kurutulmuş bitki.
+proto-construction-smokeableJointRainbow-name = gökkuşağı sarma

@@ -1,0 +1,12 @@
+ent-Bed = yatak
+    .desc = Uzanmak, uyumak ya da bağlanmak için kullanılır. Burada dinlenmek son derece yavaş iyileşme sağlar.
+ent-DogBed = köpek yatağı
+    .desc = Rahat görünümlü bir köpek yatağı. Yerçekimi kapanırsa diye evcil hayvanını bağlayabilirsin bile.
+ent-Mattress = şilte
+    .desc = Yerde yatmaktan iyidir herhâlde.
+ent-MedicalBed = hastane yatağı
+    .desc = Hastaların iyileşmesi için bir hastane yatağı. Burada dinlenmek oldukça yavaş iyileşme sağlar.
+ent-PsychBed = psikolog yatağı
+    .desc = Hastaların psikolojik bakımı için döşemeli bir yatak.
+ent-WebBed = ağ yatak
+    .desc = Ağa takıldın.

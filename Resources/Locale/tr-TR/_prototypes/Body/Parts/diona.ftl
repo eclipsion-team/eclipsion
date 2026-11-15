@@ -1,0 +1,10 @@
+ent-HeadDiona = diona kafası
+ent-LeftArmDiona = sol diona kolu
+ent-LeftFootDiona = sol diona ayağı
+ent-LeftHandDiona = sol diona eli
+ent-LeftLegDiona = sol diona bacağı
+ent-RightArmDiona = sağ diona kolu
+ent-RightFootDiona = sağ diona ayağı
+ent-RightHandDiona = sağ diona eli
+ent-RightLegDiona = sağ diona bacağı
+ent-TorsoDiona = diona gövdesi

@@ -1,0 +1,9 @@
+docking-component-dock = Kenetlen
+docking-component-undock = Ayrıl
+cmd-dock-desc = 2 hava kilidini birbirine kenetlemeye çalışır. Geçerli olup olmadığını kontrol etmez.
+cmd-dock-help = dock <hava kilidi entityuid1> <hava kilidi entityuid2>
+cmd-dock-args = Geçersiz argüman sayısı
+cmd-dock-invalid = Geçersiz EntityUid {$entity}
+cmd-dock-found = {$airlock} üzerinde kenetlenme bileşeni bulunamadı
+cmd-dock-success = Başarıyla kenetlenildi
+cmd-dock-fail = Kenetlenilemedi

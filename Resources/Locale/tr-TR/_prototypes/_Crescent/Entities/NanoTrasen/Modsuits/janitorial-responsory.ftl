@@ -1,0 +1,12 @@
+ent-ClothingModsuitBootsResponsoryJanitorial = Hademe Müdahale mod giysisi botları
+    .desc = Hademe Müdahale mod giysisi için son teknoloji bir çift manyetik bot. Giysiye güç verildiği sürece takanı yavaşlatmazlar.
+ent-ClothingModsuitChestplateResponsoryJanitorial = Hademe Müdahale mod giysisi göğüslüğü
+    .desc = NanoTrasen tarafından Hademe Müdahale Mod giysisi için tasarlanmış son teknoloji bir göğüslük. Ekipman yükünü azaltmak için güçlü servolar içerir.
+ent-ClothingModsuitGauntletsResponsoryJanitorial = Hademe Müdahale mod giysisi zırh eldivenleri
+    .desc = Hademe Müdahale mod giysisi için yapılmış bir çift zırh eldiveni.
+ent-ClothingModsuitHelmetResponsoryJanitorial = Hademe Müdahale mod giysisi kaskı
+    .desc = NanoTrasen tarafından Hademe Müdahale mod giysisi için tasarlanmış son teknoloji bir kask. Dahili HUD içerir.
+ent-ClothingModsuitResponsoryJanitorial = Hademe Müdahale mod giysisi kontrolü
+    .desc = Bir Hademe Müdahale mod giysisinin ana kontrolcüsü.
+ent-SuitStorageResponsoryJanitorial = giysi saklama ünitesi
+    .desc = Uzay giysilerini saklamak için yapılmış süslü, yüksek teknolojili bir saklama ünitesi.

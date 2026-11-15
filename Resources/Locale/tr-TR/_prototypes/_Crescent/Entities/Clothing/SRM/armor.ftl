@@ -1,0 +1,14 @@
+ent-ClothingOuterArmorHunterDuster = avcının güçlendirilmiş pardösüsü
+    .desc = Kalkık yakalı, kevlar dokumalı dayanıklı iplikten bir palto. Dehşet verici.
+ent-ClothingOuterArmorHunterDusterMontagne = avcı montagne'ın güçlendirilmiş pardösüsü
+    .desc = Güçlendirilmiş kevlar astarla dokunmuş, kruvaze süslü bir palto.
+ent-ClothingOuterArmorHunterDusterOverseer = gözetmenin kruvaze paltosu
+    .desc = Bir zamanlar efsanevi bir Avcıbaşına ait olduğu söylenen süslü, antika bir palto.
+ent-ClothingOuterArmorHunterTender = bakıcının tam vücut biyolojik giysisi
+    .desc = Kemik süslerle donatılmış güçlendirilmiş kauçuk bir biyolojik giysi. Avın Bakıcıları için yapılmış.
+ent-ClothingOuterArmorHunterVest = avcının balistik yeleği
+    .desc = Av sırasında giyilecek kevlar kaplı dayanıklı iplik bir yelek.
+ent-ClothingOuterHardsuitHunter = kurtarılmış av zırhlı giysisi
+    .desc = Kurtarılmış İmparatorluk parçalarından toplanmış gibi görünen modüler bir zırhlı giysi. Avdaki yırtıcılar için.
+ent-ClothingOuterHardsuitHunterElite = avcı zırhlı giysisi
+    .desc = Bir nano dökümhaneden taze basılmış kusursuz, savaşa hazır bir zırhlı giysi. Hâlâ Romaine Hanesi renklerini taşıyor.

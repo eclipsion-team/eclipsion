@@ -1,0 +1,25 @@
+<Document>
+  # Araknidler
+
+  <Box>
+    <GuideEntityEmbed Entity="MobArachnid" Caption=""/>
+  </Box>
+
+  Envanterlerinde iki ek Cep yuvası vardır. Çiğ eti hiçbir kötü etki olmadan yiyebilirler, ama çikolata ve soğan gibi bazı yiyecekler onları zehirler.
+  %50 daha hızlı boğulurlar ve Mavi Kanları bakıra dayandığı için Demir'den metabolize edilemez.
+
+  Silahsız saldırıları Darbe yerine Delici hasar verir.
+
+  ## İpekçilik
+
+  <Box>
+    <GuideEntityEmbed Entity="MaterialWebSilk" Caption=""/>
+    <GuideEntityEmbed Entity="ClothingUniformJumpskirtWeb" Caption=""/>
+    <GuideEntityEmbed Entity="WebShield" Caption=""/>
+    <GuideEntityEmbed Entity="WallWeb" Caption=""/>
+  </Box>
+
+  Araknidler daha çok acıkma pahasına Ağ İpeği üretebilir. Ağ ipeği demetlerini kıyafetlerden kalkanlara, hatta koca duvarlara kadar çeşitli eşyalara (yalnızca) onlar dönüştürebilir.
+
+
+</Document>

@@ -1,0 +1,13 @@
+ent-SpawnMechClarke = Clarke Oluşturucu
+ent-SpawnMechDurand = Durand Oluşturucu
+ent-SpawnMechGygax = Gygax Oluşturucu
+ent-SpawnMechGygaxSyndie = Kara Gygax Oluşturucu
+ent-SpawnMechGygaxSyndieFilled = Kara Gygax Oluşturucu
+ent-SpawnMechHonkerFilled = H.O.N.K. Oluşturucu
+ent-SpawnMechMarauder = Marauder Oluşturucu
+ent-SpawnMechMarauderFilled = Marauder Oluşturucu
+ent-SpawnMechMaulerSyndie = Mauler Oluşturucu
+ent-SpawnMechMaulerSyndieFilled = Mauler Oluşturucu
+ent-SpawnMechRipley2 = Ripley APLU MK-II Oluşturucu
+ent-SpawnMechSeraph = Seraph Oluşturucu
+ent-SpawnMechSeraphFilled = Seraph Oluşturucu

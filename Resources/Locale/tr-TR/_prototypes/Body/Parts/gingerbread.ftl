@@ -1,0 +1,10 @@
+ent-HeadGingerbread = zencefilli kurabiye kafası
+ent-LeftArmGingerbread = sol zencefilli kurabiye kolu
+ent-LeftFootGingerbread = sol zencefilli kurabiye ayağı
+ent-LeftHandGingerbread = sol zencefilli kurabiye eli
+ent-LeftLegGingerbread = sol zencefilli kurabiye bacağı
+ent-RightArmGingerbread = sağ zencefilli kurabiye kolu
+ent-RightFootGingerbread = sağ zencefilli kurabiye ayağı
+ent-RightHandGingerbread = sağ zencefilli kurabiye eli
+ent-RightLegGingerbread = sağ zencefilli kurabiye bacağı
+ent-TorsoGingerbread = zencefilli kurabiye gövdesi

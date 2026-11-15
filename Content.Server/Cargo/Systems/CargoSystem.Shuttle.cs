@@ -406,7 +406,7 @@ public sealed partial class CargoSystem
             ]
         };
 
-        _metaSystem.SetEntityName(mapUid, $"Automated Trade Station {_random.Next(1000):000}");
+        _metaSystem.SetEntityName(mapUid, Loc.GetString("hrtr-trade-station-name", ("number", $"{_random.Next(1000):000}")));
         _console.RefreshShuttleConsoles();
     }
 }

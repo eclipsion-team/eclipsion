@@ -1,0 +1,16 @@
+ent-ClothingNeckTieBow = boyun fiyonku
+    .desc = Boynu süslemek için bir fiyonk.
+ent-ClothingNeckTieBowTie = papyon
+    .desc = Bir papyon. Şık!
+ent-ClothingNeckTieColor = kravat
+    .desc = Neoipek klipsli bir kravat.
+ent-ClothingNeckTieDet = dedektifin kravatı
+    .desc = Gevşekçe bağlanmış bir kravat; fazla çalışan dedektif için mükemmel aksesuar.
+ent-ClothingNeckTieRed = kırmızı kravat
+    .desc = Neoipek klipsli kırmızı bir kravat.
+ent-ClothingNeckTieRibbon = boyun kurdelesi
+    .desc = Boynu süslemek için bir kurdele.
+ent-ClothingNeckTieSci = bilim insanının kravatı
+    .desc = Neden hepimiz bu saçma kravatları takmak zorundayız?
+ent-ClothingNeckTieShort = kısa kravat
+    .desc = Yelekler için mükemmel kısa bir kravat.

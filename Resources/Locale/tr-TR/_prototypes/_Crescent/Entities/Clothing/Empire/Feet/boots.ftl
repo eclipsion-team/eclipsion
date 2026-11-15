@@ -1,0 +1,12 @@
+ent-ClothingShoesBootsImperialClogs = doktor terlikleri
+    .desc = İmparatorluk doktorlarının giymesi için yapılmış bir çift tıbbi terlik.
+ent-ClothingShoesBootsImperialGovernorBoots = lord amiralin deri botları
+    .desc = Damgalı altın tokalarla süslenmiş, ağır deriden uzun çizmeler.
+ent-ClothingShoesBootsImperialJackboots = ağır asker botu
+    .desc = İmparatorluk renkleriyle süslenmiş, ağır deriden uzun çizmeler.
+ent-ClothingShoesBootsImperialLaceup = bağcıklı deri ayakkabı
+    .desc = Hem resmi hem gündelik giyim için bir çift sade bağcıklı ayakkabı.
+ent-ClothingShoesBootsImperialLongboots = uzun deri çizme
+    .desc = İmparatorluk renkleriyle süslenmiş, ağır deriden diz boyu çizmeler.
+ent-ClothingShoesBootsMagDSM = imparatorluk muharebe manyetik botu
+    .desc = Kullanıcının araca güvenle bağlı kalmasını sağlamak için genellikle araç dışı faaliyetlerde kullanılan muharebe manyetik botları.

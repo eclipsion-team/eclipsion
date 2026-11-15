@@ -1,0 +1,12 @@
+ent-ClothingHeadHatHunter = avcının üç köşeli şapkası
+    .desc = Yeni nesil bir Avcı şapkası. Ava bağlılığı simgeler.
+ent-ClothingHeadHatHunterOverseer = gözetmenin maskesi
+    .desc = Antika bir Avcı şapkası ve taze otlarla doldurulmuş çalıntı bir maske.
+ent-ClothingHeadHatHunterTender = bakıcının başlığı
+    .desc = Yeni nesil bir Bakıcı-avcı şapkası. Ava bağlılığı simgeler.
+ent-ClothingHeadHelmetHardsuitHunter = avcının zırhlı giysi kaskı
+    .desc = Kırılgan kafatasın için uzaya dayanıklı koruma.
+ent-ClothingHeadHelmetHardsuitHunterElite = avcı zırhlı giysi kaskı
+    .desc = Kırılgan kafatasın için uzaya dayanıklı koruma.
+ent-ClothingHeadHelmetHunterBasic = avcının çelik kaskı
+    .desc = Bir Avcı için yapılmış, dövülmüş çelikten süslü bir kask. Tehditkâr vizör taşıyıcının yüzünü gizler.

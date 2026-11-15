@@ -1,0 +1,12 @@
+ent-WeaponRackMeleeMercenary = yakın dövüş silahı rafı
+    .desc = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+ent-WeaponRackMeleeWallmountedMercenary = yakın dövüş silahı rafı
+    .desc = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+ent-WeaponRackMercenary = silah rafı
+    .desc = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+ent-WeaponRackPistolBaseMercenary = tabanca rafı
+    .desc = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+ent-WeaponRackPistolWallmountedMercenary = tabanca rafı
+    .desc = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.
+ent-WeaponRackWallmountedMercenary = silah rafı
+    .desc = Hızlandırılmış pasifleştirme önlemleri için bir saklama ünitesi.

@@ -1,0 +1,30 @@
+<Document>
+[head=2][color=#e8b04b]Gemi Alım Satımı[/color][/head]
+
+Tersane konsolları hizbin onayladığı gemileri satar ve sahipliği bir [bold]Mekik Sahiplik Çipi'ne (SOC)[/bold] kaydeder. Yeni oyuncular bir gemi satın almadan önce mevcut bir geminin mürettebatında çalışmalıdır.
+
+[head=3][color=#e8b04b]Gemi satın almak[/color][/head]
+
+<Box>
+<GuideEntityEmbed Entity="ComputerShipyardCrescent"/>
+<GuideEntityEmbed Entity="ShuttleOwnershipChip"/>
+</Box>
+
+1. Kullanılabilir bir tersane konsolunu etkinleştir ve geminin fiyatını, rolünü ve kısıtlamalarını incele.
+2. İznin ve yeterli fonun olduğunu teyit et. Hizip konsolları hizip hazinesinden çeker ve vardiya başına talep edebileceğin gemi sayısını sınırlar.
+3. Gemiyi seç ve satın almayı onayla. Konsol, geminin tapusunu içeren bir SOC basar.
+[color=#6ab7d6]Pahalı bir gemi, terminalin tek başına onaylayamayacağı kadar büyük olabilir. Konsol bu durumda satış yapmak yerine hazineye bir onay talebi gönderir ve yetkili birinin onu onaylamasını beklersin.[/color]
+4. SOC'yi güvende tut. Konsol, yeni geminin başarıyla kenetlenip kenetlenmediğini ya da yakına mı geldiğini, gerektiğinde yönüyle birlikte bildirir.
+5. Kalkıştan önce dümeni, güç kontrollerini, acil durum ekipmanını, hava kaynağını ve istasyonunla iletişim kurmanın bir yolunu bul.
+
+[head=3][color=#e8b04b]Gemi satmak[/color][/head]
+
+1. Gemiyi uyumlu bir tersaneye geri getir ve güvenle kenetle.
+2. [bold]Herkesi gemiden indir[/bold]. Evcil hayvanlar ve kaçak yolcular dahil, gemide canlı bir şey olduğu sürece konsol satışı reddeder.
+3. Geminin SOC'sini tersane konsoluna tak ve değerlemeyi incele.
+4. Satışı ancak saklamak istediğin kişisel ya da hizip eşyalarını çıkardıktan sonra onayla.
+
+[color=#d9776c]Tamamlanan bir satış gemiyi kaldırır. Onayı geri alınamaz say ve bir gemiyi asla mürettebatı içindeyken satma.[/color]
+
+Para kazanmak ve uzun bir vardiyadan güvenle ayrılmak için [textlink="Sınır İşleri ve Kriyo Uyku" link="UnionFrontier"] sayfasına bak.
+</Document>

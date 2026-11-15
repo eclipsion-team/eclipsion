@@ -1,0 +1,12 @@
+bark-penguin-1 = Vark vark
+bark-penguin-2 = Balık!
+bark-penguin-3 = Soğuk mu?
+bark-penguin-4 = Paytak paytak
+bark-penguin-5 = Balık ver
+bark-penguin-6 = Vark!
+bark-penguin-7 = Suyu özledim
+bark-penguin-8 = Balık nerede?
+bark-penguin-9 = Uçamıyorum
+bark-penguin-10 = Vank vank vank
+bark-penguin-11 = Vank vank vank vank vank vank vank
+bark-penguin-count = 11

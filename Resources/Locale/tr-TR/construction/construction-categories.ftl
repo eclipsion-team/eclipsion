@@ -1,0 +1,12 @@
+construction-category-all = Tümü
+construction-category-furniture = Mobilya
+construction-category-storage = Depolama
+construction-category-tools = Aletler
+construction-category-materials = Malzemeler
+construction-category-structures = Yapılar
+construction-category-machines = Makineler
+construction-category-weapons = Silahlar
+construction-category-tiles = Karolar
+construction-category-utilities = Hizmet
+construction-category-misc = Çeşitli
+construction-category-clothing = Kıyafet

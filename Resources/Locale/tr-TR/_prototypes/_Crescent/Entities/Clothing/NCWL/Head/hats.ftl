@@ -1,0 +1,16 @@
+ent-ClothingHeadHatMVDHat = mvd subayının siperli şapkası
+    .desc = Bir proleteri ağlatacak parlaklıkta kırmızı siperli bir şapka.
+ent-ClothingHeadHatNCWLBeret = evmuhafızı subay beresi
+    .desc = NCWL renklerinde bir subay beresi. Önünde altın komünar amblemi var.
+ent-ClothingHeadHatNCWLBeretAdmiral = yöneticinin siperli şapkası
+    .desc = Üst rütbeli NCWL renklerinde bir subay şapkası. Önünde altın komünar amblemi var.
+ent-ClothingHeadHatNCWLBeretMedi = direktörün beresi
+    .desc = NCWL renklerinde bir subay beresi. Önünde altın komünar amblemi var.
+ent-ClothingHeadHatNCWLCapsoft = evmuhafızı şapkası
+    .desc = Komünar renklerinde bir devriye şapkası.
+ent-ClothingHeadHatNCWLCapsoftMedical = evmuhafızı muharebe sıhhiyecisi şapkası
+    .desc = Steril renklerde bir muharebe sıhhiyecisi devriye şapkası.
+ent-ClothingHeadHatNCWLKommissarHat = komiserin siperli şapkası
+    .desc = Komiserin çok sevdiği şapkası. Onsuz hiçbir yere gitmez.
+ent-ClothingHeadHatNCWLTanker = uçuş teknisyeninin şapkası
+    .desc = Avcı pilotları ve hangar teknisyenlerinin sıklıkla tercih ettiği bir komünar şapkası.

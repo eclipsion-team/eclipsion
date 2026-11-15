@@ -1,0 +1,12 @@
+marking-MakeupLips-lips = Dudaklar
+marking-MakeupLips = Dudaklar
+marking-MakeupBlush-blush = Allık
+marking-MakeupBlush = Allık
+marking-MakeupNailPolishLeft-nail_polish_l = Sol Oje
+marking-MakeupNailPolishLeft = Sol Oje
+marking-MakeupNailPolishRight-nail_polish_r = Sağ Oje
+marking-MakeupNailPolishRight = Sağ Oje
+marking-MakeupMothBlush-moth_blush = Güve Allığı
+marking-MakeupMothBlush = Güve Allığı
+marking-MakeupMothLips-moth_lips = Güve Rujı
+marking-MakeupMothLips = Güve Rujı

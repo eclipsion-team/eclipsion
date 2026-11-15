@@ -1,0 +1,12 @@
+ent-ClothingModsuitBootsResponsoryLeader = Lider Müdahale mod giysisi botları
+    .desc = Lider Müdahale mod giysisi için son teknoloji bir çift manyetik bot. Giysiye güç verildiği sürece takanı yavaşlatmazlar.
+ent-ClothingModsuitChestplateResponsoryLeader = Lider Müdahale mod giysisi göğüslüğü
+    .desc = NanoTrasen tarafından Lider Müdahale Mod giysisi için tasarlanmış son teknoloji bir göğüslük. Ekipman yükünü azaltmak için güçlü servolar içerir.
+ent-ClothingModsuitGauntletsResponsoryLeader = Lider Müdahale mod giysisi zırh eldivenleri
+    .desc = Lider Müdahale mod giysisi için yapılmış bir çift zırh eldiveni.
+ent-ClothingModsuitHelmetResponsoryLeader = Lider Müdahale mod giysisi kaskı
+    .desc = NanoTrasen tarafından Lider Müdahale mod giysisi için tasarlanmış son teknoloji bir kask. Dahili HUD içerir.
+ent-ClothingModsuitResponsoryLeader = Lider Müdahale mod giysisi kontrolü
+    .desc = Bir Lider Müdahale mod giysisinin ana kontrolcüsü.
+ent-SuitStorageResponsoryLeader = giysi saklama ünitesi
+    .desc = Uzay giysilerini saklamak için yapılmış süslü, yüksek teknolojili bir saklama ünitesi.

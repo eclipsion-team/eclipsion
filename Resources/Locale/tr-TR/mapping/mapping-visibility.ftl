@@ -1,0 +1,13 @@
+mapping-visibility-window-title = Görünürlük
+mapping-visibility-light = Işık
+mapping-visibility-fov = Görüş Alanı
+mapping-visibility-shadows = Gölgeler
+mapping-visibility-entities = Varlıklar
+mapping-visibility-markers = İşaretleyiciler
+mapping-visibility-walls = Duvarlar
+mapping-visibility-airlocks = Hava Kilitleri
+mapping-visibility-decals = Çıkartmalar
+mapping-visibility-subfloor = Zemin Altı
+mapping-visibility-cables = Kablolar
+mapping-visibility-disposal = Atık
+mapping-visibility-atmos = Atmos

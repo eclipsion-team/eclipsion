@@ -1,0 +1,9 @@
+comp-gas-thermomachine-ui-title-freezer = Dondurucu
+comp-gas-thermomachine-ui-title-heater = Isıtıcı
+comp-gas-thermomachine-ui-temperature = Sıcaklık (K):
+comp-gas-thermomachine-ui-toggle =  Aç/Kapat
+comp-gas-thermomachine-ui-status-disabled = Kapalı
+comp-gas-thermomachine-ui-status-enabled = Açık
+gas-thermo-component-upgrade-heating = maksimum sıcaklık
+gas-thermo-component-upgrade-cooling = minimum sıcaklık
+gas-thermo-component-upgrade-heat-capacity = ısı kapasitesi

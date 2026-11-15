@@ -1,0 +1,12 @@
+ent-CMVendorBundleCorpSecApparel = Kurumsal güvenlik teçhizatı
+    .desc = Temel Shinohara kurumsal güvenlik ekipmanı. Jetpack, manyetik bot ve daha fazlasını içerir.
+ent-CMVendorBundleGSCApparel = Serbest paralı asker teçhizatı
+    .desc = Temel Gorlex serbest paralı asker ekipmanı. Jetpack, manyetik bot ve daha fazlasını içerir.
+ent-CMVendorBundleIPMApparel = Interdyne operatör teçhizatı
+    .desc = Temel Interdyne operatör ekipmanı. Jetpack, manyetik bot ve daha fazlasını içerir.
+ent-CMVendorBundleRiflemanApparelCMM = Minutemen temel teçhizatı
+    .desc = Temel Minutemen ekipmanı. Jetpack, manyetik bot ve daha fazlasını içerir.
+ent-CMVendorBundleRiflemanApparelDSM = DSM temel teçhizatı
+    .desc = Temel DSM ekipmanı. Jetpack, manyetik bot ve daha fazlasını içerir.
+ent-CMVendorBundleRiflemanApparelNCWL = NCWL temel teçhizatı
+    .desc = Temel NCWL ekipmanı. Jetpack, manyetik bot ve daha fazlasını içerir.

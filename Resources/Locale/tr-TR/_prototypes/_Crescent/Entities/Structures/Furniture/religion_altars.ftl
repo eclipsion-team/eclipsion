@@ -1,0 +1,16 @@
+ent-AltarCommonHands = Ortak Eller anıtı
+    .desc = Bir sendika salonundan bir işçi anıt masası. Hiçbir taht, hiçbir aziz, hiçbir sahip dünyayı tek başına inşa etmedi.
+ent-AltarFourSaints = Dört Büyük Aziz sunağı
+    .desc = Serraine, Romaine, Remiel ve Guies'e adanmış ortodoks bir İmparatorluk sunağı. Medeniyet düzenli erdemlerle hayatta kalır.
+ent-AltarGoldenLedger = Altın Defter sunağı
+    .desc = Ruh Maddelerinin mühürlendiği bir Shinohara sözleşme sunağı. Her şeyin bir bedeli vardır. Sonsuzluk sadece en uzun sözleşmedir.
+ent-AltarInfernalExchange = Cehennemi Takas sunağı
+    .desc = Simsarların ruh bahislerine tanıklık ettiği bir Özgür Bölük pazarlık sunağı. Hiçbir efendi pazarın sahibi değildir - Cehennemde bile.
+ent-AltarLastWatch = Son Nöbet anıtı
+    .desc = Gliessli kanun adamlarının Analliesse onuruna tuttuğu bir anıt sunak. Analliesse düşmedi. Nöbetini tamamladı.
+ent-AltarReturningTide = Dönen Gelgit tapınağı
+    .desc = Uzaycılar ve maden arayıcıları için bir liman kenarı Gelgit Okuyucu tapınağı. Gerçeklik hiçbir şeyi unutmaz. Sadece dalgalar hâlinde hatırlar.
+ent-AltarUnbrokenPattern = Bozulmamış Desen sunağı
+    .desc = Bir Aziz'in Milisleri av tapınağı. Bütün olan, onu bozacak olanı avlamalıdır.
+ent-AltarVeiledMother = Peçeli Ana sunağı
+    .desc = Taypani-Atyria Paktı'nın bir Ahit tapınağı. Tek aile, tek Ana, peçenin ötesine tek yol.

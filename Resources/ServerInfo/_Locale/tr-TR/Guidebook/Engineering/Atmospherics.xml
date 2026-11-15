@@ -1,0 +1,67 @@
+<Document>
+  # Atmosfer
+
+  Atmosfer düzenekleri uzun vadeli rahatın için bir zorunluluktur, ama genellikle yetersiz belgelenmiştir ve bu yüzden kurmaları biraz zordur. Aşağıda temeller anlatılmaya çalışılmıştır.
+
+  ## Standart Karışım
+  Saf O2 ya da saf N2 solumak genellikle mürettebatının sağlığı için kötüdür; bunun yerine [color=#a4885c]101.24kPa'da %78 N2 ve %22 O2[/color] karışımını hedeflemen önerilir. Hainler dağıtım hattını sabote ederse aşırı basınç riskini fazla artırmadan odaların daha hızlı yeniden basınçlandırılması için gaz karıştırıcı düzeneğinin en az 300kPA çıkış verecek şekilde ayarlanması önerilir.
+  <Box>
+    <GuideEntityEmbed Entity="OxygenCanister"/>
+    <GuideEntityEmbed Entity="NitrogenCanister"/>
+    <GuideEntityEmbed Entity="AirCanister"/>
+  </Box>
+  Alışılmadık mürettebatın uzun vadeli rahatı için bu karışımın varyasyonları gerekebilir (örneğin oksijenle zehirlenen ve azot soluyan Vox'lar). Alışılmadık mürettebat için (eklenecek) onlara bir hava kilidi ya da atık bölümüyle yalıtılmış kendi kişisel alanlarını vermeye çalışman önerilir. Her iki yöntemin de sızdırdığını ve sızan gazları temizlemek için kilidin her iki tarafında da temizleyicilere ihtiyacın olacağını unutma.
+  <Box>
+    <GuideEntityEmbed Entity="NitrogenCanister"/>
+    <GuideEntityEmbed Entity="StorageCanister"/>
+  </Box>
+  ## Menfezler ve Temizleyiciler
+  Menfezler ve temizleyiciler, sırasıyla odaları dolduran ve temizleyen temel atmosfer cihazlarıdır. Varsayılan olarak odaları standart basınca (101.24kPa) kadar dolduracak ve odadaki O2/N2 dışındaki tüm gazları temizleyecek şekilde yapılandırılmıştır. Bir Hava Alarmına bağlanarak varsayılan ayarlarından farklı yapılandırılabilirler; bu da çeşitli gaz türlerine ya da basınç seviyelerine nasıl tepki vereceklerini ayarlamanı sağlar.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasVentPump"/>
+    <GuideEntityEmbed Entity="GasVentScrubber"/>
+  </Box>
+  Standart çalışma sırasında normal bir menfez dış ortamın uzay olduğunu algılarsa, faydalı gazların ziyan olmasını önlemek için asgari bir basınca ulaşılana kadar otomatik olarak çalışmayı durdurur. Bu, odayı bir gaz tüpüyle (oda büyükse muhtemelen birden fazla) yeniden doldurarak o asgari basınca kadar basınçlandırarak düzeltilebilir.
+
+  Temizleyicilerin bir odayı yeterince hızlı temizlemediği (ve "Sifon" işlevinin de yetişemediği) bir durumla karşılaşırsan, taşınabilir temizleyicileri etkilenen yere sürükleyip İngiliz anahtarıyla sabitleyerek kullan. Sıradan temizleyicilerden çok daha hızlı çalışırlar ve bir odayı oldukça çabuk temizleyebilirler. Büyük sızıntılar birden fazlasını kullanmanı gerektirebilir.
+  <Box>
+    <GuideEntityEmbed Entity="PortableScrubber"/>
+  </Box>
+  # Gaz karışımları ve Yakma odaları
+  Eldeki tüm işleri bitirirsen yeni kimyasal gazlar üreterek biraz ekstra para kazanabilirsin.
+
+  ##Trityum
+  Trityum, son derece yanıcı, radyoaktif ve oksijenle temas ettiğinde yanan şeffaf, yeşil bir gazdır; bu da onu [color=#a4885c]TEG[/color]'i çalıştırırken çok faydalı kılar.
+  Yakma Odasında %1 Plazma ile %96 ya da daha fazla Oksijen yakılarak yapılabilir (ideal oran %3 Plazma'ya %97 Oksijen'dir). Bu gazı temizleyicilerle çıkarabilirsin.
+
+  <Box>
+    <GuideEntityEmbed Entity="PlasmaCanister"/>
+    <GuideEntityEmbed Entity="OxygenCanister"/>
+    <GuideEntityEmbed Entity="GasVentScrubber"/>
+    <GuideEntityEmbed Entity="TritiumCanister"/>
+  </Box>
+
+  ##Frezon
+  Frezon, çok karmaşık ve çok tehlikeli, mavimsi yeşil bir gazdır. Frezon elde etmek için tepkimeyi başlatmak üzere Trityum, Oksijen ve Azotu 70K'lik bir odada karıştırmalı ve Trityumun oksijenle yanmasını önlemelisin.
+
+  <Box>
+    <GuideEntityEmbed Entity="TritiumCanister"/>
+    <GuideEntityEmbed Entity="AirCanister"/>
+    <GuideEntityEmbed Entity="GasVentScrubber"/>
+    <GuideEntityEmbed Entity="StorageCanister" Caption="Frezon Tüpü"/>
+  </Box>
+
+  Bir frezon sızıntısının istasyonu harap edebileceğini, kaşındıran kazaklar ve soğuk yanıklarla dolu kış cehennemine çevirebileceğini anlamak hayati önemdedir. Frezon çok soğuktur ve yalnızca birkaç mol dışarı kaçsa bile istasyonu donarak ölüme sürükleyebilir; bu yüzden tüplerini kilitlediğinden emin ol ya da Frezonunu doğrudan bir depo odasına taşı.
+
+  ## Başvuru Sayfası
+  - Standart atmosfer karışımı [color=#a4885c]101.24kPa'da %78 N2 ve %22 O2'dir.[/color]
+  - Gaz gerçek matematiğe uyar. Bir gaz hakkında bilmen gerekebilecek bilgileri çıkarmak için
+  <Box>
+    [color=cyan]PV = nRT[/color]
+  </Box>
+  <Box>
+    ([color=#a4885c]Basınç kPa * Hacim L = Mol * R * Sıcaklık K[/color])
+  </Box> denklemini kullanabilirsin. R yaklaşık olarak 8.31446'dır.
+
+</Document>

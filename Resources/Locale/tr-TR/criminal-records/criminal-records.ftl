@@ -1,0 +1,37 @@
+criminal-records-console-window-title = Sabıka Kayıtları Bilgisayarı
+criminal-records-console-records-list-title = Mürettebat
+criminal-records-console-select-record-info = Bir kayıt seç.
+criminal-records-console-no-records = Kayıt bulunamadı!
+criminal-records-console-no-record-found = Seçilen kişi için kayıt bulunamadı.
+criminal-records-console-status = Durum
+criminal-records-status-none = Yok
+criminal-records-status-wanted = Aranıyor
+criminal-records-status-detained = Gözaltında
+criminal-records-status-suspected = Şüpheli
+criminal-records-status-discharged = Tahliye Edildi
+criminal-records-status-paroled = Şartlı Tahliye
+criminal-records-console-wanted-reason = [color=gray]Aranma Gerekçesi[/color]
+criminal-records-console-suspected-reason = [color=gray]Şüphe Gerekçesi[/color]
+criminal-records-console-reason = Gerekçe
+criminal-records-console-reason-placeholder = Örneğin: {$placeholder}
+criminal-records-console-crime-history = Suç Geçmişi
+criminal-records-history-placeholder = Suçu buraya yaz
+criminal-records-no-history = Bu mürettebat üyesinin sicili tertemiz.
+criminal-records-add-history = Ekle
+criminal-records-delete-history = Sil
+criminal-records-permission-denied = İzin reddedildi
+criminal-records-console-wanted = {$name}, {$officer} tarafından şu gerekçeyle aranıyor: {$reason}.
+criminal-records-console-suspected = {$officer}, {$name} kişisini şu gerekçeyle şüpheli olarak işaretledi: {$reason}
+criminal-records-console-not-suspected = {$name} artık şüpheli değil.
+criminal-records-console-detained = {$name}, {$officer} tarafından gözaltına alındı.
+criminal-records-console-released = {$name}, {$officer} tarafından serbest bırakıldı.
+criminal-records-console-not-wanted = {$name} artık aranmıyor.
+criminal-records-console-paroled = {$name}, {$officer} tarafından şartlı tahliye edildi.
+criminal-records-console-not-parole = {$name} artık şartlı tahliyede değil.
+criminal-records-console-unknown-officer = <bilinmeyen memur>
+criminal-records-filter-placeholder = Metin gir ve "Enter"a bas
+criminal-records-name-filter = Ad
+criminal-records-prints-filter = Parmak izleri
+criminal-records-dna-filter = DNA
+criminal-records-console-auto-history = TUTUKLANDI: {$reason}
+criminal-records-console-unspecified-reason = <belirtilmemiş gerekçe>

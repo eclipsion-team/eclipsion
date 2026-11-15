@@ -1,0 +1,48 @@
+<Document>
+  # Adli Tıp
+
+  Elindeki kanıtları toplamana ve incelemene yardım edecek pek çok alet var
+
+  # Kayıt Yoklayıcı
+
+  PDA'na takılan bu küçük eklenti inanılmaz faydalıdır; kartuşu tak, PDA'n erişim gerektiren her şeyi (hava kilitleri gibi) tarama ve onları son zamanlarda kimin kullandığını görme yeteneği kazanır.
+
+  Normalde onu dedektif dolabının içinde bulabilirsin. PDA'na taktıktan sonra programlar sekmesine git, kayıt yoklayıcı uygulaması orada olmalı; uygulamayı kullanmak için uygulama açıkken PDA'nla erişim gerektiren herhangi bir şeyle etkileşime girmen yeterli, bilgiler anında uygulamada görünür.
+
+  Uygulamada gösterilen ada her zaman %100 güvenilmemesi gerektiği belirtilmeli, çünkü adı taradığımız şeyi kullanan kişinin kimlik kartından alır; örneğin biri bir hava kilidini kartsız açtıysa uygulama ad olarak "Bilinmiyor" gösterir.
+
+  <Box>
+    <GuideEntityEmbed Entity="LockerDetective"/>
+    <GuideEntityEmbed Entity="LogProbeCartridge"/>
+  </Box>
+
+  # DNA ve Parmak İzleri
+
+  ## Birinin DNA'sı nasıl alınır?
+
+  Herhangi birinin DNA'sını almak için [color=#a4885c]adli tarayıcıyı[/color] kullanarak kan birikintilerini, kusmukları, bardakları, şişeleri, kutuları ve diğer sıvı kaplarını tarayabilirsin.
+  <Box>
+    <GuideEntityEmbed Entity="ForensicScanner"/>
+  </Box>
+  Bu yüzden biriyle kavga etmeden önce dikkatli ol.
+
+  Aynı tarayıcı neredeyse her nesneye kimin dokunduğuna dair parmak izi bilgisi de alabilir. Olası fail eldiven kullanıyorsa, tarayıcın suç mahallinde hangi liflerin kaldığını basar.
+
+  ## DNA'yı aldım. Kime ait olduğunu nasıl anlarım?
+
+  Hiç kaçırmamak için taradığın nesnenin adli bilgilerini basabilirsin. Artık DNA içeren kâğıtla bir [color=#a4885c]İstasyon Kayıtları Bilgisayarı[/color] bulup DNA'sı eşleşen kişiyi arayabilirsin. Aynısı parmak izinin kime ait olduğunu bulmak için de geçerlidir.
+
+  ## Parmak İzi Almak
+  Birinin eldivenlerini çıkartıp parmaklarına bir adli ped uygulayarak olay yerinde parmak izlerini almak da mümkündür. Uşağın yapıp yapmadığını kontrol etmek için [color=#a4885c]İstasyon Kayıtları Bilgisayarı[/color]'na koşmana gerek yok!
+
+  <GuideEntityEmbed Entity="ForensicPad"/>
+
+  ## Lifler
+  Eldiven giyen insanlar istasyonda herhangi bir şeye dokunduğunda mutlaka geride bazı lifler bırakırlar. Bu işleri karmaşıklaştırır, ama gerçek bir dedektif için çözülemeyecek hiçbir şey yoktur.
+
+  [color=red]25[/color]'e kadar farklı türde lif olabilir. Bu seni davayı çözmekten alıkoyabilir mi?
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerStationRecords"/>
+  </Box>
+</Document>

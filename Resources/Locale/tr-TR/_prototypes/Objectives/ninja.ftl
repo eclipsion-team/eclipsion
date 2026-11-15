@@ -1,0 +1,10 @@
+ent-MassArrestObjective = Herkesi aranan yap
+    .desc = Eldivenlerini kullanarak bir sabıka kayıtları konsolunu hackle ve tüm istasyonu aranan yap!
+ent-NinjaSurviveObjective = Hayatta Kal
+    .desc = Ölürsen pek iyi bir ninja olmazsın, değil mi?
+ent-SpiderChargeObjective =
+    .desc = Bu bomba belirli bir konumda patlatılabilir. Bombanın başka hiçbir yerde çalışmayacağını unutma!
+ent-StealResearchObjective =
+    .desc = Eldivenlerin bir araştırma sunucusunu hackleyip değerli verilerini çalmak için kullanılabilir. Epistemik tembellik ettiyse işe koyulman gerekecek.
+ent-TerrorObjective = Bir tehdit çağır
+    .desc = İstasyona başka bir tehdit getirmek için eldivenlerini bir iletişim konsolunda kullan.

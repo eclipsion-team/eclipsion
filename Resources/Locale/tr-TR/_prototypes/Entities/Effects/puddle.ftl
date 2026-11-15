@@ -1,0 +1,17 @@
+ent-Footstep = ayak izi
+    .desc = Sıvı izi.
+ent-Puddle = birikinti
+    .desc = Bir sıvı birikintisi.
+ent-PuddleEgg = birikinti
+    .desc = Bir sıvı birikintisi.
+ent-PuddleFlour = birikinti
+    .desc = Bir sıvı birikintisi.
+ent-PuddleSmear = birikinti
+    .desc = Bir sıvı birikintisi.
+ent-PuddleSparkle = ışıltı
+ent-PuddleTomato = birikinti
+    .desc = Bir sıvı birikintisi.
+ent-PuddleVomit = birikinti
+    .desc = Bir sıvı birikintisi.
+ent-PuddleWatermelon = birikinti
+    .desc = Bir sıvı birikintisi.

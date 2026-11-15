@@ -1,0 +1,10 @@
+ks-instrument-window-close = X
+ks-instrument-tab-separator = //
+ks-instrument-tab-nav = NAV
+ks-instrument-tab-map = HARİTA
+ks-instrument-tab-dock = RIHTIM
+ks-instrument-tab-crew = MÜRETTEBAT
+ks-status-shield-up = KALKAN %{ $percent }
+ks-status-shield-down = KALKAN KAPALI { $time }sn
+ks-status-shield-none = KALKAN ---
+ks-status-alert-taking-fire = ! ATEŞ ALTINDA !

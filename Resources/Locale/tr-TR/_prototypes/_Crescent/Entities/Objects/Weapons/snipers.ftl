@@ -1,0 +1,10 @@
+ent-WeaponSniperAK60 = TFCF AK-60 15.2x169mm
+    .desc = Bir AK'nın lisanssız .60 sürümü. AK-74 kadar basit değil ama devasa bir 15.2x169mm darbe indirir.
+ent-WeaponSniperHristov = SHI PLCR-3M2 Hristov 15.2x169mm
+    .desc = Uzun menzilli dürbünle donatılmış, zar zor taşınabilen bir anti-materyal tüfek. Büyük 15.2×169mm mermiyi ateşler.
+ent-WeaponSniperImperator = IRM AVR-H Imperator 15.2x169mm
+    .desc = Bir İmparatorluk anti-materyal tüfeği. Büyük 15.2×169mm mermiyi ateşler.
+ent-WeaponSniperMolot = NCWL PTRD-94 Molot 15.2x169mm
+    .desc = Ucuz bir komünar anti-materyal tüfeği. Büyük 15.2×169mm mermiyi ateşler.
+ent-WeaponSniperSpear = PTA AC-8 Spear 15.2x169mm
+    .desc = Pang Tai Arms'ın, rakiplerinden önemli ölçüde daha hızlı ateş edebilen üst düzey bir anti-materyal tüfeği.

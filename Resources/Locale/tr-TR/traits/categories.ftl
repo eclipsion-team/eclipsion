@@ -1,0 +1,14 @@
+trait-category-Uncategorized = Kategorisiz
+trait-category-Auditory = İşitsel
+trait-category-Language = Dil
+trait-category-Mental = Zihinsel
+trait-category-Physical = Fiziksel
+trait-category-Psionics = Psionikler
+trait-category-TraitsPsionicsCasterTypes = Psi Kullanıcı Türü
+trait-category-TraitsPsionicsFeats = Marifetler
+trait-category-TraitsPsionicsPowers = Güçler
+trait-category-Speech = Konuşma
+trait-category-TraitsSpeechUncategorized = Kategorisiz
+trait-category-TraitsSpeechAccents = Aksanlar
+trait-category-TraitsSpeechLanguages = Diller
+trait-category-Visual = Görsel

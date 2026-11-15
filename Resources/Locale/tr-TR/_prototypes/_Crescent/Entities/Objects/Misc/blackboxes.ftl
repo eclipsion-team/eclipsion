@@ -1,0 +1,10 @@
+ent-BlackboxCiv = Sivil uçuş kaydedici
+    .desc = Bir geminin ve mürettebatının son anlarını içeren güçlendirilmiş bir kara kutu cihazı. Uzaycılar ona saygıdan başka bir şeyle dokunmayı uğursuzluk sayar.
+ent-BlackboxDSM = DSM uçuş kaydedici
+    .desc = Bir geminin ve mürettebatının son anlarını içeren güçlendirilmiş bir kara kutu cihazı. Uzaycılar ona saygıdan başka bir şeyle dokunmayı uğursuzluk sayar.
+ent-BlackboxNCWL = İşçi birliği uçuş kaydedici
+    .desc = Bir geminin ve mürettebatının son anlarını içeren güçlendirilmiş bir kara kutu cihazı. Uzaycılar ona saygıdan başka bir şeyle dokunmayı uğursuzluk sayar.
+ent-BlackboxNT = Nanotrasen uçuş kaydedici
+    .desc = NanoTrasen tesisleri, tekrarlama cepheleri, faz haritaları ve diğer enkazlar hakkında ipuçları içerme potansiyeli olan, insansız gemilerden ve terk edilmiş gemilerden gerçek uçuş kaydediciler her kurtarıcının hayalidir.
+ent-BlackboxSHI = Shinohara industries uçuş kaydedici
+    .desc = Bir geminin ve mürettebatının son anlarını içeren güçlendirilmiş bir kara kutu cihazı. Uzaycılar ona saygıdan başka bir şeyle dokunmayı uğursuzluk sayar.

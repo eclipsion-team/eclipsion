@@ -1,0 +1,14 @@
+ent-BoxPDACargo = lojistik PDA kutusu
+    .desc = Lojistik departmanı için yedek PDA mikrobilgisayarlarından oluşan bir kutu.
+ent-BoxPDAEngineering = mühendislik PDA kutusu
+    .desc = Mühendislik departmanı için yedek PDA mikrobilgisayarlarından oluşan bir kutu.
+ent-BoxPDAJustice = adalet PDA kutusu
+    .desc = Adalet departmanı için yedek PDA mikrobilgisayarlarından oluşan bir kutu.
+ent-BoxPDAMedical = tıbbi PDA kutusu
+    .desc = Tıp departmanı için yedek PDA mikrobilgisayarlarından oluşan bir kutu.
+ent-BoxPDAPrisoner = mahkûm PDA kutusu
+    .desc = Gardiyanın mahkûmlar için kullanacağı yedek PDA mikrobilgisayarlarından oluşan bir kutu.
+ent-BoxPDAScience = epistemik PDA kutusu
+    .desc = Epistemik departmanı için yedek PDA mikrobilgisayarlarından oluşan bir kutu.
+ent-BoxPDASecurity = güvenlik PDA kutusu
+    .desc = Güvenlik departmanı için yedek PDA mikrobilgisayarlarından oluşan bir kutu.

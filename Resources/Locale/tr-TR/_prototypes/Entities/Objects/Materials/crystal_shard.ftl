@@ -1,0 +1,14 @@
+ent-ShardCrystalBlue = mavi kristal parçası
+    .desc = Küçük bir kristal parçası.
+ent-ShardCrystalCyan = camgöbeği kristal parçası
+    .desc = Küçük bir kristal parçası.
+ent-ShardCrystalGreen = yeşil kristal parçası
+    .desc = Küçük bir kristal parçası.
+ent-ShardCrystalOrange = turuncu kristal parçası
+    .desc = Küçük bir kristal parçası.
+ent-ShardCrystalPink = pembe kristal parçası
+    .desc = Küçük bir kristal parçası.
+ent-ShardCrystalRandom = rastgele kristal parçası
+    .desc = Küçük bir kristal parçası.
+ent-ShardCrystalRed = kırmızı kristal parçası
+    .desc = Küçük bir kristal parçası.

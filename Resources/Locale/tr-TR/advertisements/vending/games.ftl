@@ -1,0 +1,14 @@
+advertisement-goodcleanfun-1 = Bir fantezi dünyasına kaç!
+advertisement-goodcleanfun-2 = Kumar bağımlılığını besle!
+advertisement-goodcleanfun-3 = Dostluklarını mahvet!
+advertisement-goodcleanfun-4 = İnisiyatif için zar at!
+advertisement-goodcleanfun-5 = Elfler ve cüceler!
+advertisement-goodcleanfun-6 = Paranoyak bilgisayarlar!
+advertisement-goodcleanfun-7 = Kesinlikle şeytani değil!
+advertisement-goodcleanfun-8 = Sonsuza dek eğlence!
+advertisement-goodcleanfun-9 = Sazanlar ve Mezarlar!
+advertisement-goodcleanfun-10 = Arkadaşlarınla oyna!
+thankyou-goodcleanfun-1 = İyi eğlenceler!
+thankyou-goodcleanfun-2 = Artık güçle oynuyorsun!
+thankyou-goodcleanfun-3 = Git oyununa başla!
+thankyou-goodcleanfun-4 = Karakter kâğıtlarını hazırlamaya başla!

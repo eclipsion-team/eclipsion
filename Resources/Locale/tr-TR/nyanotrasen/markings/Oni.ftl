@@ -1,0 +1,14 @@
+marking-OniHornSingleCurved = Tek Kıvrık
+marking-OniHornSingleCurved-single_curved = Tek Kıvrık
+marking-OniHornSingleLeftCurved = Tek Sol Kıvrık
+marking-OniHornSingleLeftCurved-single_left_curved = Tek Sol Kıvrık
+marking-OniHornSingleRightCurved = Tek Sağ Kıvrık
+marking-OniHornSingleRightCurved-single_right_curved = Tek Sağ Kıvrık
+marking-OniHornDoubleCurvedOutwards = Dışa Çift Kıvrık
+marking-OniHornDoubleCurvedOutwards-double_curved_outwards = Dışa Çift Kıvrık
+marking-OniHornDoubleCurved = Çift Kıvrık
+marking-OniHornDoubleCurved-double_curved = Çift Kıvrık
+marking-OniHornDoubleLeftBrokeCurved = Sol Kırık Çift Kıvrık
+marking-OniHornDoubleLeftBrokeCurved-double_left_broke_curved = Sol Kırık Çift Kıvrık
+marking-OniHornDoubleRightBrokeCurved = Sağ Kırık Çift Kıvrık
+marking-OniHornDoubleRightBrokeCurved-double_right_broke_curved = Sağ Kırık Çift Kıvrık

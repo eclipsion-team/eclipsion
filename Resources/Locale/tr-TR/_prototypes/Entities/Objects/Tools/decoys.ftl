@@ -1,0 +1,10 @@
+ent-BalloonAgent = ajan balonu
+    .desc = Yakından bakınca bu Sendika ajanı aslında bir balon.
+ent-BalloonCommander = komutan balonu
+    .desc = Yakından bakınca bu Sendika komutanı aslında bir balon.
+ent-BalloonElite = seçkin ajan balonu
+    .desc = Yakından bakınca bu Sendika seçkin ajanı aslında bir balon.
+ent-BalloonJuggernaut = juggernaut balonu
+    .desc = Yakından bakınca bu Sendika juggernautu aslında bir balon.
+ent-BalloonOperative = ajan balonu
+    .desc = Yakından bakınca bu Sendika ajanı aslında bir balon.

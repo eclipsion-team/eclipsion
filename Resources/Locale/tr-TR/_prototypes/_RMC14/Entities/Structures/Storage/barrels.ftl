@@ -1,0 +1,14 @@
+ent-RMCBarrelBase = varil
+    .desc = Bir saklama varili.
+ent-RMCBarrelBlue = mavi varil
+    .desc = Mavi bir saklama varili.
+ent-RMCBarrelGreen = yeşil varil
+    .desc = Yeşil bir saklama varili.
+ent-RMCBarrelPileYard = varil yığını
+    .desc = koca yığın enerjisi.
+ent-RMCBarrelRed = kırmızı varil
+    .desc = Kırmızı bir saklama varili.
+ent-RMCBarrelWhite = beyaz varil
+    .desc = Beyaz bir saklama varili.
+ent-RMCBarrelYellow = sarı varil
+    .desc = Sarı bir saklama varili.

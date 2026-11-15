@@ -1,0 +1,12 @@
+ent-ClothingBeltChaplainSashFilled = papaz kuşağı
+    .desc = Atkıların bele de bağlanabileceğini kim bilirdi?
+ent-ClothingBeltNfsdFilled = nfsd kemeri
+    .desc = Taktik bir saldırı kemeri.
+ent-ClothingBeltNfsdWebbingFilled = nfsd kuşamı
+    .desc = Taktik bir saldırı kuşamı.
+ent-ClothingBeltNfsdWebbingFilledBrigmedic = nfsd kuşamı
+    .desc = Taktik bir saldırı kuşamı.
+ent-ClothingBeltPilotFilled = pilot kuşamı
+    .desc = Çok oturan biri için tasarlanmış bir kuşam.
+ent-ClothingBeltSalvageWebbingFilledNF = kurtarma teçhizatı
+    .desc = Uzayda çalışmak için evrensel yük taşıma sistemi.

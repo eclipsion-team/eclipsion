@@ -1,0 +1,13 @@
+proto-stack-GalineCanister-name = galin
+proto-stack-GarbageOre-name = endüstriyel çöp
+proto-stack-MechaniteCanister-name = mekanitler
+proto-stack-PhoronBottle-name = foron
+proto-stack-PlasmaIsotope-name = plazma-9 izotopu
+proto-stack-RefinedGarbageOre-name = sıkıştırılmış endüstriyel çöp
+proto-stack-RefinedSteelScrapOre-name = rafine çelik hurdası
+proto-stack-RefinedTitaniumScrapOre-name = rafine titanyum hurdası
+proto-stack-ScrapCircuit-name = hasarlı elektronik
+proto-stack-ScrapPlasma-name = plazma izotop hurdası
+proto-stack-ScrapUranium-name = atılmış bölünebilir maddeler
+proto-stack-SteelScrapOre-name = düşük kaliteli metal kırıkları
+proto-stack-TitaniumScrapOre-name = yüksek kaliteli metal kırıkları

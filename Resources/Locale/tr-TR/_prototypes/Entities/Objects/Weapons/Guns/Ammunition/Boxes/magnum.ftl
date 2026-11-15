@@ -1,0 +1,7 @@
+ent-MagazineBoxMagnum = mühimmat kutusu (.327)
+ent-MagazineBoxMagnumAP = mühimmat kutusu (.327 zırh delici)
+ent-MagazineBoxMagnumIncendiary = mühimmat kutusu (.327 yakıcı)
+ent-MagazineBoxMagnumPractice = mühimmat kutusu (.327 tatbikat)
+ent-MagazineBoxMagnumRubber = mühimmat kutusu (.327 plastik mermi)
+ent-MagazineBoxMagnumShrapnel = mühimmat kutusu (.327 şarapnel)
+ent-MagazineBoxMagnumUranium = mühimmat kutusu (.327 siyah uçlu)

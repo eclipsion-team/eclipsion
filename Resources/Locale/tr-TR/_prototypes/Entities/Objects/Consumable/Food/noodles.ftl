@@ -1,0 +1,14 @@
+ent-FoodNoodles = spagetti
+    .desc = Spagetti ve ezilmiş domates. Tıpkı zalim babanın yaptığı gibi!
+ent-FoodNoodlesBoiled = haşlanmış spagetti
+    .desc = Sade bir tabak erişte, daha fazla malzemeye ihtiyacı var.
+ent-FoodNoodlesButter = tereyağlı erişte
+    .desc = Lezzetli tereyağıyla kaplı erişte. Basit ve kaygan ama nefis.
+ent-FoodNoodlesChowmein = chow mein
+    .desc = Erişte ve kızarmış sebzelerin güzel bir karışımı.
+ent-FoodNoodlesCopy = kopyamakarna
+    .desc = Muhtemelen bunu denememelisin, insanların ne kadar kötü olduğundan bahsettiğini hep duyarsın...
+ent-FoodNoodlesMeatball = köfteli spagetti
+    .desc = İşte buna güzel köfte denir!
+ent-FoodNoodlesSpesslaw = spesslaw
+    .desc = Bir avukatın favorisi.

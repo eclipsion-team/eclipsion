@@ -1,0 +1,10 @@
+ent-RMCWindowFrameKutjevo = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowFrameKutjevoReinforced = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowKutjevo = pencere
+    .desc = Duvar çerçevesi içinde bir cam pencere.
+ent-RMCWindowKutjevoHull = gövde penceresi
+    .desc = Bir cam pencere. İçinden bir ses bunun bir şekilde yok edilemez olduğunu söylüyor.
+ent-RMCWindowKutjevoReinforced = güçlendirilmiş pencere
+    .desc = Bir cam pencere. Çapraz çubuklar görünüyor. Kırmak için birkaç sağlam darbe gerekebilir.

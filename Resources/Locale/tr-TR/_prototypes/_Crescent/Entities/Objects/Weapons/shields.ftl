@@ -1,0 +1,2 @@
+ent-NCWLRiotShield = evmuhafızı poliplast kalkanı
+    .desc = Malzeme israfını azaltmak için bu kalkan esas olarak katmanlı, sertleştirilmiş plastiklerden yapılmıştır ve Birlik uygulayıcılarının fırlatılan taşlara, molotoflara, isyankâr proleterlerin savurduğu hakaretlere, küçük kalibreli tabanca mermilerine ve hatta kendi Komiserlerinin sert azarlarına dayanmasını sağlar. Akıllı biri içine "BU TARAF SANA DÖNÜK" kazımış.

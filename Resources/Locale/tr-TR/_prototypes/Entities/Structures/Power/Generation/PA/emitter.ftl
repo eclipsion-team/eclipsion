@@ -1,0 +1,12 @@
+ent-ParticleAcceleratorEmitterFore = PH ön muhafaza yayıcısı
+    .desc = Alfa parçacıklarını fırlatır, bu ucun yakınında durmak istemeyebilirsin.
+ent-ParticleAcceleratorEmitterForeUnfinished = PH ön muhafaza yayıcısı
+    .desc = Alfa parçacıklarını fırlatır, bu ucun yakınında durmak istemeyebilirsin. Tamamlanmamış görünüyor.
+ent-ParticleAcceleratorEmitterPort = PH iskele muhafaza yayıcısı
+    .desc = Alfa parçacıklarını fırlatır, bu ucun yakınında durmak istemeyebilirsin.
+ent-ParticleAcceleratorEmitterPortUnfinished = PH iskele muhafaza yayıcısı
+    .desc = Alfa parçacıklarını fırlatır, bu ucun yakınında durmak istemeyebilirsin. Tamamlanmamış görünüyor.
+ent-ParticleAcceleratorEmitterStarboard = PH sancak muhafaza yayıcısı
+    .desc = Alfa parçacıklarını fırlatır, bu ucun yakınında durmak istemeyebilirsin.
+ent-ParticleAcceleratorEmitterStarboardUnfinished = PH sancak muhafaza yayıcısı
+    .desc = Alfa parçacıklarını fırlatır, bu ucun yakınında durmak istemeyebilirsin. Tamamlanmamış görünüyor.

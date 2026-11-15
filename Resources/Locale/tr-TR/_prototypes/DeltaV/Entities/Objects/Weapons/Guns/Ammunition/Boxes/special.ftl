@@ -1,0 +1,6 @@
+ent-MagazineBoxSpecial = mühimmat kutusu (.38 special)
+ent-MagazineBoxSpecialIncendiary = mühimmat kutusu (.38 special yakıcı)
+ent-MagazineBoxSpecialMindbreaker = mühimmat kutusu (.38 special zihin kırıcı)
+ent-MagazineBoxSpecialPractice = mühimmat kutusu (.38 special tatbikat)
+ent-MagazineBoxSpecialRubber = mühimmat kutusu (.38 special plastik mermi)
+ent-MagazineBoxSpecialUranium = mühimmat kutusu (.38 special uranyum)

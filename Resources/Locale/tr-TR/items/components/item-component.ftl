@@ -1,0 +1,9 @@
+pick-up-verb-get-data-text = Al
+pick-up-verb-get-data-text-inventory = Ele al
+item-component-on-examine-size = Bu [bold]{$size}[/bold] bir eşya.
+item-component-size-Tiny = minicik
+item-component-size-Small = küçük
+item-component-size-Normal = orta boy
+item-component-size-Large = büyük
+item-component-size-Huge = kocaman
+item-component-size-Ginormous = devasa

@@ -1,0 +1,15 @@
+marking-LizardSnoutpiercings-piercings1 = Piercingler
+marking-LizardSnoutpiercings = Piercingler
+marking-LizardSnoutTall = Kertenkele Burnu (Uzun)
+marking-LizardSnoutTall-snout_tall = Burun
+marking-LizardHornsNubby-horns_nubby = Kertenkele Boynuzları (Küt)
+marking-LizardHornsNubby = Kertenkele Boynuzları (Küt)
+marking-LizardHornsKoboldEarspiercings = Kertenkele Kulakları (Kobold, Piercingli)
+marking-LizardHornsKoboldEarspiercings-horns_kobold_ears = Kulaklar
+marking-LizardHornsKoboldEarspiercings-horns_kobold_ears_piercings = Piercingler
+marking-Fangs = Kertenkele Dişleri
+marking-Fangs-Fangs = Sivri Dişler
+marking-LizardBeard = Kertenkele Sakalı
+marking-LizardBeard-beard = Sakal
+marking-LizardHeadFlat = Yassı Kafa
+marking-LizardHeadFlat-head_flat = Yassı Kafa

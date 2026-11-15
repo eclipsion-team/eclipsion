@@ -1,0 +1,15 @@
+buzzochloricbees-effect-oh-god-bees = Çok, çok sayıda arı tarafından kuşatılıyorsun.
+buzzochloricbees-effect-its-the-bees = Arılar bunlar, aman tanrım arılar.
+buzzochloricbees-effect-why-am-i-covered-in-bees = Kızgın arılarla kaplısın.
+buzzochloricbees-effect-one-with-the-bees = Arılarla bir oldun.
+buzzochloricbees-effect-squeaky-clean = Arılar senden kurtulmaya çalışırken pırıl pırıl temiz hissediyorsun.
+buzzochloricbees-effect-histamine-bee-allergy = Görünüşe göre arılara karşı ciddi alerjin var.
+buzzochloricbees-effect-histamine-swells = Arıların yanında balon gibi şişiyorsun.
+buzzochloricbees-effect-histamine-numb-to-the-bees = Arılara karşı uyuşmuşsun.
+buzzochloricbees-effect-histamine-cannot-be-one-with-the-bees = Arılarla bir değilsin.
+buzzochloricbees-effect-licoxide-electrifying = Arılar elektrik yüklü.
+buzzochloricbees-effect-licoxide-shocked-by-bee-facts = Bu beş arı gerçeği seni şoke ediyor.
+buzzochloricbees-effect-licoxide-buzzed = Vızıl vızıl hissediyorsun.
+buzzochloricbees-effect-licoxide-buzzes = Arılarla birlikte vızıldıyorsun.
+buzzochloricbees-effect-fiber-hairy = Bir arı gibi tüylü hissediyorsun.
+buzzochloricbees-effect-fiber-soft = Olağanüstü yumuşak arılar hissediyorsun.

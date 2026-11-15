@@ -1,0 +1,29 @@
+<Document>
+[head=2][color=#e8b04b]Telsiz ve Kanal Tuşları[/color][/head]
+
+Telsiz mesajı başlatmak için [color=#6ab7d6][keybind="FocusRadioWindow"/][/color] tuşuna bas. Belirli bir kanalı kullanmak için ön ekini başa koy: [color=#6ab7d6]:o Rıhtımdayım, göreve hazırım.[/color]
+
+Yalnızca kulaklığına takılı kanallarda yayın yapabilirsin. Bir ön ek çalışmıyorsa kulaklığı incele ve amirine rolünün hangi ağı kullandığını sor.
+
+[head=3][color=#e8b04b]Ortak ve sivil kanallar[/color][/head]
+
+- [bold]Ortak[/bold] kanal [color=#6ab7d6];[/color] kullanır ve sohbette [bold]Uzun Dalga 2.5km[/bold] olarak görünür. Yakındaki sivil koordinasyon için faydalıdır ama pek çok hizip tarafından duyulabilir.
+- [bold]Trafik[/bold] kanalı [color=#6ab7d6]:d[/color] kullanır ve [bold]Kısa Dalga 500m[/bold] olarak görünür. Kısa menzillidir ve çok daha az kulaklıkta bulunur.
+- Gliess Santo ve Colonial Minutemen rolleri [bold]Gliess Şerifleri[/bold] olarak görünen [color=#6ab7d6]:s[/color] kanalını kullanır. Kulaklıklarında Trafik de vardır. O kulaklığa sahip olmayan ziyaretçiler, aksi söylenmedikçe Ortak kanalı kullanır.
+- Taypani-Atyria Paktı'nın kanalı [bold]Atyria Paktı[/bold], [color=#6ab7d6]:4[/color] kullanır.
+
+[head=3][color=#e8b04b]Hizip kanalları[/color][/head]
+
+- [color=#684871]DSM[/color]: İmparatorluk komutası [color=#6ab7d6]:i[/color]; İmparatorluk sivil [color=#6ab7d6]:j[/color].
+- [color=#bf4d00]NCWL[/color]: hizip [color=#6ab7d6]:o[/color]; komuta [color=#6ab7d6]:h[/color].
+- [color=#535961]SHI[/color]: şirket [color=#6ab7d6]:w[/color].
+- [color=#ff7f7f]TFCF[/color]: Federasyon geneli [color=#6ab7d6]:t[/color] (sohbette hâlâ [bold]Sendika[/bold] olarak görünür); komuta [color=#6ab7d6]:7[/color] ([bold]TFCF Komutası[/bold]).
+- TFCF şirket kanalları: Gorlex [color=#6ab7d6]:p[/color], Cyberdawn [color=#6ab7d6]:2[/color], Interdyne [color=#6ab7d6]:3[/color] ve SAW [color=#6ab7d6]:x[/color].
+- [color=#8b1a1a]Aziz'in Milisleri[/color]: [bold]Aziz'in Milisleri Avı[/bold] olarak görünen av kanalı [color=#6ab7d6]:a[/color]. Bunu yalnızca Milis'in raunt ortası doğuşları taşır.
+
+[head=3][color=#e8b04b]Telsiz disiplini[/color][/head]
+
+- [color=#d9776c]Hizip kanalı tamamen güvenli değildir.[/color] Ele geçirilen kulaklıklar ve şifreleme anahtarları bir düşmanın dinlemesine izin verebilir.
+- Muharebede konumunu, tehdidi, hareket yönünü ve ne tür yardıma ihtiyacın olduğunu bildir. Çağrıları başkalarının cevap verebileceği kadar kısa tut.
+- Önemli emirleri teyit et. Bir talimatı anlamazsan sessizce tahmin etmek yerine sor.
+</Document>

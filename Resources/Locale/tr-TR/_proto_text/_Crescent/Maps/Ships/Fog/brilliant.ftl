@@ -1,0 +1,2 @@
+proto-vessel-Brilliant-description = NanoTrasen tarafından tekrarlama aktif Kırık'ın çevresine konuşlandırılmış devasa otonom bir savaş gemisi. Defalarca Dönüşüm'ün içinden sürüklendi ve hâlâ ateş ediyor. Mevcut hâlinin ne kadarının orijinal olduğundan kimse emin değil. DONANIM: 1x 800c "Rimward" hibrit plazma blaster, 2x 70mm "Jeong" sürü roketi platformu, 1x 88mm 'Prince' uçaksavar perde tareti, 5x balistik taret, 6x SHI 180c 'Torch' basınçlı gatling KALKAN: Goliath HIZ: 20 m/s
+proto-vessel-Brilliant-name = NT Brilliant

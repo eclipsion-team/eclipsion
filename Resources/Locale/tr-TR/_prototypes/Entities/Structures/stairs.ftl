@@ -1,0 +1,16 @@
+ent-StairDark = merdiven
+    .desc = Roket tahrikli bombalardan beri en büyük icat.
+ent-StairStage = merdiven
+    .desc = Roket tahrikli bombalardan beri en büyük icat.
+ent-StairStageDark = merdiven
+    .desc = Roket tahrikli bombalardan beri en büyük icat.
+ent-StairStageWhite = merdiven
+    .desc = Roket tahrikli bombalardan beri en büyük icat.
+ent-StairStageWood = merdiven
+    .desc = Roket tahrikli bombalardan beri en büyük icat.
+ent-StairWhite = merdiven
+    .desc = Roket tahrikli bombalardan beri en büyük icat.
+ent-StairWood = merdiven
+    .desc = Roket tahrikli bombalardan beri en büyük icat.
+ent-Stairs = merdiven
+    .desc = Roket tahrikli bombalardan beri en büyük icat.

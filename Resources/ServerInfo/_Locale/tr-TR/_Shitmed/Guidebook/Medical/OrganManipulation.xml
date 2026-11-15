@@ -1,0 +1,51 @@
+<Document>
+# Organ Müdahalesi
+Bu ameliyatlar bir hastanın organlarını çıkarmanı ya da sağlıklı olanlarla değiştirmeni sağlar. Bu da vücutlarındaki rahatsızlıkları tedavi etmeye yardım edebilir.
+
+## Anatomi
+Normalde bir bedende şu organlar bulunur:
+
+<Box>
+<GuideEntityEmbed Entity="OrganHumanBrain" Caption="brain"/>
+<GuideEntityEmbed Entity="OrganHumanEyes" Caption="eyes"/>
+<GuideEntityEmbed Entity="OrganHumanHeart" Caption="heart"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="OrganHumanKidneys" Caption="kidneys"/>
+<GuideEntityEmbed Entity="OrganHumanLiver" Caption="liver"/>
+<GuideEntityEmbed Entity="OrganHumanLungs" Caption="lungs"/>
+<GuideEntityEmbed Entity="OrganHumanStomach" Caption="stomach"/>
+</Box>
+
+Bazı türlerin daha fazla ya da daha az organı olabilir (örneğin Diona'ların birden fazla işlev gören birleşik bir organı vardır), ama göreceğin şeyin kabaca taslağı budur.
+Bir organı çıkarmak için ona ilgili Organ Çıkarma ameliyatını uygulaman gerekir; bu da organı hastaya zarar vermeden çıkarır.
+
+Ancak bir organ nakletmek istiyorsan, organın aslen bulunduğu yere ilgili Organ Nakli ameliyatını uygulaman gerekir.
+
+## Her organ nakli ne işe yarar?
+
+- Bir [color=#a4885c]beyin[/color] nakletmek hastanın başka bir bedeni ele geçirmesini sağlar. Fazladan bir bedeni gözden çıkarabiliyorsan klonlamaya mükemmel bir alternatiftir.
+- Bir [color=#a4885c]karaciğer[/color] nakletmek hastanın vücudundaki ağır zehirlenmeyi iyileştirir.
+- [color=#a4885c]Ciğer[/color] nakletmek hastaların ağır boğulmadan kurtulmasına yardım eder.
+- Bir [color=#a4885c]kalp[/color] nakletmek hastanın vücudundaki çürümeyi ve bozulmayı iyileştirir.
+- [color=#a4885c]Göz[/color] nakletmek hastanın yeniden görmesini sağlar ve göz hasarını iyileştirir.
+
+## Daha fazla organı nereden bulurum?
+
+Normalde hastaların yeni organlara ihtiyaç duyarak geldiğinde eskileri ya eksik ya da onarılamayacak kadar hasarlı olacağından yeni bir tane almaları gerekir.
+Bunun için biraz Biyokütle ile Tıbbi Biyofabrikatörü kullanabilirsin. Tüm türler için Biyosentetik organlar üretebilir.
+
+<Box>
+<GuideEntityEmbed Entity="MedicalBiofabricator" Caption="medical biofabricator"/>
+<GuideEntityEmbed Entity="MedicalBiofabMachineBoard" Caption="biofabricator board"/>
+<GuideEntityEmbed Entity="MaterialBiomass" Caption="biomass"/>
+</Box>
+
+Varsayılan olarak her Baş Tıp Görevlisinin dolabında bir Tıbbi Biyofabrikatör kartı bulunur.
+
+## Organ nakli neden
+## hiçbir işe yaramadı?
+
+Hastanın bedeni, organ kötü durumda olduğu için onu reddetti; bir bağışçıdan taze bir organ kullanmayı ya da Tıbbi Biyofabrikatör'den yenisini almayı dene.
+
+</Document>

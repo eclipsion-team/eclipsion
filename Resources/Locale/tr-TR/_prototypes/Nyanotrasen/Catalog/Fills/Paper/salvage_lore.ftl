@@ -1,0 +1,9 @@
+ent-PaperWrittenSalvageLoreGaming1 = kâğıt
+    .desc = Bir parça beyaz kâğıt.
+ent-PaperWrittenSalvageLoreGaming2 = kâğıt
+    .desc = Bir parça beyaz kâğıt.
+ent-PaperWrittenSalvageLoreGaming3 = kâğıt
+    .desc = Bir parça beyaz kâğıt.
+ent-PaperWrittenSalvageLoreGaming4 = kâğıt
+    .desc = Bir parça beyaz kâğıt.
+ent-SalvageLorePaperGamingSpawner = Kurtarma Hikâye Kâğıdı Oyun Oluşturucu

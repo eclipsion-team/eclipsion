@@ -1,0 +1,12 @@
+ent-CrowbarAbductor = yüksek teknolojili levye
+    .desc = Nanotrasen'in hayal edebileceği her şeyden daha dayanıklı metalden yapılmış.
+ent-MultitoolAbductor = yüksek teknolojili çok amaçlı alet
+    .desc = Kabloların işlevini görebilen son derece gelişmiş bir hackleme aleti. Alternatif modunda Kriptografik sıralayıcı olarak kullanılabilir.
+ent-ScrewdriverAbductor = yüksek teknolojili tornavida
+    .desc = Nanotrasen'in hayal edebileceği her şeyden daha verimli. Sonik tornavidayla karıştırılmamalı.
+ent-WelderAbductor = yüksek teknolojili kaynak aleti
+    .desc = Sonsuz yakıt üretebilen son derece gelişmiş bir kaynak makinesi.
+ent-WirecutterAbductor = yüksek teknolojili tel kesici
+    .desc = Telleri sıcak bıçağın tereyağını kestiği gibi keser.
+ent-WrenchAbductor = yüksek teknolojili İngiliz anahtarı
+    .desc = Bir cıvatayı tek turda sökebilir. Yakın dövüş için tasarlanmamıştır.

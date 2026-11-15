@@ -1,0 +1,34 @@
+<Document>
+  # Erişim Yapılandırıcısı
+  Erişim yapılandırıcısı, belirli cihazları ne tür personelin kullanabileceğini belirlemek için kullanılan bir alettir.
+
+  <Box>
+	  <GuideEntityEmbed Entity="AccessConfigurator" Caption="erişim yapılandırıcısı"/>
+  </Box>
+
+  Yapılandırılabilir cihazlar arasında hava kilitleri, güvenli sandıklar ve dolaplar ile erişimi kısıtlı makineler bulunabilir.
+  Not: Kolaylık olsun diye hava kilitlerinin erişimleri [color=#a4885c]Ağ Yapılandırıcısı[/color] (ya da çok amaçlı alet) ile de yapılandırılabilir.
+
+  ## Erişim Yapılandırıcıları nerede bulunur
+  Her istasyonda en fazla iki erişim yapılandırıcısı bulunur. Birincisi Baş Mühendis'te, ikincisi Personel Şefi'ndedir.
+
+  ## Erişim yapılandırıcısı nasıl kullanılır
+  Erişim yapılandırıcısıyla bir cihazı değiştirmek için:
+  - Önce, ikisini birbirine bağlamak için erişim yapılandırıcısını seçilen cihazda kullan. Bu, yapılandırıcı arayüzünü otomatik olarak açar.
+  - Sonra erişim yapılandırıcısına bir kimlik kartı tak.
+  - Bağlı cihazın erişim şartlarını ayarla. Hangi şartların eklenip kaldırılabileceği, takılan kimlik kartının erişim yetkilerine bağlıdır.
+  - Yapılan tüm değişiklikler [color=#a4885c]anında[/color] uygulanır - işin bittiğinde kimlik kartını erişim yapılandırıcısından çıkar ve arayüzü kapat.
+
+  ## Erişimi değiştirme kısıtlamaları
+  Bir güvenlik önlemi olarak, takılan kimliğin bağlı cihazı değiştirebilmesi için cihazda o an etkin olan erişim şartlarının [bold]tümüne[/bold] sahip olması gerekir.
+
+  Örneğin hem 'Epistemik' hem de 'Tıbbi' personelin erişebildiği bir cihaz, yalnızca bu departmanların [color=#a4885c]ikisine de[/color] erişimi olan bir kimlik kartıyla değiştirilebilir.
+  Takılan kimlik kartının bir cihazı değiştirmek için yeterli yetkisi yoksa erişim yapılandırıcısı kullanıcıyı uyarır.
+
+  Herkese açık bir hava kilidi gibi hiçbir erişim şartı ayarlanmamış bir cihaz, geçerli herhangi bir istasyon kimlik kartıyla değiştirilebilir.
+
+  ## Hasarlı kimlik kartı okuyucularını onarmak
+  Sendika ajanları erişimi kısıtlı cihazları bir [color=#a4885c]Kriptografik Sıralayıcı (EMAG)[/color] kullanarak hacklemeye çalışabilir. Bu kötü niyetli alet, cihaza bağlı tüm kimlik kartı okuyucularını tamamen kısa devre yaptırır.
+
+  Mühendislerin, erişim kısıtlamalarını yeniden kurmak için etkilenen cihazları kısmen söküp yeniden inşa etmeleri, ardından erişim yapılandırıcısıyla (hava kilitleri için ağ yapılandırıcısıyla) uygun erişim izinlerini ayarlamaları gerekir.
+</Document>

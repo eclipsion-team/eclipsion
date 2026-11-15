@@ -1,0 +1,10 @@
+department-Cargo = Kargo
+department-Civilian = Sivil
+department-Command = Komuta
+department-Engineering = Mühendislik
+department-Medical = Tıbbi
+department-Security = Güvenlik
+department-Science = Bilim
+department-Silicon = Silikonlar
+department-Specific = İstasyona özel
+department-Dignitary = Yüksek Görevli

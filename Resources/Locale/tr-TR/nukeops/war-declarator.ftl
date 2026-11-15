@@ -1,0 +1,15 @@
+war-declarator-not-working = Cihaz bip sesleri çıkarıyor, ama hiçbir şey olmuyor...
+war-declarator-ui-header = Savaş İlanı
+war-declarator-ui-war-button = SAVAŞ İLAN ET!
+war-declarator-ui-try-war-button = Savaş ilan etmeyi dene
+war-declarator-conditions-small-crew = Savaş ilan etmek için yeterli nükleer operatif yok!
+war-declarator-conditions-left-outpost = Mekik sendika karakolundan ayrıldı
+war-declarator-conditions-time-out = Savaş ilanı süresi geçti
+war-declarator-conditions-ready = Mekik karakoldan ayrılabilir!
+war-declarator-conditions-unknown = Bilinmiyor
+war-declarator-boost-possible = Savaş ilan edilebilir
+war-declarator-boost-impossible = Savaş ilan edilemez
+war-declarator-boost-declared = Savaş ilan edildi! Mekik şu süre boyunca devre dışı kalabilir...
+war-declarator-boost-timer = Kalan süre: {$time} dakika.
+war-declarator-default-message = Sendikaya bağlı marjinal bir grup, istasyonu bir nükleer cihazla tamamen yok etme niyetini ilan etti ve mürettebata onları durdurmayı denemeleri için meydan okuyor.
+war-declarator-message-placeholder = Buraya özel bir savaş ilanı yaz...

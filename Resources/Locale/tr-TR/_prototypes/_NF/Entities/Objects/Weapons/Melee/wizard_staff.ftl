@@ -1,0 +1,12 @@
+ent-WizardStaffDarkBolt = tarikatçı asası
+    .desc = Büyücünün gizemli sanatlardaki ustalığının sembolü.
+ent-WizardStaffMeleeBase = büyücü asası
+    .desc = Büyücünün gizemli sanatlardaki ustalığının sembolü.
+ent-WizardStaffMeleeBlood = etkisiz tarikatçı asası
+    .desc = Büyücünün gizemli sanatlardaki ustalığının sembolü.
+ent-WizardStaffMeleeRed = etkisiz kırmızı büyücü asası
+    .desc = Büyücünün gizemli sanatlardaki ustalığının sembolü.
+ent-WizardStaffMeleeSoap = etkisiz sabun büyücü asası
+    .desc = Büyücünün gizemli sanatlardaki ustalığının sembolü.
+ent-WizardStaffMeleeViolet = etkisiz mor büyücü asası
+    .desc = Büyücünün gizemli sanatlardaki ustalığının sembolü.

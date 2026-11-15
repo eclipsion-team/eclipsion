@@ -1,0 +1,12 @@
+ent-PrizeBall = ödül topu
+    .desc = Acaba içinde ne var!
+ent-PrizeTicket = ödül bileti
+    .desc = Bir ödül tezgâhında kullanılmaya hazır bir ödül bileti.
+ent-PrizeTicket1 = ödül bileti
+    .desc = Bir ödül tezgâhında kullanılmaya hazır bir ödül bileti.
+ent-PrizeTicket10 = ödül bileti
+    .desc = Bir ödül tezgâhında kullanılmaya hazır bir ödül bileti.
+ent-PrizeTicket30 = ödül bileti
+    .desc = Bir ödül tezgâhında kullanılmaya hazır bir ödül bileti.
+ent-PrizeTicket60 = ödül bileti
+    .desc = Bir ödül tezgâhında kullanılmaya hazır bir ödül bileti.

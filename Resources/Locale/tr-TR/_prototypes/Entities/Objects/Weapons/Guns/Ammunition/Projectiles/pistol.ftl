@@ -1,0 +1,14 @@
+ent-BulletPistol = mermi (9x19mm PSTF)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletPistolIncendiary = mermi (9x19mm PSTF yakıcı)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletPistolPractice = mermi (9x19mm PSTF tatbikat)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletPistolRubber = mermi (9x19mm PSTF plastik mermi)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletPistolShrapnel = mermi (9x19mm PSTF şarapnel)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletPistolShrapnelSpread = mermi (9x19mm PSTF şarapnel)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!
+ent-BulletPistolUranium = mermi (9x19mm PSTF ZD-SU)
+    .desc = Bunu görebiliyorsan muhtemelen ölüsün!

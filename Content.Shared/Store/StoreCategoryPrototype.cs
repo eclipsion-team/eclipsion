@@ -1,5 +1,6 @@
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Store;
 
@@ -17,7 +18,13 @@ public sealed partial class StoreCategoryPrototype : IPrototype
     public string ID { get; private set; } = default!;
 
     [DataField("name")]
-    public string Name { get; private set; } = "";
+    private string _rawName = "";
+
+    public string Name
+    {
+        get => ProtoLoc.Get("storeCategory", ID, "name", _rawName);
+        private set => _rawName = value;
+    }
 
     [DataField("priority")]
     public int Priority { get; private set; } = 0;

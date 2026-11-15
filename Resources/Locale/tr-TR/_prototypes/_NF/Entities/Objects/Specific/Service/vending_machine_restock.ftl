@@ -1,0 +1,14 @@
+ent-VendingMachineRestockAmmo = Mühimmat yenileme kutusu
+    .desc = Çok fazla korsan olduğunda işe yarayan, mühimmat ve silahla dolu bir kutu. Etikette şöyle yazıyor: KUTU KURCALAMAYA KARŞI KORUMALIDIR VE ZARAR GÖRÜRSE İÇERİĞİNİ YOK EDER.
+ent-VendingMachineRestockAstroVend = Astro Vendor yenileme kutusu
+    .desc = Kaya ve taş! Etikette şöyle yazıyor: KUTU KURCALAMAYA KARŞI KORUMALIDIR VE ZARAR GÖRÜRSE İÇERİĞİNİ YOK EDER.
+ent-VendingMachineRestockAutoTuneVend = AutoTuneVend yenileme kutusu
+    .desc = Auto Tune otomatı için müzik ve benzeri şeyler içeren bir kutu. Etikette şöyle yazıyor: KUTU KURCALAMAYA KARŞI KORUMALIDIR VE ZARAR GÖRÜRSE İÇERİĞİNİ YOK EDER.
+ent-VendingMachineRestockFlatpackVend = FlatpackVend yenileme kutusu
+    .desc = Çeşitli bilgisayarlar için paketlerle dolu bir kutu. Başlamak için bir FlatpackVend'e yükle. Etikette şöyle yazıyor: KUTU KURCALAMAYA KARŞI KORUMALIDIR VE ZARAR GÖRÜRSE İÇERİĞİNİ YOK EDER.
+ent-VendingMachineRestockLessLethalVend = LessLethalVend yenileme kutusu
+    .desc = Less Lethal otomatı için plastik mermi ve bozucular içeren bir kutu. Etikette şöyle yazıyor: KUTU KURCALAMAYA KARŞI KORUMALIDIR VE ZARAR GÖRÜRSE İÇERİĞİNİ YOK EDER.
+ent-VendingMachineRestockNonLethalVend = NonLethalVend yenileme kutusu
+    .desc = Non Lethal otomatı için tatbikat mermileri içeren bir kutu. Etikette şöyle yazıyor: KUTU KURCALAMAYA KARŞI KORUMALIDIR VE ZARAR GÖRÜRSE İÇERİĞİNİ YOK EDER.
+ent-VendingMachineRestockPottedPlantVend = Plant-O-Matic yenileme kutusu
+    .desc = Plant-O-Matic otomatı için saksı bitkileri içeren bir kutu. Etikette şöyle yazıyor: KUTU KURCALAMAYA KARŞI KORUMALIDIR VE ZARAR GÖRÜRSE İÇERİĞİNİ YOK EDER.

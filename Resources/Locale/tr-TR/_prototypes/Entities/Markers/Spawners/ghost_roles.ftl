@@ -1,0 +1,10 @@
+ent-SpawnPointGhostCerberus = hayalet rol doğma noktası
+ent-SpawnPointGhostDragon = hayalet rol doğma noktası
+ent-SpawnPointGhostNukeOperative = hayalet rol doğma noktası
+ent-SpawnPointGhostRatKing = hayalet rol doğma noktası
+ent-SpawnPointGhostRemilia = hayalet rol doğma noktası
+ent-SpawnPointGhostSpaceNinja = hayalet rol doğma noktası
+ent-SpawnPointLoneNukeOperative = hayalet rol doğma noktası
+ent-SpawnPointNukeopsCommander = hayalet rol doğma noktası
+ent-SpawnPointNukeopsMedic = hayalet rol doğma noktası
+ent-SpawnPointNukeopsOperative = hayalet rol doğma noktası

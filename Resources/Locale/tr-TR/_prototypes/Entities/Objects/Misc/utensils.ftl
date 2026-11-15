@@ -1,0 +1,12 @@
+ent-BarSpoon = bar kaşığı
+    .desc = İçki karıştırıp hayatlar değiştiren kişisel yardımcın.
+ent-Fork = çatal
+    .desc = Saplamak için birebir bir yemek aleti.
+ent-ForkPlastic = plastik çatal
+    .desc = Saplamak için birebir bir yemek aleti.
+ent-KnifePlastic = plastik bıçak
+    .desc = Bu bıçak değil. İşte bu bıçak.
+ent-Spoon = kaşık
+    .desc = Kaşık yok.
+ent-SpoonPlastic = plastik kaşık
+    .desc = Kaşık yok.

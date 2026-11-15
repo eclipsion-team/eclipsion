@@ -1,0 +1,10 @@
+admin-player-actions-window-title = Oyuncu Eylemleri Paneli
+admin-player-actions-window-ban = Yasaklama paneli
+admin-player-actions-window-admin-ghost = Yönetici Hayaleti
+admin-player-actions-window-teleport = Işınla
+admin-player-actions-window-permissions = İzinler Paneli
+admin-player-actions-window-announce = Duyur
+admin-player-actions-window-shuttle = Mekiği Çağır/Geri Çağır
+admin-player-actions-window-admin-logs = Yönetici Kayıtları
+admin-player-actions-window-admin-notes = Yönetici Notları
+admin-player-actions-window-admin-fax = Yönetici Faksı

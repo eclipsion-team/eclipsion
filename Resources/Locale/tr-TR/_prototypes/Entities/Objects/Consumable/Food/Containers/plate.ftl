@@ -1,0 +1,14 @@
+ent-FoodPlate = büyük tabak
+    .desc = Büyük bir tabak, ekmek için mükemmel.
+ent-FoodPlatePlastic = plastik tabak
+    .desc = Büyük mavi plastik bir tabak, doğum günü pastası için mükemmel.
+ent-FoodPlateSmall = küçük tabak
+    .desc = Küçük bir tabak. Narin.
+ent-FoodPlateSmallPlastic = plastik tabak
+    .desc = Mavi plastik bir tabak, doğum günü pastası dilimleri için mükemmel.
+ent-FoodPlateSmallTrash = kırık tabak
+    .desc = Kırık bir tabak. İşe yaramaz.
+ent-FoodPlateTin = turta kalıbı
+    .desc = Turtalar için ucuz bir folyo kalıp.
+ent-FoodPlateTrash = kırık tabak
+    .desc = Kırık bir tabak. İşe yaramaz.

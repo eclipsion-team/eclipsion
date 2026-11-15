@@ -1,0 +1,13 @@
+comp-kitchen-spike-deny-collect = { CAPITALIZE(THE($this)) } üzerinde zaten bir şey var, önce etini toplamayı bitir!
+comp-kitchen-spike-deny-butcher = { CAPITALIZE(THE($victim)) }, { THE($this) } üzerinde parçalanamaz.
+comp-kitchen-spike-deny-butcher-knife = { CAPITALIZE(THE($victim)) }, { THE($this) } üzerinde parçalanamaz, bıçakla parçalaman gerekiyor.
+comp-kitchen-spike-deny-not-dead = { CAPITALIZE(THE($victim)) } parçalanamaz. Ölü değil!
+comp-kitchen-spike-begin-hook-victim = { THE($user) } seni { THE($this) } üzerine sürüklemeye başlıyor!
+comp-kitchen-spike-begin-hook-self = Kendini { THE($this) } üzerine sürüklemeye başlıyorsun!
+comp-kitchen-spike-kill = { CAPITALIZE(THE($user)) }, { THE($victim) } kişisini zorla kancaya geçirip anında öldürdü!
+comp-kitchen-spike-suicide-other = { CAPITALIZE(THE($victim)) } kendini bir et kancasına attı!
+comp-kitchen-spike-suicide-self = Kendini bir et kancasına atıyorsun!
+comp-kitchen-spike-knife-needed = Bunu yapmak için bir bıçağa ihtiyacın var.
+comp-kitchen-spike-remove-meat = { THE($victim) } üzerinden biraz et alıyorsun.
+comp-kitchen-spike-remove-meat-last = { THE($victim) } üzerinden son et parçasını alıyorsun!
+comp-kitchen-spike-meat-name = { $name } ({ $victim })

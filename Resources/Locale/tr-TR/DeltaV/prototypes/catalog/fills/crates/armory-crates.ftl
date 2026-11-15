@@ -1,0 +1,10 @@
+ent-CrateArmoryGrand = Tüfek sandığı
+    .desc = İki Mark 1 Tüfek ve bir kutu hızlı doldurucu içerir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateArmoryUniversal = Universal sandığı
+    .desc = Dört şarjörlü iki Mk32 Universal tabanca içerir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateArmoryAdjutant = Adjutant sandığı
+    .desc = 3 mühimmat kutusuyla birlikte iki Adjutant pompalı tüfek içerir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateArmoryEnergyGun = Enerji Silahı Sandığı
+    .desc = Üç Enerji Silahı içerir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateArmoryEnergyGunMini = Minyatür Enerji Silahı Sandığı
+    .desc = Üç Minyatür Enerji Silahı içerir. Açmak için Cephanelik erişimi gerekir.

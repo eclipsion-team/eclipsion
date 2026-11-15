@@ -1,0 +1,14 @@
+proto-construction-BigBox-description = Eşya saklamak ya da içinde saklanmak için büyük bir kutu.
+proto-construction-BigBox-name = karton kutu
+proto-construction-BoxCardboard-description = Eşya saklamak için küçük bir kutu.
+proto-construction-BoxCardboard-name = karton kutu
+proto-construction-CrateCoffin-description = Ceset saklamak için bir tabut.
+proto-construction-CrateCoffin-name = tabut
+proto-construction-CrateGenericSteel-description = Eşya saklamak için metal bir sandık.
+proto-construction-CrateGenericSteel-name = çelik sandık
+proto-construction-CrateLivestock-description = Hayvan taşımak için ahşap bir sandık.
+proto-construction-CrateLivestock-name = çiftlik hayvanı sandığı
+proto-construction-CratePlastic-description = Eşya saklamak için plastik bir sandık.
+proto-construction-CratePlastic-name = plastik sandık
+proto-construction-CrateSecure-description = Eşya saklamak için güvenli bir metal sandık. Özel erişim gerektirmez, Erişim Yapılandırıcısı ile ayarlanabilir.
+proto-construction-CrateSecure-name = güvenli sandık

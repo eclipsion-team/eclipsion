@@ -1,0 +1,14 @@
+ent-CrateArmoryLaserNfsd = nfsd lazer sandığı
+    .desc = Üç standart lazer tüfeği içerir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateArmoryLethalNfsd = nfsd öldürücü cephanelik sandığı
+    .desc = Standart bir cephanelik stok kiti içerir.
+ent-CrateArmoryPistolsNfsd = nfsd tabanca sandığı
+    .desc = Dört şarjörlü iki standart NT tabancası içerir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateArmorySMGNfsd = nfsd HMT sandığı
+    .desc = Dört şarjörlü iki yüksek güçlü yarı otomatik tüfek içerir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateArmoryShotgunNfsd = nfsd pompalı tüfek sandığı
+    .desc = Düşmanın mutlaka kurşunla değiştirilmesi gerektiğinde. İki Enforcer Muharebe Pompalısı ve birkaç standart fişek içerir. Açmak için Cephanelik erişimi gerekir.
+ent-CrateTrackingImplantsNfsd = nfsd takip implantları
+    .desc = Bir avuç takip implantörü içerir. Serbest bırakmak isteyip yine de izini sürmek istediğin mahkûmlar için ideal.
+ent-CrateTrainingBombsNfsd = nfsd tatbikat bombaları
+    .desc = Güvenliğin imha ve güvenli mühimmat bertarafını öğrenmesi için üç düşük güçlü tatbikat bombası içerir; EOD giysisi dahil değildir. Açmak için Cephanelik erişimi gerekir.

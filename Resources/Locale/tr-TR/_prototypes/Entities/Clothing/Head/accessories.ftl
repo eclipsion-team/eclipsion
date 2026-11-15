@@ -1,0 +1,14 @@
+ent-ClothingHeadHatBow = saç fiyonku
+    .desc = Arkasında küçük, çıkarılabilir bir tokası olan saç fiyonku.
+ent-ClothingHeadHatBowSmall = küçük saç fiyonku
+    .desc = Saça takmak için arkasında tokası olan, küçük fiyonk şeklinde bağlanmış bir kurdele.
+ent-ClothingHeadHatPin = saç tokası
+    .desc = Güzel bir saç tokası.
+ent-ClothingHeadHatPinButterfly = kelebek toka
+    .desc = Kelebek şeklinde bir saç tokası.
+ent-ClothingHeadHatPinClover = yonca toka
+    .desc = Yonca yaprağı şeklinde bir saç tokası. Haylazlık kokuyor.
+ent-ClothingHeadHatPinMagnetic = manyetik toka
+    .desc = Manyetizmayla kafana yapışan bir çift manyetik toka.
+ent-ClothingHeadHatRibbon = saç kurdelesi
+    .desc = Saç bandı işlevi gören bir parça kurdele.

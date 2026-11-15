@@ -1,0 +1,8 @@
+marking-TattooVoxHeartLeftArm-heart_l_arm = Vox Sol Kol Dövmesi (Kalp)
+marking-TattooVoxHeartLeftArm = Vox Sol Kol Dövmesi (Kalp)
+marking-TattooVoxHeartRightArm-heart_r_arm = Vox Sağ Kol Dövmesi (Kalp)
+marking-TattooVoxHeartRightArm = Vox Sağ Kol Dövmesi (Kalp)
+marking-TattooVoxHiveChest-hive_s = Vox Göğüs Dövmesi (kovan)
+marking-TattooVoxHiveChest = Vox Göğüs Dövmesi (kovan)
+marking-TattooVoxNightlingChest-nightling_s = Vox Göğüs Dövmesi (gececi)
+marking-TattooVoxNightlingChest = Vox Göğüs Dövmesi (gececi)

@@ -1,0 +1,14 @@
+ent-EnergyCutlass = enerji pala
+    .desc = Kabaca dizginlenmiş plazmayla çıtırdayan, egzotik bir enerji silahı, acımasız bir bıçak.
+ent-EnergyCutlassSecurity = enerji pala
+    .desc = Şık bir enerji silahı; bıçağı neredeyse her malzemeyi kesebilmek için ustaca kontrol altına alınmış dengesiz plazmayla uğulduyor. Kabzadaki seri numarası bu silahın bir NT Güvenlik Görevlisine ait olduğunu gösteriyor.
+ent-EnergyDagger = kalem
+    .desc = Koyu mürekkepli bir kalem.
+ent-EnergyDaggerBox = e-hançer kutusu
+    .desc = Bir e-hançer içeren küçük bir kutu. Ambalaj açılınca parçalanır, geride hiçbir delil kalmaz.
+ent-EnergySword = enerji kılıcı
+    .desc = Saf, yoğunlaştırılmış plazmadan bir ışını olan çok gürültülü ve tehlikeli bir kılıç. Zırhsız hedefleri tereyağı gibi keser.
+ent-EnergySwordDouble = çift bıçaklı enerji kılıcı
+    .desc = Sendika Komutanlığının stajyeri enerji kılıçlarında tek bıçak olmasının yeterince havalı olmadığını düşündü. Bu ceplerde saklanabilir.
+ent-EnergySwordHoS = antika enerji kılıcı
+    .desc = Bir prense yakışır zarif bir silah; aksi hâlde sade olan bu gümüş kabzaya "Aşkım" kazınmış.

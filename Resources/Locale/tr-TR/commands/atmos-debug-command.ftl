@@ -1,0 +1,14 @@
+cmd-atvrange-desc = Atmos hata ayıklama aralığını ayarlar (iki ondalık sayı olarak, başlangıç [kırmızı] ve bitiş [mavi])
+cmd-atvrange-help = Kullanım: {$command} <başlangıç> <bitiş>
+cmd-atvrange-error-start = Hatalı ondalık BAŞLANGIÇ
+cmd-atvrange-error-end = Hatalı ondalık BİTİŞ
+cmd-atvrange-error-zero = Ölçek sıfır olamaz, bu AtmosDebugOverlay'de sıfıra bölmeye yol açar.
+cmd-atvmode-desc = Atmos hata ayıklama modunu ayarlar. Bu, ölçeği otomatik olarak sıfırlar.
+cmd-atvmode-help = Kullanım: {$command} <TotalMoles/GasMoles/Temperature> [<gaz kimliği (GasMoles için)>]
+cmd-atvmode-error-invalid = Geçersiz mod
+cmd-atvmode-error-target-gas = Bu mod için bir hedef gaz belirtilmelidir.
+cmd-atvmode-error-out-of-range = Gaz kimliği ayrıştırılamıyor ya da aralık dışında.
+cmd-atvmode-error-info = Bu mod için başka bilgi gerekmez.
+cmd-atvcbm-desc = Kırmızı/yeşil/maviden gri tonlamaya geçer
+cmd-atvcbm-help = Kullanım: {$command} <true/false>
+cmd-atvcbm-error = Geçersiz bayrak

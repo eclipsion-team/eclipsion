@@ -1,0 +1,10 @@
+admin-solutions-window-title = Çözelti Düzenleyici - {$targetName}
+admin-solutions-window-solution-label = Hedef çözelti:
+admin-solutions-window-add-new-button = Yeni reaktif ekle
+admin-solutions-window-volume-label = Hacim {$currentVolume}/{$maxVolume}u
+admin-solutions-window-capacity-label = Kapasite (u):
+admin-solutions-window-specific-heat-label = Özgül Isı: {$specificHeat} J/(K*u)
+admin-solutions-window-heat-capacity-label = Isı Kapasitesi: {$heatCapacity} J/K
+admin-solutions-window-temperature-label = Sıcaklık (K):
+admin-solutions-window-thermal-energy-label = Isıl Enerji (J):
+admin-solutions-window-thermals = Isıl Değerler

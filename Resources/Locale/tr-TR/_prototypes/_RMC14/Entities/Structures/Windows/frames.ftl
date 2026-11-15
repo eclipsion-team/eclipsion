@@ -1,0 +1,14 @@
+ent-RMCWindowFrameAI = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowFrameAlmayer = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowFrameColony = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowFrameColonyReinforced = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowFrameHunterReinforced = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowFrameWhite = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowFrameWood = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.

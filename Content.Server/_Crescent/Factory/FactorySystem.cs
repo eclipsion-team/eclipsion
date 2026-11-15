@@ -111,7 +111,7 @@ namespace Content.Server.Factory.EntitySystems
             {
                 ActivationVerb verb = new()
                 {
-                    Text = $"Toggle factory power",
+                    Text = Loc.GetString("hrtr-factory-toggle-power"),
                     Act = () =>
                     {
                         component.Active = !component.Active;
@@ -123,7 +123,7 @@ namespace Content.Server.Factory.EntitySystems
             {
                 ActivationVerb verb = new()
                 {
-                    Text = $"Set to auto-seek recipe",
+                    Text = Loc.GetString("hrtr-factory-auto-seek"),
                     Act = () =>
                     {
                         component.ChosenRecipe = null;
@@ -141,7 +141,7 @@ namespace Content.Server.Factory.EntitySystems
 
                 ActivationVerb verb = new()
                 {
-                    Text = $"Force recipe to {recipe.name} only",
+                    Text = Loc.GetString("hrtr-factory-force-recipe", ("recipe", recipe.name)),
                     Act = () =>
                     {
                         component.ChosenRecipe = recipe;
@@ -154,10 +154,10 @@ namespace Content.Server.Factory.EntitySystems
 
         private void OnExamination(EntityUid uid, FactoryComponent component, ExaminedEvent args)
         {
-            args.PushMessage(FormattedMessage.FromMarkup($"The factory's active status shows {component.Active}"), 2);
+            args.PushMessage(FormattedMessage.FromMarkup(Loc.GetString(component.Active ? "hrtr-factory-status-active" : "hrtr-factory-status-inactive")), 2);
             if (component.ChosenRecipe is null)
             {
-                args.PushMessage(FormattedMessage.FromMarkup($"The factory is on recipe auto-seek mode. It can't show inputs and outputs"), 4);
+                args.PushMessage(FormattedMessage.FromMarkup(Loc.GetString("hrtr-factory-auto-seek-examine")), 4);
                 return;
             }
 
@@ -168,11 +168,11 @@ namespace Content.Server.Factory.EntitySystems
             {
                 if (!_proto.TryIndex(prototypeId.Key, out var itemProt))
                 {
-                    args.PushMessage(FormattedMessage.FromMarkup($"IN: {prototypeId.Value} of {prototypeId.Key}"), 5);
+                    args.PushMessage(FormattedMessage.FromMarkup(Loc.GetString("hrtr-factory-in", ("amount", prototypeId.Value), ("item", prototypeId.Key))), 5);
                     continue;
                 }
 
-                args.PushMessage(FormattedMessage.FromMarkup($"IN: {prototypeId.Value} of {itemProt.Name}"), 5);
+                args.PushMessage(FormattedMessage.FromMarkup(Loc.GetString("hrtr-factory-in", ("amount", prototypeId.Value), ("item", itemProt.Name))), 5);
             }
             // This doesn't work because ??? SPCR 2025
             //args.PushMessage(FormattedMessage.FromUnformatted("Outputs the following items:"));
@@ -180,7 +180,7 @@ namespace Content.Server.Factory.EntitySystems
             {
                 if (!_proto.TryIndex(prototypeId.Key, out var itemProt))
                     continue;
-                args.PushMessage(FormattedMessage.FromMarkup($"OUT: {prototypeId.Value} of {itemProt.Name}"), 6);
+                args.PushMessage(FormattedMessage.FromMarkup(Loc.GetString("hrtr-factory-out", ("amount", prototypeId.Value), ("item", itemProt.Name))), 6);
             }
 
         }

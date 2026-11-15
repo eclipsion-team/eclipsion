@@ -1,6 +1,7 @@
 ﻿using Content.Shared.Chemistry.Reagent;
 using Content.Shared.FixedPoint;
 using Robust.Shared.Prototypes;
+using Content.Shared.Localizations;
 
 namespace Content.Shared.Kitchen
 {
@@ -29,7 +30,7 @@ namespace Content.Shared.Kitchen
         [DataField("time")]
         public uint CookTime { get; private set; } = 5;
 
-        public string Name => Loc.GetString(_name);
+        public string Name => ProtoLoc.Get("microwaveMealRecipe", ID, "name", Loc.GetString(_name));
 
         // TODO Turn this into a ReagentQuantity[]
         public IReadOnlyDictionary<ProtoId<ReagentPrototype>, FixedPoint2> IngredientsReagents => _ingsReagents;

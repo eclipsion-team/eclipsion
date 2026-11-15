@@ -1,0 +1,1 @@
+ent-PlastitaniumWindowIndestructible = plastitanyum pencere

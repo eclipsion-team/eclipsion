@@ -1,0 +1,15 @@
+ent-GrassBattlemap = çimen savaş haritası
+    .desc = Destansı zindan keşfinin başlaması için bir savaş haritası, taşlar dahil değil!
+ent-GrassBoardTabletop = çimen savaş haritası
+ent-MoonBattlemap = ay savaş haritası
+    .desc = Destansı ay keşfinin başlaması için bir savaş haritası, taşlar dahil değil!
+ent-MoonBoardTabletop = çimen savaş haritası
+ent-SandBattlemap = kum savaş haritası
+    .desc = Destansı sahil bölümlerinin başlaması için bir savaş haritası, taşlar dahil değil!
+ent-SandBoardTabletop = kum savaş haritası
+ent-ShipBattlemap = gemi savaş haritası
+    .desc = Destansı uzay keşfinin başlaması için bir savaş haritası, taşlar dahil değil!
+ent-ShipBoardTabletop = gemi savaş haritası
+ent-SnowBattlemap = kar savaş haritası
+    .desc = Buz gibi keşfinin başlaması için bir savaş haritası, taşlar dahil değil!
+ent-SnowBoardTabletop = kar savaş haritası

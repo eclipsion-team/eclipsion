@@ -2,6 +2,7 @@
 using Content.Server.Maps;
 using Content.Shared.Roles;
 using Robust.Shared.Prototypes;
+using Content.Shared.Localizations;
 
 namespace Content.Server.GameTicking.Presets
 {
@@ -18,10 +19,22 @@ namespace Content.Server.GameTicking.Presets
         public string[] Alias = Array.Empty<string>();
 
         [DataField("name")]
-        public string ModeTitle = "????";
+        private string _modeTitle = "????";
+
+        public string ModeTitle
+        {
+            get => ProtoLoc.Get("gamePreset", ID, "name", _modeTitle);
+            set => _modeTitle = value;
+        }
 
         [DataField("description")]
-        public string Description = string.Empty;
+        private string _description = string.Empty;
+
+        public string Description
+        {
+            get => ProtoLoc.Get("gamePreset", ID, "description", _description);
+            set => _description = value;
+        }
 
         [DataField("showInVote")]
         public bool ShowInVote;
@@ -60,13 +73,25 @@ namespace Content.Server.GameTicking.Presets
         /// When set, this replaces the default sector-wide announcement.
         /// </summary>
         [DataField("roundStartMessage")]
-        public string? RoundStartMessage;
+        private string? _roundStartMessage;
+
+        public string? RoundStartMessage
+        {
+            get => ProtoLoc.Get("gamePreset", ID, "roundStartMessage", _roundStartMessage);
+            set => _roundStartMessage = value;
+        }
 
         /// <summary>
         /// Custom sender name for the round-start announcement.
         /// When set, this replaces the default announcer name (e.g. "Sector-Wide Announcement").
         /// </summary>
         [DataField("roundStartSender")]
-        public string? RoundStartSender;
+        private string? _roundStartSender;
+
+        public string? RoundStartSender
+        {
+            get => ProtoLoc.Get("gamePreset", ID, "roundStartSender", _roundStartSender);
+            set => _roundStartSender = value;
+        }
     }
 }

@@ -1,0 +1,10 @@
+marking-VoxBeak = Vox Gagası
+marking-VoxLArmScales = Vox Sol Kolu
+marking-VoxLFootScales = Vox Sol Ayağı
+marking-VoxLHandScales = Vox Sol Eli
+marking-VoxLLegScales = Vox Sol Kolu
+marking-VoxRArmScales = Vox Sağ Kolu
+marking-VoxRFootScales = Vox Sağ Ayağı
+marking-VoxRHandScales = Vox Sağ eli
+marking-VoxRLegScales = Vox Sağ Bacağı
+marking-VoxTail = Vox Kuyruğu

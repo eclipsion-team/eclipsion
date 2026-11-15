@@ -1,0 +1,9 @@
+advertisement-donut-1 = Her birimiz küçük bir polisiz!
+advertisement-donut-2 = Umarız açsındır!
+advertisement-donut-3 = 1 milyondan fazla donut satıldı!
+advertisement-donut-4 = Ürünlerimizin tutarlılığıyla gurur duyuyoruz!
+advertisement-donut-5 = Tatlı, şekerli ve lezzetli!
+thankyou-donut-1 = Donutunun tadını çıkar!
+thankyou-donut-2 = Bir donut daha satıldı!
+thankyou-donut-3 = İyi günler memur bey!
+thankyou-donut-4 = Umarım bağımlı olursun!

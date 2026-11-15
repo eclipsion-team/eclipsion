@@ -1,0 +1,11 @@
+apc-menu-title = APC
+apc-menu-breaker-label = Ana Şalter
+apc-menu-breaker-button = Aç/Kapat
+apc-menu-power-label = Yük
+apc-menu-external-label = Harici Güç
+apc-menu-charge-label = {$percent} Şarjlı
+apc-menu-power-state-good = İyi
+apc-menu-power-state-low = Düşük
+apc-menu-power-state-none = Yok
+apc-menu-flavor-left = Yardım için bir mühendisle iletişime geç.
+apc-menu-flavor-right = v1.1

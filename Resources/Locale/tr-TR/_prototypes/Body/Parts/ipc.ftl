@@ -1,0 +1,10 @@
+ent-HeadIPC = ipc kafası
+ent-LeftArmIPC = sol ipc kolu
+ent-LeftFootIPC = sol ipc ayağı
+ent-LeftHandIPC = sol ipc eli
+ent-LeftLegIPC = sol ipc bacağı
+ent-RightArmIPC = sağ ipc kolu
+ent-RightFootIPC = sağ ipc ayağı
+ent-RightHandIPC = sağ ipc eli
+ent-RightLegIPC = sağ ipc bacağı
+ent-TorsoIPC = ipc gövdesi

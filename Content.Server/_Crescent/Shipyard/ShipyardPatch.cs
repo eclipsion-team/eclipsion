@@ -610,7 +610,7 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
         AssignShuttleDeedProperties(deedID, shuttle.Owner, name, player);
         _metaData.SetEntityName(product, $"{MetaData(product).EntityName} - {deedID.ShuttleName} {deedID.ShuttleNameSuffix}");
         _metaData.SetEntityDescription(product,
-            $"{MetaData(product).EntityDescription} It is owned by {idCardComponent.FullName}.");
+            $"{MetaData(product).EntityDescription} {Loc.GetString("hrtr-deed-owned-by", ("owner", idCardComponent.FullName ?? string.Empty))}");
         var deedShuttle = EnsureComp<ShuttleDeedComponent>(shuttle.Owner);
         AssignShuttleDeedProperties(deedShuttle, shuttle.Owner, name, player);
 
@@ -794,7 +794,7 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
         // Null config means we didn't dock and had to park nearby.
         if (config == null)
         {
-            _chat.TrySendInGameICMessage(chatter, "Your ship has been towed in local station space. Fly to it using a jetpack and a mass scanner!", InGameICChatType.Speak, false);
+            _chat.TrySendInGameICMessage(chatter, Loc.GetString("hrtr-shipyard-towed"), InGameICChatType.Speak, false);
             return;
         }
 
@@ -1181,7 +1181,7 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
         var deedID = EnsureComp<ShuttleDeedComponent>(product);
         AssignShuttleDeedProperties(deedID, shuttle.Owner, name,  user);
         _metaData.SetEntityName(product, $"{MetaData(product).EntityName} - {deedID.ShuttleName} {deedID.ShuttleNameSuffix}");
-        _metaData.SetEntityDescription(product, $"{MetaData(product).EntityDescription} It is owned by {idCardComponent.FullName}.");
+        _metaData.SetEntityDescription(product, $"{MetaData(product).EntityDescription} {Loc.GetString("hrtr-deed-owned-by", ("owner", idCardComponent.FullName ?? string.Empty))}");
 
         var deedShuttle = EnsureComp<ShuttleDeedComponent>(shuttle.Owner);
         AssignShuttleDeedProperties(deedShuttle, shuttle.Owner, name, user);

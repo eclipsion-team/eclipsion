@@ -1,0 +1,28 @@
+<Document>
+# Barmen
+Barmenin oldukça basit bir işi vardır: içki servis etmek. İnsanlar sana gelip içki ister, senin işin de sadece onu onlara vermektir.
+
+<Box>
+Bu içkilerin malzemeleri çeşitli yerlerde bulunabilir:
+</Box>
+<Box>
+<GuideEntityEmbed Entity="BoozeDispenser"/>
+<GuideEntityEmbed Entity="SodaDispenser"/>
+<GuideEntityEmbed Entity="VendingMachineBooze"/>
+</Box>
+
+<Box>
+Onları servis edeceğin kapları unutma!
+</Box>
+<Box>
+<GuideEntityEmbed Entity="DrinkGlass" Caption="Glass"/>
+<GuideEntityEmbed Entity="DrinkGlassCoupeShaped"/>
+<GuideEntityEmbed Entity="DrinkShaker"/>
+<GuideEntityEmbed Entity="DrinkJigger"/>
+</Box>
+
+## İçkiler
+İstenen bir içkiyi nasıl yapacağını bilmek önemlidir. İşte tarifleriyle birlikte oyundaki farklı içkiler:
+
+<GuideReagentGroupEmbed Group="Drinks"/>
+</Document>

@@ -1,0 +1,32 @@
+ghost-gui-return-to-body-button = Bedene dön
+ghost-gui-ghost-warp-button = Hayalet Işınlanması
+ghost-gui-ghost-roles-button = Hayalet Rolleri ({$count})
+ghost-gui-toggle-ghost-visibility-popup-on = Hayaletlerin görünürlüğü etkinleştirildi.
+ghost-gui-toggle-ghost-visibility-popup-off = Hayaletlerin görünürlüğü devre dışı bırakıldı.
+ghost-gui-toggle-lighting-manager-popup-normal = Aydınlatma normal.
+ghost-gui-toggle-lighting-manager-popup-personal-light = Kişisel ışık etkinleştirildi.
+ghost-gui-toggle-lighting-manager-popup-fullbright = Tam aydınlık modu.
+ghost-gui-toggle-fov-popup = Görüş alanı değiştirildi.
+ghost-gui-toggle-hearing-popup-on = Artık tüm mesajları duyabilirsin.
+ghost-gui-toggle-hearing-popup-off = Artık yalnızca telsiz ve yakındaki mesajları duyabilirsin.
+ghost-target-window-title = Hayalet Işınlanması
+ghost-target-window-current-button = Işınlan: {$name}
+ghost-target-window-warp-to-most-followed = En Çok Takip Edilene Işınlan
+ghost-roles-window-title = Hayalet Rolleri
+ghost-roles-window-join-raffle-button = Çekilişe katıl
+ghost-roles-window-raffle-in-progress-button =
+    Çekilişe katıl ({$time} kaldı, {$players} oyuncu)
+ghost-roles-window-leave-raffle-button =
+    Çekilişten ayrıl ({$time} kaldı, {$players} oyuncu)
+ghost-roles-window-request-role-button = Talep et
+ghost-roles-window-request-role-button-timer = Talep et ({$time}sn)
+ghost-roles-window-follow-role-button = Takip et
+ghost-roles-window-no-roles-available-label = Şu anda uygun hayalet rolü yok.
+ghost-roles-window-rules-footer = Düğme {$time} saniye sonra etkinleşecek (bu gecikme kuralları okuduğundan emin olmak içindir).
+ghost-return-to-body-title = Bedene Dön
+ghost-return-to-body-text = Diriltiliyorsun! Bedenine dönmek istiyor musun?
+ghost-gui-return-to-round-button = Raunda dön
+ghost-gui-insurance-respawn-ready = Sigorta ile yeniden doğ
+ghost-gui-insurance-respawn-timer = Sigorta ile yeniden doğ ({$time})
+ghost-gui-insurance-respawn-no-machine = Bağlı klonlama makinesi yok
+ghost-gui-insurance-respawn-no-power = Klonlama makinesi güç almıyor

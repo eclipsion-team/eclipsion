@@ -1,0 +1,12 @@
+advertisement-cola-1 = Ferahlatıcı!
+advertisement-cola-2 = Umarız susamışsındır!
+advertisement-cola-3 = 1 milyondan fazla içecek satıldı!
+advertisement-cola-4 = Susadın mı? Neden kola olmasın?
+advertisement-cola-5 = Lütfen, bir içecek al!
+advertisement-cola-6 = İç bakalım!
+advertisement-cola-7 = Galaksinin en iyi içecekleri!
+advertisement-cola-8 = Dr. Gibb'den çok daha iyi!
+thankyou-cola-1 = O kutuyu aç ve tadını çıkar!
+thankyou-cola-2 = Pat! Al sana susuzluk!
+thankyou-cola-3 = Umarım aromayı seversin!
+thankyou-cola-4 = Şeker dolu içeceğinin tadını çıkar!

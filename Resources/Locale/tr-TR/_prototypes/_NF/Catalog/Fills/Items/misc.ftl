@@ -1,0 +1,14 @@
+ent-ChaplainHolywaterFlaskFilled = kutsal su matarası
+    .desc = Bu kutsal su seçtiğin tanrı tarafından kutsansın.
+ent-ClothingShoesBootsMagCombatFilled = muharebe manyetik botu
+    .desc = Kullanıcının araca güvenle bağlı kalmasını sağlamak için genellikle araç dışı faaliyetlerde kullanılan muharebe manyetik botları.
+ent-ClothingShoesBootsMagMercenaryFilled = paralı asker manyetik botu
+    .desc = Kullanıcının araca güvenle bağlı kalmasını sağlamak için genellikle araç dışı faaliyetlerde kullanılan paralı asker manyetik botları.
+ent-ClothingShoesBootsMagNfsdFilled = nfsd manyetik botu
+    .desc = Kullanıcının araca güvenle bağlı kalmasını sağlamak için genellikle araç dışı faaliyetlerde kullanılan muharebe manyetik botları.
+ent-ClothingShoesBootsMagPirateFilled = korsan manyetik botu
+    .desc = Kullanıcının araca güvenle bağlı kalmasını sağlamak için genellikle araç dışı faaliyetlerde kullanılan korsan manyetik botları.
+ent-ClothingShoesBootsNfsdBrownFilled = nfsd kahverengi bot
+    .desc = Acil durumlarda güvertede daireler çizerek koşmak için şık botlar.
+ent-ClothingShoesBootsNfsdCreamFilled = nfsd krem bot
+    .desc = Acil durumlarda güvertede daireler çizerek koşmak için şık botlar.

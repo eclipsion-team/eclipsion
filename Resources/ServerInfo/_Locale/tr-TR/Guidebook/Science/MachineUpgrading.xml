@@ -1,0 +1,38 @@
+<Document>
+# Makine Geliştirme
+
+Makineler istasyonun sorunsuz işlemesine yardım eder ve bir bilim insanı olarak onların daha da iyi çalışmasına yardım edebilirsin!
+
+## Parçalar
+<Box>Stock Parts:</Box>
+<Box>
+<GuideEntityEmbed Entity="CapacitorStockPart"/>
+<GuideEntityEmbed Entity="MatterBinStockPart"/>
+<GuideEntityEmbed Entity="MicroManipulatorStockPart"/>
+</Box>
+Her makine parçasını inceleyerek hem türünü hem de 1 ile 4 arasında değişen derecesini görebilirsin.
+
+Daha yüksek seviyeli parçalar araştırılabilir, ayrıca eserler ya da kurtarma yoluyla da bulunabilir.
+<Box>
+<GuideEntityEmbed Entity="AdvancedMatterBinStockPart"/>
+<GuideEntityEmbed Entity="SuperMatterBinStockPart"/>
+<GuideEntityEmbed Entity="BluespaceMatterBinStockPart"/>
+</Box>
+
+## Geliştirme
+Bir makinenin geliştirilebilir olup olmadığını öğrenmek için onu inceleyip sağ alt köşedeki [color=#a4885c]şimşek[/color] simgesine bakabilirsin. Ona tıklamak makinenin ne tür geliştirmelere sahip olduğunu görmeni sağlar.
+
+Bir makinenin hangi parçalara ihtiyaç duyduğunu kontrol etmek için kartını inceleyebilirsin. Burada dene:
+<Box Orientation="Vertical">
+<GuideEntityEmbed Entity="ProtolatheMachineCircuitboard"/>
+<GuideEntityEmbed Entity="CloningPodMachineCircuitboard"/>
+<GuideEntityEmbed Entity="TraversalDistorterMachineCircuitboard"/>
+<GuideEntityEmbed Entity="ThermomachineFreezerMachineCircuitBoard"/>
+</Box>
+Her parça şartı için herhangi bir derecedeki parçayı kullanabilirsin. Daha yüksek dereceli parçalar kullanmak makinenin etkinliğini artırır.
+
+Mevcut bir makineyi geliştirmek istiyorsan onu tornavida ve levyeyle sök ve mevcut parçaları daha yüksek seviyeli parçalarla değiştir.
+
+Makineleri bir RPED kullanarak da hızla geliştirebilirsin; onu makine parçalarıyla doldur, ardından bir makineye tıkla. Makine, takılan parçalarla hızla geliştirilir.
+<GuideEntityEmbed Entity="RPED"/>
+</Document>

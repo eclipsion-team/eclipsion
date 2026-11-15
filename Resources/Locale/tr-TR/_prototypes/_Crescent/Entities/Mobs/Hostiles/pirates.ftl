@@ -1,0 +1,10 @@
+ent-MobPirateMachete = sınır savaşçısı
+    .desc = Yeni Kurtuluş Cephesi'nin bir milis askeri. Elinde pala var; oyalanmayı bırak ve vur onu!
+ent-MobPirateRifle = sınır militanı
+    .desc = Yeni Kurtuluş Cephesi'nin bir milis askeri. Bu sürgülü tüfekle silahlanmış.
+ent-MobPirateRifleman = sınır piyadesi
+    .desc = Yeni Kurtuluş Cephesi'nin bir milis askeri. Bu saldırı tüfeğiyle silahlanmış ve keskin gözlü görünüyor.
+ent-MobPirateSawbones = sınır cerrahı
+    .desc = Yeni Kurtuluş Cephesi'nin bir milis askeri. Bu, sahra sıhhiyecisi kıyafetleri giyiyor.
+ent-MobPirateShotgunner = sınır pompalıcısı
+    .desc = Ağır zırhlı ve pompalı tüfek kullanan bir Yeni Kurtuluş Cephesi milis askeri.

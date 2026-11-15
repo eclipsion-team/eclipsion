@@ -1,0 +1,1 @@
+bluespace-syndicate-crate-event-announcement = İmparatorluk kaçak malları içeren bir sandığın sisteminize kaçırıldığına dair bir rapor aldık; söz konusu sandığı bulursanız lütfen Yurt Muhafızlarını bilgilendirin.

@@ -1,0 +1,57 @@
+<Document>
+# Kurtarma
+
+Kurtarma, Lojistik'in başlıca gelir kaynaklarından biridir... ta ki atmos milyar dolarlık frezonla çıkıp gelene kadar. O zamana kadar asıl işin onlara para kazandırmak olacak, kesinlikle mekik yapmak değil.
+
+## Bir kurtarmaya nasıl hazırlanılır
+
+Kurtarmaya başlamadan önce birkaç şeye ihtiyacın var.
+
+<Box>
+<GuideEntityEmbed Entity="ClothingOuterHardsuitSpatio"/>
+<GuideEntityEmbed Entity="ClothingShoesBootsMag"/>
+</Box>
+Zırhlı giysin önemlidir, çünkü EVA koruması sağlar. Yani uzayın basınçsızlığı ve sıcaklığı seni öldürmez. Ayrıca karşılaşabileceğin uzay faunasına karşı hafif bir savunma sağlar. Manyetik botlar bir kurtarma alanında rahatça hareket edip bir şeyleri içeri dışarı çekebilmeni sağlar. Seni kaymaya karşı da korurlar!
+
+<Box>
+<GuideEntityEmbed Entity="JetpackBlue"/>
+<GuideEntityEmbed Entity="JetpackMini"/>
+</Box>
+Uzayda hareket etmek için jetpack gerekir, çünkü zemin ve yerçekimi olmadan hareket edemezsin. Oksijen, azot, su buharı ya da tüplerde bulunabilecek diğer gazlarla çalışır.
+
+<Box>
+<GuideEntityEmbed Entity="ClothingMaskGasExplorer"/>
+<GuideEntityEmbed Entity="OxygenTankFilled"/>
+<GuideEntityEmbed Entity="NitrogenTankFilled"/>
+</Box>
+Tüm türlerin nefes alması gerektiğinden ve uzayda hiç gaz olmadığından iç solunum önemlidir. Maskeni, nefes almak için gaz tüpünü ağzına bağlamakta kullanırsın; gaz tüpleri ise tüketilebilir gazları tutar ve gaz tanklarından yeniden doldurulabilir. Balçıklar hariç tüm türler oksijen solur (mavi + sarı tüpler); balçıkların azota (kırmızı tüpler) ihtiyacı vardır.
+
+<Box>
+<GuideEntityEmbed Entity="WeaponCrusher"/>
+<GuideEntityEmbed Entity="WeaponCrusherDagger"/>
+<GuideEntityEmbed Entity="WeaponProtoKineticAccelerator"/>
+</Box>
+Ezici cihazlar, uzay faunasına ve lojistik personeline zarar vermek isteyen diğer şeylere karşı ilk ve son savunma hattındır. Hançer sıradan bir bıçakken, ezicinin özel bir özelliği vardır: bir şeye onunla ateş edip ardından yakın dövüş saldırısı yaparsan 2 kat daha fazla hasar verir. Proto-kinetik hızlandırıcı, jetpack'inin yakıtı bittiğinde itki sağlayabilen ya da senin için kazı yapabilen, kendini şarj eden bir silah gibidir.
+
+<Box>
+<GuideEntityEmbed Entity="Pickaxe"/>
+<GuideEntityEmbed Entity="MiningDrill"/>
+<GuideEntityEmbed Entity="OreBag"/>
+<GuideEntityEmbed Entity="ClothingBeltUtilityFilled"/>
+</Box>
+Kazma ve maden matkabı, kayaları kazmak ya da yapıları hızla kırmak için faydalıdır.
+Cevher çantası, kemer yuvasına takılıysa yakındaki cevheri mıknatıslar ve otomatik olarak toplar.
+Alet kemeri, cevher çantan takılı değilken çeşitli eşyaları tutmak için faydalı olabilir.
+
+## Kurtarıcı olarak nasıl para kazanılır
+<Box>
+<GuideEntityEmbed Entity="SalvageMagnet"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="ComputerSalvageExpedition"/>
+</Box>
+Kurtarmanın 2 ana gelir kaynağı vardır: Mıknatıs ve Seferler.
+Kurtarma mıknatısı etkinleştirildiğinde, uzayda bir yerde oluşturulmak üzere pek çok rastgele kurtarma alanından birini çağırır. Kurtarma alanını bulduğunda oradaki uzay faunasıyla savaşman ve onu olabildiğince yağmalaman gerekir. Bir kurtarma alanı kaybolmadan önce yalnızca 4 dakika orada kalır ve yağmalanmamış her şeyi de yanında götürür. En kötü senaryolarda kritik durumdaki ya da ölmüş diğer kurtarıcıların bedenlerini de götürür. Ardından mıknatısın yeniden kullanılabilmesi için bir süre şarj olması gerekir.
+Seferler, kurtarma arkadaşlarınla yapabileceğin maceralar gibidir. Önce kurtarma konsolundan, her biri farklı zorluk ve ödüle sahip bir görev seçmelisin. Ardından bir mekikle o konuma FTL yapmalısın. Vardığında sohbet sana kurtarma zindanının hangi yönde olduğunu söyler; gidip tehlikeleri fethetmeli ve ganimeti almalısın!
+
+</Document>

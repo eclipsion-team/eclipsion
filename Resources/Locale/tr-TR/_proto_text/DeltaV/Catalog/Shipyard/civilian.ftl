@@ -1,0 +1,14 @@
+proto-vessel-Barge-description = Kurtarıcı barına dönüştürülmüş büyük bir nakliye gemisi.
+proto-vessel-Barge-name = Mavna
+proto-vessel-Helix-description = Uzak karakollara hizmet vermek için büyük, hareketli bir sağlık kliniği.
+proto-vessel-Helix-name = NTMC Helix
+proto-vessel-Nomad-description = 3 yolcuyu görece rahat taşımak için küçük bir mekik.
+proto-vessel-Nomad-name = NTCV Nomad
+proto-vessel-PTS-description = En fazla 6 yolcu için özel bir taşıma gemisi.
+proto-vessel-PTS-name = Özel Taşıma Mekiği
+proto-vessel-Prospector-description = Kurtarma operasyonlarına yardım için tasarlanmış küçük bir maden gemisi.
+proto-vessel-Prospector-name = NT-7 Prospector
+proto-vessel-Pulse-description = Her amaca yönelik kullanım için orta büyüklükte bir mekik. On kişiye kadar mürettebatı rahatça barındırabilir.
+proto-vessel-Pulse-name = NTV Pulse
+proto-vessel-Tote-description = Nomad mekik serisinden uyarlanmış, 2 yolcu kapasiteli küçük bir nakliye gemisi.
+proto-vessel-Tote-name = NTSV Tote

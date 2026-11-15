@@ -1,0 +1,16 @@
+ent-BoxEncryptionKeyNfsd = nfsd şifreleme anahtarı kutusu
+    .desc = Yedek şifreleme anahtarlarından oluşan bir kutu.
+ent-BoxExteriorLightTube = dış mekân floresan tüp kutusu
+    .desc = Bu kutunun içi yalnızca floresan tüpler ve ampuller sığacak şekilde biçimlendirilmiş.
+ent-BoxPaper = Kâğıt kutusu
+    .desc = Kâğıtlarla dolu bir kutu.
+ent-BoxPaperCaptainsThoughts = Kaptanın düşünceleri kâğıt kutusu
+    .desc = Kâğıtlarla dolu bir kutu.
+ent-BoxPaperOffice = Ofis kâğıdı kutusu
+    .desc = Kâğıtlarla dolu bir kutu.
+ent-BoxT3SuperCapacitor = İtici yükseltme kiti
+    .desc = Bir kutu süper kapasitör.
+ent-BoxWetFloorSign = Islak zemin tabelası kutusu
+    .desc = Bir kutu ıslak zemin tabelası. Mutlu hademe sesleri.
+ent-MysteryFigureBoxBulk = gizemli uzay adamı minifigür toplu kutusu
+    .desc = Altı gizemli minifigür kutusu içeren bir kutu.

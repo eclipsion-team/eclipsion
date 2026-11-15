@@ -27,3 +27,4 @@ power-switchable-generator-examine = Выработанная энергия н�
 power-switchable-generator-switched = Выход переключен на { $voltage }!
 power-switchable-switch-voltage = Переключить на { $voltage }
 fuel-generator-verb-disable-on = Сначала выключите генератор!
+portable-generator-ui-switch = Выход:

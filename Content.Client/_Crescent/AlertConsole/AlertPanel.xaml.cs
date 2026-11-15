@@ -23,7 +23,7 @@ public sealed partial class AlertPanel : BoxContainer
             RadiusValueLabel.Text = $"{(int) RadiusSlider.Value} m";
 
         CooldownSlider.OnValueChanged += _ =>
-            CooldownValueLabel.Text = $"{(int) CooldownSlider.Value} sec";
+            CooldownValueLabel.Text = $"{(int) CooldownSlider.Value} {Loc.GetString("hrtr-unit-sec")}";
 
         BroadcastCheck.OnToggled += args =>
             ShuttleMessageEdit.Editable = args.Pressed;
@@ -63,7 +63,7 @@ public sealed partial class AlertPanel : BoxContainer
         RadiusValueLabel.Text = $"{(int) state.DetectionRadius} m";
 
         CooldownSlider.SetValueWithoutEvent(Math.Clamp(state.AlertCooldownSeconds, 5f, 3600f));
-        CooldownValueLabel.Text = $"{(int) state.AlertCooldownSeconds} sec";
+        CooldownValueLabel.Text = $"{(int) state.AlertCooldownSeconds} {Loc.GetString("hrtr-unit-sec")}";
 
         StationMessageEdit.Text = state.StationAlertMessage;
 

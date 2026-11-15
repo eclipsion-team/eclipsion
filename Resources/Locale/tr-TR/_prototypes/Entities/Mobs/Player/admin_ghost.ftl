@@ -1,0 +1,14 @@
+ent-ActionAGhostShowCargo = Kargo Sipariş Arayüzü
+    .desc = Bir kargo sipariş arayüzünü görüntüle.
+ent-ActionAGhostShowCommunications = İletişim Arayüzü
+    .desc = Bir iletişim arayüzünü görüntüle.
+ent-ActionAGhostShowCrewMonitoring = Mürettebat İzleme Arayüzü
+    .desc = Bir mürettebat izleme arayüzünü görüntüle.
+ent-ActionAGhostShowRadar = Kütle Tarayıcı Arayüzü
+    .desc = Bir kütle tarayıcı arayüzünü görüntüle.
+ent-ActionAGhostShowSolar = Güneş Kontrol Arayüzü
+    .desc = Bir güneş kontrol arayüzünü görüntüle.
+ent-ActionAGhostShowStationRecords = İstasyon Kayıtları Arayüzü
+    .desc = Bir istasyon kayıtları arayüzünü görüntüle
+ent-AdminObserver = yönetici gözlemci
+    .desc = Böö!

@@ -9,10 +9,12 @@ using Content.Shared._Crescent.FactionPortal;
 using Content.Shared._Crescent.LagMonitor;
 using Content.Shared._Crescent.NpcSquad;
 using Content.Shared._Crescent.Territory;
+using Content.Shared.Localizations;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
 using Robust.Client.UserInterface.CustomControls;
 using Robust.Shared.GameObjects;
+using Robust.Shared.IoC;
 using Robust.Shared.Localization;
 using Robust.Shared.Maths;
 
@@ -151,36 +153,153 @@ public sealed class UiLayoutOverlapTest
     {
         await Run(() =>
         {
-            var state = new PersistentPoiAdministrationState
-            {
-                Owner = "IND1",
-                RegionName = LongName,
-                Level = 2,
-                MaxLevel = 3,
-                CustomName = LongName,
-                CanUpgrade = true,
-                HasSilo = true,
-                HasDrones = true,
-                Independent = true,
-                FounderName = LongName,
-                MaxMembers = 4,
-            };
-            foreach (var category in Enum.GetValues<PersistentPoiWorksCategory>())
-            {
-                state.Limits.Add(new PersistentPoiLimitState { Category = category, Used = 12, Limit = 20, NextLimit = 30 });
-            }
-
-            for (var i = 0; i < 4; i++)
-            {
-                state.NextLevelCost.Add(new PersistentPoiCostState { MaterialId = "Steel", Material = LongName, Deposited = 12345, Required = 50000, InSilo = 99999 });
-                state.Members.Add(new PersistentPoiMemberState { Name = LongName, CoOwner = i == 0 });
-                state.Candidates.Add(new PersistentPoiCandidateState { Body = new NetEntity(300 + i), Name = LongName });
-            }
-
             var window = new PersistentPoiAdministrationWindow();
-            window.Panel.UpdateState(state);
+            window.Panel.UpdateState(Administration());
             return window;
         });
+    }
+
+    private static PersistentPoiAdministrationState Administration()
+    {
+        var state = new PersistentPoiAdministrationState
+        {
+            Owner = "IND1",
+            RegionName = LongName,
+            Level = 2,
+            MaxLevel = 3,
+            CustomName = LongName,
+            CanUpgrade = true,
+            HasSilo = true,
+            HasDrones = true,
+            Independent = true,
+            FounderName = LongName,
+            MaxMembers = 4,
+        };
+        foreach (var category in Enum.GetValues<PersistentPoiWorksCategory>())
+        {
+            state.Limits.Add(new PersistentPoiLimitState { Category = category, Used = 12, Limit = 20, NextLimit = 30 });
+        }
+
+        for (var i = 0; i < 4; i++)
+        {
+            state.NextLevelCost.Add(new PersistentPoiCostState { MaterialId = "Steel", Material = LongName, Deposited = 12345, Required = 50000, InSilo = 99999 });
+            state.Members.Add(new PersistentPoiMemberState { Name = LongName, CoOwner = i == 0 });
+            state.Candidates.Add(new PersistentPoiCandidateState { Body = new NetEntity(300 + i), Name = LongName });
+        }
+
+        return state;
+    }
+
+    [Test]
+    public async Task ProductionWindow()
+    {
+        await Run(() =>
+        {
+            var window = new PersistentPoiProductionWindow();
+            window.Panel.UpdateState(Production());
+            return window;
+        });
+    }
+
+    // the mainframe's Territories tab
+    [Test]
+    public async Task TerritoryConsolePanel()
+    {
+        await Run(() =>
+        {
+            var state = new TerritoryConsoleState
+            {
+                Faction = "DSM",
+                CanHoldTerritory = true,
+                Selected = "region0",
+                Administration = Administration(),
+                Production = Production(),
+                ProductionLinked = true,
+                Defence = new TerritoryDefenceState
+                {
+                    AutoDefense = true,
+                    FireControl = 2,
+                    FireControlPowered = 1,
+                    Target = LongName,
+                    Guns = 12,
+                    GunLimit = 16,
+                    Turrets = 8,
+                    RemoteFireAvailable = true,
+                },
+                CustomName = LongName,
+                NamePrefix = "DSM",
+                SelectedHeld = true,
+                CanCommand = true,
+            };
+            for (var i = 0; i < 6; i++)
+            {
+                state.Territories.Add(new TerritorySummary
+                {
+                    RegionId = "region" + i,
+                    Name = LongName,
+                    Owner = i % 2 == 0 ? "DSM" : "NCWL",
+                    Level = 3,
+                    Loaded = i != 5,
+                    Attacker = "NCWL",
+                    Progress = 0.5f,
+                    Works = 12,
+                    WorksRunning = 10,
+                    Stored = 99,
+                });
+            }
+
+            var panel = new TerritoryConsolePanel { HorizontalExpand = true, VerticalExpand = true };
+            panel.UpdateState(state);
+
+            // same room it gets inside the mainframe
+            var window = new DefaultWindow { MinSize = new Vector2(980, 620), SetSize = new Vector2(1100, 700) };
+            window.Contents.AddChild(panel);
+            return window;
+        });
+    }
+
+    private static PersistentPoiProductionConsoleState Production()
+    {
+        var state = new PersistentPoiProductionConsoleState
+        {
+            Owner = "DSM",
+            Level = 3,
+            Capability = "GeneralOre",
+            Factories = 3,
+            FactoryLimit = 12,
+            Payment = Payment(),
+            OvertimeSeconds = 600,
+            OvertimePrice = 123456,
+            OvertimeSpeed = 1.5f,
+            OvertimeMinutes = 10,
+        };
+        foreach (var id in new[] { "GeneralOre", "TargetedOre", "Textiles", "Materials", "TradeGoods" })
+        {
+            state.Capabilities.Add(new PersistentPoiCapabilityOption { Id = id, Name = LongName, Description = LongName });
+        }
+
+        for (var i = 0; i < 3; i++)
+        {
+            state.Machines.Add(new PersistentPoiProductionMachineState
+            {
+                Machine = new NetEntity(600 + i),
+                Name = LongName,
+                Prototype = "PersistentPoiExtractionRig",
+                Enabled = true,
+                Status = (PersistentPoiProductionStatus) (i * 4),
+                Power = 0.5f,
+                SelectedRecipe = "recipe0",
+                RecipeIds = { "recipe0", "recipe1" },
+                RecipeNames = { LongName, LongName },
+                Progress = 0.5f,
+                Stored = 3,
+                MaxStored = 8,
+                Output = "120x " + LongName + ", 60x " + LongName,
+                RushPrice = 123456,
+            });
+        }
+
+        return state;
     }
 
     [Test]
@@ -239,47 +358,54 @@ public sealed class UiLayoutOverlapTest
         BaseWindow window = default!;
         var problems = new List<string>();
 
-        await client.WaitPost(() =>
+        // russian and turkish texts are longer, a window that fits in english can still spill in those
+        foreach (var lang in ContentLocalizationManager.Languages)
         {
-            window = make();
-            window.OpenCentered();
-        });
-        await pair.RunTicksSync(5);
-
-        // default size and the smallest the player can drag it to, every tab
-        foreach (var small in new[] { false, true })
-        {
-            if (small)
+            await client.WaitPost(() =>
             {
-                await client.WaitPost(() => window.SetSize = window.MinSize);
-                await pair.RunTicksSync(5);
-            }
+                IoCManager.Resolve<ContentLocalizationManager>().SwitchLanguage(lang);
+                window = make();
+                window.OpenCentered();
+            });
+            await pair.RunTicksSync(5);
 
-            var tabs = 1;
-            await client.WaitPost(() => tabs = Math.Max(1, Tabs(window).Select(t => t.ChildCount).DefaultIfEmpty(1).Max()));
-
-            for (var tab = 0; tab < tabs; tab++)
+            // default size and the smallest the player can drag it to, every tab
+            foreach (var small in new[] { false, true })
             {
-                var index = tab;
-                await client.WaitPost(() =>
+                if (small)
                 {
-                    foreach (var container in Tabs(window))
+                    await client.WaitPost(() => window.SetSize = window.MinSize);
+                    await pair.RunTicksSync(5);
+                }
+
+                var tabs = 1;
+                await client.WaitPost(() => tabs = Math.Max(1, Tabs(window).Select(t => t.ChildCount).DefaultIfEmpty(1).Max()));
+
+                for (var tab = 0; tab < tabs; tab++)
+                {
+                    var index = tab;
+                    await client.WaitPost(() =>
                     {
-                        if (index < container.ChildCount)
-                            container.CurrentTab = index;
-                    }
-                });
-                await pair.RunTicksSync(5);
+                        foreach (var container in Tabs(window))
+                        {
+                            if (index < container.ChildCount)
+                                container.CurrentTab = index;
+                        }
+                    });
+                    await pair.RunTicksSync(5);
 
-                await client.WaitPost(() =>
-                {
-                    var where = $"{window.GetType().Name} ({(small ? "min size" : "default size")}, tab {index})";
-                    Check(window, where, problems);
-                });
+                    await client.WaitPost(() =>
+                    {
+                        var where = $"{lang} {window.GetType().Name} ({(small ? "min size" : "default size")}, tab {index})";
+                        Check(window, where, problems);
+                    });
+                }
             }
+
+            await client.WaitPost(() => window.Close());
         }
 
-        await client.WaitPost(() => window.Close());
+        await client.WaitPost(() => IoCManager.Resolve<ContentLocalizationManager>().SwitchLanguage(ContentLocalizationManager.Languages[0]));
 
         Assert.That(problems.Distinct().ToList(), Is.Empty,
             string.Join("\n", problems.Distinct().Take(60)));
@@ -325,6 +451,17 @@ public sealed class UiLayoutOverlapTest
                 var want = label.DesiredSize - new Vector2(label.Margin.SumHorizontal, label.Margin.SumVertical);
                 if (want.X > label.Width + 2f)
                     problems.Add($"{where}: text wider than its box ({want.X:0} > {label.Width:0}) in {Describe(label.Parent!)}: {Describe(label)}");
+                break;
+            }
+            case Label { ClipText: true } label when !string.IsNullOrEmpty(label.Text) && !label.Text.Contains(LongName):
+            {
+                // clipped is fine for names, not for our own fixed texts
+                label.ClipText = false;
+                label.Measure(new Vector2(float.PositiveInfinity, float.PositiveInfinity));
+                var want = label.DesiredSize.X - label.Margin.SumHorizontal;
+                label.ClipText = true;
+                if (want > label.Width + 2f)
+                    problems.Add($"{where}: text cut off ({want:0} > {label.Width:0}) in {Describe(label.Parent!)}: {Describe(label)}");
                 break;
             }
             case RichTextLabel rich:

@@ -1,0 +1,10 @@
+marking-RobotAntennaTv = TV
+marking-RobotAntennaTesla = Tesla
+marking-RobotAntennaLightb = Işık (alternatif)
+marking-RobotAntennaLight = Işık
+marking-RobotAntennaCyberhead = Siber Kafa
+marking-RobotAntennaSidelights = Yan Işıklar
+marking-RobotAntennaAntlers = Geyik Boynuzu
+marking-RobotAntennaDroneeyes = Drone Gözleri
+marking-RobotAntennaCrowned = Taçlı
+marking-RobotAntennaTowers = Kuleler

@@ -1,0 +1,9 @@
+ent-ClothingHeadHatHoodArcadia = arcadia palto başlığı
+    .desc = Başını sıcak tutmak için yapılmış bir başlık.
+ent-ClothingHeadHatHoodBioArmoredSyndicate = biyolojik başlık
+    .desc = Başı ve yüzü biyolojik kirleticilerden koruyan bir başlık. Kullanıcının kimliğini de.
+ent-ClothingHeadHatHoodBloodCulthood = tarikat başlığı
+ent-ClothingHeadHatHoodBloodCulthoodUnremoveable = tarikat başlığı
+    .desc = Standart güvenlik teçhizatı. Kafayı darbelere karşı korur.
+ent-ClothingHeadHatHoodWinterSyndieUnremoveable = Sendika kaban başlığı
+    .desc = Başını sıcak tutmak için yapılmış bir başlık.

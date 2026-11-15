@@ -1,0 +1,10 @@
+ent-RMCWallKutjevo = koloni duvarı
+    .desc = Bir zamanlar uzun ömürlü olsun diye inşa edilmiş, tozlu ve yıpranmış duvarlar.
+ent-RMCWallKutjevoHull = ağır güçlendirilmiş koloni duvarı
+    .desc = Bir zamanlar uzun ömürlü olsun diye inşa edilmiş, tozlu ve yıpranmış duvarlar. Bu yok edilemez.
+ent-RMCWallKutjevoReinforced = güçlendirilmiş koloni duvarı
+    .desc = Bir zamanlar uzun ömürlü olsun diye inşa edilmiş, tozlu ve yıpranmış duvarlar. Bu güçlendirilmiş
+ent-RMCWallKutjevoRock = kaya duvar
+    .desc = Uzun, kumlu kayalar. Heybetli. Etkileyici. Dikkat çekici.
+ent-RMCWallKutjevoRockBorder = kaya duvar
+    .desc = Uzun, kumlu kayalar. Heybetli. Etkileyici. Dikkat çekici.

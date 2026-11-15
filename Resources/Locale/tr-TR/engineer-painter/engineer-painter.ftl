@@ -1,0 +1,13 @@
+spray-painter-window-title = Sprey boyacı
+spray-painter-style-not-available = Seçilen stil bu tür hava kilidine uygulanamaz
+spray-painter-selected-style = Seçilen stil:
+spray-painter-selected-color = Seçilen renk:
+spray-painter-color-red = kırmızı
+spray-painter-color-yellow = sarı
+spray-painter-color-brown = kahverengi
+spray-painter-color-green = yeşil
+spray-painter-color-cyan = camgöbeği
+spray-painter-color-blue = mavi
+spray-painter-color-white = beyaz
+spray-painter-color-black = siyah
+pipe-painter-no-color-selected = Renk seçilmedi

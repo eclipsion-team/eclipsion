@@ -1,0 +1,12 @@
+ent-MailBotanistChemicalBottles = mail-item-name-unaddressed
+ent-MailBotanistMutagen = mail-item-name-unaddressed
+ent-MailBotanistSeeds = mail-item-name-unaddressed
+ent-MailClownGildedBikeHorn = mail-item-name-unaddressed
+ent-MailClownHonkSupplement = mail-item-name-unaddressed
+ent-MailHoPBureaucracy = mail-item-name-unaddressed
+ent-MailHoPSupplement = mail-item-name-unaddressed
+ent-MailMimeArtsCrafts = mail-item-name-unaddressed
+ent-MailMimeBlankBook = mail-item-name-unaddressed
+ent-MailMimeBottleOfNothing = mail-item-name-unaddressed
+ent-MailNFInstrumentLarge = mail-large-item-name-unaddressed
+ent-MailPassengerMoney = mail-item-name-unaddressed

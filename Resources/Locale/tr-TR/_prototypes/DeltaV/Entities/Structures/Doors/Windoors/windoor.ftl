@@ -1,0 +1,16 @@
+ent-WindoorMailLocked = Pencere Kapı
+    .desc = Hem pencere hem sürgülü kapı. Vay!
+ent-WindoorSecureChiefJusticeLocked = Güvenli Pencere Kapı
+    .desc = Hem sağlam bir pencere hem sürgülü kapı. Vay!
+ent-WindoorSecureClerkLocked = Güvenli Pencere Kapı
+    .desc = Hem sağlam bir pencere hem sürgülü kapı. Vay!
+ent-WindoorSecureJusticeLocked = Güvenli Pencere Kapı
+    .desc = Hem sağlam bir pencere hem sürgülü kapı. Vay!
+ent-WindoorSecureLawyerLocked = Güvenli Pencere Kapı
+    .desc = Hem sağlam bir pencere hem sürgülü kapı. Vay!
+ent-WindoorSecureMailLocked = Güvenli Pencere Kapı
+    .desc = Hem sağlam bir pencere hem sürgülü kapı. Vay!
+ent-WindoorSecureParamedicLocked = Güvenli Pencere Kapı
+    .desc = Hem sağlam bir pencere hem sürgülü kapı. Vay!
+ent-WindoorSecureProsecutorLocked = Güvenli Pencere Kapı
+    .desc = Hem sağlam bir pencere hem sürgülü kapı. Vay!

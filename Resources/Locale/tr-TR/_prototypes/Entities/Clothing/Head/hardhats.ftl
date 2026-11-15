@@ -1,0 +1,14 @@
+ent-ClothingHeadHatHardhatArmored = zırhlı baret
+    .desc = Zırhlı bir baret. Hem koruma hem kullanışlılıkta iki dünyanın en iyisini sunar - cephedeki mühendis için birebir.
+ent-ClothingHeadHatHardhatBlue = mavi baret
+    .desc = Tehlikeli çalışma koşullarında başı korumak için kullanılan mavi boyalı bir baret. Dahili bir el feneriyle gelir.
+ent-ClothingHeadHatHardhatOrange = turuncu baret
+    .desc = Tehlikeli çalışma koşullarında başı korumak için kullanılan turuncu boyalı bir baret. Dahili bir el feneriyle gelir.
+ent-ClothingHeadHatHardhatRed = kırmızı baret
+    .desc = Tehlikeli çalışma koşullarında başı korumak için kullanılan kırmızı boyalı bir baret. Dahili bir el feneriyle gelir.
+ent-ClothingHeadHatHardhatWhite = beyaz baret
+    .desc = Tehlikeli çalışma koşullarında başı korumak için kullanılan beyaz boyalı bir baret. Dahili bir el feneriyle gelir.
+ent-ClothingHeadHatHardhatYellow = sarı baret
+    .desc = Tehlikeli çalışma koşullarında başı korumak için kullanılan sarı boyalı bir baret. Dahili bir el feneriyle gelir.
+ent-ClothingHeadHatHardhatYellowDark = koyu sarı baret
+    .desc = Tehlikeli çalışma koşullarında başı korumak için kullanılan koyu sarı boyalı bir baret. Dahili bir el feneriyle gelir.

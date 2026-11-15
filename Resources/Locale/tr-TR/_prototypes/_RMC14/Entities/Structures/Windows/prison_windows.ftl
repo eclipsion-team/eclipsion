@@ -1,0 +1,10 @@
+ent-RMCWindowFramePrison = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.
+ent-RMCWindowPrison = pencere
+    .desc = Bir cam pencere. İnce ve dayanıksız görünüyor. Herhangi bir şeyle birkaç vuruş onu kırmaya yeter.
+ent-RMCWindowPrisonCell = hücre penceresi
+    .desc = Duvar çerçevesi içinde özel çubuk matrisli bir cam pencere.
+ent-RMCWindowPrisonHull = gövde penceresi
+    .desc = Duvar çerçevesi içinde özel çubuk matrisli bir cam pencere. Bunda herhangi bir atmosfer ihlalini önlemek için otomatik kepenk sistemi var.
+ent-RMCWindowPrisonReinforced = güçlendirilmiş pencere
+    .desc = Duvar çerçevesi içinde özel çubuk matrisli bir cam pencere. Oldukça sağlam görünüyor. Kırmak için birkaç sağlam darbe gerekebilir.

@@ -1,0 +1,16 @@
+ent-ClothingUniformJumpsuitChiefEngineerNT = baş mühendis tulumu
+    .desc = Muharebe sektöründeki Baş Mühendis rolünün, gerçek ve lojistik kafalı mühendislerin terfi ettirildiği yer olduğu sık sık şakayla söylenir. Bol şans.
+ent-ClothingUniformJumpsuitChiefEngineerSyndie = Sendika baş mühendis tulumu
+    .desc = Reflektörlü yelekli ve kırmızı iç gömlekli, kötücül görünümlü bir tulum.
+ent-ClothingUniformJumpsuitParamedicNT = sıhhiyeci tulumu
+    .desc = Muharebe sektörlerinde görev yapan Nanotrasen sıhhiyecileri için yapılmış sade beyaz-mavi bir tulum.
+ent-ClothingUniformJumpsuitParamedicSyndie = Sendika sıhhiyeci tulumu
+    .desc = Nedense bunu giymek, Cenevre Sözleşmesini çiğnemeye fena hâlde yaklaştığını hissettiriyor.
+ent-ClothingUniformJumpsuitRecruitNT = acemi tulumu
+    .desc = Mavi kenarlı, klas gri bir tulum. Saygın yardımcı için birebir.
+ent-ClothingUniformJumpsuitRecruitSyndie = Sendika acemi tulumu
+    .desc = Şüpheli, koyu gri bir tulum. Sanki yolcular yeterince şüpheli değilmiş gibi.
+ent-ClothingUniformJumpsuitRepairmanNT = tamirci tulumu
+    .desc = Mürettebat sektöründeki belli bir iş pozisyonunu hatırlatan bir tulum. Umarım O tuhafların yaptığı işi yapmak zorunda kalmazsın.
+ent-ClothingUniformJumpsuitRepairmanSyndie = Sendika tamirci tulumu
+    .desc = İşlevsel, moda ve belalı. Nanotrasen'in mühendisleri bu kadar iyi görünebilmeyi isterdi.

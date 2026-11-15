@@ -1,0 +1,2 @@
+proto-vessel-OldCorsair-description = Daha geniş bir paralı asker gemisi serisinin parçası olarak büyük kuzeni Hammerhead'i desteklemek için tasarlanmış, iyi silahlanmış bir Pang Tai fırkateyni. Hem hat gemisi hem de özel operasyonlar ve muharebe arama-kurtarma görevleri için platform olarak kullanılır. DONANIM: 3x orta 'Lancer' MRM füze sistemi, 2x 60mm PTA 'Needler' ağır hassas otomatik silah, 2x SHI MG-213 hafif çift makineli tüfek 20x135mm, 3x 20mm PTA "Operator" gatling tareti KALKAN: Errant HIZ: 30 m/s
+proto-vessel-OldCorsair-name = PTA Corsair

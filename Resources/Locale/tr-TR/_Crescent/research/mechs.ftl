@@ -1,0 +1,11 @@
+research-technology-mech-suzume = SHI Suzume Keşif Exosuit'i
+research-technology-mech-bailiff = CMM Bailiff Devriye Exosuit'i
+research-technology-mech-deputy = CMM Deputy Keşif Exosuit'i
+research-technology-mech-justiciar = CMM Justiciar Kuşatma Exosuit'i
+research-technology-minutemen-mech-components = Minutemen Exosuit Bileşenleri
+research-technology-mech-jaipei = SHI Jaipei Muharebe Exosuit'i
+research-technology-mech-tfcf-scouts = TFCF Marauder ve Yamori Keşif Exosuit'leri
+research-technology-mech-oni = TFCF Oni Muharebe Exosuit'i
+research-technology-mech-ravager = TFCF Ravager Kuşatma Exosuit'i
+research-technology-mech-bastion = İmparatorluk Bastion Kuşatma Exosuit'i
+research-technology-mech-svarog = Birlik Svarog Kuşatma Exosuit'i

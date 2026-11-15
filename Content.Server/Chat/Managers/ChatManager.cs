@@ -359,6 +359,74 @@ namespace Content.Server.Chat.Managers
 
         private void SendInOwnLanguage(ChatMessage msg, List<INetChannel> clients, NetUserId? author)
         {
+            // server texts (nobody wrote them) are rewritten from the loc files, chat translator only does the rest
+            if (author == null && !msg.SenderEntity.Valid && _entityManager.TrySystem(out RelocalizeSystem? reloc))
+            {
+                Dictionary<System.Globalization.CultureInfo, List<INetChannel>>? byCulture = null;
+                var english = new List<INetChannel>();
+                foreach (var client in clients)
+                {
+                    if (reloc.CultureOf(client) is not { } culture)
+                    {
+                        english.Add(client);
+                        continue;
+                    }
+
+                    byCulture ??= new();
+                    if (!byCulture.TryGetValue(culture, out var list))
+                        byCulture[culture] = list = new List<INetChannel>();
+                    list.Add(client);
+                }
+
+                if (byCulture != null)
+                {
+                    foreach (var (culture, list) in byCulture)
+                    {
+                        var own = Relocalized(reloc, msg, culture);
+                        // already in their language, the chat translator would only translate it again
+                        if (ReferenceEquals(own, msg))
+                            SendTranslated(msg, list, author);
+                        else
+                            _netManager.ServerSendToMany(new MsgChatMessage() { Message = own }, list);
+                    }
+
+                    if (english.Count == 0)
+                        return;
+                    clients = english;
+                }
+            }
+
+            SendTranslated(msg, clients, author);
+        }
+
+        private static ChatMessage Relocalized(RelocalizeSystem reloc, ChatMessage msg, System.Globalization.CultureInfo culture)
+        {
+            var text = msg.Message;
+            var wrapped = msg.WrappedMessage;
+
+            if (reloc.TryRelocalize(msg.Message, culture, out var newText))
+            {
+                text = newText;
+                var escaped = FormattedMessage.EscapeText(msg.Message);
+                if (escaped.Length > 0 && wrapped.Contains(escaped))
+                    wrapped = wrapped.Replace(escaped, FormattedMessage.EscapeText(newText));
+                else if (msg.Message.Length > 0 && wrapped.Contains(msg.Message))
+                    wrapped = wrapped.Replace(msg.Message, newText);
+            }
+
+            // the wrap itself (announcement header etc) is a loc string too
+            if (reloc.TryRelocalize(msg.WrappedMessage, culture, out var newWrapped, 1000))
+                wrapped = newWrapped;
+
+            if (ReferenceEquals(text, msg.Message) && ReferenceEquals(wrapped, msg.WrappedMessage))
+                return msg;
+
+            return new ChatMessage(msg.Channel, text, wrapped, msg.SenderEntity, msg.SenderKey, msg.HideChat,
+                msg.MessageColorOverride, msg.AudioPath, msg.AudioVolume, msg.IgnoreChatStack);
+        }
+
+        private void SendTranslated(ChatMessage msg, List<INetChannel> clients, NetUserId? author)
+        {
             if ((msg.Channel & TranslatedChannels) == 0
                 || !_entityManager.TrySystem(out ChatTranslatorSystem? translator)
                 || !translator.Active)

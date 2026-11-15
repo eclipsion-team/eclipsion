@@ -1,0 +1,11 @@
+cmd-motd-desc = Günün Mesajını yazdırır ya da ayarlar.
+cmd-motd-help = motd [ mesaj... ]
+cmd-get-motd-desc = Günün Mesajını yazdırır.
+cmd-get-motd-help = get-motd
+cmd-set-motd-desc = Günün Mesajını ayarlar ya da temizler.
+cmd-set-motd-help = set-motd [ mesaj... ]
+cmd-set-motd-hint-head = [ mesaj... ]
+cmd-set-motd-hint-cont = [ ...mesaj... ]
+cmd-set-motd-cleared-motd-message = Günün Mesajı temizlendi.
+cmd-set-motd-set-motd-message = Günün Mesajı "{$motd}" olarak ayarlandı.
+motd-wrap-message = Günün Mesajı: {$motd}

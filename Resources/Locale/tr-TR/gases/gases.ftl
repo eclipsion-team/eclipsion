@@ -1,0 +1,9 @@
+gases-oxygen = Oksijen
+gases-nitrogen = Azot
+gases-co2 = Karbondioksit
+gases-plasma = Plazma
+gases-tritium = Trityum
+gases-water-vapor = Su Buharı
+gases-ammonia = Amonyak
+gases-n2o = Diazot Monoksit
+gases-frezon = Frezon

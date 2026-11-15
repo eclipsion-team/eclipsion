@@ -123,7 +123,7 @@ public sealed class TraitSystem : EntitySystem
 
             if (_playerManager.TryGetSessionByEntity(uid, out var targetPlayer))
             {
-                var feedbackMessage = "You have attempted to spawn with an illegal trait list. None of your traits will be applied. If you think this is in error, please return to the lobby and correct your trait selections.";
+                var feedbackMessage = Loc.GetString("hrtr-traits-illegal");
                 _chatManager.ChatMessageToOne(
                     ChatChannel.Emotes,
                     feedbackMessage,

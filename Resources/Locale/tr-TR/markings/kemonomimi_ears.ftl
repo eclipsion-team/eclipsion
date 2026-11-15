@@ -1,0 +1,12 @@
+marking-BunnyEars = Tavşan Kulakları
+marking-BunnyEars-bunnyearstone1 = Dış kulak
+marking-BunnyEars-bunnyearstone2 = İç kulak
+marking-BunnyEarsAlt = Tavşan Kulakları, Alternatif
+marking-BunnyEarsAlt-bunnyearsalt = Tavşan Kulakları, Alternatif
+marking-BullishHorns = Boğa Boynuzları
+marking-BullishHorns-bullishhorns = Boynuzlar
+marking-FoxEars = Tilki Kulakları
+marking-FoxEars-foxears = Kulaklar
+marking-GoatHorns = Keçi Kulakları ve Boynuzları
+marking-GoatHorns-goathornstone1 = Kulaklar
+marking-GoatHorns-goathornstone2 = Boynuzlar

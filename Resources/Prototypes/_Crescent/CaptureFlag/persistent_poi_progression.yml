@@ -34,7 +34,6 @@
   stockRewardMultiplier: 1
   garrisonSoldiers: 2
   garrisonDrones: 1
-  escortSoldiers: 2
   bayDrones: 0
 
 - type: persistentPoiLevel
@@ -75,7 +74,6 @@
   stockRewardMultiplier: 1.5
   garrisonSoldiers: 3
   garrisonDrones: 2
-  escortSoldiers: 4
   bayDrones: 2
 
 - type: persistentPoiLevel
@@ -117,7 +115,6 @@
   stockRewardMultiplier: 2
   garrisonSoldiers: 3
   garrisonDrones: 4
-  escortSoldiers: 6
   bayDrones: 4
 
 - type: persistentPoiCapability

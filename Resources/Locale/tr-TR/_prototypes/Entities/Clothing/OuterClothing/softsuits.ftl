@@ -1,0 +1,10 @@
+ent-ClothingOuterHardsuitAncientEVA = NTSRA vakum giysisi
+    .desc = CentCom'un NTSRA şubesi tarafından tasarlanmış antika bir vakum giysisi. Çok ince işçilikle yapılmış olup çoğu modern vakum giysisinden daha fazla hareket kabiliyeti sağlar.
+ent-ClothingOuterHardsuitEVA = vakum giysisi
+    .desc = Acil durumlarda takanı uzay boşluğuna karşı korumak için temel yeteneğe sahip hafif bir vakum giysisi.
+ent-ClothingOuterHardsuitEVAPrisoner = mahkûm vakum giysisi
+    .desc = Acil durumlarda mahkûmları uzay boşluğundan korumak için hafif bir uzay giysisi.
+ent-ClothingOuterHardsuitSyndicate = Sendika vakum giysisi
+    .desc = Arkasında şu yazan bir etiket var: 'Kesinlikle düşman bir şirketin malı değildir, yemin ederim!'
+ent-ClothingOuterSuitEmergency = acil durum vakum giysisi
+    .desc = Dahili kasklı bir acil durum vakum giysisi. Korkunç derecede yavaş ve sıcaklık koruması yetersiz ama uzayın sert boşluğundan sana zaman kazandırmaya yeter.

@@ -1,0 +1,12 @@
+ent-DebugAPC = APC
+    .desc = Bölgenin elektrik sistemleri için bir kontrol terminali.
+ent-DebugBatteryDischarger = batarya boşaltıcı
+ent-DebugBatteryStorage = batarya deposu
+ent-DebugConsumer = tüketici
+ent-DebugGenerator = jeneratör
+    .desc = Yüksek verimli bir termoelektrik jeneratör.
+ent-DebugPowerReceiver = güç alıcı
+ent-DebugSMES = SMES
+    .desc = Yüksek kapasiteli süperiletken manyetik enerji depolama (SMES) ünitesi.
+ent-DebugSubstation = trafo merkezi
+    .desc = Kendisine verilen elektriğin gerilimini düşürür.

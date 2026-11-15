@@ -1,0 +1,12 @@
+accent-southern-words-1 = hepiniz
+accent-southern-words-replace-1 = cümleten
+accent-southern-words-2 = arkadaşlar
+accent-southern-words-replace-2 = ahali
+accent-southern-words-3 = değil
+accent-southern-words-replace-3 = değü
+accent-southern-words-4 = yok
+accent-southern-words-replace-4 = yoğ
+accent-southern-words-5 = geliyorum
+accent-southern-words-replace-5 = geliyom
+accent-southern-words-6 = gidiyorum
+accent-southern-words-replace-6 = gidiyom

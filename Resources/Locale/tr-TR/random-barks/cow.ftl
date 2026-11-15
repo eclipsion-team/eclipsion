@@ -1,0 +1,11 @@
+bark-cow-1 = Mööööö
+bark-cow-2 = Möö
+bark-cow-3 = Hıh
+bark-cow-4 = Möööööööö
+bark-cow-5 = Möööö
+bark-cow-6 = Yer yemek demek
+bark-cow-7 = Açım
+bark-cow-8 = Ne zamandır buradayım?
+bark-cow-9 = Möööö mööööööö
+bark-cow-10 = Hıh... Mööööööö
+bark-cow-count = 10

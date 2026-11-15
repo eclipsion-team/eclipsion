@@ -1,0 +1,16 @@
+ent-ClothingEyesHudFactionCMM = Minutemen güvenlik HUD'u
+    .desc = Bir Sömürge Minutemen göz önü ekranı. Görüş alanındaki herkesin kimliğini okur ve onları Minutemen'in diplomatik ilişkilerine göre işaretler.
+ent-ClothingEyesHudFactionCivilian = sivil kimlik HUD'u
+    .desc = Görüş alanındaki herkesin kimliğini okuyup hangi fraksiyonun verdiğini gösteren ucuz, artık malzeme bir göz önü ekranı. Kimin kimle savaşta olduğu hakkında hiçbir fikri yok.
+ent-ClothingEyesHudFactionDSM = DSM güvenlik HUD'u
+    .desc = Bir İlahi Sol Mandası göz önü ekranı. Görüş alanındaki herkesin kimliğini okur ve onları Manda'nın diplomatik ilişkilerine göre işaretler.
+ent-ClothingEyesHudFactionNCWL = NCWL güvenlik HUD'u
+    .desc = Bir Yeni Crescent İşçi Birliği göz önü ekranı. Görüş alanındaki herkesin kimliğini okur ve onları Birliğin diplomatik ilişkilerine göre işaretler.
+ent-ClothingEyesHudFactionSHI = SHI güvenlik HUD'u
+    .desc = Bir Shinohara Heavy Industries göz önü ekranı. Görüş alanındaki herkesin kimliğini okur ve onları Shinohara'nın diplomatik ilişkilerine göre işaretler.
+ent-ClothingEyesHudFactionSRM = SRM güvenlik HUD'u
+    .desc = Bir Aziz'in Milisleri göz önü ekranı. Görüş alanındaki herkesin kimliğini okur ve onları Milisin diplomatik ilişkilerine göre işaretler.
+ent-ClothingEyesHudFactionTAP = TAP güvenlik HUD'u
+    .desc = Bir Taypani-Atyria Paktı göz önü ekranı. Görüş alanındaki herkesin kimliğini okur ve onları Paktın diplomatik ilişkilerine göre işaretler.
+ent-ClothingEyesHudFactionTFSC = TFCF güvenlik HUD'u
+    .desc = Bir Taypani Özgür Bölükler Federasyonu göz önü ekranı. Görüş alanındaki herkesin kimliğini okur ve onları Federasyonun diplomatik ilişkilerine göre işaretler.

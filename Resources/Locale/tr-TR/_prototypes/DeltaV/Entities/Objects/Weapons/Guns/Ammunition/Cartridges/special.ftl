@@ -1,0 +1,7 @@
+ent-CartridgeSpecial = fişek (.38 special)
+ent-CartridgeSpecialHoly = fişek (.38 special kutsal)
+ent-CartridgeSpecialIncendiary = fişek (.38 special yakıcı)
+ent-CartridgeSpecialMindbreaker = fişek (.38 special zihin kırıcı)
+ent-CartridgeSpecialPractice = fişek (.38 special tatbikat)
+ent-CartridgeSpecialRubber = fişek (.38 special plastik mermi)
+ent-CartridgeSpecialUranium = fişek (.38 special uranyum)

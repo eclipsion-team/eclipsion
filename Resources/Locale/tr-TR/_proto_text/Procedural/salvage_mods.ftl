@@ -1,0 +1,14 @@
+proto-salvageAirMod-Burnable-desc = Değişken atmosfer
+proto-salvageAirMod-Plasma-desc = Zehirli atmosfer
+proto-salvageAirMod-Poison-desc = Zehirli atmosfer
+proto-salvageAirMod-Poisoned-desc = Tehlikeli atmosfer
+proto-salvageAirMod-Sleepy-desc = Tehlikeli atmosfer
+proto-salvageAirMod-Space-desc = Atmosfer yok
+proto-salvageLightMod-Daylight-desc = Gün ışığı
+proto-salvageLightMod-Evening-desc = Akşam
+proto-salvageLightMod-Lavalight-desc = Gün ışığı
+proto-salvageLightMod-Night-desc = Gece vakti
+proto-salvageTemperatureMod-Burning-desc = Yüksek sıcaklık
+proto-salvageTemperatureMod-Frozen-desc = Aşırı soğuk
+proto-salvageTemperatureMod-Melting-desc = Aşırı sıcak
+proto-salvageTemperatureMod-Tundra-desc = Düşük sıcaklık

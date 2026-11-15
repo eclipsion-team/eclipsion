@@ -1,0 +1,12 @@
+ent-HideMothroach = Güve Hamamböceği Postu
+    .desc = Hazırlanmış güve hamamböceği postu. Tozdan arındırılmış ve cennetten yumuşak
+ent-HideMothroach1 = Güve Hamamböceği Postu
+    .desc = Hazırlanmış güve hamamböceği postu. Tozdan arındırılmış ve cennetten yumuşak
+ent-HideMothroach5 = Güve Hamamböceği Postu
+    .desc = Hazırlanmış güve hamamböceği postu. Tozdan arındırılmış ve cennetten yumuşak
+ent-SilkFilament = güve hamamböceği ipek ipliği
+    .desc = Güve hamamböceklerinden özenle hasat edilmiş ince ipek iplikler
+ent-SilkFilament1 = güve hamamböceği ipek ipliği
+    .desc = Güve hamamböceklerinden özenle hasat edilmiş ince ipek iplikler
+ent-SilkFilament5 = güve hamamböceği ipek ipliği
+    .desc = Güve hamamböceklerinden özenle hasat edilmiş ince ipek iplikler

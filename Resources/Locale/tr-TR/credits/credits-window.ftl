@@ -1,0 +1,11 @@
+credits-window-title = Emeği Geçenler
+credits-window-patrons-tab = Destekçiler
+credits-window-ss14contributorslist-tab = Emeği Geçenler
+credits-window-licenses-tab = Açık Kaynak Lisansları
+credits-window-become-patron-button = Destekçi Ol
+credits-window-contributor-encouragement-label = Bu listede olmak ister misin?
+credits-window-contribute-button = Katkıda Bulun!
+credits-window-contributors-section-title = Space Station 14 Katkıda Bulunanlar
+credits-window-codebases-section-title = Space Station 13 Kod Tabanları
+credits-window-original-remake-team-section-title = Orijinal Space Station 13 Yeniden Yapım Ekibi
+credits-window-special-thanks-section-title = Özel Teşekkürler

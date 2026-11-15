@@ -1,0 +1,10 @@
+ent-MeleeDebugBurner = bang yakıcı
+    .desc = parçalarını yak
+ent-MeleeDebugBurner200 = bang yakıcı 200 hasar
+    .desc = parçalarını yak
+ent-MeleeDebugSever = bang koparıcı
+    .desc = parçalarını bir hafta sonra kopar
+ent-MeleeDebugSever100 = bang koparıcı 100 hasar
+    .desc = parçalarını bir hafta sonra kopar
+ent-MeleeDebugSever200 = bang koparıcı 200 hasar
+    .desc = parçalarını bir hafta sonra kopar

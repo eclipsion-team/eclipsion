@@ -1,0 +1,12 @@
+ent-AdvMopItem = gelişmiş paspas
+    .desc = Daha büyük bir haznesi olan ve içindeki reaktifleri hızla suyla değiştiren motorlu paspas. Otomatik Palyaço Karşı Önlemi dahil değildir.
+ent-MopItem = paspas
+    .desc = Durdurulamaz bir paspas; iç organ temizliği görevi seni bekliyor.
+ent-Plunger = vantuz
+    .desc = Kırmızı plastik vantuzlu ve tahta saplı bir pompa. Tıkalı giderleri açmak için kullanılır.
+ent-RagItem = nemli bez
+    .desc = Ortalığı temizlemek için herhâlde.
+ent-WetFloorSign = ıslak zemin tabelası
+    .desc = Dikkat! Islak Zemin!
+ent-WetFloorSignMineExplosive = ıslak zemin tabelası
+    .desc = Dikkat! Islak Zemin!

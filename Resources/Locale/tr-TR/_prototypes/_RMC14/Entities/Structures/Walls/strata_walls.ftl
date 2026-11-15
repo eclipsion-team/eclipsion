@@ -1,0 +1,14 @@
+ent-RMCWallStrata = çıplak karakol duvarı
+    .desc = Kalın ve iri bir metal duvar. Yüzeyi çıplak ve heybetli.
+ent-RMCWallStrataHull = ağır nervürlü karakol duvarı
+    .desc = Sırf konumu ve heybetli varlığı sayesinde tamamen yok edilemez olan kalın ve iri bir metal duvar.
+ent-RMCWallStrataIce = buz sütunları
+    .desc = Buzdan yapılmış kesinlikle devasa bir sütun topluluğu. Ne kadar uzun bakarsan buz o kadar derine iniyor gibi.
+ent-RMCWallStrataIceDirty = buz sütunları
+    .desc = Buzdan yapılmış kesinlikle devasa bir sütun topluluğu. Ne kadar uzun bakarsan buz o kadar derine iniyor gibi.
+ent-RMCWallStrataReinforced = nervürlü karakol duvarı
+    .desc = Pürüzlü nervürlerle kaplı kalın ve iri bir metal duvar.
+ent-RMCWallStrataRock = kaya duvar
+    .desc = Sertleşmiş kayadan pürüzlü bir duvar.
+ent-RMCWallStrataRockTimed = kaya duvar
+    .desc = Sertleşmiş kayadan pürüzlü bir duvar.

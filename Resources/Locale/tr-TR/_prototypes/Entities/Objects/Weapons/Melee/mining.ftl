@@ -1,0 +1,12 @@
+ent-MiningDrill = maden matkabı
+    .desc = Kayaları hızla delmek için kullanılan güçlü bir alet.
+ent-MiningDrillDiamond = elmas uçlu maden matkabı
+    .desc = Elmas uçlu, önemli ölçüde daha verimli bir maden matkabı.
+ent-Pickaxe = kazma
+    .desc = Kayalara saplamak için mükemmel şekilde çentiklenmiş.
+ent-WeaponCrusher = ezici
+    .desc = Proto-kinetik hızlandırıcının erken bir tasarımı.
+ent-WeaponCrusherDagger = ezici hançer
+    .desc = Proto-kinetik ezicinin küçültülmüş bir sürümü. Bıçağı yüksek hızda titreştirmek için kinetik enerji kullanır.
+ent-WeaponCrusherGlaive = ezici glaive
+    .desc = Proto-kinetik hızlandırıcının glaive şeklindeki erken bir tasarımı.

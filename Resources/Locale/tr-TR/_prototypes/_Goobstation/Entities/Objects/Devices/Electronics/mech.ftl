@@ -1,0 +1,16 @@
+ent-ClarkeCentralElectronics = clarke merkezi kontrol modülü
+    .desc = Clarke mekasının elektrik kontrol merkezi.
+ent-ClarkePeripheralsElectronics = clarke çevre birim kontrol modülü
+    .desc = Clarke mekasının elektrik çevre birim kontrolü.
+ent-DurandCentralElectronics = durand merkezi kontrol modülü
+    .desc = Durand mekasının elektrik kontrol merkezi.
+ent-DurandPeripheralsElectronics = durand çevre birim kontrol modülü
+    .desc = Durand mekasının elektrik çevre birim kontrolü.
+ent-DurandTargetingElectronics = durand silah kontrol ve hedefleme modülü
+    .desc = Durand mekasının elektrik hedefleme kontrolü.
+ent-GygaxCentralElectronics = gygax merkezi kontrol modülü
+    .desc = Gygax mekasının elektrik kontrol merkezi.
+ent-GygaxPeripheralsElectronics = gygax çevre birim kontrol modülü
+    .desc = Gygax mekasının elektrik çevre birim kontrolü.
+ent-GygaxTargetingElectronics = gygax silah kontrol ve hedefleme modülü
+    .desc = Gygax mekasının elektrik hedefleme kontrolü.

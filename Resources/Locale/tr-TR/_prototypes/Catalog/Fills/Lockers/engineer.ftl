@@ -1,0 +1,16 @@
+ent-ClosetRadiationSuitFilled = radyasyon giysisi dolabı
+    .desc = Radyasyon zehirlenmesinden daha rahat.
+ent-ClosetToolFilled = alet dolabı
+    .desc = Aletler için bir saklama ünitesi.
+ent-LockerAtmosphericsFilled = atmosfer teknisyeninin dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-LockerAtmosphericsFilledHardsuit = atmosfer teknisyeninin dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-LockerElectricalSuppliesFilled = elektrik malzemeleri dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-LockerEngineerFilled = mühendisin dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-LockerEngineerFilledHardsuit = mühendisin dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.
+ent-LockerWeldingSuppliesFilled = kaynak malzemeleri dolabı
+    .desc = Standart bir Nanotrasen saklama ünitesi.

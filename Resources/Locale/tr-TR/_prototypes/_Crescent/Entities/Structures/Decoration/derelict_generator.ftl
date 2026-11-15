@@ -1,0 +1,12 @@
+ent-DerelictGenerator = terk edilmiş jeneratör
+    .desc = Uygun bakımdan yoksun, terk edilmiş bir jeneratör. Artık güç üretemiyor.
+ent-DerelictGeneratorDamaged = terk edilmiş jeneratör
+    .desc = Uygun bakımdan yoksun, terk edilmiş bir jeneratör. Artık güç üretemiyor.
+ent-DerelictGeneratorDestroyed = tahrip olmuş terk edilmiş jeneratör
+    .desc = Onarılamayacak şekilde hasar görmüş, terk edilmiş bir jeneratör. Artık güç üretemiyor.
+ent-DerelictGeneratorRust = paslı terk edilmiş jeneratör
+    .desc = Terk edilmiş, paslı bir jeneratör. Artık güç üretemiyor.
+ent-DerelictGeneratorRustDamaged = paslı terk edilmiş jeneratör
+    .desc = Terk edilmiş, paslı bir jeneratör. Artık güç üretemiyor.
+ent-DerelictGeneratorRustDestroyed = tahrip olmuş paslı terk edilmiş jeneratör
+    .desc = Terk edilmiş, tahrip olmuş, paslı bir jeneratör. Artık güç üretemiyor.

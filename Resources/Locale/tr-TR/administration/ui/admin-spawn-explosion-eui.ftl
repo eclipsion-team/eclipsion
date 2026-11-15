@@ -1,0 +1,15 @@
+admin-explosion-eui-title = Patlama Oluştur
+admin-explosion-eui-label-type = Patlama Türü
+admin-explosion-eui-label-mapid = Harita Kimliği
+admin-explosion-eui-label-xmap = X (Harita)
+admin-explosion-eui-label-ymap = Y (Harita)
+admin-explosion-eui-label-current = Mevcut Konum
+admin-explosion-eui-label-preview = Önizleme
+admin-explosion-eui-label-total = Toplam Yoğunluk
+admin-explosion-eui-label-slope = Yoğunluk Eğimi
+admin-explosion-eui-label-max = Maks. Yoğunluk
+admin-explosion-eui-label-directional = Yönlü
+admin-explosion-eui-label-angle = Açı
+admin-explosion-eui-label-spread = Yayılım
+admin-explosion-eui-label-distance = Mesafe
+admin-explosion-eui-label-spawn = Kabum!

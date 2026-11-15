@@ -1,0 +1,10 @@
+proto-rank-RatRankLevymanHead-name = Centurion
+proto-rank-RatRankLevymanHead-prefix = Centurion
+proto-rank-RatRankLevymanJunior-name = Mükellef
+proto-rank-RatRankLevymanJunior-prefix = Mükellef
+proto-rank-RatRankLevymanLead-name = Tribün
+proto-rank-RatRankLevymanLead-prefix = Tribün
+proto-rank-RatRankLevymanMiddle-name = Proktor
+proto-rank-RatRankLevymanMiddle-prefix = Proktor
+proto-rank-RatRankLevymanSenior-name = Optio
+proto-rank-RatRankLevymanSenior-prefix = Optio

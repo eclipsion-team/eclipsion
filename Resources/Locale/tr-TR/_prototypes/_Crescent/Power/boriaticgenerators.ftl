@@ -1,0 +1,10 @@
+ent-BoriaticGeneratorEinstein = Boriatik Jeneratör 'Einstein'
+    .desc = Devasa, gürültülü, kötü kokulu, zehirli bir jeneratör. Aşındırıcı Boriatik yakıtla çalışır ve 95 kW'a kadar derecelendirilmiştir.
+ent-BoriaticGeneratorHercules = Boriatik Jeneratör 'Hercules'
+    .desc = Gürültülü, kötü kokulu, zehirli bir jeneratör. Aşındırıcı Boriatik yakıtla çalışır ve 50 kW'a kadar derecelendirilmiştir.
+ent-BoriaticGeneratorTitan = Boriatik Jeneratör 'Titan'
+    .desc = Tek bir çıkışa bağlanmış endüstriyel bir boriatik yakıcı bankası. Aşındırıcı Boriatik yakıtla çalışır ve 200 kW'a kadar derecelendirilmiştir.
+ent-BoriaticGeneratorTitanShuttle = Boriatik Jeneratör 'Titan'
+    .desc = Tek bir çıkışa bağlanmış endüstriyel bir boriatik yakıcı bankası. Aşındırıcı Boriatik yakıtla çalışır ve 200 kW'a kadar derecelendirilmiştir.
+ent-TitanGeneratorFlatpack = Boriatik Jeneratör Titan Paketi
+    .desc = Ağır bir boriatik jeneratör inşa etmek için kullanılan parçalar. Kurmak için çok amaçlı aletle etkinleştir.

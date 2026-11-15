@@ -313,7 +313,7 @@ public abstract partial class SharedSurgerySystem
                     args.Invalid = StepInvalidReason.MissingTool;
 
                     if (reg.Component is ISurgeryToolComponent required)
-                        args.Popup = $"You need {required.ToolName} to perform this step!";
+                        args.Popup = Loc.GetString("hrtr-surgery-need-tool", ("tool", required.ToolName));
 
                     return;
                 }

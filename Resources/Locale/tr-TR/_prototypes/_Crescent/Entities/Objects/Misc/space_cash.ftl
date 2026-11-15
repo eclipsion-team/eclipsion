@@ -1,0 +1,10 @@
+ent-SpaceCash1500 = Taypani Yeni
+    .desc = Crescent Sektörünün resmî olarak tanınan tek para birimi. Komünarlar gezegeni ele geçirdikten sonra Taypan One'daki Kraliyet Darphanesi nükleer bombayla vurulduğundan sınırlı sayıda bulunur.
+ent-SpaceCash3500 = Taypani Yeni
+    .desc = Crescent Sektörünün resmî olarak tanınan tek para birimi. Komünarlar gezegeni ele geçirdikten sonra Taypan One'daki Kraliyet Darphanesi nükleer bombayla vurulduğundan sınırlı sayıda bulunur.
+ent-SpaceCash4500 = Taypani Yeni
+    .desc = Crescent Sektörünün resmî olarak tanınan tek para birimi. Komünarlar gezegeni ele geçirdikten sonra Taypan One'daki Kraliyet Darphanesi nükleer bombayla vurulduğundan sınırlı sayıda bulunur.
+ent-SpaceCash6000 = Taypani Yeni
+    .desc = Crescent Sektörünün resmî olarak tanınan tek para birimi. Komünarlar gezegeni ele geçirdikten sonra Taypan One'daki Kraliyet Darphanesi nükleer bombayla vurulduğundan sınırlı sayıda bulunur.
+ent-SpaceCash7500 = Taypani Yeni
+    .desc = Crescent Sektörünün resmî olarak tanınan tek para birimi. Komünarlar gezegeni ele geçirdikten sonra Taypan One'daki Kraliyet Darphanesi nükleer bombayla vurulduğundan sınırlı sayıda bulunur.

@@ -1,0 +1,28 @@
+<Document>
+  
+  # Özel Darbe Kimyasalları
+
+  Nanotrasen'in en büyük bilim insanları üç özel darbe kimyasalı daha sentezledi! Her biri belirli bir hasar alt türünü iyileştirir.
+
+  <GuideReagentEmbed Reagent="Bruizine"/>
+  <GuideReagentEmbed Reagent="Puncturase"/>
+  <GuideReagentEmbed Reagent="Lacerinol"/>
+
+  # Jiletyum
+
+  Yukarıda bahsedilen özel darbe kimyasallarını kullanırken [color=red]DİKKATLİ OL[/color]. Biri farklı türde bir darbe kimyasalıyla karışırsa, ortaya çıkan karışım Jiletyum olarak bilinen tehlikeli bir kimyasal oluşturur!
+  <GuideReagentEmbed Reagent="Razorium"/>
+  Bundan kaçınmak için hastaya başka bir darbe ilacı vermeden önce birini metabolize etmeyi bitirdiğinden emin ol. Sağlığının değişme hızına göz kulak ol.
+
+  [bold]Jiletyum oluşturan karışımlara bazı örnekler şunlardır:[/bold]
+
+  Bikaridin ve Punktüraz
+
+  Punktüraz ve Laserinol
+
+  Bruizin ve Bikaridin
+
+  Laserinol ve Bruizin
+
+  Lütfen bu 4 kimyasalın [bold]herhangi bir[/bold] birleşiminin büyük ihtimalle karışıp Jiletyum oluşturacağını unutma! Bu kimyasalları yaparken dikkatli ol, çünkü Bikaridin içerirler. Arta kalan Bikaridin büyük ihtimalle karışıp Jiletyum oluşturur!
+</Document>

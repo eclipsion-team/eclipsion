@@ -1,0 +1,8 @@
+ent-SpeedLoaderMagnum = hızlı doldurucu (.327)
+ent-SpeedLoaderMagnumAP = hızlı doldurucu (.327 zırh delici)
+ent-SpeedLoaderMagnumEmpty = hızlı doldurucu (.327 herhangi)
+ent-SpeedLoaderMagnumIncendiary = hızlı doldurucu (.327 yakıcı)
+ent-SpeedLoaderMagnumPractice = hızlı doldurucu (.327 tatbikat)
+ent-SpeedLoaderMagnumRubber = hızlı doldurucu (.327 plastik mermi)
+ent-SpeedLoaderMagnumShrapnel = hızlı doldurucu (.327 şarapnel)
+ent-SpeedLoaderMagnumUranium = hızlı doldurucu (.327 uranyum)

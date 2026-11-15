@@ -1,0 +1,52 @@
+<Document>
+# Ameliyat
+Her haftaki olağan uğraşın. Hastalarında cerrahi işlemler yaparak yaraları iyileştirebilir, vücut bölümleri ve organlar ekleyip çıkarabilir ve daha fazlasını yapabilirsin.
+
+## Temeller
+Ameliyata başlamak için hastanın yatıyor ve ideal olarak sakinleştirilmiş olması gerekir.
+
+Sakinleştirilmemişlerse çok acı çekerler; bu da morallerini düşürür ve cerrahi yaraları kötüleştirir.
+
+<Box>
+<GuideEntityEmbed Entity="NitrousOxideTank" Caption="nitrous oxide"/>
+<GuideEntityEmbed Entity="ClothingMaskBreathMedical" Caption="any breathing tool"/>
+</Box>
+
+Kontaminasyon yüzünden hastaya zarar vermemek için maske ve eldiven gibi koruyucu teçhizat da giymen gerekir.
+
+<Box>
+<GuideEntityEmbed Entity="ClothingMaskSterile" Caption="any mask"/>
+<GuideEntityEmbed Entity="ClothingHandsGlovesNitrile" Caption="any gloves"/>
+</Box>
+
+## Başlarken
+
+Ameliyata girişmek için bir cerrahi alet takımına ihtiyacın olacak.
+
+<Box>
+<GuideEntityEmbed Entity="Scalpel" Caption="scalpel"/>
+<GuideEntityEmbed Entity="Retractor" Caption="retractor"/>
+<GuideEntityEmbed Entity="Hemostat" Caption="hemostat"/>
+<GuideEntityEmbed Entity="Drill" Caption="drill"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="Saw" Caption="saw"/>
+<GuideEntityEmbed Entity="Cautery" Caption="cautery"/>
+<GuideEntityEmbed Entity="BoneGel" Caption="bone gel"/>
+</Box>
+
+Aletler elindeyken ameliyata başlamak için hastanla etkileşime gir. Hangi bölümü ameliyat etmek istediğini seçebileceksin.
+
+## Derme Çatma Ameliyat
+
+Sıkışınca bazı cerrahi olmayan aletler kullanılabilir; bir şeyin ne kadar iyi ya da kötü olduğunu görmek için neşter inceleme simgesini kullan.
+<Box>
+<GuideEntityEmbed Entity="Welder" Caption="welder"/>
+<GuideEntityEmbed Entity="Wirecutter" Caption="wirecutter"/>
+<GuideEntityEmbed Entity="KitchenKnife" Caption="knife"/>
+<GuideEntityEmbed Entity="Crowbar" Caption="crowbar"/>
+</Box>
+
+Gerçek cerrahi ekipmanla kıyaslanınca ideal değiller, ama sıkışınca iş görürler!
+
+</Document>

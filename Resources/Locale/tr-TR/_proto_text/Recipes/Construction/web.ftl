@@ -1,0 +1,12 @@
+proto-construction-ChairWeb-description = Ağ örmede ciddileşmek mi istiyorsun? Bu sandalyeyi al!
+proto-construction-ChairWeb-name = ağ sandalye
+proto-construction-CrateWeb-description = Yiyecek ve diğer şeyleri saklamak için. Normal bir sandık kadar dayanıklı değildir ve kaynakla kapatılamaz.
+proto-construction-CrateWeb-name = ağ sandık
+proto-construction-TableWeb-description = Ciddi her ağ örme işi için vazgeçilmez.
+proto-construction-TableWeb-name = ağ masa
+proto-construction-WallWeb-description = Oldukça zayıf ama ipek gibi pürüzsüz bir duvar.
+proto-construction-WallWeb-name = ağ duvar
+proto-construction-WebBed-description = İlginç bilgi: uykunda örümcek yediğin doğru değil.
+proto-construction-WebBed-name = ağ yatak
+proto-construction-WebDoor-description = Ağdan yapılmış, genellikle bir çukur ya da tuzağın hemen önüne konan elle açılan bir kapı.
+proto-construction-WebDoor-name = ağ kapı

@@ -1,0 +1,12 @@
+docking-console-no-shuttle = Mekik Tespit Edilmedi
+docking-console-ftl = FTL
+docking-console-call = Mekiği çağır
+mining-console-window-title = Maden Mekiği Konsolu
+shuttle-destination-lavaland = Lav Diyarı
+shuttle-destination-glacier-surface = Buzul Yüzeyi
+docking-console-ftl-message-Unknown = FTL durumu alınıyor...
+docking-console-ftl-message-Ready = Tüm sistemler hazır.
+docking-console-ftl-message-NoSelection = Hedeflerden birini seç.
+docking-console-ftl-message-NoAccess = HATA: Erişim reddedildi.
+docking-console-ftl-message-RechargingFtl = UYARI: FTL Sistemi hazır değil.
+docking-console-ftl-message-InFtl = FTL başlatıldı!

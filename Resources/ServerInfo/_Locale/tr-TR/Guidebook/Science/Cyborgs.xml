@@ -1,0 +1,66 @@
+<Document>
+  # Siborglar
+  Siborglar, bilimin [textlink="robotik"  link="Robotics"] bölümü tarafından istasyondaki çeşitli görevler için özel olarak yapılmış insan-makine melezleridir. Sıkı sıkıya uyulan [color=cyan]silikon yasalarına[/color] bağlı olarak mürettebata koşulsuz hizmet ederler. [italic](Çoğu zaman.)[/italic]
+
+  ## Temel Bileşenler
+  <Box>
+    <GuideEntityEmbed Entity="CyborgEndoskeleton" Caption="Cyborg Endoskeleton"/>
+    <GuideEntityEmbed Entity="ExosuitFabricator" Caption="Exosuit Fabricator"/>
+  </Box>
+  Tüm siborglar, bir [color=#a4885c]Dış İskelet Üreticisi[/color]'nde üretilebilen bir iç iskelet üzerine inşa edilir. Sonraki montaj adımları iç iskelet [color=#a4885c]incelenerek[/color] izlenebilir. Yapıldıktan sonra ek aletler ve daha uzun pil ömrü gibi geliştirmeler modüllerle ya da gelişmiş güç hücreleriyle açılabilir.
+
+  Yeni yapılan siborgların elektronik bedenle arayüz kurabilen bir [color=#a4885c]beyne[/color] ihtiyacı vardır. İki ana türü vardır; ikisi de şasi hizmet dışı bırakılırsa, değiştirilirse ya da başka şekilde planlanmamış bir sökülmeye uğrarsa bağımsız olarak konuşabilir.
+  - Kısaca MMI denen [color=#a4885c]İnsan-Makine Arayüzü[/color], biyolojik bir beyin ile elektronik bileşenler arasındaki iletişimi sağlayabilen bir aparattır; büyük iş kazası geçirenlerin bedenleri gittikten çok sonra bile mürettebatlarına hizmet etmeye devam etmelerini sağlar.
+  - [color=#a4885c]Pozitronik Beyin[/color], kendiliğinden sinirsel etkinlik gösterebilen tamamen yapay bir beyindir. Sentetik nöronların düzene girmesi için gereken süre çok değişebilir, ama bir mürettebat üyesinden beyin çıkarmak zorunda kalmadan siborg yapılmasını sağlarlar.
+  <Box>
+    <GuideEntityEmbed Entity="MMIFilled" Caption="Man-Machine Interface"/>
+    <GuideEntityEmbed Entity="PositronicBrain" Caption="Positronic Brain"/>
+  </Box>
+  İki beyin de ek araştırma gerektirmeden üretilebilir.
+
+  ## Siborg türleri
+  Yapıldıktan sonra bir siborgun şasisini istasyondaki bir göreve göre uzmanlaştırması gerekir. Bu, hangi modüllerle başlayacağını, hangi ek modüllerin takılabileceğini ve hangi [color=#a4885c]departman telsiz kanalına[/color] erişebileceğini belirler. Tüm siborglar [color=#D381C9]Bilim[/color] ve [color=green]istasyon geneli[/color] telsiz kanallarına erişebilir. Tüm siborg türlerinin [color=#a4885c]tam erişimi[/color] vardır.
+  <Box>
+    <GuideEntityEmbed Entity="BorgChassisGeneric" Caption="Generic"/>
+    <GuideEntityEmbed Entity="BorgChassisEngineer" Caption="Engineering"/>
+    <GuideEntityEmbed Entity="BorgChassisMining" Caption="Salvage"/>
+    <GuideEntityEmbed Entity="BorgChassisJanitor" Caption="Janitor"/>
+    <GuideEntityEmbed Entity="BorgChassisService" Caption="Service"/>
+    <GuideEntityEmbed Entity="BorgChassisMedical" Caption="Medical"/>
+  </Box>
+  <Box>
+    [italic]Çeşitli siborg türlerinden örnekler[/italic]
+  </Box>
+  Bir siborg şasisi uzmanlaştırıldıktan sonra değiştirilemez. Tür değiştirmek için yeni bir şasi inşa edilmelidir. İstenirse beyin, güç hücresi ve tüm modüller [italic](yeni şasiyle uyumluysa)[/italic] eski şasiden taşınabilir.
+
+  ## Modüller
+  <Box>
+    <GuideEntityEmbed Entity="BorgModuleTool" Caption="Tool Cyborg Module"/>
+  </Box>
+  Siborgların eli yoktur, bu yüzden diğer çoğu oyuncu gibi bir şeyleri alamazlar. Bunun yerine ekipmanları çeşitli [color=#a4885c]modüllerle[/color] sağlanır. Her siborg türü kendine özgü bir modül takımıyla başlar, ama ek modüller geliştirme olarak takılabilir. Bu ek modüller [color=#a4885c]Dış İskelet Üreticisi[/color]'nde basılabilir.
+
+  [color=#a4885c]Genel[/color] modüller çok yönlülük katar. Herhangi bir şasiye takılabilir ve levye, GPS ve kablolarla etkileşim yeteneği gibi faydalı aletler verirler. [bold]Genel siborg şasisine beş adede kadar ek modül takılabilir.[/bold]
+  <Box>
+    <GuideEntityEmbed Entity="BorgModuleCable" Caption="Cable"/>
+    <GuideEntityEmbed Entity="BorgModuleGPS" Caption="GPS"/>
+    <GuideEntityEmbed Entity="BorgModuleFireExtinguisher" Caption="Fire Extinguisher"/>
+  </Box>
+  <Box>
+    [italic]Genel modüllerden örnekler[/italic]
+  </Box>
+
+  Daha özel ihtiyaçlar için anomali tarama, duvar inşa etme, mürettebat arkadaşlarını diriltme ya da dökülmüş uzay kayganlaştırıcısını temizleme gibi yetenekler veren [color=#a4885c]uzmanlaşmış[/color] modüller mevcuttur. Bu modüller genellikle ilgili oldukları departmanın [italic](ya da mesleğin)[/italic] renk paletiyle renklendirilir. Bu modüller [italic](her şasiye takılabilen [color=#D381C9]bilim[/color] modülleri hariç)[/italic] yalnızca ilgili borg şasisine takılabilir. [bold]Mühendislik, hademe, hizmet, tıbbi ve madencilik şasileri olan uzmanlaşmış borg şasilerine üç adede kadar ek modül takılabilir.[/bold]
+  <Box>
+    <GuideEntityEmbed Entity="BorgModuleAnomaly" Caption="Anomaly"/>
+    <GuideEntityEmbed Entity="BorgModuleRCD" Caption="RCD"/>
+    <GuideEntityEmbed Entity="BorgModuleMining" Caption="Mining"/>
+    <GuideEntityEmbed Entity="BorgModuleCleaning" Caption="Cleaning"/>
+    <GuideEntityEmbed Entity="BorgModuleService" Caption="Service"/>
+    <GuideEntityEmbed Entity="BorgModuleTreatment" Caption="Treatment"/>
+  </Box>
+  <Box>
+    [italic]Uzmanlaşmış modüllerden örnekler. Muhafaza ve devre kartı renklerine dikkat et.[/italic]
+  </Box>
+  Gelişmiş ya da yeni yeteneklere sahip ek modüller, bilim insanlarının araştırdığı yeni [textlink="teknolojiler"  link="Technologies"] aracılığıyla edinilebilir.
+</Document>
+

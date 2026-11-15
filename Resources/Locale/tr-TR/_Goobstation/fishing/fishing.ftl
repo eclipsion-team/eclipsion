@@ -1,0 +1,9 @@
+fishing-rod-remove-lure = { $ent } sarılıyor
+fishing-progress-success = O noktadan bir şey çekiyorsun!
+fishing-progress-fail = Kaçırdın...
+fishing-progress-lost-rod = { $ent } üzerindeki kontrolünü kaybettin!
+fishing-progress-start = Oltanın yemine bir şeyin tutunduğunu hissediyorsun!
+action-fishing-stop = Oltayı sar
+action-fishing-stop-desc = Takıldığı nesneyi çekmek ya da balık tutmayı bırakmak için oltanı sar.
+action-fishing-start = Olta yemini at
+action-fishing-start-desc = Bir şey yakalamak için oltadan yemi at!

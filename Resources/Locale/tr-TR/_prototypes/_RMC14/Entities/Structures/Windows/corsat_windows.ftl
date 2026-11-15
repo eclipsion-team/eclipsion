@@ -1,0 +1,14 @@
+ent-RMCWindowCorsatHull = gövde penceresi
+    .desc = Duvar çerçevesi içinde özel çubuk matrisli bir cam pencere. Bunda herhangi bir atmosfer ihlalini önlemek için otomatik kepenk sistemi var.
+ent-RMCWindowCorsatHullResearch = gövde penceresi
+    .desc = Duvar çerçevesi içinde özel çubuk matrisli bir cam pencere. Bunda herhangi bir atmosfer ihlalini önlemek için otomatik kepenk sistemi var.
+ent-RMCWindowCorsatHullSec = gövde penceresi
+    .desc = Duvar çerçevesi içinde özel çubuk matrisli bir cam pencere. Bunda herhangi bir atmosfer ihlalini önlemek için otomatik kepenk sistemi var.
+ent-RMCWindowCorsatReinforced = güçlendirilmiş pencere
+    .desc = Duvar çerçevesi içinde özel çubuk matrisli bir cam pencere. Oldukça sağlam görünüyor. Kırmak için birkaç sağlam darbe gerekebilir.
+ent-RMCWindowCorsatReinforcedResearch = güçlendirilmiş pencere
+    .desc = Duvar çerçevesi içinde özel çubuk matrisli, mor renkli bir cam pencere. Epey sağlam görünüyor. Kırmak için birkaç sağlam darbe gerekebilir.
+ent-RMCWindowCorsatReinforcedSecurity = güçlendirilmiş pencere
+    .desc = Duvar çerçevesi içinde özel çubuk matrisli, kırmızı renkli bir cam pencere. Çok sağlam görünüyor.
+ent-RMCWindowFrameCorsatReinforced = pencere çerçevesi
+    .desc = Eskiden büyük bir pencerenin olduğu duvardaki koca bir delik. İçinden atlanabilir.

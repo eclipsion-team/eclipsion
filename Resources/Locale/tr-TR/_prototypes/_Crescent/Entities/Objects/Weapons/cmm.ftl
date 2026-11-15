@@ -1,0 +1,14 @@
+ent-WeaponLightMachineGunCMMStratos = CMM L6SAW Stratos 5.56x45mm
+    .desc = Minutemen atölyelerinde üretilip Minutemen mavisine boyanmış, Shinohara L6SAW hafif makineli tüfeğinin lisanslı kopyası. 5.56x45mm İmparatorluk kalibreli.
+ent-WeaponPistolCMMLockwell = CMM MX-32 Lockwell 9x19mm
+    .desc = Standart Minutemen hizmet tabancası. Antika bir NanoTrasen tasarımının Minutemen mavisine boyanmış seri üretim kopyası.
+ent-WeaponRevolverCMMBulldog = CMM-6R Bulldog .327
+    .desc = Minutemen subaylarına verilen hantal, kısa namlulu bir revolver. NanoTrasen NT-6R'ın Minutemen yapımı, Minutemen mavisine boyanmış kopyası. .327 İmparatorluk kalibreli.
+ent-WeaponRifleCMMHound = CMM M215 Hound 5.56x45mm
+    .desc = Minutemen atölyelerinde üretilip Minutemen mavisine boyanmış, Shinohara M215 nişancı tüfeğinin lisanslı kopyası. Uzatılmış namlusu daha uzun menzillerde bile iyi performans göstermesini sağlar.
+ent-WeaponRifleCMMLecter = CMM M931c Lecter 5.56x45mm
+    .desc = Minutemen atölyelerinde üretilip Minutemen mavisine boyanmış, Shinohara M931c tüfeğinin lisanslı kopyası. Minutemen hat birliklerinin standart otomatik tüfeği.
+ent-WeaponShotgunCMMDoubleBarreled = CMM M135 Çifte 12g
+    .desc = Minutemen atölyelerinde üretilip Minutemen mavisine boyanmış, Shinohara M135 BudgetArms pompalısının lisanslı kopyası. Ucuz, gürültülü ve raftan kim kalırsa ona verilir. 12g fişek kalibreli.
+ent-WeaponSubMachineGunCMMMP5 = CMM MP5 9x19mm
+    .desc = Eski NanoTrasen MP5'in Minutemen yapımı, Minutemen mavisine boyanmış kopyası. Hafif, güvenilir ve Minutemen çıkarma ekiplerinin gözdesi.

@@ -1,0 +1,16 @@
+ent-OrganPlasmamanBrain = plazma insan beyni
+    .desc = İnanılmaz, bitmek bilmeyen zekânın kaynağı. Honk.
+ent-OrganPlasmamanEyes = plazma insan gözleri
+    .desc = Seni görüyorum!
+ent-OrganPlasmamanHeart = plazma insan kalbi
+    .desc = Bedenin dışındayken bile plazmayla atıyor.
+ent-OrganPlasmamanKidneys = plazma insan böbrekleri
+    .desc = Kan dolaşımındaki toksinleri süzer.
+ent-OrganPlasmamanLiver = plazma insan karaciğeri
+    .desc = Eşleştirme önerisi: chianti ve bakla.
+ent-OrganPlasmamanLungs = plazma insan ciğerleri
+    .desc = Bu ciğerler plazmayı özlüyor. Onları yalnızca plazma gazı doyurabilir, oksijen ise ölümcül derecede zehirlidir.
+ent-OrganPlasmamanStomach = plazma insan midesi
+    .desc = Plazma insanların yemek yemesi gerekmiyorsa neden midesi var?
+ent-OrganPlasmamanTongue = plazma insan dili
+    .desc = Çoğunlukla yalan söylemek için kullanılan etli bir kas.

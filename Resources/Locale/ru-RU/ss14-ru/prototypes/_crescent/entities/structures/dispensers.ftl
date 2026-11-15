@@ -13,7 +13,7 @@ ent-PassportPrinter = принтер паспортов
 ent-HuntersBounty = терминал охотничьей награды
     .desc = Почти развалившееся устройство, принимающее ID-карты в обмен на звонкие кредиты. Ходят слухи, что он принимает и головы — за крохи благочестия.
 hunters-bounty-invalid-head = Это недостойная добыча.
-bioprocessor-interdyne-clone-organ-denied = Этот образец не имеет экзотических белков.
+bioprocessor-interdyne-clone-organ-denied = [color=purple]Обнаружен выращенный клонированием орган. Такой образец не принимается.[/color]
 clone-organ-examine-line-1 = [color=purple]Этот орган покрыт перламуторной маслянистой жидкостью.[/color]
 clone-organ-examine-line-2 = [color=purple]Орган снят с тела, выращенного в аппарате клонирования по технологии Interdyne. Для экономии биомассы, а также во избежание судебных исков, органы не получают экзотических частиц. Биопроцессор не примет этот образец.[/color]
 ent-OnionWallchute = грузовой желоб ONION

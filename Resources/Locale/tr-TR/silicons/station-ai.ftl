@@ -1,0 +1,15 @@
+ai-wire-snipped = {$coords} konumunda kablo kesildi.
+wire-name-ai-vision-light = YZG
+wire-name-ai-act-light = YZE
+station-ai-takeover = YZ devralması
+ai-open = Eylemleri aç
+ai-close = Eylemleri kapat
+bolt-close = Sürgüyü kapat
+bolt-open = Sürgüyü aç
+emergency-access-on = Acil erişimi etkinleştir
+emergency-access-off = Acil erişimi devre dışı bırak
+electrify-door-on = Aşırı yüklemeyi etkinleştir
+electrify-door-off = Aşırı yüklemeyi devre dışı bırak
+toggle-light = Işığı aç/kapat
+ai-device-not-responding = Cihaz yanıt vermiyor
+ai-consciousness-download-warning = Bilincin indiriliyor.

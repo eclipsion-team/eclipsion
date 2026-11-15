@@ -1,0 +1,14 @@
+proto-rank-RatRankNCWLOfficerHigh-name = Binbaşı
+proto-rank-RatRankNCWLOfficerHigh-prefix = Binbaşı
+proto-rank-RatRankNCWLOfficerHigher-name = Yarbay
+proto-rank-RatRankNCWLOfficerHigher-prefix = Yb.
+proto-rank-RatRankNCWLOfficerJunior-name = Asteğmen
+proto-rank-RatRankNCWLOfficerJunior-prefix = Asteğm.
+proto-rank-RatRankNCWLOfficerLead-name = Yüzbaşı
+proto-rank-RatRankNCWLOfficerLead-prefix = Yüzbaşı
+proto-rank-RatRankNCWLOfficerMiddle-name = Teğmen
+proto-rank-RatRankNCWLOfficerMiddle-prefix = Teğmen
+proto-rank-RatRankNCWLOfficerSenior-name = Üsteğmen
+proto-rank-RatRankNCWLOfficerSenior-prefix = Ütğm.
+proto-rank-RatRankNCWLOfficerTop-name = Albay
+proto-rank-RatRankNCWLOfficerTop-prefix = Albay

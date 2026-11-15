@@ -1,0 +1,9 @@
+offer-item-empty-hand = Elinde verecek bir şey yok!
+offer-item-full-hand = Eşyayı almak için elin boş değil.
+offer-item-try-give = {$target} kişisine {THE($item)} teklif ediyorsun
+offer-item-try-give-target = {$user} sana {THE($item)} teklif ediyor
+offer-item-give = {THE($item)} eşyasını {$target} kişisine verdin
+offer-item-give-other = {$user}, {THE($item)} eşyasını {$target} kişisine verdi
+offer-item-give-target = {$user} sana {THE($item)} verdi
+offer-item-no-give = {$target} kişisine {THE($item)} teklif etmeyi bıraktın
+offer-item-no-give-target = {$user} artık sana {THE($item)} teklif etmiyor

@@ -1,0 +1,10 @@
+ent-HeadHuman = insan kafası
+ent-LeftArmHuman = sol insan kolu
+ent-LeftFootHuman = sol insan ayağı
+ent-LeftHandHuman = sol insan eli
+ent-LeftLegHuman = sol insan bacağı
+ent-RightArmHuman = sağ insan kolu
+ent-RightFootHuman = sağ insan ayağı
+ent-RightHandHuman = sağ insan eli
+ent-RightLegHuman = sağ insan bacağı
+ent-TorsoHuman = insan gövdesi

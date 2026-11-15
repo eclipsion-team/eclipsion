@@ -1,0 +1,21 @@
+faction-recruitment-window-title = Fraksiyon Alımı
+faction-recruitment-window-title-faction = {$faction} — Alım
+faction-recruitment-nearby-header = Yakındaki personel
+faction-recruitment-refresh-button = Yenile
+faction-recruitment-nobody = Bu terminalin başında kimse yok.
+faction-recruitment-select-prompt = Almak ya da terfi ettirmek için listeden birini seç.
+faction-recruitment-selected = Seçili: {$name}
+faction-recruitment-target-member = {$name} (üye)
+faction-recruitment-target-other = {$name} ({$faction})
+faction-recruitment-none = Bu terminalde yapılandırılmış rol yok.
+faction-recruitment-recruit-button = Al
+faction-recruitment-promote-button = Rol ata
+faction-recruitment-dismiss-button = Fraksiyondan çıkar
+faction-recruitment-recruited = {$target}, {$faction} fraksiyonuna {$role} olarak katıldı.
+faction-recruitment-you-joined = {$faction} fraksiyonuna {$role} olarak katıldın.
+faction-recruitment-dismissed = {$target}, {$faction} fraksiyonundan çıkarıldı.
+faction-recruitment-not-member = Bu kişi bu fraksiyonun üyesi değil.
+faction-recruitment-outranks = {$target} bu terminalden daha yüksek rütbeli. Rütbesi burada değiştirilemez.
+faction-recruitment-out-of-range = Bu kişi artık terminalin erişiminde değil.
+faction-recruitment-denied = Erişim reddedildi — bu toplanma terminalini yalnızca fraksiyon komutası kullanabilir. Üstlerine danış.
+faction-recruitment-examine = Kullanmak için [color=yellow]fraksiyon komuta yetkisi[/color] gerekir. Açamıyorsan üstlerinle konuş.

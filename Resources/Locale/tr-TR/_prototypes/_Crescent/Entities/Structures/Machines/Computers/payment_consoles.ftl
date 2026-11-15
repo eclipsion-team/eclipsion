@@ -1,0 +1,12 @@
+ent-ComputerPaymentCMM = bordro konsolu CMM
+    .desc = Fraksiyon personeli için fraksiyon hazinesinden çekilen düzenli maaşlar belirler.
+ent-ComputerPaymentDSM = bordro konsolu DSM
+    .desc = Fraksiyon personeli için fraksiyon hazinesinden çekilen düzenli maaşlar belirler.
+ent-ComputerPaymentNCWL = bordro konsolu NCWL
+    .desc = Fraksiyon personeli için fraksiyon hazinesinden çekilen düzenli maaşlar belirler.
+ent-ComputerPaymentSHI = bordro konsolu SHI
+    .desc = Fraksiyon personeli için fraksiyon hazinesinden çekilen düzenli maaşlar belirler.
+ent-ComputerPaymentTAP = bordro konsolu TAP
+    .desc = Fraksiyon personeli için fraksiyon hazinesinden çekilen düzenli maaşlar belirler.
+ent-ComputerPaymentTFSC = bordro konsolu TFCF
+    .desc = Fraksiyon personeli için fraksiyon hazinesinden çekilen düzenli maaşlar belirler.

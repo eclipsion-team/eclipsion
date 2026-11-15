@@ -1,0 +1,53 @@
+<Document>
+  # I.P.C.
+  <GuideEntityEmbed Entity="MobIPCDummy" Caption="I.P.C."/>
+  Bir IPC (Entegre Pozitronik Şasi'nin kısaltması), bilinçli bir robot türüdür ve [color=yellow]bağımsız bir birey[/color] olarak kabul edilir; yani [color=red]hiçbir robotik yasasına bağlı değildir[/color]. IPC'ler sistemlerinde önceden tanımlanmış hiçbir direktife uymak zorunda olmadıkları için Emag ile hacklenemez. [color=red]IPC'ler silikon tabanlı varlıklardır, bu yüzden doktorların onları onaracak becerileri yoktur.[/color]
+
+  <Box>
+    <GuideEntityEmbed Entity="PositronicBrain" Caption="Positronic Brain"/>
+  </Box>
+  Borglar gibi IPC'lerin de işlem kaynağı olarak pozitronik bir beyni vardır. Ancak onların aksine IPC'ler birleştirilemez. "Sana itaat eden bir kabuk yapmak, etmeyen bir tane yapmaktan daha ucuz! *göz kırpar*"
+  
+  ## Bir IPC'yi Şarj Etmek
+   <Box>
+    <GuideEntityEmbed Entity="APCBasic" Caption="APC Terminal"/>
+    <GuideEntityEmbed Entity="BorgCharger" Caption="Borg Charger"/>
+    <GuideEntityEmbed Entity="PowerCellMedium" Caption="Power Cell"/>
+  </Box>
+  IPC'ler üç farklı yolla şarj edilebilir:
+
+  APC Terminali: IPC'ler şarj olmak için APC terminallerini kullanabilir. Tamamen şarj olmak için bir terminalde gerektiği kadar [color=yellow]Alt + sol tık[/color] yap.
+
+  Borg Şarj Cihazları: IPC'ler şarj olmak için borg şarj cihazlarını kullanabilir. Baş ağrısı yaşamamak için her zaman Bilim alanının dışındakilere öncelik ver.
+
+  Güç Hücresi: IPC'lerin pil görevi gören dahili bir güç hücresi vardır. Kapağı açıp elle değiştirerek kolayca yenisini takabilirler.
+
+  ## Entegre Telsiz
+  <Box>
+    <GuideEntityEmbed Entity="EncryptionKeyScience" Caption="Encryption key"/>
+  </Box>
+
+  IPC'ler harici telsiz [bold]kullanmaz[/bold], çünkü zaten yerleşik bir telsizleri vardır. Yalnızca bir telsizden şifreleme anahtarı almaları gerekir. Bir IPC'ye [color=yellow]tel kesiciyle[/color] tıklayarak anahtarlarını çıkarabilirsin.
+  İstasyonun dört bir yanında yeni anahtarlar bulabilir ya da bir [color=yellow]tornavida[/color] kullanarak bir sektör telsizinden bir tane çıkarabilirsin.
+
+  ## Onarım
+  <Box HorizontalAlignment="Stretch">
+    <GuideEntityEmbed Entity="WelderIndustrialAdvanced" Caption="Welder"/>
+    Kaynak makineleri [color=yellow]Darbe[/color] hasarını onarmak için kullanılabilir.
+  </Box>
+  <Box HorizontalAlignment="Stretch">
+    <GuideEntityEmbed Entity="CableApcStack" Caption="Cables (any type)"/>
+    Kablolar [color=yellow]Yanıkları[/color] onarmak için kullanılabilir.
+  </Box>
+  <Box HorizontalAlignment="Stretch">
+    <GuideEntityEmbed Entity="SheetGlass" Caption="Glass Sheets (any type)"/>
+    Cam Levhalar [color=yellow]Körlüğü[/color] onarmak için kullanılabilir.
+  </Box>
+  <Box HorizontalAlignment="Stretch">
+    Bir IPC ölürse, tamamen onarıldıktan sonra [color=yellow]"Yeniden Başlat"[/color] düğmesiyle (sağ tıklanarak bulunur) yeniden başlatılmalıdır.
+
+    [color=red]Bir IPC ölüyken onu ASLA defibrilatörle ya da başka bir yolla ELEKTRİK ÇARPMA; bu, pilin dışarıya enerji ışınları boşaltmasına yol açar![/color]
+  </Box>
+
+</Document>
+

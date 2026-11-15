@@ -1,0 +1,16 @@
+ent-AstroNavCartridge = AstroNav kartuşu
+    .desc = GPS koordinatları sağlayan bir navigasyon programı.
+ent-CrewManifestCartridge = mürettebat listesi kartuşu
+    .desc = Mürettebat arkadaşlarını listelemek için bir program
+ent-LogProbeCartridge = LogProbe kartuşu
+    .desc = Cihazlardan erişim kayıtlarını almak için bir program
+ent-MedTekCartridge = MedTek kartuşu
+    .desc = Tıbbi teşhis araçları sağlayan bir program.
+ent-NetProbeCartridge = NetProbe kartuşu
+    .desc = Ağ cihazlarının adresini ve frekansını almak için bir program
+ent-NewsReaderCartridge = haber kartuşu
+    .desc = Haber okumak için bir program
+ent-NotekeeperCartridge = not defteri kartuşu
+    .desc = Not tutmak için bir program
+ent-PsiWatchCartridge = psi takip kartuşu
+    .desc = Şu anda kayıtlı psionik bireylerin durumunu takip eden bir kartuş.

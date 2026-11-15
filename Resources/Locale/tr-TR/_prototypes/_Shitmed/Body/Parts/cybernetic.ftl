@@ -1,0 +1,12 @@
+ent-JawsOfLifeLeftArm = J.W.L sol kol
+    .desc = Kapıları kanırtıp açabilen sibernetik bir sol kol.
+ent-JawsOfLifeRightArm = J.W.L sağ kol
+    .desc = Kapıları kanırtıp açabilen sibernetik bir sağ kol.
+ent-LeftFootCybernetic = sibernetik sol ayak
+ent-LeftHandCybernetic = sibernetik sol el
+ent-RightFootCybernetic = sibernetik sağ ayak
+ent-RightHandCybernetic = sibernetik sağ el
+ent-SpeedLeftLeg = S.P.E.E.D sol bacak
+    .desc = Takanın daha hızlı koşmasını sağlayan sibernetik bir sol bacak.
+ent-SpeedRightLeg = S.P.E.E.D sağ bacak
+    .desc = Takanın daha hızlı koşmasını sağlayan sibernetik bir sol bacak.
