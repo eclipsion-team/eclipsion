@@ -1,0 +1,63 @@
+# field duties, three at a time for every faction with a doctrine
+
+- type: factionDuty
+  id: DutyHunt
+  name: faction-duty-hunt
+  kind: Hunt
+  goal: 10
+  reward: 6000
+  supply: 15
+  treasury: 2000
+
+- type: factionDuty
+  id: DutyPurge
+  name: faction-duty-purge
+  kind: Hunt
+  goal: 25
+  reward: 15000
+  supply: 30
+  treasury: 5000
+
+- type: factionDuty
+  id: DutyCapture
+  name: faction-duty-capture
+  kind: Capture
+  goal: 1
+  reward: 8000
+  supply: 25
+  treasury: 4000
+
+- type: factionDuty
+  id: DutyRepelRaid
+  name: faction-duty-repel
+  kind: RepelRaid
+  goal: 1
+  reward: 5000
+  supply: 20
+  treasury: 3000
+
+- type: factionDuty
+  id: DutyOperations
+  name: faction-duty-operations
+  kind: Operations
+  goal: 2
+  reward: 4000
+  treasury: 4000
+
+- type: factionDuty
+  id: DutyTrade
+  name: faction-duty-trade
+  kind: Trade
+  goal: 8000
+  reward: 4000
+  supply: 10
+  treasury: 2000
+
+# counts what outsiders spend at our supply depots, nobody's own doing so it all goes to the faction
+- type: factionDuty
+  id: DutyDepot
+  name: faction-duty-depot
+  kind: DepotSales
+  goal: 4000
+  supply: 15
+  treasury: 4000

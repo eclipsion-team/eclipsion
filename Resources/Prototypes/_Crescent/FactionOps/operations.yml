@@ -1,0 +1,217 @@
+# duration and cooldown are seconds. amount is soldiers, drones, credits or minutes depending on the kind.
+
+# corporate
+
+- type: factionOperation
+  id: TradeRun
+  name: faction-ops-trade-run
+  description: faction-ops-trade-run-desc
+  kind: Trade
+  target: Partner
+  price: 5000
+  duration: 600
+  cooldown: 300
+  chance: 0.8
+  minReturn: 1.1
+  maxReturn: 1.4
+
+- type: factionOperation
+  id: TradeConvoy
+  name: faction-ops-trade-convoy
+  description: faction-ops-trade-convoy-desc
+  kind: Trade
+  target: Partner
+  price: 25000
+  duration: 1200
+  cooldown: 900
+  chance: 0.7
+  minReturn: 1.15
+  maxReturn: 1.6
+
+- type: factionOperation
+  id: GatherIntel
+  name: faction-ops-intel
+  description: faction-ops-intel-desc
+  kind: Intel
+  target: Faction
+  price: 4000
+  duration: 600
+  cooldown: 300
+  chance: 0.7
+  personnel: true
+
+- type: factionOperation
+  id: Embezzle
+  name: faction-ops-embezzle
+  description: faction-ops-embezzle-desc
+  kind: Embezzle
+  target: Faction
+  price: 6000
+  intel: 2
+  duration: 600
+  cooldown: 1800
+  chance: 0.6
+  amount: 40000
+  personnel: true
+
+- type: factionOperation
+  id: SabotageWorks
+  name: faction-ops-sabotage-works
+  description: faction-ops-sabotage-works-desc
+  kind: SabotageWorks
+  target: EnemyTerritory
+  price: 8000
+  intel: 2
+  duration: 480
+  cooldown: 1800
+  chance: 0.65
+  amount: 15
+  personnel: true
+
+- type: factionOperation
+  id: SabotageDefences
+  name: faction-ops-sabotage-defences
+  description: faction-ops-sabotage-defences-desc
+  kind: SabotageDefences
+  target: EnemyTerritory
+  price: 15000
+  intel: 3
+  duration: 480
+  cooldown: 2400
+  chance: 0.55
+  amount: 6
+  personnel: true
+
+- type: factionOperation
+  id: SabotageSupply
+  name: faction-ops-sabotage-supply
+  description: faction-ops-sabotage-supply-desc
+  kind: SabotageSupply
+  target: Faction
+  price: 8000
+  intel: 2
+  duration: 600
+  cooldown: 1800
+  chance: 0.6
+  amount: 40
+  personnel: true
+
+- type: factionOperation
+  id: Assault
+  name: faction-ops-assault
+  description: faction-ops-assault-desc
+  kind: Assault
+  target: EnemyTerritory
+  price: 20000
+  intel: 3
+  duration: 480
+  cooldown: 3600
+  amount: 6
+
+# military, paid in war supply
+
+- type: factionOperation
+  id: Reinforce
+  name: faction-ops-reinforce
+  description: faction-ops-reinforce-desc
+  kind: Reinforce
+  target: OwnTerritory
+  supply: 25
+  duration: 180
+  cooldown: 600
+  amount: 3
+
+- type: factionOperation
+  id: Personnel
+  name: faction-ops-personnel
+  description: faction-ops-personnel-desc
+  kind: Personnel
+  supply: 20
+  duration: 180
+  cooldown: 900
+  amount: 2
+
+- type: factionOperation
+  id: ArmsShipment
+  name: faction-ops-arms
+  description: faction-ops-arms-desc
+  kind: Arms
+  supply: 20
+  duration: 180
+  cooldown: 900
+
+- type: factionOperation
+  id: NavalSupport
+  name: faction-ops-naval
+  description: faction-ops-naval-desc
+  kind: Naval
+  target: OwnTerritory
+  supply: 50
+  duration: 300
+  cooldown: 1800
+  amount: 2
+
+- type: factionOperation
+  id: Funding
+  name: faction-ops-funding
+  description: faction-ops-funding-desc
+  kind: Funding
+  supply: 40
+  duration: 120
+  cooldown: 1800
+  amount: 10000
+
+# ordered from the warfront map
+- type: factionOperation
+  id: Offensive
+  name: faction-ops-offensive
+  kind: Offensive
+  supply: 20
+  duration: 60
+  cooldown: 0
+  personnel: true
+  hidden: true
+
+# takes ore out of the stock the mining sectors fill, one crate per 30
+- type: factionOperation
+  id: OreShipment
+  name: faction-ops-ore
+  description: faction-ops-ore-desc
+  kind: OreShipment
+  duration: 240
+  cooldown: 900
+  amount: 2
+
+# agents into a sector on the warfront map, shows what stands there for a few turns
+- type: factionOperation
+  id: Infiltrate
+  name: faction-ops-infiltrate
+  kind: Infiltrate
+  supply: 10
+  duration: 240
+  cooldown: 0
+  chance: 0.7
+  personnel: true
+  hidden: true
+
+# a corporation's agents from its headquarters out on the warfront map. every success leaves a network behind
+- type: factionOperation
+  id: NetworkInfiltrate
+  name: faction-ops-infiltrate
+  kind: Infiltrate
+  price: 4000
+  duration: 240
+  cooldown: 0
+  chance: 0.7
+  personnel: true
+  hidden: true
+
+# a warship taken off the warfront and brought into Taypan with a picked crew. the crew is paid for on top
+- type: factionOperation
+  id: ShipDeployment
+  name: faction-ops-ship-deployment
+  kind: ShipDeployment
+  supply: 10
+  duration: 240
+  cooldown: 900
+  hidden: true

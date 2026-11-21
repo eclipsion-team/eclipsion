@@ -24,3 +24,6 @@ territory-rename-bad-characters = Names can only use letters, numbers, spaces an
 territory-rename-banned = That name contains prohibited language.
 territory-rename-cooldown = The territory was renamed a moment ago. Wait before renaming it again.
 territory-rename-done = Territory renamed.
+territory-raid-alert = Raiders are dropping onto { $region }! { $count } pods, down in { $seconds } seconds.
+territory-raid-repelled = The raid on { $region } has been beaten off.
+territory-raid-repelled-bounty = The raid on { $region } has been beaten off. { $amount } has been paid into the treasury.

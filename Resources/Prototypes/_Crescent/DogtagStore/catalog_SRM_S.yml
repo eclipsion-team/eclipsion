@@ -27,7 +27,7 @@
 
 - type: listing
   id: StoreListingSRMSpider
-  name: SRM Spider LPC
+  name: Militia Spider LPC
   description: A fabprint disk LPC containing the blueprint of a stealth shuttle, class "Spider". Must be redeemed at a shipyard console.
   icon: { sprite: _Crescent/Objects/Misc/lpcchip.rsi, state: icon }
   productEntity: ShipVoucherSpider
@@ -38,7 +38,7 @@
 
 - type: listing
   id: StoreListingSRMSaintsfall
-  name: SRM Saintsfall LPC
+  name: Militia Saintsfall LPC
   description: A fabprint disk LPC containing the blueprint of a combat vessel, class "Saintsfall". Must be redeemed at a shipyard console.
   icon: { sprite: _Crescent/Objects/Misc/lpcchip.rsi, state: icon }
   productEntity: ShipVoucherSaintsfall

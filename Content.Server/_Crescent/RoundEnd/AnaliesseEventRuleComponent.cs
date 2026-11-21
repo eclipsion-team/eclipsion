@@ -26,7 +26,7 @@ public sealed partial class AnaliesseEventRuleComponent : Component
 
     /// <summary>IFF label the wreck shows up as on scanners.</summary>
     [DataField]
-    public string IffName = "Analiesse";
+    public string IffName = "Analliesse";
 
     /// <summary>Box (relative to the default map origin) the wreck is dropped somewhere inside.</summary>
     [DataField]

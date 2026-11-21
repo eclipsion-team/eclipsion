@@ -348,6 +348,12 @@ namespace Content.Server.VendingMachines
             if (price != 0 && !_bankSystem.TryBankWithdraw(sender, (int)price))
                 return;
 
+            if (price != 0)
+            {
+                var paid = new VendingMachinePaidEvent(sender, (int) price);
+                RaiseLocalEvent(uid, ref paid);
+            }
+
             // Start Ejecting, and prevent users from ordering while anim playing
             vendComponent.Ejecting = true;
             vendComponent.NextItemToEject = entry.ID;

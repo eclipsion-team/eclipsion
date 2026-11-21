@@ -19,6 +19,6 @@ ent-SHIKatana = shinohara kurumsal katanası
 ent-SHIKatanaShiverBlade = SHI-RIP9 cherenzikov titrek bıçağı
     .desc = Son teknoloji kapalı plazma alanı teknolojisini zarif neomilitarizmle birleştiren RIP9 Cherenzikov, bilinen uzaydaki SHI Tasfiye ajanlarının ve çatı katı özel askeri şirketlerinin favorisidir. Düşmanını sadece öldürme - bir mesaj ver. Shinohara Industrial™. Kısa menzilli bir atılmayla donatılmış (alındığında 1 şarj, en fazla 3, her 30 saniyede bir dolar).
 ent-SRMKhopesh = avcının titreşimli khopeşi
-    .desc = SRM'nin kıdemli Avcılarına verilen titreşimli alaşım bir khopeş. Geniş kavisli bıçak gelen ateşi yakalayıp yönlendirmek için yapılmış - ve yetenekli bir elde savuşturulan her atış bir sonrakine katkı yapar. Kullanmak için iki el gerekir. Saptırma şansı her savuşturmada %55'ten %80'e kadar birikir. Muharebe dışında azalır.
+    .desc = Aziz'in Milisleri'nin kıdemli Avcılarına verilen titreşimli alaşım bir khopeş. Geniş kavisli bıçak gelen ateşi yakalayıp yönlendirmek için yapılmış - ve yetenekli bir elde savuşturulan her atış bir sonrakine katkı yapar. Kullanmak için iki el gerekir. Saptırma şansı her savuşturmada %55'ten %80'e kadar birikir. Muharebe dışında azalır.
 ent-ZweihanderDSM = zweihänder
     .desc = Kadim bir Terra silahı; Manda'daki kullanımı pratiklikten çok gelenekten sürer, bir geminin dar koridorları için fazla uzundur. Ama basit bir kılıç değil; en güçlü alaşımlardan hassas makinelerle dövülmüş, en kalın zırhlı giysiyi bile kesecek kadar keskin. Yetenekli bir kılıç ustasının elinde ölümcül bir silahtır.

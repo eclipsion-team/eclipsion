@@ -20,7 +20,7 @@
   name: CMM M-931 Constable 5.56x45mm
   parent: WeaponRifleLecter
   id: WeaponRifleCMMLecter
-  description: A Shinohara M931c rifle assembled from licensed parts kits and refinished in Minutemen blue. Line units carried it on public patrol when Analiesse still flew; few Minutemen armories have been allowed to keep one since.
+  description: A Shinohara M931c rifle assembled from licensed parts kits and refinished in Minutemen blue. Line units carried it on public patrol when Analliesse still flew; few Minutemen armories have been allowed to keep one since.
   components:
   - type: Sprite
     sprite: _Crescent/Objects/Weapons/Guns/lecter_cmm.rsi

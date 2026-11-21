@@ -170,7 +170,7 @@ stock-guide-faction-body =
 
     Yalnızca o fraksiyona bir şey olduğunda hareket ederler: insanlarının ölmesi, istasyonlarından birinin kaybedilmesi, hazinesinin büyümesi ya da erimesi, bir sözleşmenin tamamlanması, savaşın kazanılması. Bunların her biri Haberler sekmesine bir satır yazar, böylece bir fiyatın neden hareket ettiğini her zaman tam olarak öğrenebilirsin.
 
-    Bu vardiya sahada olmayan bir fraksiyon borsadan çıkarılır. Fiyatı donar, alınıp satılamaz ve toparlanmaz.
+    Bu vardiya sahada olmayan bir fraksiyon borsada kalır ve alınıp satılabilir. Ondan haber gelmediği için fiyatı neredeyse hiç oynamaz.
 stock-guide-neutral-title = Tarafsız şirketler
 stock-guide-neutral-body =
     Free Merchant Nobles ve Taypan Civil Construction kendi kendilerine kayar ve zamanla açılış fiyatlarına doğru geri çekilirler.
@@ -185,7 +185,7 @@ stock-guide-persistence-title = Fiyatlar devreder
 stock-guide-persistence-body =
     Raunt sıfırlandığında piyasa sıfırlanmaz. Üç vardiya boyunca kaybeden bir fraksiyon dördüncüsüne ucuz başlar.
 
-    Bu vardiya işlem gören bir şirket, raunt değişiminde açılış fiyatına olan farkın %20'sini kapatır. Borsadan çıkarılmış bir şirket kapatmaz — tam olarak çöktüğü fiyattan geri döner. Oynayarak toparlanırsın.
+    Her şirket, raunt değişiminde açılış fiyatına olan farkın %20'sini kapatır.
 stock-guide-liquidation-title = Savaş tasfiyesi
 stock-guide-liquidation-body =
     Fraksiyonu seninkiyle savaşa giren bir şirketin hisselerini tutuyorsan, pozisyonun senin yerine taban fiyattan — şirketin açılış fiyatının %25'i — kapatılır.

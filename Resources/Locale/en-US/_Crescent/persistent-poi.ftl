@@ -17,6 +17,8 @@ persistent-poi-build-category-doors = Doors & airlocks
 persistent-poi-build-category-structure = Walls & windows
 persistent-poi-build-category-atmos = Atmospherics
 persistent-poi-build-category-furniture = Furniture
+persistent-poi-build-category-food = Food & hydroponics
+persistent-poi-build-category-medical = Medical bay
 persistent-poi-build-category-posters = Posters
 construction-condition-persistent-poi-held-ground = Must be built on territory your faction holds, standing on it.
 construction-condition-persistent-poi-within-limit = The territory's level has no room for another of these. Raise its level at the administration console.
@@ -171,6 +173,10 @@ persistent-poi-production-ui-tool = Tool for this line
 persistent-poi-production-ui-retool = Retool
 persistent-poi-production-ui-no-capability = The territory is not tooled for anything yet. Pick a line and tool for it; only its works can then be built.
 persistent-poi-production-ui-factories = Works: { $count }/{ $limit }
+persistent-poi-production-ui-network = Supply network: { $hexes ->
+    [one] 1 neighbouring hex
+   *[other] { $hexes } neighbouring hexes
+} held, +{ $percent }% speed
 persistent-poi-production-ui-factories-unlimited = Works: { $count }
 persistent-poi-production-ui-hint = Works run on held ground while this console has power. Each draws heavily from medium-voltage cable laid under it, but only while it works; short of power it runs that much slower. Finished batches wait here until dispensed - and stay for whoever holds the territory next.
 persistent-poi-production-ui-empty = No production works stand on this territory. Build some with the territory build action.
@@ -327,6 +333,12 @@ persistent-poi-build-category-deployment = Deployment
 persistent-poi-category-shipyard = Shipyards
 persistent-poi-category-dockingport = External airlocks
 persistent-poi-category-repairconsole = Repair slips
+persistent-poi-category-solarpanel = Solar panels
+persistent-poi-category-solartracker = Solar trackers
+persistent-poi-category-solarconsole = Solar control consoles
+persistent-poi-category-medicalbay = Medical bay
+persistent-poi-category-supplydepot = Supply depots
+persistent-poi-category-sensorarray = Sensor arrays
 construction-condition-persistent-poi-faction = Only its own faction can build this.
 
 # # Remote fire control

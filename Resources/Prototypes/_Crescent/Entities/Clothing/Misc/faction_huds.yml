@@ -66,7 +66,7 @@
 - type: entity
   parent: ClothingEyesHudFactionBase
   id: ClothingEyesHudFactionSRM
-  name: SRM security hud
+  name: Militia security hud
   description: A Saint's Militia heads-up display. Reads the ID of everyone in view and marks them by the Militia's diplomatic standing.
   components:
   - type: Sprite

@@ -384,7 +384,7 @@
 - type: entity
   parent: ShipVoucherGreatHuntBase
   id: ShipVoucherSpiderGreatHunt
-  name: SRM 'Spider' hunt-pattern LPC fabprint disk
+  name: Militia 'Spider' hunt-pattern LPC fabprint disk
   description: An LPC fabprint disk loaded with a Saint's Militia Spider-class stealth shuttle, refitted for the Great Hunt with a cloak that never overheats. Has to be redeemed at a shipyard console.
   components:
   - type: ShipVoucher

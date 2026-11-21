@@ -21,7 +21,7 @@ job-name-ncwl-newbie = Union Worker
 
 # syndicate
 
-job-name-ringleader = Administrator
+job-name-ringleader = Ringleader
 job-name-lieutenant = Lieutenant
 job-name-infanteer = Gorlex Infanteer
 job-name-technician = Newblood
@@ -118,7 +118,7 @@ job-name-antiquarian = Izdari Antiquarian
 job-name-spacer = Spacer
 job-name-gliess-dockhand = Gliessian Dockhand
 job-name-gliess-sheriff = Gliessian Sheriff
-job-name-gliess-deputy = Gliessian Militiaman
+job-name-gliess-deputy = Gliessian Deputy
 job-name-gliess-dockmaster = Gliessian Dockmaster
 
 # conscript-ncwl - for PLANETFALL
@@ -143,7 +143,7 @@ job-name-planetfall-team1-member = SHI Infantry
 # someones been here before... i am only retracing steps...
 job-name-conscript-dsm-ship-captain = Nemesis Grand Steward
 job-name-conscript-dsm-ship-crew = Nemesis Steward
-job-name-conscript-dsm-leader = Knight-Bannaret
+job-name-conscript-dsm-leader = Knight Banneret
 job-name-conscript-dsm-officer = Knight
 job-name-conscript-dsm-amr = Ward (AMR)
 job-name-conscript-dsm-lmg = Ward (LMG)
@@ -177,8 +177,8 @@ job-name-unionfall-dsm-rifleman = Man-at-arms
 job-name-unionfall-dsm-cadet = Levyman
 
 # event roles
-job-name-ncwl-conscript-event = Homeguard Militiaman
-job-name-ncwl-conscript-event-SMG = Homeguard SMG Militiaman
+job-name-ncwl-conscript-event = League Militiaman
+job-name-ncwl-conscript-event-SMG = League SMG Militiaman
 job-name-ncwl-spetsnaz-event-SMG = Chengridz SOF Pointman
 job-name-ncwl-spetsnaz-event = Chengridz SOF Operator
 job-name-ncwl-spetsnaz-event-kapitan = Chengridz SOF Kapitan

@@ -1,0 +1,536 @@
+# the war outside the sector. positions are only for drawing the map, links are written on one end.
+# credits and ore are what the holder gets every turn. hold (+2, WarMath.ExtraHold) is how many won battles it takes to change hands.
+# a sector holds 4 units at most, so about 140 soldiers tops.
+
+- type: warUnit
+  id: Militia
+  name: warfront-unit-militia
+  equipment: warfront-equipment-militia
+  power: 7
+  soldiers: 30
+
+- type: warUnit
+  id: LineInfantry
+  name: warfront-unit-line
+  equipment: warfront-equipment-line
+  power: 10
+  soldiers: 35
+  price: 40
+
+- type: warUnit
+  id: Grenadiers
+  name: warfront-unit-grenadiers
+  equipment: warfront-equipment-grenadiers
+  power: 16
+  soldiers: 30
+  price: 60
+
+- type: warUnit
+  id: Armour
+  name: warfront-unit-armour
+  equipment: warfront-equipment-armour
+  power: 22
+  soldiers: 20
+  price: 85
+
+# old frigate squadrons, warships are built as ships now (warFleet below). kept for garrisons and old saves
+- type: warUnit
+  id: FrigateSquadron
+  name: warfront-unit-frigates
+  equipment: warfront-equipment-frigates
+  power: 26
+  soldiers: 15
+  ships: 3
+
+# what each side's yards (capital and shipyard sectors) build for the war. drones left out.
+# a ship costs supply and ore by its price, takes 1-3 turns by size and carries ground units into attacks
+
+- type: warFleet
+  id: DSM
+  vessels:
+  - Perigale
+  - Khan
+  - Redemptor
+  - Impel
+  - Gnosis
+  - Ibis
+  - Imparator
+  - Janissary
+  - Raider
+  - Tyche
+  - Xenovalk
+  - Covetor
+  - RatDragoon
+  - Magnate
+  - Torturer
+  - Praetorian
+  - Praxis
+  - Laelaps
+  - Duchess
+  - Triumphant
+  - Sunesis
+  - Nemesis
+  - Suzerain
+
+- type: warFleet
+  id: NCWL
+  vessels:
+  - Nova
+  - Rapier
+  - Krechet
+  - Cog
+  - Sabre
+  - Vanguard
+  - Zorniy
+  - Molot
+  - Bogatyr
+  - Lodka
+  - Vasinya
+  - Hind
+  - Vachenka
+  - Sunder
+  - Psoglav
+  - Gargut
+  - Sasha
+  - Ivarod
+  - Stern
+
+# whoever holds every sector of a region gets its bonus on top
+
+- type: warRegion
+  id: Asterwald
+  name: warfront-region-asterwald
+  credits: 200
+  supply: 3
+  label: -7.6, -5.7
+
+- type: warRegion
+  id: ChengridzRear
+  name: warfront-region-chengridz
+  credits: 200
+  supply: 3
+  label: 7.8, 5.4
+
+- type: warRegion
+  id: TaypanApproaches
+  name: warfront-region-taypan
+  credits: 300
+  supply: 4
+  label: 0.6, 1.2
+
+- type: warRegion
+  id: MalpaisMarch
+  name: warfront-region-malpais
+  credits: 150
+  supply: 3
+  label: -5.2, -0.2
+
+- type: warRegion
+  id: PorodschokReach
+  name: warfront-region-porodschok
+  credits: 150
+  supply: 2
+  label: 0.6, 4.6
+
+- type: warRegion
+  id: FreeLanes
+  name: warfront-region-free-lanes
+  credits: 100
+  supply: 2
+  label: 4.4, -2.0
+
+# Sector Crescent, where the shift is. nobody marches on it
+
+- type: warSector
+  id: Crescent
+  name: warfront-sector-crescent
+  position: 0, 0
+  locked: true
+  credits: 0
+
+# the corporations sit far out on their own lanes, outside the war. armies never use them,
+# corporate agents set out along them and spread a network from there
+
+- type: warSector
+  id: Prometheus
+  name: warfront-sector-prometheus
+  position: -9.6, 6.2
+  owner: SHI
+  locked: true
+  capital: true
+  remote: 3
+  credits: 0
+  links: [ Crescent, CaravanAnchorage, SynodCrossing, AsterwaldBelt ]
+
+- type: warSector
+  id: Dawnbreaker
+  name: warfront-sector-dawnbreaker
+  position: 9, -6.8
+  owner: TFSC
+  locked: true
+  capital: true
+  remote: 3
+  credits: 0
+  links: [ Crescent, MinutemenWatch, ThukkerDrydock, RedSeam ]
+
+# Asterwald, the Count's charter
+
+- type: warSector
+  id: Edelheim
+  name: warfront-sector-edelheim
+  position: -9, -6.4
+  owner: DSM
+  region: Asterwald
+  capital: true
+  value: 3
+  credits: 300
+  defence: 1.5
+  hold: 6
+  links: [ AsterwaldYards, BurgherExchange, KnightsMuster ]
+  garrison:
+    LineInfantry: 2
+    Grenadiers: 1
+    Armour: 1
+
+- type: warSector
+  id: AsterwaldYards
+  name: warfront-sector-asterwald-yards
+  position: -6.4, -7
+  owner: DSM
+  region: Asterwald
+  kind: Shipyard
+  value: 2
+  credits: 150
+  hold: 4
+  links: [ RemielsArchive ]
+  garrison:
+    LineInfantry: 1
+  fleet:
+    Janissary: 2
+
+- type: warSector
+  id: KnightsMuster
+  name: warfront-sector-knights-muster
+  position: -9.8, -3.6
+  owner: DSM
+  region: Asterwald
+  kind: Barracks
+  value: 2
+  credits: 100
+  links: [ AsterwaldBelt, BurgherExchange ]
+  garrison:
+    LineInfantry: 1
+    Grenadiers: 1
+
+- type: warSector
+  id: BurgherExchange
+  name: warfront-sector-burgher-exchange
+  position: -7.2, -4.4
+  owner: DSM
+  region: Asterwald
+  kind: Bank
+  value: 2
+  credits: 400
+  hold: 4
+  links: [ RomainesBastion ]
+  garrison:
+    LineInfantry: 1
+
+- type: warSector
+  id: RemielsArchive
+  name: warfront-sector-remiels-archive
+  position: -4.6, -6.6
+  owner: DSM
+  region: Asterwald
+  kind: Institute
+  credits: 150
+  links: [ RomainesBastion, AnalliesseWreck ]
+  garrison:
+    LineInfantry: 1
+
+- type: warSector
+  id: RomainesBastion
+  name: warfront-sector-romaines-bastion
+  position: -5.6, -3.4
+  owner: DSM
+  region: Asterwald
+  kind: Fortress
+  credits: 50
+  defence: 1.6
+  hold: 5
+  links: [ Malpais ]
+  garrison:
+    LineInfantry: 1
+    Grenadiers: 1
+    Armour: 1
+
+- type: warSector
+  id: AsterwaldBelt
+  name: warfront-sector-asterwald-belt
+  position: -8.2, -1.4
+  owner: DSM
+  region: Asterwald
+  kind: Mine
+  credits: 100
+  ore: 4
+  links: [ SynodCrossing, Malpais ]
+  garrison:
+    LineInfantry: 1
+
+# Malpais March, between the charter and Taypan
+
+- type: warSector
+  id: Malpais
+  name: warfront-sector-malpais
+  position: -4.8, -1.6
+  region: MalpaisMarch
+  kind: Barracks
+  value: 2
+  credits: 100
+  links: [ FreeholderReach, AnchorVaults ]
+  garrison:
+    Militia: 2
+
+- type: warSector
+  id: SynodCrossing
+  name: warfront-sector-synod-crossing
+  position: -6.4, 1.4
+  region: MalpaisMarch
+  credits: 150
+  links: [ FreeholderReach, CaravanAnchorage ]
+  garrison:
+    Militia: 1
+
+- type: warSector
+  id: AnalliesseWreck
+  name: warfront-sector-analliesse
+  position: -3.6, -4.2
+  region: MalpaisMarch
+  kind: Mine
+  credits: 100
+  ore: 4
+  links: [ AnchorVaults, MinutemenWatch ]
+  garrison:
+    Militia: 2
+
+# Taypan approaches, one jump out from the shift
+
+- type: warSector
+  id: FreeholderReach
+  name: warfront-sector-freeholder-reach
+  position: -2.6, -0.2
+  region: TaypanApproaches
+  credits: 150
+  links: [ Crescent, Tatsumoto ]
+  garrison:
+    Militia: 2
+
+- type: warSector
+  id: AnchorVaults
+  name: warfront-sector-anchor-vaults
+  position: -1.8, -1.9
+  region: TaypanApproaches
+  kind: Bank
+  value: 2
+  credits: 600
+  hold: 4
+  links: [ Crescent, FreeholderReach ]
+  garrison:
+    Militia: 3
+
+- type: warSector
+  id: TurningField
+  name: warfront-sector-turning-field
+  position: 0.7, -2.5
+  region: TaypanApproaches
+  kind: Mine
+  credits: 100
+  ore: 4
+  links: [ Crescent, AnchorVaults ]
+  garrison:
+    Militia: 1
+
+- type: warSector
+  id: Harbin
+  name: warfront-sector-harbin
+  position: 2.6, 0.6
+  region: TaypanApproaches
+  kind: Logistics
+  value: 2
+  credits: 200
+  links: [ Crescent, Porodschok, ThukkerDrydock, TurningField ]
+  garrison:
+    Militia: 2
+
+- type: warSector
+  id: Tatsumoto
+  name: warfront-sector-tatsumoto
+  position: -0.5, 2.6
+  region: TaypanApproaches
+  kind: Trade
+  credits: 250
+  links: [ Crescent, Porodschok, CaravanAnchorage ]
+  garrison:
+    Militia: 2
+
+# the free lanes south of Harbin
+
+- type: warSector
+  id: MinutemenWatch
+  name: warfront-sector-minutemen-watch
+  position: 2, -4.6
+  region: FreeLanes
+  kind: Fortress
+  credits: 50
+  defence: 1.6
+  hold: 5
+  links: [ TurningField, ThukkerDrydock ]
+  garrison:
+    Militia: 3
+
+- type: warSector
+  id: ThukkerDrydock
+  name: warfront-sector-thukker-drydock
+  position: 5, -0.4
+  region: FreeLanes
+  kind: Shipyard
+  value: 2
+  credits: 150
+  hold: 4
+  links: [ RedSeam, BarricadePoint ]
+  garrison:
+    Militia: 2
+
+# Porodschok and the northern lanes
+
+- type: warSector
+  id: Porodschok
+  name: warfront-sector-porodschok
+  position: 2.6, 3.6
+  region: PorodschokReach
+  kind: Institute
+  credits: 200
+  links: [ BarricadePoint, SurveyBelt ]
+  garrison:
+    Militia: 2
+
+- type: warSector
+  id: CaravanAnchorage
+  name: warfront-sector-caravan-anchorage
+  position: -1.6, 5.2
+  region: PorodschokReach
+  kind: Trade
+  credits: 250
+  links: [ SurveyBelt ]
+  garrison:
+    Militia: 1
+
+- type: warSector
+  id: SurveyBelt
+  name: warfront-sector-survey-belt
+  position: 1.4, 6.4
+  region: PorodschokReach
+  kind: Mine
+  credits: 100
+  ore: 4
+  links: [ CommitteeHall ]
+  garrison:
+    Militia: 1
+
+# Chengridz, the revolution's rear
+
+- type: warSector
+  id: Chengridz
+  name: warfront-sector-chengridz
+  position: 9, 6.6
+  owner: NCWL
+  region: ChengridzRear
+  capital: true
+  value: 4
+  credits: 300
+  defence: 1.5
+  hold: 6
+  garrison:
+    LineInfantry: 2
+    Grenadiers: 1
+    Armour: 1
+
+- type: warSector
+  id: VaucellesYards
+  name: warfront-sector-vaucelles-yards
+  position: 9.8, 3.6
+  owner: NCWL
+  region: ChengridzRear
+  kind: Shipyard
+  value: 2
+  credits: 150
+  hold: 4
+  links: [ Chengridz, KanesLanding ]
+  garrison:
+    LineInfantry: 1
+  fleet:
+    Sabre: 2
+
+- type: warSector
+  id: HomeguardDepot
+  name: warfront-sector-homeguard-depot
+  position: 6.6, 7.2
+  owner: NCWL
+  region: ChengridzRear
+  kind: Barracks
+  value: 2
+  credits: 100
+  links: [ Chengridz ]
+  garrison:
+    LineInfantry: 2
+
+- type: warSector
+  id: KanesLanding
+  name: warfront-sector-kanes-landing
+  position: 6.2, 4.6
+  owner: NCWL
+  region: ChengridzRear
+  credits: 150
+  links: [ Chengridz ]
+  garrison:
+    LineInfantry: 1
+    Grenadiers: 1
+
+- type: warSector
+  id: RedSeam
+  name: warfront-sector-red-seam
+  position: 8, 1.4
+  owner: NCWL
+  region: ChengridzRear
+  kind: Mine
+  credits: 100
+  ore: 6
+  links: [ VaucellesYards ]
+  garrison:
+    LineInfantry: 1
+
+- type: warSector
+  id: CommitteeHall
+  name: warfront-sector-committee-hall
+  position: 4, 6.2
+  owner: NCWL
+  region: ChengridzRear
+  credits: 150
+  links: [ HomeguardDepot, KanesLanding ]
+  garrison:
+    LineInfantry: 1
+
+- type: warSector
+  id: BarricadePoint
+  name: warfront-sector-barricade-point
+  position: 4.6, 2.4
+  owner: NCWL
+  region: ChengridzRear
+  kind: Fortress
+  credits: 50
+  defence: 1.6
+  hold: 5
+  links: [ KanesLanding ]
+  garrison:
+    LineInfantry: 1
+    Grenadiers: 1

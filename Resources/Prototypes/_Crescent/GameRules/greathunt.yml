@@ -1,5 +1,5 @@
 ### GREAT HUNT ###
-# TAP vs SRM, King of the Hill. A GreatAltar is mapped on the Hall of Prays; whichever side holds it unbroken
+# Pact vs Militia, King of the Hill. A GreatAltar is mapped on the Hall of Prays; whichever side holds it unbroken
 # for holdTime (10 minutes) wins, the round ends and restarts after restartDelay. Losing the altar to the other side
 # resets the clock — the new holder starts from zero.
 #
@@ -20,7 +20,7 @@
   id: GreatHunt
   alias:
   - greathunt
-  name: Great Hunt | TAP vs SRM
+  name: Great Hunt | Pact vs Militia
   showInVote: true
   description: The Saint's Militia and the Taypani-Atyrian Pact fight over the Great Altar in the Hall of Prays. Hold it for 10 minutes to win the hunt.
   # Only the two sides' roles show in the character editor, the way Unionfall shows only its own. Keep this in step
@@ -53,7 +53,7 @@
   alias:
   - greathuntmelee
   - greathuntblades
-  name: Great Hunt Blades | TAP vs SRM
+  name: Great Hunt Blades | Pact vs Militia
   showInVote: true
   description: The Great Hunt with blades only. The armories hold no guns, and every blow lands at half strength; hold the Great Altar for 10 minutes to win.
   # Only the two sides' roles show in the character editor, the way Unionfall shows only its own. Keep this in step

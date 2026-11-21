@@ -6,6 +6,7 @@ using Content.Shared._Crescent.HullrotFaction;
 using Content.Shared._Crescent.RoundEnd;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
+using Robust.Shared.Player;
 using Robust.Shared.Timing;
 
 namespace Content.Server._Crescent.Economy;
@@ -79,8 +80,7 @@ public sealed class StockMarketSignalSystem : EntitySystem
 
     /// <summary>
     /// Factions seen fielded at any point this round. This only ever grows: a faction whose station is
-    /// blown up has emphatically not left the market, it has just had a very bad day. Whether its stock
-    /// is currently tradeable is decided separately by offline protection.
+    /// blown up has emphatically not left the market, it has just had a very bad day.
     /// </summary>
     private readonly HashSet<string> _fielded = new(StringComparer.OrdinalIgnoreCase);
 
@@ -96,9 +96,6 @@ public sealed class StockMarketSignalSystem : EntitySystem
         SubscribeLocalEvent<FactionWarDecidedEvent>(OnWarDecided);
         SubscribeLocalEvent<FactionMissionCompletedEvent>(OnMissionCompleted);
         SubscribeLocalEvent<PersistentTerritoryStockRewardEvent>(OnTerritoryStockReward);
-        // Deliberately NOT on RoundRestartCleanupEvent. StockCompanySystem applies its between-round
-        // recovery on that same event and needs the finishing round's listing flags to still be intact;
-        // system ordering within one event is not guaranteed, so delisting waits for the new round.
         SubscribeLocalEvent<RoundStartingEvent>(_ => ResetRound());
 
         _nextTreasuryPoll = _timing.CurTime + TreasuryPollInterval;
@@ -110,9 +107,6 @@ public sealed class StockMarketSignalSystem : EntitySystem
         // Baselines are round state: last round's treasury is not this round's starting point.
         _treasuryBaseline.Clear();
         _fielded.Clear();
-
-        // Everyone is out until they show up. A mode that fields two powers trades two.
-        _stocks.DeactivateFactionCompanies();
 
         _nextTreasuryPoll = _timing.CurTime + TreasuryPollInterval;
         _nextRosterScan = _timing.CurTime;
@@ -138,8 +132,7 @@ public sealed class StockMarketSignalSystem : EntitySystem
     }
 
     /// <summary>
-    /// Finds factions represented by the mode, then lists only the ones whose player activity makes
-    /// their persistent economy vulnerable this round.
+    /// Finds factions represented by the mode, only those get treasury news.
     /// </summary>
     private void ScanRoster()
     {
@@ -148,15 +141,18 @@ public sealed class StockMarketSignalSystem : EntitySystem
             MarkFielded(station.Faction);
 
         // Crews without a headquarters still count; some modes field a faction as ships only.
-        var mobs = EntityQueryEnumerator<HullrotFactionComponent>();
-        while (mobs.MoveNext(out _, out var member))
+        // players only, a stray npc of some other faction must not list its company
+        var mobs = EntityQueryEnumerator<HullrotFactionComponent, ActorComponent>();
+        while (mobs.MoveNext(out _, out var member, out _))
             MarkFielded(member.Faction);
 
-        _protection.RefreshActivity();
+        // one market for every mode, a company stays listed even when its faction is not in the round.
+        // this also brings back the ones an older save left delisted
+        // a faction that sits the round out can still be traded, its price just doesn't move
         foreach (var (faction, companyId) in FactionCompanies)
         {
-            var active = _fielded.Contains(faction) && !_protection.IsProtected(faction);
-            _stocks.SetActive(companyId, active);
+            _stocks.SetActive(companyId, true);
+            _stocks.SetFrozen(companyId, !_fielded.Contains(faction));
         }
     }
 
@@ -175,7 +171,7 @@ public sealed class StockMarketSignalSystem : EntitySystem
     {
         foreach (var (faction, companyId) in FactionCompanies)
         {
-            if (!_fielded.Contains(faction))
+            if (!_fielded.Contains(faction) || _protection.IsProtected(faction))
                 continue;
 
             var balance = _treasury.Get(faction);
@@ -216,17 +212,21 @@ public sealed class StockMarketSignalSystem : EntitySystem
         if (!TryComp<HullrotFactionComponent>(args.Target, out var faction))
             return;
 
-        if (!FactionCompanies.TryGetValue(faction.Faction, out var companyId))
+        if (!FactionCompanies.TryGetValue(faction.Faction, out var companyId) || _protection.IsProtected(faction.Faction))
             return;
 
         var living = CountLiving(faction.Faction);
         var impact = DeathImpact / Math.Max(1, living);
 
-        _stocks.AddPressure(
-            companyId,
-            -impact,
-            DeathDuration,
-            Loc.GetString("stock-news-casualties", ("faction", faction.Faction)));
+        // a delisted faction loses nothing, so the merchants get nothing out of it either
+        if (!_stocks.AddPressure(
+                companyId,
+                -impact,
+                DeathDuration,
+                Loc.GetString("stock-news-casualties", ("faction", faction.Faction))))
+        {
+            return;
+        }
 
         _stocks.AddPressure(
             MerchantsId,
@@ -258,7 +258,7 @@ public sealed class StockMarketSignalSystem : EntitySystem
 
     private void OnStationFell(ref FactionStationFellEvent args)
     {
-        if (!FactionCompanies.TryGetValue(args.Faction, out var companyId))
+        if (!FactionCompanies.TryGetValue(args.Faction, out var companyId) || _protection.IsProtected(args.Faction))
             return;
 
         _stocks.AddPressure(

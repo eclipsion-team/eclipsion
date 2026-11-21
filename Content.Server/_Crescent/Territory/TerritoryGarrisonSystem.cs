@@ -150,7 +150,8 @@ public sealed class TerritoryGarrisonSystem : EntitySystem
         var pods = EntityQueryEnumerator<TerritoryDropPodPayloadComponent>();
         while (pods.MoveNext(out _, out var payload))
         {
-            if (payload.Recruiter == recruiter)
+            // ops and retinue pods carry no region and dont use up the territory escort cap
+            if (payload.Recruiter == recruiter && !string.IsNullOrEmpty(payload.RegionId))
                 count++;
         }
 

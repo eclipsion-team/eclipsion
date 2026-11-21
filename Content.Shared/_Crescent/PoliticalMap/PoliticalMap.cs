@@ -66,6 +66,18 @@ public readonly record struct PoliticalHexLayout(Vector2 Origin, Vector2 Size, f
         }
     }
 
+    public static IEnumerable<(int Q, int R)> Neighbours(int q, int r)
+    {
+        // odd columns sit half a row higher up the map
+        var odd = (q & 1) != 0;
+        yield return (q, r - 1);
+        yield return (q, r + 1);
+        yield return (q - 1, odd ? r : r - 1);
+        yield return (q - 1, odd ? r + 1 : r);
+        yield return (q + 1, odd ? r : r - 1);
+        yield return (q + 1, odd ? r + 1 : r);
+    }
+
     public (int Q, int R) CellAt(Vector2 position)
     {
         var local = position - Origin;
@@ -158,4 +170,19 @@ public sealed class PoliticalMapRequestEvent : EntityEventArgs;
 public enum PoliticalMapUiKey : byte
 {
     Key,
+}
+
+// a ship a faction's sensor array picked up in its hex
+[Serializable, NetSerializable]
+public sealed class PoliticalMapContact
+{
+    public string Name = string.Empty;
+    public Vector2 Position;
+    public string? Faction;
+}
+
+[Serializable, NetSerializable]
+public sealed class PoliticalMapContactsEvent(List<PoliticalMapContact> contacts) : EntityEventArgs
+{
+    public readonly List<PoliticalMapContact> Contacts = contacts;
 }

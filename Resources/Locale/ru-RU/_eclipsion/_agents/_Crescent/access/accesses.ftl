@@ -5,5 +5,5 @@ id-card-access-level-gliess-dockmaster-command = Офис начальника �
 id-card-access-level-arabet = Арабет
 id-card-access-level-thukker = Таккер
 id-card-access-level-Alseik = Аль-Сейк
-id-card-access-level-Families = Общий доступ Четырёх Семей
+id-card-access-level-Families = Общий доступ Пакта
 id-card-access-level-Izdari = Издари

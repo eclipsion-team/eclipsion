@@ -17,6 +17,7 @@
         <Label Name="FactoriesLabel" HorizontalExpand="True"/>
         <Label Name="CountLabel" StyleClasses="LabelSecondaryColor"/>
     </BoxContainer>
+    <Label Name="NetworkLabel" StyleClasses="LabelSecondaryColor" ClipText="True"/>
     <RichTextLabel Name="HintLabel" HorizontalExpand="True"/>
 
     <PanelContainer Name="PaymentPanel" Visible="False">

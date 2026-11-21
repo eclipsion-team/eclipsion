@@ -566,7 +566,17 @@ namespace Content.Server.Database
 
             // rewrites the whole file, a multi gigabyte one takes a while
             database.SetCommandTimeout(TimeSpan.FromHours(1));
-            await database.ExecuteSqlRawAsync("VACUUM");
+            try
+            {
+                await database.ExecuteSqlRawAsync("VACUUM");
+            }
+            catch (Microsoft.Data.Sqlite.SqliteException e) when (e.SqliteErrorCode == 13)
+            {
+                // full disk or a small tmpfs, vacuum rolls back so nothing is lost, the file just stays big
+                _log.Warning($"Vacuum ran out of space, database left as it was. It needs about {(pages - free) * pageSize / (1024 * 1024)} MB " +
+                             $"in {SqliteTempDir()} and next to the database. Point SQLITE_TMPDIR at a disk with room.");
+                return false;
+            }
             // wal mode: the rewritten pages sit in the -wal file until a checkpoint, the main file only shrinks after it
             await database.ExecuteSqlRawAsync("PRAGMA wal_checkpoint(TRUNCATE)");
             return true;
@@ -608,11 +618,27 @@ namespace Content.Server.Database
 
             foreach (var dir in new[] { Environment.GetEnvironmentVariable("SQLITE_TMPDIR"), Environment.GetEnvironmentVariable("TMPDIR"), "/var/tmp", "/usr/tmp", "/tmp" })
             {
-                if (!string.IsNullOrEmpty(dir) && Directory.Exists(dir))
+                if (!string.IsNullOrEmpty(dir) && Directory.Exists(dir) && CanWrite(dir))
                     return dir;
             }
 
             return ".";
+        }
+
+        // sqlite skips a temp dir it can't write to and goes on to the next one
+        private static bool CanWrite(string dir)
+        {
+            try
+            {
+                var probe = Path.Combine(dir, $"eclipsion-{Guid.NewGuid():N}.tmp");
+                File.WriteAllBytes(probe, Array.Empty<byte>());
+                File.Delete(probe);
+                return true;
+            }
+            catch
+            {
+                return false;
+            }
         }
 
         // unix statvfs takes any path, so this lands on the right mount

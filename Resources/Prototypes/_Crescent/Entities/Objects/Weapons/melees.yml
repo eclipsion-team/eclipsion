@@ -2,7 +2,7 @@
   name: hunter's vibrokhopesh
   parent: [BaseItem, StreeCredRedeemableHigh]
   id: SRMKhopesh
-  description: A vibro-alloy khopesh issued to veteran Hunters of the SRM. The broad curved blade is built to catch and redirect incoming fire - and in the hands of a skilled wielder, each parried shot builds into the next. Requires both hands to wield. Deflect chance stacks per parry from 55% up to 80%. Decays out of combat.
+  description: A vibro-alloy khopesh issued to veteran Hunters of the Saint's Militia. The broad curved blade is built to catch and redirect incoming fire - and in the hands of a skilled wielder, each parried shot builds into the next. Requires both hands to wield. Deflect chance stacks per parry from 55% up to 80%. Decays out of combat.
   components:
   - type: Sharp
   - type: Sprite

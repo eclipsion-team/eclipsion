@@ -187,7 +187,7 @@ stock-guide-faction-body =
 
     They move only when something happens to that faction: its people dying, one of its stations lost, its treasury rising or draining, a contract fulfilled, the war won. Every single one of those writes a line in the News tab, so you can always find out exactly why a price moved.
 
-    A faction that is not fielded this shift is delisted. Its price freezes, it cannot be traded, and it does not recover.
+    A faction that is not fielded this shift stays listed and can still be traded. No news comes from it, so its price barely moves.
 stock-guide-neutral-title = Neutral companies
 stock-guide-neutral-body =
     Free Merchant Nobles and Taypan Civil Construction do drift on their own, and they pull back toward their opening price over time.
@@ -202,7 +202,7 @@ stock-guide-persistence-title = Prices carry over
 stock-guide-persistence-body =
     The market does not reset when the round does. A faction that spent three shifts losing opens the fourth cheap.
 
-    A company that traded this shift closes 20% of the gap back toward its opening price at the round change. A delisted one does not — it comes back at exactly the price it crashed to. You recover by playing.
+    Every company closes 20% of the gap back toward its opening price at the round change.
 stock-guide-liquidation-title = War liquidation
 stock-guide-liquidation-body =
     If you are holding shares in a company whose faction goes to war with yours, your position is closed for you at the floor price — 25% of what the company opened at.

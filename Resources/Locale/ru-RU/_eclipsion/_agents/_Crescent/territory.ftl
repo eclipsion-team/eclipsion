@@ -20,3 +20,6 @@ territory-rename-bad-characters = В названии можно использ�
 territory-rename-banned = Название содержит запрещённые слова.
 territory-rename-cooldown = Территорию только что переименовали. Подождите, прежде чем переименовывать её снова.
 territory-rename-done = Территория переименована.
+territory-raid-alert = На { $region } сбрасывают рейдеров! Капсул: { $count }, приземление через { $seconds } с.
+territory-raid-repelled = Рейд на { $region } отбит.
+territory-raid-repelled-bounty = Рейд на { $region } отбит. В казну выплачено { $amount }.

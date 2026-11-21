@@ -17,4 +17,6 @@ public enum MainframeTab : byte
     Territory = 5,
     Payment = 6,
     Announcement = 7,
+    Operations = 8,
+    Warfront = 9,
 }

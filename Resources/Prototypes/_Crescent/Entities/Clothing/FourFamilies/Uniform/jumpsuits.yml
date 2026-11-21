@@ -2,7 +2,7 @@
   parent: ClothingUniformBase
   id: ClothingUniformJumpsuitTechminer
   name: techminer's fatigues
-  description: A generic ThukkerCorp jumpsuit, attributed to the Thukker family of the Atyrian Pact. This one is meant for salvager pilots.
+  description: A generic Thukker workshop jumpsuit, attributed to the Thukker family of the Taypani-Atyrian Pact. This one is meant for salvager pilots.
   components:
   - type: Sprite
     sprite: _Crescent/Clothing/FourFamilies/Uniform/techminer.rsi
@@ -22,7 +22,7 @@
   parent: ClothingUniformBase
   id: ClothingUniformJumpsuitTinkerer
   name: tinkerer's fatigues
-  description: A generic ThukkerCorp jumpsuit, attributed to the Thukker family of the Atyrian Pact. This one is meant for research and development analysts.
+  description: A generic Thukker workshop jumpsuit, attributed to the Thukker family of the Taypani-Atyrian Pact. This one is meant for research and development analysts.
   components:
   - type: Sprite
     sprite: _Crescent/Clothing/FourFamilies/Uniform/tinkereruniform.rsi
@@ -35,7 +35,7 @@
   parent: ClothingUniformBase
   id: ClothingUniformJumpsuitHangarTechnician
   name: hangar tech's fatigues
-  description: A generic ThukkerCorp jumpsuit, attributed to the Thukker family of the Atyrian Pact. This one is meant for deck crew and hangard specialists.
+  description: A generic Thukker workshop jumpsuit, attributed to the Thukker family of the Taypani-Atyrian Pact. This one is meant for deck crew and hangard specialists.
   components:
   - type: Sprite
     sprite: _Crescent/Clothing/FourFamilies/Uniform/hangartech.rsi

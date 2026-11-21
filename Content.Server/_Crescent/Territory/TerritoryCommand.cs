@@ -22,7 +22,7 @@ public sealed class TerritoryCommand : IConsoleCommand
     public string Description => "Inspects and overrides ownership of persistent capture regions.";
 
     public string Help =>
-        "Usage: territory <list|set|clear|forget|level|capability|name|silo|fund|profile|reset|resetfaction|resetall>\n" +
+        "Usage: territory <list|set|clear|forget|level|capability|name|silo|fund|raid|profile|reset|resetfaction|resetall>\n" +
         "Every gamemode plays its own territory campaign; everything below acts on this round's, except resetall.\n" +
         "A <regionId> of 'here' means the territory you are standing on.\n" +
         "  list                          - every region in the save or on the current map\n" +
@@ -37,6 +37,7 @@ public sealed class TerritoryCommand : IConsoleCommand
         "  silo <regionId> add <material> <amount> - put one material in (a stack ID such as Steel or Plasma)\n" +
         "  silo <regionId> clear         - empty the silo\n" +
         "  fund <regionId>               - deposit everything the region's next level asks for\n" +
+        "  raid <regionId>               - drop a raid of derelict hunters on a held region now\n" +
         "  profile                       - this round's campaign, who fights over it, and every campaign on disk\n" +
         "  reset <regionId>              - start a region over: no holder or name, level 1, no line, and its\n" +
         "                                  persistent grid back to the map file next round\n" +
@@ -103,6 +104,16 @@ public sealed class TerritoryCommand : IConsoleCommand
                 shell.WriteLine(_systems.GetEntitySystem<PersistentPoiProgressionSystem>().FundNextLevel(args[1])
                     ? $"Region '{args[1]}' has everything its next level asks for. Raise it at its administration console, or with 'territory level'."
                     : $"Region '{args[1]}' is already fully developed.");
+                return;
+
+            case "raid":
+                if (args.Length < 2)
+                {
+                    shell.WriteError("Usage: territory raid <regionId>");
+                    return;
+                }
+
+                Raid(shell, args[1]);
                 return;
 
             case "list":
@@ -240,6 +251,24 @@ public sealed class TerritoryCommand : IConsoleCommand
                 shell.WriteLine(Help);
                 return;
         }
+    }
+
+    private void Raid(IConsoleShell shell, string regionId)
+    {
+        var query = _entMan.EntityQueryEnumerator<PersistentPoiGridComponent>();
+        while (query.MoveNext(out var uid, out var poi))
+        {
+            if (!string.Equals(poi.RegionId, regionId.Trim(), StringComparison.OrdinalIgnoreCase))
+                continue;
+
+            var count = _systems.GetEntitySystem<TerritoryRaidSystem>().TryStartRaid(uid);
+            shell.WriteLine(count > 0
+                ? $"{count} raiders are dropping onto '{poi.RegionId}'."
+                : $"No raid on '{poi.RegionId}': it is unheld, already raided, or has no free floor.");
+            return;
+        }
+
+        shell.WriteError($"Region '{regionId}' is not in the sector this round.");
     }
 
     private string? FindHere(IConsoleShell shell)
@@ -425,7 +454,7 @@ public sealed class TerritoryCommand : IConsoleCommand
         if (args.Length == 1)
         {
             return CompletionResult.FromHintOptions(
-                ["list", "set", "clear", "forget", "level", "capability", "name", "silo", "fund", "profile", "reset", "resetfaction", "resetall"],
+                ["list", "set", "clear", "forget", "level", "capability", "name", "silo", "fund", "raid", "profile", "reset", "resetfaction", "resetall"],
                 "action");
         }
 
@@ -446,7 +475,7 @@ public sealed class TerritoryCommand : IConsoleCommand
         if (args.Length == 3 && action == "level")
             return CompletionResult.FromHint("level");
 
-        if (args.Length == 2 && action is "set" or "clear" or "forget" or "level" or "capability" or "name" or "reset" or "silo" or "fund")
+        if (args.Length == 2 && action is "set" or "clear" or "forget" or "level" or "capability" or "name" or "reset" or "silo" or "fund" or "raid")
         {
             var regions = _systems.GetEntitySystem<PersistentCaptureRegionSystem>()
                 .GetRegions()

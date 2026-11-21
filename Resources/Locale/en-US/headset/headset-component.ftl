@@ -11,7 +11,7 @@ chat-radio-science = Epistemics
 chat-radio-security = Security
 chat-radio-service = Service
 chat-radio-supply = Logistics
-chat-radio-syndicate = Syndicate
+chat-radio-syndicate = Free Companies
 chat-radio-freelance = Freelance
 
 # not headset but whatever

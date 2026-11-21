@@ -166,9 +166,9 @@ npc-soldier-callout-ncwl-idle-3 = When the nobles fall, we'll all eat well.
 npc-soldier-callout-ncwl-idle-4 = Stay sharp, comrades.
 npc-soldier-callout-ncwl-idle-5 = Peace through power.
 
-## Trans-Federation Sovereign Coalition
+## Taypani Free Companies Federation
 
-npc-soldier-callout-tfsc-battlecry-1 = For the Coalition!
+npc-soldier-callout-tfsc-battlecry-1 = For the Free Companies!
 npc-soldier-callout-tfsc-battlecry-2 = For the Federation!
 npc-soldier-callout-tfsc-battlecry-3 = Earn your pay!
 npc-soldier-callout-tfsc-battlecry-4 = Taypan belongs to the free companies!
@@ -187,7 +187,7 @@ npc-soldier-callout-tfsc-acknowledge-5 = You're paying, you're calling it.
 
 npc-soldier-callout-tfsc-recruited-1 = Contract accepted. Where to?
 npc-soldier-callout-tfsc-recruited-2 = You lead, I shoot.
-npc-soldier-callout-tfsc-recruited-3 = Coalition's with you.
+npc-soldier-callout-tfsc-recruited-3 = The Federation is with you.
 npc-soldier-callout-tfsc-recruited-4 = Alright, let's get to work.
 
 npc-soldier-callout-tfsc-idle-1 = Hazard pay better come through this time.
@@ -256,7 +256,7 @@ npc-soldier-callout-ind-idle-4 = Keep your head down and your hand on your walle
 
 npc-soldier-callout-cmm-battlecry-1 = Minutemen, stand your ground!
 npc-soldier-callout-cmm-battlecry-2 = For the colonies!
-npc-soldier-callout-cmm-battlecry-3 = Remember Analiesse!
+npc-soldier-callout-cmm-battlecry-3 = Remember Analliesse!
 npc-soldier-callout-cmm-battlecry-4 = By Minutemen law, drop your weapon!
 npc-soldier-callout-cmm-battlecry-5 = Protect the civilians!
 npc-soldier-callout-cmm-battlecry-6 = Hold the line, Minutemen!
@@ -290,7 +290,7 @@ npc-soldier-callout-srm-engage-4 = Marked for the Hunt!
 npc-soldier-callout-srm-engage-5 = No one is spared! Fire!
 npc-soldier-callout-srm-engage-6 = Another soul for the Saint!
 
-npc-soldier-callout-srm-battlecry-1 = For Saint Romaine!
+npc-soldier-callout-srm-battlecry-1 = For the Four Saints!
 npc-soldier-callout-srm-battlecry-2 = The Hunt spares no one!
 npc-soldier-callout-srm-battlecry-3 = Run, prey! Run!
 npc-soldier-callout-srm-battlecry-4 = The Saint sees you!

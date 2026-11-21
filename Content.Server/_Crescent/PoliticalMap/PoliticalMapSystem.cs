@@ -1,3 +1,4 @@
+using System.Numerics;
 using System.Text;
 using Content.Server._Crescent.Territory;
 using Content.Shared._Crescent.PoliticalMap;
@@ -63,6 +64,37 @@ public sealed class PoliticalMapSystem : EntitySystem
 
         _signature = signature;
         RaiseNetworkEvent(new PoliticalMapUpdateEvent(data), Filter.Broadcast());
+    }
+
+    // neighbour hexes the holder rules, for the network bonus
+    public int CountNetworkHexes(EntityUid territoryGrid, string owner)
+    {
+        var data = GetData();
+        Vector2? position = null;
+
+        var regions = EntityQueryEnumerator<PersistentCaptureRegionComponent, TransformComponent>();
+        while (regions.MoveNext(out _, out var region, out var xform))
+        {
+            if (region.ValidRegion && xform.GridUid == territoryGrid)
+            {
+                position = _transform.GetWorldPosition(xform);
+                break;
+            }
+        }
+
+        if (position == null)
+            return 0;
+
+        var (q, r) = data.Layout.CellAt(position.Value);
+        var count = 0;
+        foreach (var (nq, nr) in PoliticalHexLayout.Neighbours(q, r))
+        {
+            var cell = data.Cells.Find(c => c.Q == nq && c.R == nr);
+            if (cell is { Contested: false } && cell.Owner == owner)
+                count++;
+        }
+
+        return count;
     }
 
     private PoliticalMapData Build()

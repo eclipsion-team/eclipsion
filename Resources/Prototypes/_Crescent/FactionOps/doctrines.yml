@@ -1,0 +1,207 @@
+# what each faction gets on the mainframe Operations tab and on the PDA retinue program
+
+- type: factionDoctrine
+  id: DSM
+  doctrine: Military
+  retinue: House
+  arms:
+  - ArmsDSMPistol
+  - ArmsDSMMagnum
+  - ArmsDSMSmg
+  - ArmsDSMShotgun
+  - ArmsDSMRifle
+  - ArmsDSMBattleRifle
+  - ArmsDSMMachineGun
+  - ArmsMarksman
+  operations:
+  - Reinforce
+  - Personnel
+  - ArmsShipment
+  - NavalSupport
+  - Funding
+  - OreShipment
+  - Offensive
+  - Infiltrate
+  roles:
+  - RetinueRifleman
+  - RetinueBreacher
+  - RetinueShock
+  - RetinueMarksman
+  - RetinueGunner
+  missions:
+  - RetinueDrill
+  - RetinuePatrol
+  - RetinueEstate
+  - RetinueEscort
+  - RetinueRaid
+  - RetinueFrontline
+
+- type: factionDoctrine
+  id: NCWL
+  doctrine: Military
+  retinue: Party
+  arms:
+  - ArmsNCWLPistol
+  - ArmsNCWLMagnum
+  - ArmsNCWLSmg
+  - ArmsNCWLShotgun
+  - ArmsNCWLRifle
+  - ArmsNCWLBattleRifle
+  - ArmsNCWLMachineGun
+  - ArmsMarksman
+  - ArmsNCWLHeavyMachineGun
+  operations:
+  - Reinforce
+  - Personnel
+  - ArmsShipment
+  - NavalSupport
+  - Funding
+  - OreShipment
+  - Offensive
+  - Infiltrate
+  roles:
+  - RetinueRifleman
+  - RetinueBreacher
+  - RetinueShock
+  - RetinueMarksman
+  - RetinueGunner
+  - RetinueCommissar
+  - RetinueAgitator
+  missions:
+  - PartyDrill
+  - PartyPatrol
+  - PartyDues
+  - PartyAgitation
+  - PartyConvoy
+  - PartyPurge
+  - PartyFront
+
+- type: factionDoctrine
+  id: SHI
+  doctrine: Corporate
+  retinue: Network
+  operations:
+  - TradeRun
+  - TradeConvoy
+  - GatherIntel
+  - Embezzle
+  - SabotageWorks
+  - SabotageDefences
+  - SabotageSupply
+  - Assault
+  roles:
+  - RetinueFieldAgent
+  - RetinueOperative
+  - RetinueAnalyst
+  - RetinueSleeper
+  missions:
+  - RetinueCourse
+  - RetinueCourier
+  - RetinueShadow
+  - RetinueMarket
+  - RetinueInfiltrate
+  - RetinueDeepCover
+
+- type: factionDoctrine
+  id: TFSC
+  doctrine: Corporate
+  retinue: Network
+  operations:
+  - TradeRun
+  - TradeConvoy
+  - GatherIntel
+  - Embezzle
+  - SabotageWorks
+  - SabotageDefences
+  - SabotageSupply
+  - Assault
+  roles:
+  - RetinueFieldAgent
+  - RetinueOperative
+  - RetinueAnalyst
+  - RetinueSleeper
+  missions:
+  - RetinueCourse
+  - RetinueCourier
+  - RetinueShadow
+  - RetinueMarket
+  - RetinueInfiltrate
+  - RetinueDeepCover
+
+- type: factionDoctrine
+  id: TAP
+  doctrine: Corporate
+  retinue: Network
+  operations:
+  - TradeRun
+  - TradeConvoy
+  - GatherIntel
+  - Embezzle
+  - SabotageWorks
+  - SabotageDefences
+  - SabotageSupply
+  - Assault
+  roles:
+  - RetinueFieldAgent
+  - RetinueOperative
+  - RetinueAnalyst
+  - RetinueSleeper
+  missions:
+  - RetinueCourse
+  - RetinueCourier
+  - RetinueShadow
+  - RetinueMarket
+  - RetinueInfiltrate
+  - RetinueDeepCover
+
+- type: factionDoctrine
+  id: SRM
+  doctrine: Corporate
+  retinue: Network
+  operations:
+  - TradeRun
+  - TradeConvoy
+  - GatherIntel
+  - Embezzle
+  - SabotageWorks
+  - SabotageDefences
+  - SabotageSupply
+  - Assault
+  roles:
+  - RetinueFieldAgent
+  - RetinueOperative
+  - RetinueAnalyst
+  - RetinueSleeper
+  missions:
+  - RetinueCourse
+  - RetinueCourier
+  - RetinueShadow
+  - RetinueMarket
+  - RetinueInfiltrate
+  - RetinueDeepCover
+
+- type: factionDoctrine
+  id: CMM
+  doctrine: Corporate
+  retinue: Network
+  operations:
+  - TradeRun
+  - TradeConvoy
+  - GatherIntel
+  - Embezzle
+  - SabotageWorks
+  - SabotageDefences
+  - SabotageSupply
+  - Assault
+  roles:
+  - RetinueFieldAgent
+  - RetinueOperative
+  - RetinueAnalyst
+  - RetinueSleeper
+  missions:
+  - RetinueCourse
+  - RetinueCourier
+  - RetinueShadow
+  - RetinueMarket
+  - RetinueInfiltrate
+  - RetinueDeepCover

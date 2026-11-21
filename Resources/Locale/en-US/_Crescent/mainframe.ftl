@@ -13,6 +13,8 @@ mainframe-tab-economy = Market
 mainframe-tab-territory = Territories
 mainframe-tab-payment = Payroll
 mainframe-tab-announcement = Announcements
+mainframe-tab-operations = Operations
+mainframe-tab-warfront = Warfront
 
 # Short blurbs shown at the top of each tab, explaining what the section does.
 mainframe-tab-overwatch-description = Track your faction's personnel: monitor squads, vitals and last-known positions, and view crew through their suit sensors.

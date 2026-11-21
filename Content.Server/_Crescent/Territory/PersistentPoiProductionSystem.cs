@@ -1,5 +1,7 @@
+using Content.Server._Crescent.FactionOps;
 using Content.Shared._Crescent.Economy;
 using System.Linq;
+using Content.Server._Crescent.PoliticalMap;
 using Content.Server.Administration.Logs;
 using Content.Server.Cargo.Systems;
 using Content.Server.GameTicking;
@@ -24,11 +26,13 @@ public sealed class PersistentPoiProductionSystem : EntitySystem
     [Dependency] private readonly IAdminLogManager _adminLog = default!;
     [Dependency] private readonly GameTicker _ticker = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private readonly CampaignClockSystem _clock = default!;
     [Dependency] private readonly PricingSystem _pricing = default!;
     [Dependency] private readonly TerritoryPaymentSystem _payment = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly PersistentPoiLevelSystem _levels = default!;
     [Dependency] private readonly PersistentPoiProgressionSystem _progression = default!;
+    [Dependency] private readonly PoliticalMapSystem _politicalMap = default!;
     [Dependency] private readonly PopupSystem _popup = default!;
     [Dependency] private readonly SharedAmbientSoundSystem _ambient = default!;
     [Dependency] private readonly StackSystem _stack = default!;
@@ -43,6 +47,12 @@ public sealed class PersistentPoiProductionSystem : EntitySystem
     private float _accumulator;
 
     private readonly HashSet<EntityUid> _onlineGrids = new();
+
+    // every neighbouring hex the holder rules speeds the works up, up to a cap
+    public const float NetworkBonusPerHex = 0.1f;
+    public const int MaxNetworkHexes = 3;
+
+    private readonly Dictionary<EntityUid, float> _networkSpeed = new();
 
     private readonly HashSet<EntityUid> _withinLimit = new();
 
@@ -90,6 +100,7 @@ public sealed class PersistentPoiProductionSystem : EntitySystem
         }
 
         RefreshLimits();
+        _networkSpeed.Clear();
 
         var machines = EntityQueryEnumerator<PersistentPoiProductionMachineComponent, TransformComponent>();
         while (machines.MoveNext(out var uid, out var machine, out var xform))
@@ -106,7 +117,7 @@ public sealed class PersistentPoiProductionSystem : EntitySystem
                 continue;
 
             var rate = power >= FullPowerRatio ? 1f : power;
-            machine.Progress += elapsed * (level?.ProductionSpeed ?? 1f) * GetOvertimeSpeed(xform.GridUid) * rate;
+            machine.Progress += elapsed * (level?.ProductionSpeed ?? 1f) * GetOvertimeSpeed(xform.GridUid) * GetNetworkSpeed(xform.GridUid) * rate;
             if (machine.Progress < GetDuration(recipe!))
                 continue;
 
@@ -115,6 +126,28 @@ public sealed class PersistentPoiProductionSystem : EntitySystem
         }
 
         UpdateOpenConsoles();
+    }
+
+    public int GetNetworkHexes(EntityUid grid)
+    {
+        if (!TryComp<PersistentPoiGridComponent>(grid, out var territory) || territory.Owner is not { } owner)
+            return 0;
+
+        return Math.Min(MaxNetworkHexes, _politicalMap.CountNetworkHexes(grid, owner));
+    }
+
+    private float GetNetworkSpeed(EntityUid? grid)
+    {
+        if (grid is not { } gridUid)
+            return 1f;
+
+        if (!_networkSpeed.TryGetValue(gridUid, out var speed))
+        {
+            speed = 1f + GetNetworkHexes(gridUid) * NetworkBonusPerHex;
+            _networkSpeed[gridUid] = speed;
+        }
+
+        return speed;
     }
 
     private float DrawPower(EntityUid uid, PersistentPoiProductionMachineComponent machine, bool working, out bool starting)
@@ -226,7 +259,7 @@ public sealed class PersistentPoiProductionSystem : EntitySystem
         if (!_withinLimit.Contains(uid))
             return PersistentPoiProductionStatus.OverLimit;
 
-        if (!_onlineGrids.Contains(grid))
+        if (!_onlineGrids.Contains(grid) || TryComp<TerritorySabotageComponent>(grid, out var sabotage) && sabotage.WorksUntil > _clock.Now)
             return PersistentPoiProductionStatus.NoConsole;
 
         if (machine.Stored >= GetMaxStored(machine, level))
@@ -522,6 +555,8 @@ public sealed class PersistentPoiProductionSystem : EntitySystem
                 state.Machines.Add(row);
             }
 
+            state.NetworkHexes = GetNetworkHexes(grid);
+            state.NetworkBonus = state.NetworkHexes * NetworkBonusPerHex;
             state.OvertimeSeconds = (float) GetOvertimeLeft(territory).TotalSeconds;
             state.OvertimeSpeed = pricing.OvertimeSpeed;
             state.OvertimeMinutes = (int) Math.Round(pricing.OvertimeDuration.TotalMinutes);

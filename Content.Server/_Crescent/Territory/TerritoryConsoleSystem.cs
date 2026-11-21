@@ -1,3 +1,4 @@
+using Content.Server._Crescent.FactionOps;
 using System.Diagnostics.CodeAnalysis;
 using Content.Server.Administration.Logs;
 using Content.Server.Popups;
@@ -24,6 +25,7 @@ public sealed class TerritoryConsoleSystem : EntitySystem
     [Dependency] private readonly PopupSystem _popup = default!;
     [Dependency] private readonly UserInterfaceSystem _ui = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private readonly CampaignClockSystem _clock = default!;
 
     private const float RefreshInterval = 1f;
 
@@ -144,6 +146,21 @@ public sealed class TerritoryConsoleSystem : EntitySystem
     {
         if (!TryCommand(ent, args.Actor) || !TryGetHeldGrid(ent, out var grid, out var territory))
             return;
+
+        if (TryComp<TerritorySabotageComponent>(grid, out var sabotage) && sabotage.DefencesUntil > _clock.Now)
+        {
+            if (args.Enabled)
+            {
+                Deny(ent, args.Actor, "territory-console-defence-sabotaged");
+                return;
+            }
+
+            // switched off on purpose while it was down, keep it off afterwards
+            if (args.Order == TerritoryDefenceOrder.AutoDefense)
+                sabotage.RestoreAutoDefense = false;
+            else if (args.Order == TerritoryDefenceOrder.TurretsArmed)
+                sabotage.RestoreTurrets = false;
+        }
 
         _defence.SetOrder(grid, territory, args.Order, args.Enabled);
         _adminLog.Add(LogType.Action, LogImpact.Low,
@@ -321,12 +338,12 @@ public sealed class TerritoryConsoleSystem : EntitySystem
                string.Equals(owner, ent.Comp.Faction, StringComparison.Ordinal);
     }
 
-    private bool IsMember(Entity<TerritoryConsoleComponent> ent, EntityUid actor)
+    public bool IsMember(Entity<TerritoryConsoleComponent> ent, EntityUid actor)
     {
         return IsFaction(ent, PersistentTerritoryFactions.GetTeam(EntityManager, actor));
     }
 
-    private bool CanCommand(Entity<TerritoryConsoleComponent> ent, EntityUid actor)
+    public bool CanCommand(Entity<TerritoryConsoleComponent> ent, EntityUid actor)
     {
         if (!IsMember(ent, actor))
             return false;

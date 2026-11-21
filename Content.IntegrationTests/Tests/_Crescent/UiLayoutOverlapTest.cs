@@ -1,7 +1,21 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Numerics;
+using Content.Client._Crescent.FactionOps;
 using Content.Client._Crescent.FactionPortal;
+using Content.Client._Crescent.Retinue;
+using Content.Client._Crescent.Warfront;
+using Content.IntegrationTests.Pair;
+using Content.Server._Crescent.FactionOps;
+using Content.Server._Crescent.Warfront;
+using Content.Shared._Crescent.Economy;
+using Content.Shared._Crescent.FactionOps;
+using Content.Shared._Crescent.HullrotFaction;
+using Content.Shared._Crescent.Retinue;
+using Content.Shared._Crescent.Warfront;
+using Robust.Shared.Map;
+using Robust.Shared.Prototypes;
+using Robust.Shared.Timing;
 using Content.Client._Crescent.LagMonitor;
 using Content.Client._Crescent.NpcSquad;
 using Content.Client._Crescent.Territory;
@@ -9,6 +23,7 @@ using Content.Shared._Crescent.FactionPortal;
 using Content.Shared._Crescent.LagMonitor;
 using Content.Shared._Crescent.NpcSquad;
 using Content.Shared._Crescent.Territory;
+using Content.Shared.Bank.Components;
 using Content.Shared.Localizations;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
@@ -302,6 +317,325 @@ public sealed class UiLayoutOverlapTest
         return state;
     }
 
+    // the mainframe's Operations and Warfront tabs, with what a live server hands them
+    [Test]
+    public async Task FactionOpsPanels()
+    {
+        FactionOpsState ops = default!;
+        WarfrontState war = default!;
+
+        await Run(() =>
+        {
+            var window = new DefaultWindow
+            {
+                Title = "Mainframe",
+                MinSize = new Vector2(900, 600),
+                SetSize = new Vector2(1300, 820),
+            };
+
+            var opsPanel = new FactionOpsPanel { Name = "Operations" };
+            opsPanel.UpdateState(ops);
+            var warPanel = new WarfrontPanel { Name = "Warfront" };
+            warPanel.UpdateState(war);
+            warPanel.Select("Harbin");
+
+            // the people picker folds away, open it so it gets checked too
+            foreach (var picker in Descendants(opsPanel).Concat(Descendants(warPanel)).OfType<PersonnelPicker>())
+            {
+                picker.Unfolded = true;
+            }
+
+            // one of our ships with the crew form open, payment buttons and all
+            war.Payment = new TerritoryPaymentState
+            {
+                HasPersonal = true,
+                PersonalBalance = 1234567,
+                HasTreasury = true,
+                Faction = "DSM",
+                TreasuryAllowance = 1234567,
+            };
+            var fleetPanel = new WarfrontPanel { Name = "Fleet" };
+            fleetPanel.UpdateState(war);
+            var harbour = war.Sectors.First(s => s.Owner == "DSM" && s.Ships.Count > 0);
+            fleetPanel.Deploy(harbour.Id, harbour.Ships[0].Id);
+
+            // the gun list with a full order on it
+            var armsPanel = new FactionOpsPanel { Name = "Arms" };
+            armsPanel.UpdateState(ops);
+            armsPanel.Select("ArmsShipment", new[] { "ArmsDSMMachineGun", "ArmsMarksman", "ArmsMarksman" });
+
+            var tabs = new TabContainer { HorizontalExpand = true, VerticalExpand = true };
+            tabs.AddChild(opsPanel);
+            tabs.AddChild(armsPanel);
+            tabs.AddChild(warPanel);
+            tabs.AddChild(fleetPanel);
+            window.Contents.AddChild(tabs);
+            return window;
+        }, async pair =>
+        {
+            (ops, war, _) = await FactionStates(pair);
+            Assert.That(ops.Offers, Is.Not.Empty);
+            Assert.That(ops.Active, Has.Count.EqualTo(3));
+            Assert.That(war.Sectors, Is.Not.Empty);
+        });
+    }
+
+    // the PDA program, as wide as the PDA lets it be
+    [Test]
+    public async Task RetinueProgram()
+    {
+        RetinueUiState retinue = default!;
+
+        await Run(() =>
+        {
+            var window = new DefaultWindow
+            {
+                Title = "PDA",
+                MinSize = new Vector2(520, 450),
+                SetSize = new Vector2(520, 450),
+            };
+
+            var fragment = new RetinueUiFragment { HorizontalExpand = true, VerticalExpand = true };
+            fragment.UpdateState(retinue);
+            window.Contents.AddChild(fragment);
+            return window;
+        }, async pair =>
+        {
+            (_, _, retinue) = await FactionStates(pair);
+            Assert.That(retinue.Duties, Has.Count.EqualTo(3));
+        });
+    }
+
+    [Test]
+    public async Task RetinuePersonalTab()
+    {
+        RetinueUiState retinue = default!;
+
+        await Run(() =>
+        {
+            var window = new DefaultWindow
+            {
+                Title = "PDA",
+                MinSize = new Vector2(520, 450),
+                SetSize = new Vector2(520, 450),
+            };
+
+            var fragment = new RetinueUiFragment { HorizontalExpand = true, VerticalExpand = true };
+            fragment.UpdateState(retinue);
+            fragment.SwitchTab(true);
+            window.Contents.AddChild(fragment);
+            return window;
+        }, async pair =>
+        {
+            (_, _, retinue) = await FactionStates(pair);
+            Assert.That(retinue.PersonalOps, Has.Count.EqualTo(4));
+        });
+    }
+
+    private static async Task<(FactionOpsState, WarfrontState, RetinueUiState)> FactionStates(TestPair pair)
+    {
+        var server = pair.Server;
+        var entMan = server.EntMan;
+        var sys = server.System<FactionOpsSystem>();
+        var warfront = server.System<WarfrontSystem>();
+        var protos = server.ResolveDependency<IPrototypeManager>();
+
+        FactionOpsState ops = default!;
+        WarfrontState war = default!;
+        RetinueUiState retinue = default!;
+        EntityUid grid = default;
+
+        await server.WaitAssertion(() =>
+        {
+            warfront.ResetCampaign();
+            warfront.AddSupply("DSM", 300);
+            warfront.AddOre("DSM", 70);
+            for (var i = 0; i < 4; i++)
+            {
+                warfront.ForceTurn();
+            }
+
+            grid = FactionOpsTest.SpawnGrid(server);
+            var console = FactionOpsTest.SpawnConsole(entMan, "DSMMainframeConsole", grid, 0.5f);
+            var leader = entMan.SpawnEntity("MobHuman", new EntityCoordinates(grid, 1.5f, 0.5f));
+            entMan.EnsureComponent<HullrotFactionComponent>(leader).Faction = "DSM";
+
+            Assert.That(sys.TryStart(console, leader, "Reinforce", FactionOpsShared.Home, PaymentSource.Faction, 2, 3, 1000, out var error), Is.True, error);
+            entMan.EnsureComponent<BankAccountComponent>(leader).Balance = 500_000;
+            Assert.That(sys.TryStart(console, leader, "ArmsShipment", null, PaymentSource.Personal, 0, 1, 0, out error, null,
+                new List<string> { "ArmsDSMRifle", "ArmsMarksman" }), Is.True, error);
+            Assert.That(sys.TryStartInfiltration(console, leader, "Harbin", 0, 1, 0, out error), Is.True, error);
+
+            ops = sys.BuildState(console, leader);
+            war = warfront.BuildState("DSM", true);
+
+            // nobody is really on shift in a test, so somebody to ask by name
+            foreach (var members in new[] { ops.Members, war.Members })
+            {
+                members.Add(new FactionMemberInfo { User = "a", Name = LongName, BestLevel = 7, Free = 3 });
+                members.Add(new FactionMemberInfo { User = "b", Name = LongName + " II", BestLevel = 0, Free = 0 });
+            }
+
+            ops.Active[0].Invited.Add(LongName);
+
+            var doctrine = protos.Index<FactionDoctrinePrototype>("DSM");
+            retinue = new RetinueUiState
+            {
+                Available = true,
+                Kind = doctrine.Retinue,
+                Faction = "DSM",
+                Name = LongName,
+                Coffers = 123456,
+                Merit = 160,
+                Rank = RetinueShared.RankOf(160),
+                MaxNpcs = 7,
+                MaxDeployed = 2,
+                Roles = doctrine.Roles.Select(role => role.Id).ToList(),
+                Missions = doctrine.Missions.Select(mission => mission.Id).ToList(),
+                Requests = sys.GetRequests("DSM"),
+                Duties = server.System<FactionDutySystem>().GetDuties("DSM", null),
+                Sectors = warfront.SectorOwners("DSM"),
+                Log = { LongName + " came back from a long patrol with 1500 cr and 40 xp.", LongName + " was wounded." },
+                Notice = "Not enough money in your account for that.",
+            };
+
+            retinue.Requests.Add(new RetinueRequestInfo
+            {
+                OpId = 99,
+                Operation = LongName,
+                Leader = LongName,
+                WantLevel = 5,
+                Reward = 3000,
+                SlotsLeft = 2,
+                SecondsLeft = 250,
+                Invited = true,
+            });
+
+            var statuses = Enum.GetValues<RetinueStatus>();
+            for (var i = 0; i < statuses.Length; i++)
+            {
+                retinue.Npcs.Add(new RetinueNpcInfo
+                {
+                    Id = i + 1,
+                    Name = LongName,
+                    Role = retinue.Roles[i % retinue.Roles.Count],
+                    Level = 1 + i * 2,
+                    Xp = 50,
+                    XpNext = 300,
+                    Weapon = i % 4,
+                    Armor = (i + 1) % 4,
+                    Kit = (i + 2) % 4,
+                    Status = statuses[i],
+                    SecondsLeft = 1234,
+                    Mission = statuses[i] == RetinueStatus.Mission ? retinue.Missions[0] : null,
+                    Sector = statuses[i] == RetinueStatus.Mission ? "Harbin" : null,
+                });
+            }
+
+            retinue.PersonalOps = protos.EnumeratePrototypes<PersonalOperationPrototype>().OrderBy(op => op.MinLevel).Select(op => op.ID).ToList();
+            retinue.PersonalCooldowns["PersonalTheft"] = 1500;
+            retinue.Targets.Add(new PersonalTargetInfo { User = "a", Name = LongName, Faction = "NCWL", Guard = 7, Dossier = 3000 });
+            retinue.Targets.Add(new PersonalTargetInfo
+            {
+                User = "b",
+                Name = LongName + " II",
+                Guard = -3,
+                Blocked = { ["PersonalDossier"] = "retinue-error-personal-shielded", ["PersonalSmear"] = "retinue-error-personal-no-standing" },
+            });
+            retinue.Npcs.Add(new RetinueNpcInfo
+            {
+                Id = 50,
+                Name = LongName,
+                Role = retinue.Roles[0],
+                Level = 9,
+                Status = RetinueStatus.Mission,
+                SecondsLeft = 600,
+                Mission = "PersonalAssassination",
+                Target = LongName,
+            });
+
+            // so nothing of this is still running when another test gets the server
+            server.System<CampaignClockSystem>().Skip(4000);
+        });
+
+        await server.WaitRunTicks(server.ResolveDependency<IGameTiming>().TickRate * 12);
+
+        await server.WaitPost(() =>
+        {
+            server.System<CampaignClockSystem>().Skip(4000);
+            warfront.ResetCampaign();
+            entMan.DeleteEntity(entMan.GetComponent<TransformComponent>(grid).MapUid);
+        });
+
+        return (ops, war, retinue);
+    }
+
+    // the strings with a choice in them, in every language: both branches have to come out whole
+    [Test]
+    public async Task FactionTextsRender()
+    {
+        await using var pair = await PoolManager.GetServerClient();
+        var client = pair.Client;
+        var problems = new List<string>();
+
+        foreach (var lang in ContentLocalizationManager.Languages)
+        {
+            await client.WaitPost(() =>
+            {
+                IoCManager.Resolve<ContentLocalizationManager>().SwitchLanguage(lang);
+                var loc = IoCManager.Resolve<ILocalizationManager>();
+
+                void Line(string key, string mustHave, string mustNotHave, params (string, object)[] args)
+                {
+                    if (!loc.TryGetString(key, out var text, args))
+                    {
+                        problems.Add($"{lang} {key}: missing");
+                        return;
+                    }
+
+                    if (text.Contains('{') || text.Contains('}') || text.Contains(key) || text.Contains('$'))
+                        problems.Add($"{lang} {key}: came out raw: {text}");
+                    if (!text.Contains(mustHave))
+                        problems.Add($"{lang} {key}: no '{mustHave}' in: {text}");
+                    if (mustNotHave != string.Empty && text.Contains(mustNotHave))
+                        problems.Add($"{lang} {key}: '{mustNotHave}' should not be in: {text}");
+                }
+
+                Line("retinue-ui-duty-reward", "6001", "7002", ("reward", 6001), ("supply", 0), ("treasury", 0), ("mine", 3));
+                Line("retinue-ui-duty-reward", "7002", "", ("reward", 6001), ("supply", 7002), ("treasury", 8003), ("mine", 3));
+                Line("retinue-ui-duty-reward", "8003", "", ("reward", 6001), ("supply", 7002), ("treasury", 8003), ("mine", 3));
+                Line("retinue-ui-standing", "160", "/0", ("rank", 2), ("max", 4), ("merit", 160), ("next", 0), ("discount", 10));
+                Line("retinue-ui-standing", "160/400", "", ("rank", 2), ("max", 4), ("merit", 160), ("next", 400), ("discount", 10));
+                Line("faction-duty-done", "6001", "7002", ("duty", "X"), ("paid", 6001), ("people", 2), ("treasury", 9), ("supply", 0));
+                Line("faction-duty-done", "7002", "", ("duty", "X"), ("paid", 6001), ("people", 2), ("treasury", 9), ("supply", 7002));
+                Line("faction-duty-paid", "6001", "", ("duty", "X"), ("amount", 6001));
+                Line("faction-duty-roundend-faction", "DSM", "", ("faction", "DSM"), ("count", 3));
+                Line("faction-duty-roundend-top", "6001", "", ("name", "Somebody"), ("faction", "DSM"), ("amount", 6001));
+                Line("retinue-ui-duty-title", "3/10", "", ("duty", "X"), ("progress", 3), ("goal", 10));
+                Line("retinue-ui-personal-needs", "6001", "5002", ("level", 7), ("rank", 0), ("price", 6001), ("time", "15:00"));
+                Line("retinue-ui-personal-needs", "5002", "", ("level", 7), ("rank", 5002), ("price", 6001), ("time", "15:00"));
+                Line("faction-ops-result-arms", "3", "", ("count", 3));
+                Line("faction-ops-result-arms", "1", "", ("count", 1));
+                Line("faction-ops-notify-sensors", "12", "", ("territory", "Place"), ("minutes", 12));
+                Line("warfront-ui-battle-row", "\n", "", ("turn", 4), ("attacker", "DSM"), ("sector", "Harbin"), ("outcome", "Won"));
+                Line("warfront-ui-unit", "70", "5001", ("name", "Unit"), ("strength", 70), ("veterancy", 0));
+                Line("warfront-ui-unit", "5001", "", ("name", "Unit"), ("strength", 70), ("veterancy", 5001));
+                Line("warfront-ui-unit-detail", "80", "5001", ("soldiers", 80), ("ships", 0), ("equipment", "guns"));
+                Line("warfront-ui-battle-force", "5001", "", ("name", "Unit"), ("before", 80), ("after", 60), ("ships", 5001), ("shipsAfter", 2), ("equipment", "guns"));
+
+                foreach (var duty in IoCManager.Resolve<IPrototypeManager>().EnumeratePrototypes<FactionDutyPrototype>())
+                {
+                    Line(duty.Name, string.Empty, string.Empty);
+                }
+            });
+        }
+
+        await client.WaitPost(() => IoCManager.Resolve<ContentLocalizationManager>().SwitchLanguage(ContentLocalizationManager.Languages[0]));
+
+        Assert.That(problems, Is.Empty, string.Join("\n", problems));
+        await pair.CleanReturnAsync();
+    }
+
     [Test]
     public async Task FactionPortalWindow()
     {
@@ -350,10 +684,13 @@ public sealed class UiLayoutOverlapTest
         };
     }
 
-    private static async Task Run(Func<BaseWindow> make)
+    private static async Task Run(Func<BaseWindow> make, Func<TestPair, Task>? prepare = null)
     {
         await using var pair = await PoolManager.GetServerClient();
         var client = pair.Client;
+
+        if (prepare != null)
+            await prepare(pair);
 
         BaseWindow window = default!;
         var problems = new List<string>();
@@ -421,6 +758,18 @@ public sealed class UiLayoutOverlapTest
         foreach (var child in control.Children)
         {
             foreach (var found in Tabs(child))
+            {
+                yield return found;
+            }
+        }
+    }
+
+    private static IEnumerable<Control> Descendants(Control control)
+    {
+        foreach (var child in control.Children)
+        {
+            yield return child;
+            foreach (var found in Descendants(child))
             {
                 yield return found;
             }

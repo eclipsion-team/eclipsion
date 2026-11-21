@@ -430,7 +430,7 @@
   parent: BaseMobSoldierAI
   id: MobSoldierAITFSCRifleman
   name: coalition rifleman
-  description: A Coalition contractor, hardsuited and carrying an AKMS.
+  description: A Gorlex contractor, hardsuited and carrying an AKMS.
   components:
   - type: NpcFactionName
     ranks:
@@ -458,7 +458,7 @@
   parent: [ BaseMobSoldierAIShock, MobSoldierAITFSCRifleman ]
   id: MobSoldierAITFSCShock
   name: coalition shocktrooper
-  description: A Coalition contractor, hardsuited and carrying an Atreides.
+  description: A Gorlex contractor, hardsuited and carrying an Atreides.
   components:
   - type: NpcFactionMember
     factions:
@@ -478,7 +478,7 @@
   parent: [ BaseMobSoldierAIShotgunner, MobSoldierAITFSCRifleman ]
   id: MobSoldierAITFSCShotgunner
   name: coalition breacher
-  description: A Coalition contractor, hardsuited and carrying a Saiga-12k.
+  description: A Gorlex contractor, hardsuited and carrying a Saiga-12k.
   components:
   - type: NpcFactionMember
     factions:
@@ -498,7 +498,7 @@
   parent: [ BaseMobSoldierAIMarksman, MobSoldierAITFSCRifleman ]
   id: MobSoldierAITFSCMarksman
   name: coalition marksman
-  description: A Coalition contractor, hardsuited and carrying an SVD.
+  description: A Gorlex contractor, hardsuited and carrying an SVD.
   components:
   - type: NpcFactionMember
     factions:
@@ -518,7 +518,7 @@
   parent: [ BaseMobSoldierAIGunner, MobSoldierAITFSCRifleman ]
   id: MobSoldierAITFSCGunner
   name: coalition machinegunner
-  description: A Coalition contractor, hardsuited and carrying an RPD.
+  description: A Gorlex contractor, hardsuited and carrying an RPD.
   components:
   - type: NpcFactionMember
     factions:

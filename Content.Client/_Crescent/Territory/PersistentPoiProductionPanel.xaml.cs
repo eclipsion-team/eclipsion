@@ -126,6 +126,10 @@ public sealed partial class PersistentPoiProductionPanel : BoxContainer
             ? ConsolePalette.Warn
             : ConsolePalette.Normal;
 
+        NetworkLabel.SetTextIfChanged(Loc.GetString("persistent-poi-production-ui-network",
+            ("hexes", state.NetworkHexes),
+            ("percent", (int) Math.Round(state.NetworkBonus * 100))));
+
         CountLabel.SetTextIfChanged(Loc.GetString("persistent-poi-production-ui-count", ("count", state.Machines.Count)));
         EmptyLabel.Visible = state.Machines.Count == 0;
 

@@ -1,6 +1,6 @@
 - type: vessel
   id: Saintsfall
-  name: SRM Saintsfall
+  name: Militia Saintsfall
   description: |
     A repurposed fighter pod, used primarily by Hunters.
     LOADOUT: 1x 48mm 'Shortbow' SRM, 1x 35mm 'Scout' Autocannon
@@ -13,7 +13,7 @@
 
 - type: gameMap
   id: Saintsfall
-  mapName: 'SRM Saintsfall'
+  mapName: 'Militia Saintsfall'
   mapPath: /Maps/_Crescent/Shuttles/SRM/saintsfall.yml
   minPlayers: 0
   stations:

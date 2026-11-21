@@ -9,7 +9,7 @@
   requireAdminNotify: false
   icon: "JobIconSyndieShipbreaker"
   chatNameColor: "#b67520"
-  supervisors: You answer to SAW's Foreman and to valid Administrator decisions on Federation-wide matters.
+  supervisors: You answer to SAW's Foreman and to valid Ringleader decisions on Federation-wide matters.
   canBeAntag: false
   requirements:
     - !type:CharacterSpeciesRequirement

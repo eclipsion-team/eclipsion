@@ -1820,7 +1820,7 @@
 - type: entity
   parent: BaseItem
   id: ShipVoucherSaintsfall
-  name: SRM 'Saintsfall' pattern LPC fabprint disk
+  name: Militia 'Saintsfall' pattern LPC fabprint disk
   description: An LPC fabprint disk loaded with a Saint's Militia Saintsfall-class gunship pattern. Has to be redeemed at a shipyard console.
   components:
   - type: Item
@@ -1837,7 +1837,7 @@
 - type: entity
   parent: BaseItem
   id: ShipVoucherSpider
-  name: SRM 'Spider' pattern LPC fabprint disk
+  name: Militia 'Spider' pattern LPC fabprint disk
   description: An LPC fabprint disk loaded with a Saint's Militia Spider-class stealth shuttle pattern. Has to be redeemed at a shipyard console.
   components:
   - type: Item

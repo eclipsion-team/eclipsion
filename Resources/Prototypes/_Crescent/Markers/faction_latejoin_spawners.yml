@@ -17,7 +17,7 @@
 - type: entity
   id: SpawnPointLatejoinSRM
   parent: SpawnPointLatejoin
-  name: SRM latejoin spawn point
+  name: Militia latejoin spawn point
   components:
   - type: FactionLateJoinSpawnPoint
     faction_id: SRM

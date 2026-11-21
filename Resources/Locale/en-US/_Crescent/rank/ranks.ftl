@@ -73,7 +73,7 @@ crescent-rank-ncwl-conscript = Conscript
 
 # syn
 
-crescent-rank-synadmin = Administrator
+crescent-rank-synadmin = Ringleader
 crescent-rank-boss = Lieutenant
 crescent-rank-patriarch = Cyberdawn Supervisor
 crescent-rank-operative = Operative

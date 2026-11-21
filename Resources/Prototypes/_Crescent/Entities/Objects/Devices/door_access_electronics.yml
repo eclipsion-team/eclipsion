@@ -69,7 +69,7 @@
 - type: entity
   parent: DoorElectronics
   id: DoorElectronicsTFSCRingleader
-  suffix: TFCF Administrator, Locked
+  suffix: TFCF Ringleader, Locked
   components:
   - type: AccessReader
     access: [["SyndicateRingleader"]]
@@ -290,7 +290,7 @@
 - type: entity
   parent: DoorElectronics
   id: DoorElectronicsFamilies
-  suffix: Four Families, Locked
+  suffix: Pact, Locked
   components:
   - type: AccessReader
     access: [["Families"]]

@@ -173,17 +173,27 @@ public sealed class DispenserSystem : SharedDispenserSystem
             // Anti-arbitrage: an item that can be bought from cargo must never sell back for more
             // than its cargo purchase price, no matter how high the dynamic multiplier climbs.
             // Only the sale value is capped here; the station tax below still applies on top.
-            if (GetCargoBuyPrice(prototype.ID) is { } buyPrice)
+            var cargoPrice = GetCargoBuyPrice(prototype.ID);
+            if (cargoPrice is { } buyPrice)
                 finalAmount = Math.Min(finalAmount, buyPrice);
 
             // Same for a vending machine on this station: buying a good next to the chute and
             // turning it straight back in must not pay out more than it cost (e.g. Old Gliess,
             // whose dispensary stands right beside its chute). Hauling between stations is unaffected.
-            if (GetLocalVendPrice(uid, stationUid, prototype) is { } vendPrice)
+            var localPrice = GetLocalVendPrice(uid, stationUid, prototype);
+            if (localPrice is { } vendPrice)
                 finalAmount = Math.Min(finalAmount, vendPrice);
 
             if (stationUid.HasValue)
                 _marketSystem.RecordSale(stationUid.Value, prototype.ID);
+
+            // ordered off a cargo console or bought next door and handed straight back is no trade,
+            // or the trade duty pays for losing a bit of tax
+            if (cargoPrice == null && localPrice == null)
+            {
+                var sold = new Content.Server._Crescent.FactionOps.TradeGoodSoldEvent(args.User, finalAmount);
+                RaiseLocalEvent(ref sold);
+            }
 
             // Keep the sector-wide supply/demand curve in sync with the local station market.
             _dynamicPricing.RecordTransaction(prototype.ID, 1, isBuy: false);

@@ -45,6 +45,14 @@ public enum PersistentPoiWorksCategory : byte
     MappingConsole,
 
     RepairConsole,
+
+    SolarPanel,
+    SolarTracker,
+    SolarConsole,
+
+    MedicalBay,
+    SupplyDepot,
+    SensorArray,
 }
 
 [Prototype("persistentPoiLevel")]

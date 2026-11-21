@@ -1,0 +1,133 @@
+# what can be ordered on an arms shipment. every gun comes with ammoCount spare magazines (or shell boxes)
+# prices in credits, on top of the supply the shipment costs. delay is seconds on top of the
+# shipment's own 3 minutes, the slowest gun in the crate sets it
+
+# imperial
+
+- type: factionArms
+  id: ArmsDSMPistol
+  weapon: WeaponPistolComplianceImperial
+  ammo: MagazinePistol
+  caliber: 9x19mm
+  price: 4000
+
+- type: factionArms
+  id: ArmsDSMMagnum
+  weapon: WeaponPistolNeoVolker
+  ammo: MagazineMagnum
+  caliber: .327
+  price: 6000
+
+- type: factionArms
+  id: ArmsDSMSmg
+  weapon: WeaponSubMachineGunBeetle
+  ammo: MagazinePistolSubMachineGun
+  caliber: 9x19mm
+  price: 9000
+  delay: 30
+
+- type: factionArms
+  id: ArmsDSMShotgun
+  weapon: WeaponShotgunReno
+  ammo: BoxLethalshot
+  caliber: 12g
+  price: 10000
+  delay: 30
+
+- type: factionArms
+  id: ArmsDSMRifle
+  weapon: WeaponRifleMiller
+  ammo: MagazineLightRifle
+  caliber: 5.56x45mm
+  price: 18000
+  delay: 60
+
+- type: factionArms
+  id: ArmsDSMBattleRifle
+  weapon: WeaponRifleDSMLegionnaire
+  ammo: MagazineRifle
+  caliber: 7.62x51mm
+  price: 30000
+  delay: 90
+
+- type: factionArms
+  id: ArmsDSMMachineGun
+  weapon: WeaponLightMachineGunDSMDominion
+  ammo: MagazineLightRifleBox
+  caliber: 5.56x45mm
+  price: 45000
+  delay: 120
+
+# league
+
+- type: factionArms
+  id: ArmsNCWLPistol
+  weapon: WeaponPistolComrade
+  ammo: MagazinePistol
+  caliber: 9x19mm
+  price: 4000
+
+- type: factionArms
+  id: ArmsNCWLMagnum
+  weapon: WeaponPistolT91
+  ammo: MagazineMagnum
+  caliber: .327
+  price: 6000
+
+- type: factionArms
+  id: ArmsNCWLSmg
+  weapon: WeaponSubMachineGunNCWLWatchdog
+  ammo: MagazinePistolSubMachineGun
+  caliber: 9x19mm
+  price: 9000
+  delay: 30
+
+- type: factionArms
+  id: ArmsNCWLShotgun
+  weapon: WeaponShotgunProletar
+  ammo: BoxLethalshot
+  caliber: 12g
+  price: 10000
+  delay: 30
+
+- type: factionArms
+  id: ArmsNCWLRifle
+  weapon: WeaponRifleFAL
+  ammo: MagazineLightRifle
+  caliber: 5.56x45mm
+  price: 18000
+  delay: 60
+
+- type: factionArms
+  id: ArmsNCWLBattleRifle
+  weapon: WeaponRifleNCWLBatanya
+  ammo: MagazineRifle
+  caliber: 7.62x51mm
+  price: 30000
+  delay: 90
+
+- type: factionArms
+  id: ArmsNCWLMachineGun
+  weapon: WeaponLightMachineGunNCWLSurplus
+  ammo: MagazineRiflePan
+  caliber: 7.62x51mm
+  price: 45000
+  delay: 120
+
+- type: factionArms
+  id: ArmsNCWLHeavyMachineGun
+  weapon: WeaponLightMachineGunConscript
+  ammo: MagazineHeavyRifleBoxmag
+  caliber: 12.7x99mm
+  price: 90000
+  delay: 180
+
+# pang tai sells to anybody
+
+- type: factionArms
+  id: ArmsMarksman
+  weapon: WeaponRifleHalyadMarksman
+  ammo: MagazineHeavyRifle
+  caliber: 12.7x99mm
+  price: 70000
+  delay: 150

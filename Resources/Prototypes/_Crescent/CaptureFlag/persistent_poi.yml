@@ -26,6 +26,7 @@
       - PersistentPoiRecruitmentConsole
       - PersistentPoiMaterialSilo
       - PersistentPoiMappingConsole
+      - PersistentPoiSupplyDepot
     - name: persistent-poi-build-category-defence
       icon:
         sprite: _Crescent/Structures/hardpoints.rsi
@@ -37,13 +38,20 @@
       - PersistentPoiHeavyLaserEmplacement
       - PersistentPoiAntiBoarderTurret
       - PersistentPoiDroneBay
+      - PersistentPoiSensorArray
     - name: persistent-poi-build-category-power
       icon:
         sprite: Structures/Power/Generation/portable_generator.rsi
         state: portgen0
       recipes:
       - PersistentPoiGenerator
+      - PersistentPoiSolarPanel
+      - PersistentPoiSolarPanelPlasma
+      - PersistentPoiSolarPanelUranium
+      - PersistentPoiSolarTracker
+      - PersistentPoiSolarConsole
       - PersistentPoiSmes
+      - PersistentPoiCableTerminal
       - PersistentPoiSubstation
       - PersistentPoiApc
       - PersistentPoiLight
@@ -57,6 +65,8 @@
         state: grey
       recipes:
       - PersistentPoiAirCanister
+      - PersistentPoiOxygenCanister
+      - PersistentPoiNitrogenCanister
       - PersistentPoiConnectorPort
       - PersistentPoiAirVent
       - PersistentPoiAirScrubber
@@ -65,6 +75,9 @@
       - PersistentPoiGasPipeBend
       - PersistentPoiGasPipeTJunction
       - PersistentPoiGasPipeFourway
+      - PersistentPoiGasMixer
+      - PersistentPoiGasFilter
+      - PersistentPoiGasPressurePump
       - PersistentPoiAirAlarm
     - name: persistent-poi-build-category-doors
       icon:
@@ -76,6 +89,11 @@
       - PersistentPoiAirlockPublic
       - PersistentPoiAirlockHorizontal
       - PersistentPoiAirlockPublicHorizontal
+      - PersistentPoiBlastDoor
+      - PersistentPoiShutters
+      - PersistentPoiDoorButton
+      - PersistentPoiFirelock
+      - PersistentPoiFirelockGlass
       - PersistentPoiDockingPort
       - PersistentPoiRepairSlipDSM
       - PersistentPoiRepairSlipNCWL
@@ -113,6 +131,27 @@
       - PersistentPoiSink
       - PersistentPoiShower
       - PersistentPoiToilet
+    - name: persistent-poi-build-category-food
+      icon:
+        sprite: Structures/Hydroponics/containers.rsi
+        state: hydrotray3
+      recipes:
+      - PersistentPoiHydroponicsTray
+      - PersistentPoiWaterTank
+      - PersistentPoiSeedExtractor
+      - PersistentPoiSeedVendor
+      - PersistentPoiNutriVendor
+      - PersistentPoiMicrowave
+      - PersistentPoiReagentGrinder
+      - PersistentPoiChefVend
+    - name: persistent-poi-build-category-medical
+      icon:
+        sprite: Structures/Machines/VendingMachines/medivend.rsi
+        state: "off"
+      recipes:
+      - PersistentPoiMedVendor
+      - PersistentPoiWallMedVendor
+      - PersistentPoiStasisBed
     - name: persistent-poi-build-category-posters
       icon:
         sprite: Structures/Wallmounts/posters.rsi
@@ -977,6 +1016,165 @@
   - type: Construction
     graph: PersistentPoiStructures
     node: smes
+
+- type: entity
+  parent: SolarPanel
+  id: SolarPanelPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: PersistentPoiWorks
+    category: SolarPanel
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: solarPanel
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: GlassBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          ShardGlass:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: SolarPanelPlasma
+  id: SolarPanelPlasmaPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: PersistentPoiWorks
+    category: SolarPanel
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: solarPanelPlasma
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: GlassBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          ShardGlassPlasma:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: SolarPanelUranium
+  id: SolarPanelUraniumPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: PersistentPoiWorks
+    category: SolarPanel
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: solarPanelUranium
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: GlassBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          ShardGlassUranium:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: SolarTracker
+  id: SolarTrackerPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: PersistentPoiWorks
+    category: SolarTracker
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: solarTracker
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalGlassBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: ComputerSolarControl
+  id: ComputerSolarControlPersistentPoi
+  name: solar control console
+  suffix: Persistent territory, built
+  description: Turns the territory's solar panels and shows how much power they give. A solar tracker on the territory overrides it.
+  components:
+  - type: PersistentPoiStructure
+  - type: PersistentPoiWorks
+    category: SolarConsole
+  - type: FactionMachine
+    faction: ""
+    explicit: true
+    restrictAccess: true
+    normalizeFaction: false
+  - type: CaptureRegionDevice
+    updateName: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: solarConsole
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalGlassBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 2
+            max: 4
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: CableTerminal
+  id: CableTerminalPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: cableTerminal
 
 - type: entity
   parent: GasVentPump
@@ -1962,6 +2160,39 @@
   - type: Construction
     graph: PersistentPoiStructures
     node: smesFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameSolarPanel
+  name: solar assembly
+  components:
+  - type: Sprite
+    sprite: Structures/Power/Generation/solar_panel.rsi
+    state: solar_assembly
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: solarPanelFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameSolarTracker
+  name: solar tracker assembly
+  components:
+  - type: Sprite
+    sprite: Structures/Power/Generation/solar_panel.rsi
+    state: solar_assembly
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: solarTrackerFrame
+
+- type: entity
+  parent: PersistentPoiConsoleFrameBase
+  id: PersistentPoiFrameSolarConsole
+  name: solar control console frame
+  components:
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: solarConsoleFrame
 
 - type: entity
   parent: PersistentPoiFrameBase

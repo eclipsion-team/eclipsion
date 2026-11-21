@@ -74,9 +74,9 @@ great-hunt-victory-tap = { $viewer ->
    *[other] TAP ZAFERİ — Pakt Büyük Sunak'ı elinde tutuyor. Büyük Av sona erdi.
 }
 great-hunt-victory-srm = { $viewer ->
-    [SRM] SRM ZAFERİ — Büyük Sunak, Aziz'in adıyla kutsanmış olarak mavi yanıyor. Pakt'ın kervanları sahadan kaçıyor ve müminlerin ilahileri salonları dolduruyor. Büyük Av kazanıldı.
+    [SRM] MİLİS ZAFERİ — Büyük Sunak, Aziz'in adıyla kutsanmış olarak mavi yanıyor. Pakt'ın kervanları sahadan kaçıyor ve müminlerin ilahileri salonları dolduruyor. Büyük Av kazanıldı.
     [TAP] YENİLGİ — Büyük Sunak avcıların soluk ateşiyle yanıyor. Kervanlarımız sahadan kaçıyor. Büyük Av kaybedildi.
-   *[other] SRM ZAFERİ — Milisler Büyük Sunak'ı elinde tutuyor. Büyük Av sona erdi.
+   *[other] MİLİS ZAFERİ — Milisler Büyük Sunak'ı elinde tutuyor. Büyük Av sona erdi.
 }
 great-hunt-victory-generic = { $viewer ->
     [TAP] { $faction ->

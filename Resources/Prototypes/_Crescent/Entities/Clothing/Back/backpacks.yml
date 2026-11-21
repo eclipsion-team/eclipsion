@@ -98,7 +98,7 @@
   parent: ClothingBackpackSatchel
   id: ClothingBackpackSRMSatchel
   name: hunter's courier bag
-  description: A robust courier bag in SRM livery.
+  description: A robust courier bag in Militia livery.
   components:
   - type: Sprite
     sprite: _Crescent/Clothing/Back/srmsatchel.rsi
@@ -109,7 +109,7 @@
   parent: ClothingBackpack
   id: ClothingBackpackSRM
   name: hunter's rucksack
-  description: A robust backpack in SRM livery.
+  description: A robust backpack in Militia livery.
   components:
   - type: Sprite
     sprite: _Crescent/Clothing/Back/srmback.rsi

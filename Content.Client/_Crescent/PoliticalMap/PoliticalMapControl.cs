@@ -31,6 +31,10 @@ public sealed class PoliticalMapControl : Control
 
     public Vector2? ViewerPosition { get; set; }
 
+    public List<PoliticalMapContact> Contacts { get; set; } = new();
+
+    private static readonly Color ContactColor = Color.FromHex("#ff5a4a");
+
     public event Action<PoliticalMapCell?>? HoveredChanged;
 
     public PoliticalMapControl()
@@ -239,6 +243,33 @@ public sealed class PoliticalMapControl : Control
                 anchor.Name,
                 UIScale,
                 LabelColor.WithAlpha(0.9f));
+        }
+
+        foreach (var contact in Contacts)
+        {
+            var position = ToScreen(contact.Position, worldMin, worldMaxY, scale, offset);
+            if (position.X < 0 || position.Y < 0 || position.X > PixelSize.X || position.Y > PixelSize.Y)
+                continue;
+
+            var size = 4f * UIScale;
+            var triangle = new[]
+            {
+                position + new Vector2(0, -size * 1.2f),
+                position + new Vector2(size, size * 0.8f),
+                position + new Vector2(-size, size * 0.8f),
+            };
+            var color = contact.Faction != null && _data.FactionColors.TryGetValue(contact.Faction, out var factionColor)
+                ? factionColor
+                : ContactColor;
+            handle.DrawPrimitives(DrawPrimitiveTopology.TriangleFan, triangle, color);
+            handle.DrawPrimitives(DrawPrimitiveTopology.LineLoop, triangle, ContactColor);
+
+            var dimensions = handle.GetDimensions(_font, contact.Name, UIScale);
+            handle.DrawString(_font,
+                position + new Vector2(-dimensions.X / 2f, -size * 1.4f - dimensions.Y),
+                contact.Name,
+                UIScale,
+                ContactColor);
         }
 
         if (ViewerPosition is { } viewer)

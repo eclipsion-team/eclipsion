@@ -1,0 +1,67 @@
+# who goes aboard a warship brought into Taypan off the outer war. a seat is a soldier role (territory_soldier_roles.yml)
+# and one of these tiers, priced at the role's price times the multiplier. the tier gear goes on over the soldier's own kit.
+# the hardsuits bring their own helmet and put it up on spawn, so no head: in the gear
+
+- type: shipCrewTier
+  id: Standard
+  name: ship-crew-tier-standard
+  order: 0
+  priceMultiplier: 1
+
+- type: shipCrewTier
+  id: Veteran
+  name: ship-crew-tier-veteran
+  order: 1
+  priceMultiplier: 2
+  gear:
+    DSM: ShipCrewGearDSMVeteran
+    NCWL: ShipCrewGearNCWLVeteran
+
+- type: shipCrewTier
+  id: Elite
+  name: ship-crew-tier-elite
+  order: 2
+  priceMultiplier: 4
+  gear:
+    DSM: ShipCrewGearDSMElite
+    NCWL: ShipCrewGearNCWLElite
+
+- type: startingGear
+  id: ShipCrewGearDSMVeteran
+  equipment:
+    outerClothing: ClothingOuterHardsuitImperialKnight
+
+- type: startingGear
+  id: ShipCrewGearDSMElite
+  equipment:
+    outerClothing: ClothingOuterHardsuitImperialJuggernaut
+  storage:
+    back:
+    - SRMKhopesh
+
+- type: startingGear
+  id: ShipCrewGearNCWLVeteran
+  equipment:
+    outerClothing: ClothingOuterHardsuitNCWLPetya
+
+- type: startingGear
+  id: ShipCrewGearNCWLElite
+  equipment:
+    outerClothing: ClothingOuterHardsuitNCWLJuggernaut
+  storage:
+    back:
+    - NCWLKukri
+
+- type: entity
+  id: ActionWarshipReturn
+  name: Return to your body
+  description: Leave the captain to the crew and wake up back where you left yourself asleep.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: InstantAction
+    itemIconStyle: NoItem
+    icon:
+      sprite: _RMC14/Actions/marine_actions.rsi
+      state: move
+    event: !type:WarshipReturnActionEvent
+    useDelay: 5

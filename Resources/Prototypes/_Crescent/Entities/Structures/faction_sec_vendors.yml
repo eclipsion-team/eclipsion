@@ -93,8 +93,8 @@
 - type: entity
   parent: BaseFactionSecVendor
   id: VendingMachineSecSRM
-  name: SRM security vendor
-  description: A vending machine containing security equipment for SRM personnel.
+  name: Militia security vendor
+  description: A vending machine containing security equipment for Militia personnel.
   components:
   - type: VendingMachine
     pack: FactionSecInventorySRM

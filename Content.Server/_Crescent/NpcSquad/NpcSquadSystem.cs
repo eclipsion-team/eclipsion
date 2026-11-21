@@ -280,9 +280,13 @@ public sealed partial class NpcSquadSystem : EntitySystem
         return Math.Max(0, MaxMembers - taken);
     }
 
-    public bool TryRecruit(EntityUid user, EntityUid npc)
+    // force: a warship's crew falls in behind its captain whatever the squad size
+    public bool TryRecruit(EntityUid user, EntityUid npc, bool force = false)
     {
-        if (!CanRecruit(user, npc, out var reason))
+        if (force && HasComp<NpcSquadMemberComponent>(npc))
+            return false;
+
+        if (!force && !CanRecruit(user, npc, out var reason))
         {
             _popup.PopupEntity(reason, npc, user, PopupType.SmallCaution);
             return false;

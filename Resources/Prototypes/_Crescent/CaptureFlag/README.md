@@ -233,6 +233,10 @@ Frames cannot be taken apart, only shot down.
 | Defences         | drone control console     | `ComputerPersistentPoiDroneBay`, level 2+ (1)      | 15 plasteel, 10 glass, 10 silver, 5 uranium, 20 cable |
 | Power & light    | boriatic generator        | `BoriaticGeneratorPersistentPoi` (50 kW, empty tank) | 15 steel, 10 plastic, 5 gold, 10 cable   |
 | Power & light    | SMES                      | `SMESPersistentPoi` (built empty)                  | 10 steel, 5 plasteel, 5 silver, 10 cable   |
+| Power & light    | cable terminal            | `CableTerminalPersistentPoi` (SMES input)          | 10 cable                                   |
+| Power & light    | solar panel (3 kinds)     | `SolarPanel*PersistentPoi` (0.75 / 4 / 6 kW)       | 5 steel, 4 glass / plasma / uranium glass |
+| Power & light    | solar tracker             | `SolarTrackerPersistentPoi`                        | 5 steel, 5 glass, 5 cable                  |
+| Power & light    | solar control console     | `ComputerSolarControlPersistentPoi`                | 10 steel, 5 glass, 10 cable                |
 | Power & light    | substation                | `SubstationPersistentPoi`                          | 10 steel, 10 cable                         |
 | Power & light    | APC (on a wall)           | `APCPersistentPoi`                                 | 3 steel, 5 cable                           |
 | Power & light    | wall light                | `PoweredlightPersistentPoi`                        | 2 steel                                    |
@@ -281,6 +285,12 @@ the generators (2 / 4 / 6). Cable is laid by hand, as anywhere. The menu used to
 (`GeneratorRTGPersistentPoi`) and no longer offers them, but RTGs already standing in a save - and RTG frames left half
 done - keep working and count against the same cap.
 
+Solar needs no fuel. Panels (5 steel, then 4 glass / plasma glass / uranium glass for 0.75 / 4 / 6 kW) go on
+high-voltage cable and are capped by level (10 / 20 / 30). Anything solid between a panel and the sun within 20 tiles
+shades it. One solar tracker turns every panel on the grid to the sun; without one, the solar control console sets the
+angle by hand. Both only touch their own grid - panel angles used to be one value for the whole server. The SMES only
+charges through a cable terminal next to it, red cables facing it, so the terminal is in the power menu too.
+
 **Air.** A air canister comes full of air. Build a connector port, the canister on top of it, and pipe from
 the port to air vents; scrubbers pipe their waste to a passive vent outside (or into a canister). Vents and scrubbers
 work unattended at normal pressure; an air alarm linked to them with a multitool sets them otherwise. Pipes can run
@@ -293,6 +303,27 @@ Unlike everything else on the menu it is decoration, not equipment (`PersistentP
 rolls once its wheels are unlocked. The territory keeps it between rounds wherever it stands on the grid, bolted or not.
 Whatever is left in a closet, on a rack or in a toilet's cistern when the round ends is cleared away like any other
 loose belongings.
+
+**More build menu pages (`persistent_poi_infrastructure.yml`).**
+- *Food & hydroponics* page: hydroponics trays, a full high-capacity water tank, seed extractor, microwave and
+  reagent grinder (both may stand on a table), and seed, nutrient and ingredient vendors.
+- *Medical bay* page: medical vendor, wall medical vendor and stasis bed, all under one `MedicalBay` cap (0 / 3 / 5).
+- Doors page: blast doors and shutters, linked to a door button with a multitool, and firelocks (plain and glass,
+  which can go under an airlock). The button only answers the holder's people (`TerritoryAccess` blocks its
+  `ActivateInWorldEvent` ahead of `SignalSwitchSystem`).
+- Air page: oxygen and nitrogen canisters (full, holder-only valves like the air canister), gas mixer, filter and pump.
+- **Supply depot** (Command page, one per territory): a vendor of boriatic fuel, coolant and ship ammunition. Every
+  credit a buyer pays goes into the holder's treasury (`TerritorySupplyDepot`, hooked on `VendingMachinePaidEvent`);
+  an independent holder gets nothing from it. Vendor stock is not saved, so every vendor starts each round full.
+- **Sensor array** (Defence page, level 2+, one): while powered (10 kW) every foreign, non-allied ship with thrust in
+  the territory's hex is sent to the holder's members every 3 s and drawn on their political map
+  (`TerritorySensorArraySystem`, `PoliticalMapContactsEvent`). Ships with hidden IFF stay hidden.
+- **Supply network:** each neighbouring hex the holder rules (stations count) speeds its works up 10%, at most 3 hexes
+  (`PersistentPoiProductionSystem.GetNetworkHexes`); the production console shows it.
+- **Raids** (`TerritoryRaidSystem`): every 45-90 minutes per held territory (`territory.raid_*` cvars, none in the first
+  20 minutes, only while a member of the holder is online) 1 + level derelict hunters drop by pod 8+ tiles from the
+  standard, with 20 s warning on the holder's radio. When all are dead the treasury gets 1000 per raider. Admins:
+  `territory raid <regionId>`. Raiders are mobs, so the save drops them.
 
 **Posters.** Their own page: 24 posters for 1 cloth each, hung on a wall tile with nothing else mounted on it
 (`PersistentPoiOnWall`, which has no facing check so it works from the construction console too). They are
@@ -597,6 +628,7 @@ The six territories the sector started with are all in; six derelict copies fill
 | `CapturableMojaveWreck`      | `mojavewreck.yml`            | `Derelicts/WereGood.yml`            | `mojave-wreck`      |  2500,  3750   |
 | `CapturablePraxisWreck`      | `praxiswreck.yml`            | `Derelicts/PraxWreck1.yml`          | `praxis-wreck`      | -2500, -3750   |
 | `CapturableNemesisWreck`     | `nemesiswreck.yml`           | `Derelicts/NemWreck1.yml`           | `nemesis-wreck`     | -2500,  1250   |
+| `DamianPoi` (DSM/NCWL only)  | `damianpoi.yml`              | reworked Nemesis wreck              | `damian-poi`        | -2500,  1250   |
 | `CapturableGargutWreck`      | `gargutwreck.yml`            | `Derelicts/GargWreck1.yml`          | `gargut-wreck`      | -2500, -1250   |
 | `CapturableHammerheadWreck`  | `hammerheadwreck.yml`        | `Derelicts/HamWreck1.yml`           | `hammerhead-wreck`  |  2500, -1250   |
 

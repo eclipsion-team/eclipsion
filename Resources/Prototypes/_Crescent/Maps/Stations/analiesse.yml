@@ -4,17 +4,17 @@
 # and the AnaliesseArrival rule in _Crescent/Events/analiesse.yml). Her jobs open for latejoin once she arrives.
 - type: gameMap
   id: Analiesse
-  mapName: 'CMM Analiesse'
+  mapName: 'CMM Analliesse'
   mapPath: /Maps/_Crescent/Stations/analiesse.yml
   minPlayers: 0
   stations:
-    Analiesse:
+    Analliesse:
       stationProto: StandardCrescentStation
       gridComponents:
         - type: BlockShipWeaponProjectileGrid
       components:
         - type: StationNameSetup
-          mapNameTemplate: 'CMM Analiesse'
+          mapNameTemplate: 'CMM Analliesse'
         - type: Grammar
           attributes:
             proper: true

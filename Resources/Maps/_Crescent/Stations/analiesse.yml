@@ -10770,14 +10770,14 @@ entities:
       parent: 1
       pos: -10.5,26.5
     - type: FaxMachine
-      name: Analiesse - Marshal's Office
+      name: Analliesse - Marshal's Office
   - uid: 1437
     components:
     - type: Transform
       parent: 1
       pos: -12.5,6.5
     - type: FaxMachine
-      name: Analiesse - Public Fax
+      name: Analliesse - Public Fax
 - proto: filingCabinetDrawerRandom
   entities:
   - uid: 1469

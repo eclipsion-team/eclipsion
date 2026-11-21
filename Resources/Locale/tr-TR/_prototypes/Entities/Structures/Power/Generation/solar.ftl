@@ -14,4 +14,4 @@ ent-SolarPanelUranium = uranyum güneş paneli
 ent-SolarPanelUraniumBroken = uranyum güneş paneli
     .desc = Bozuk bir uranyum güneş paneli.
 ent-SolarTracker = güneş takipçisi
-    .desc = Bir güneş takipçisi. En yakın yıldızı takip eder.
+    .desc = Bir güneş takipçisi. En yakın yıldızı takip eder ve bulunduğu griddeki tüm güneş panellerini ona çevirir.

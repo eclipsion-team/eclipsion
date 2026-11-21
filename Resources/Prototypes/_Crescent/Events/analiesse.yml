@@ -8,14 +8,14 @@
 - type: entity
   id: AnaliesseDerelict
   parent: BaseGameRule
-  name: Analiesse Derelict
+  name: Analliesse Derelict
   categories: [ HideSpawnMenu ]
   components:
   - type: AnaliesseEventRule
     gridPath: /Maps/_Crescent/Shuttles/CMM/provost.yml
     key: AnaliesseAuthKey
     keyCount: 1
-    iffName: Analiesse
+    iffName: Analliesse
     minX: -2000
     minY: -2000
     maxX: 2000
@@ -27,7 +27,7 @@
 - type: entity
   id: AnaliesseArrival
   parent: BaseGameRule
-  name: Analiesse Arrival
+  name: Analliesse Arrival
   categories: [ HideSpawnMenu ]
   components:
   - type: AnaliesseArrivalRule

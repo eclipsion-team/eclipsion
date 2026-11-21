@@ -1,0 +1,333 @@
+# people a player keeps between rounds. soldier is the territorySoldierRole whose body they come down in.
+
+- type: retinueRole
+  id: RetinueRifleman
+  name: territory-soldier-role-rifleman
+  price: 4000
+  soldier: Rifleman
+  covert: 0.7
+  commerce: 0.8
+
+- type: retinueRole
+  id: RetinueBreacher
+  name: territory-soldier-role-breacher
+  price: 4500
+  soldier: Breacher
+  covert: 0.7
+  commerce: 0.8
+
+- type: retinueRole
+  id: RetinueShock
+  name: territory-soldier-role-shock
+  price: 5000
+  soldier: Shocktrooper
+  combat: 1.1
+  covert: 0.7
+  commerce: 0.7
+
+- type: retinueRole
+  id: RetinueMarksman
+  name: territory-soldier-role-marksman
+  price: 6000
+  soldier: Marksman
+  combat: 1.15
+  covert: 0.8
+  commerce: 0.7
+
+- type: retinueRole
+  id: RetinueGunner
+  name: territory-soldier-role-gunner
+  price: 7000
+  soldier: Machinegunner
+  combat: 1.2
+  covert: 0.6
+  commerce: 0.7
+
+- type: retinueRole
+  id: RetinueFieldAgent
+  name: retinue-role-field-agent
+  price: 5000
+  soldier: Rifleman
+  combat: 0.8
+  covert: 1.1
+  commerce: 0.9
+
+- type: retinueRole
+  id: RetinueOperative
+  name: retinue-role-operative
+  price: 6500
+  soldier: Shocktrooper
+  combat: 1.1
+  commerce: 0.7
+
+# these two work from an office and are never brought into the round
+- type: retinueRole
+  id: RetinueAnalyst
+  name: retinue-role-analyst
+  price: 4500
+  combat: 0.4
+  covert: 1.2
+  commerce: 1.2
+
+- type: retinueRole
+  id: RetinueSleeper
+  name: retinue-role-sleeper
+  price: 8000
+  combat: 0.5
+  covert: 1.4
+  commerce: 0.8
+
+# noble houses
+
+- type: retinueMission
+  id: RetinueDrill
+  name: retinue-mission-drill
+  category: Combat
+  duration: 900
+  difficulty: -5
+  xp: 60
+  risk: 0
+  lethality: 0
+
+- type: retinueMission
+  id: RetinuePatrol
+  name: retinue-mission-patrol
+  site: Own
+  category: Combat
+  duration: 600
+  difficulty: -1
+  xp: 40
+  reward: 300
+  risk: 0.2
+  lethality: 0.05
+
+- type: retinueMission
+  id: RetinueEstate
+  name: retinue-mission-estate
+  site: Own
+  category: Commerce
+  duration: 1200
+  difficulty: 0
+  xp: 40
+  reward: 600
+  risk: 0.05
+  lethality: 0.02
+
+- type: retinueMission
+  id: RetinueEscort
+  name: retinue-mission-escort
+  site: Friendly
+  category: Combat
+  duration: 1200
+  difficulty: 1
+  xp: 80
+  reward: 1000
+  risk: 0.3
+  lethality: 0.1
+  minLevel: 2
+
+- type: retinueMission
+  id: RetinueRaid
+  name: retinue-mission-raid
+  site: Foreign
+  category: Combat
+  duration: 1800
+  difficulty: 3
+  xp: 140
+  reward: 1800
+  risk: 0.45
+  lethality: 0.2
+  minLevel: 4
+
+- type: retinueMission
+  id: RetinueFrontline
+  name: retinue-mission-frontline
+  site: Enemy
+  category: Combat
+  duration: 3600
+  difficulty: 5
+  xp: 260
+  reward: 3500
+  risk: 0.55
+  lethality: 0.3
+  minLevel: 6
+
+# networks
+
+- type: retinueMission
+  id: RetinueCourse
+  name: retinue-mission-course
+  category: Covert
+  duration: 900
+  difficulty: -5
+  xp: 60
+  risk: 0
+  lethality: 0
+
+- type: retinueMission
+  id: RetinueCourier
+  name: retinue-mission-courier
+  site: Any
+  category: Commerce
+  duration: 600
+  difficulty: -1
+  xp: 40
+  reward: 400
+  risk: 0.1
+  lethality: 0.02
+
+- type: retinueMission
+  id: RetinueShadow
+  name: retinue-mission-shadow
+  site: Any
+  category: Covert
+  duration: 900
+  difficulty: 1
+  xp: 60
+  reward: 600
+  risk: 0.25
+  lethality: 0.05
+
+- type: retinueMission
+  id: RetinueMarket
+  name: retinue-mission-market
+  kinds: [ Trade, Bank, Mine ]
+  site: Any
+  category: Commerce
+  duration: 1800
+  difficulty: 2
+  xp: 110
+  reward: 1500
+  risk: 0.15
+  lethality: 0.02
+  minLevel: 3
+
+- type: retinueMission
+  id: RetinueInfiltrate
+  name: retinue-mission-infiltrate
+  site: Enemy
+  category: Covert
+  duration: 1800
+  difficulty: 3
+  xp: 140
+  reward: 1800
+  risk: 0.45
+  lethality: 0.2
+  minLevel: 4
+
+- type: retinueMission
+  id: RetinueDeepCover
+  name: retinue-mission-deepcover
+  site: Enemy
+  category: Covert
+  duration: 3600
+  difficulty: 5
+  xp: 270
+  reward: 3500
+  risk: 0.5
+  lethality: 0.3
+  minLevel: 6
+
+# NCWL party cells
+
+- type: retinueRole
+  id: RetinueCommissar
+  name: retinue-role-commissar
+  price: 7500
+  soldier: Rifleman
+  combat: 1.1
+  commerce: 0.9
+
+# works the committee rooms and is never brought into the round
+- type: retinueRole
+  id: RetinueAgitator
+  name: retinue-role-agitator
+  price: 4500
+  combat: 0.4
+  covert: 1.2
+  commerce: 1.2
+
+- type: retinueMission
+  id: PartyDrill
+  name: retinue-mission-party-drill
+  category: Combat
+  duration: 900
+  difficulty: -5
+  xp: 60
+  risk: 0
+  lethality: 0
+
+- type: retinueMission
+  id: PartyPatrol
+  name: retinue-mission-party-patrol
+  site: Own
+  category: Combat
+  duration: 600
+  difficulty: -1
+  xp: 40
+  reward: 300
+  risk: 0.2
+  lethality: 0.05
+
+- type: retinueMission
+  id: PartyDues
+  name: retinue-mission-party-dues
+  site: Own
+  category: Commerce
+  duration: 1200
+  difficulty: 0
+  xp: 40
+  reward: 600
+  risk: 0.05
+  lethality: 0.02
+
+- type: retinueMission
+  id: PartyAgitation
+  name: retinue-mission-party-agitation
+  site: Foreign
+  category: Covert
+  duration: 900
+  difficulty: 1
+  xp: 60
+  reward: 600
+  risk: 0.25
+  lethality: 0.05
+
+- type: retinueMission
+  id: PartyConvoy
+  name: retinue-mission-party-convoy
+  site: Friendly
+  category: Combat
+  duration: 1200
+  difficulty: 1
+  xp: 80
+  reward: 1000
+  risk: 0.3
+  lethality: 0.1
+  minLevel: 2
+
+- type: retinueMission
+  id: PartyPurge
+  name: retinue-mission-party-purge
+  site: Own
+  category: Covert
+  duration: 1800
+  difficulty: 3
+  xp: 140
+  reward: 1800
+  risk: 0.45
+  lethality: 0.2
+  minLevel: 4
+
+- type: retinueMission
+  id: PartyFront
+  name: retinue-mission-party-front
+  site: Enemy
+  category: Combat
+  duration: 3600
+  difficulty: 5
+  xp: 260
+  reward: 3500
+  risk: 0.55
+  lethality: 0.3
+  minLevel: 6

@@ -54,7 +54,7 @@
 
 - type: entity
   id: RandomHumanoidSpawnerSRMHunter
-  name: SRM Hunter
+  name: Militia Hunter
   suffix: SRM, Hunter, Ghost Role
   components:
     - type: Sprite
@@ -131,7 +131,7 @@
 
 - type: entity
   id: RandomHumanoidSpawnerSRMHuntOverseer
-  name: SRM Hunt Overseer
+  name: Militia Hunt Overseer
   suffix: SRM, Hunter, Hunt Overseer, Ghost Role
   components:
     - type: Sprite

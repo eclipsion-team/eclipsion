@@ -424,6 +424,9 @@ public sealed class PersistentCaptureRegionSystem : EntitySystem
         Dirty(ent, flag);
         RaiseLocalEvent(new CaptureFlagWonEvent(args.Team));
         PersistCapturedOwner(ent, args.Team);
+
+        var captured = new FactionOps.TerritoryCapturedEvent(args.User, args.Team, ent.Comp.RegionId);
+        RaiseLocalEvent(ref captured);
     }
 
     private void ResetCaptureAttempt(Entity<PersistentCaptureRegionComponent> ent, CaptureFlagComponent flag)
@@ -723,6 +726,12 @@ public sealed class PersistentCaptureRegionSystem : EntitySystem
         var message = Loc.GetString("territory-under-attack-alert",
             ("attacker", FactionDisplay.Abbreviation(attacker)),
             ("region", DisplayName(ent)));
+        RadioHolder(ent, holder, message);
+    }
+
+    // a radio call to every online member of the holding faction
+    public void RadioHolder(EntityUid source, string holder, string message)
+    {
         var wrapped = Loc.GetString("chat-manager-sender-announcement-wrap-message",
             ("sender", Loc.GetString("territory-announcer-name")),
             ("message", FormattedMessage.EscapeText(message)));
@@ -735,7 +744,7 @@ public sealed class PersistentCaptureRegionSystem : EntitySystem
             ChatChannel.Radio,
             message,
             wrapped,
-            ent,
+            source,
             false,
             true,
             Color.OrangeRed,

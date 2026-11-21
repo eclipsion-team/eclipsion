@@ -98,7 +98,7 @@
 
 - type: factoryRecipe
   id: FourFamiliesPlasteel
-  name: Fourfamilies Plasteel
+  name: Pact Plasteel
   inputs:
     Plasma: 10
     Steel: 20

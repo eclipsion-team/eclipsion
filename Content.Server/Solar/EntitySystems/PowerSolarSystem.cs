@@ -98,6 +98,12 @@ namespace Content.Server.Solar.EntitySystems
             TargetPanelRotation += TargetPanelVelocity * frameTime;
             TargetPanelRotation = TargetPanelRotation.Reduced();
 
+            var grids = EntityQueryEnumerator<SolarGridComponent>();
+            while (grids.MoveNext(out var solarGrid))
+            {
+                solarGrid.TargetRotation = (solarGrid.TargetRotation + solarGrid.TargetVelocity * frameTime).Reduced();
+            }
+
             if (_updateQueue.Count > 0)
             {
                 var panel = _updateQueue.Dequeue();
@@ -107,15 +113,53 @@ namespace Content.Server.Solar.EntitySystems
             else
             {
                 TotalPanelPower = 0;
+                UpdateTrackers();
 
                 var query = EntityQueryEnumerator<SolarPanelComponent, TransformComponent>();
                 while (query.MoveNext(out var uid, out var panel, out var xform))
                 {
-                    TotalPanelPower += panel.MaxSupply * panel.Coverage;
-                    xform.WorldRotation = TargetPanelRotation;
+                    var power = panel.MaxSupply * panel.Coverage;
+                    if (xform.GridUid is { } grid && TryComp<SolarGridComponent>(grid, out var solarGrid))
+                    {
+                        solarGrid.TotalPower += power;
+                        xform.WorldRotation = solarGrid.TargetRotation;
+                    }
+                    else
+                    {
+                        TotalPanelPower += power;
+                        xform.WorldRotation = TargetPanelRotation;
+                    }
+
                     _updateQueue.Enqueue((uid, panel));
                 }
             }
+        }
+
+        private void UpdateTrackers()
+        {
+            var grids = EntityQueryEnumerator<SolarGridComponent>();
+            while (grids.MoveNext(out var solarGrid))
+            {
+                solarGrid.TotalPower = 0;
+                solarGrid.Tracking = false;
+            }
+
+            var trackers = EntityQueryEnumerator<SolarTrackerComponent, TransformComponent>();
+            while (trackers.MoveNext(out _, out var xform))
+            {
+                if (!xform.Anchored || xform.GridUid is not { } grid)
+                    continue;
+
+                var solarGrid = EnsureComp<SolarGridComponent>(grid);
+                solarGrid.Tracking = true;
+                solarGrid.TargetRotation = TowardsSun;
+                solarGrid.TargetVelocity = SunAngularVelocity;
+            }
+        }
+
+        public SolarGridComponent? GetGrid(EntityUid uid)
+        {
+            return Transform(uid).GridUid is { } grid ? CompOrNull<SolarGridComponent>(grid) : null;
         }
 
         private void UpdatePanelCoverage(Entity<SolarPanelComponent> panel)

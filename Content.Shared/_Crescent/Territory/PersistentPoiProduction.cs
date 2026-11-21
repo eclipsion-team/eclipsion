@@ -192,6 +192,11 @@ public sealed class PersistentPoiProductionConsoleState : BoundUserInterfaceStat
     public int OvertimeMinutes;
 
     public bool OvertimeMaxed;
+
+    // neighbouring hexes the holder rules, and the speed they add
+    public int NetworkHexes;
+
+    public float NetworkBonus;
 }
 
 [Serializable, NetSerializable]

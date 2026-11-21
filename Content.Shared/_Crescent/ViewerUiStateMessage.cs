@@ -8,3 +8,7 @@ public sealed class ViewerUiStateMessage(BoundUserInterfaceState state) : BoundU
 {
     public BoundUserInterfaceState State { get; private set; } = state;
 }
+
+// the client asks for the state once its bui exists, a message sent before that is dropped
+[Serializable, NetSerializable]
+public sealed class ViewerUiRefreshMessage : BoundUserInterfaceMessage;

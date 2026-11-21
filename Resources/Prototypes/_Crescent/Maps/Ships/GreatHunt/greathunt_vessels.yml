@@ -6,7 +6,7 @@
 
 - type: vessel
   id: SpiderGreatHunt
-  name: SRM Spider
+  name: Militia Spider
   description: |
     A repurposed civilian hull, converted into a fragile EWAR shuttle. Refitted for the Great Hunt: its cloak never overheats and is already engaged on launch.
     LOADOUT: Armless
@@ -19,7 +19,7 @@
 
 - type: gameMap
   id: SpiderGreatHunt
-  mapName: 'SRM Spider'
+  mapName: 'Militia Spider'
   mapPath: /Maps/_Crescent/Shuttles/SRM/spider.yml
   minPlayers: 0
   stations:

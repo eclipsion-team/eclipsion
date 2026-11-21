@@ -74,18 +74,18 @@ faction-mission-league-announce = The Workers' League Oversight Committee has ap
 faction-mission-league-sender = Commissariat of Shipping
 
 # --- CMM ---
-faction-mission-item-authkey = Analiesse auth key
+faction-mission-item-authkey = Analliesse auth key
 
-faction-mission-cmm-name = Recover the Analiesse Key
+faction-mission-cmm-name = Recover the Analliesse Key
 faction-mission-cmm-desc =
     MINUTEMEN COMMAND DIRECTIVE
     {""}
-    Long-range scans picked up a hull matching the Analiesse, years after she was reported lost. Her command authentication key may still be aboard.
+    Long-range scans picked up a hull matching the Analliesse, years after she was reported lost. Her command authentication key may still be aboard.
     {""}
     Board the wreck, recover the key, and bring it to the terminal. Other crews may have picked up the same signal.
     {""}
     Keep the key's purpose off open channels. Command will handle it when you return.
-faction-mission-cmm-announce = The Colonial Minutemen have recovered the Analiesse authentication key. Minutemen Command has taken custody of it.
+faction-mission-cmm-announce = The Colonial Minutemen have recovered the Analliesse authentication key. Minutemen Command has taken custody of it.
 faction-mission-cmm-sender = Minutemen Command
 
 
@@ -102,7 +102,7 @@ faction-finale-tfsc = The TFCF secured enough contracts, access, and common supp
 
 faction-finale-shi = Shuttle sensors have picked up AMATERASU. With permission from both major powers, Shinohara is moving its mobile base into Taypan.
 
-faction-finale-cmm = The Colonial Minutemen recovered enough of Analiesse's archive and command authentication to restore the dream it represented. Imperial forces destroyed the old mobile headquarters after the CMM refused to turn local law into Imperial obedience. Your shuttle console now detects ANALIESSE again. Taypan is not saved, but it may once more have a public patrol force beyond Gliess Santo.
+faction-finale-cmm = The Colonial Minutemen recovered enough of Analliesse's archive and command authentication to restore the dream it represented. Imperial forces destroyed the old mobile headquarters after the CMM refused to turn local law into Imperial obedience. Your shuttle console now detects ANALIESSE again. Taypan is not saved, but it may once more have a public patrol force beyond Gliess Santo.
 
 
 # ============================================================================

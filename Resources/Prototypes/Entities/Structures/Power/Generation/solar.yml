@@ -297,7 +297,7 @@
 - type: entity
   id: SolarTracker
   name: solar tracker
-  description: A solar tracker. Tracks the nearest star.
+  description: A solar tracker. Tracks the nearest star and keeps every solar panel on its grid turned to face it.
   placement:
     mode: SnapgridCenter
   components:
@@ -338,3 +338,5 @@
     graph: SolarPanel
     node: solartracker
   - type: RequireProjectileTarget
+  # Eclipsion - keeps the panels on its grid turned to the sun
+  - type: SolarTracker

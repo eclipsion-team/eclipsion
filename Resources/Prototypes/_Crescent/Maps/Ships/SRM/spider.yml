@@ -1,6 +1,6 @@
 - type: vessel
   id: Spider
-  name: SRM Spider
+  name: Militia Spider
   description: |
     A repurposed civilian hull, converted into a fragile EWAR shuttle.
     LOADOUT: Armless
@@ -13,7 +13,7 @@
 
 - type: gameMap
   id: Spider
-  mapName: 'SRM Spider'
+  mapName: 'Militia Spider'
   mapPath: /Maps/_Crescent/Shuttles/SRM/spider.yml
   minPlayers: 0
   stations:

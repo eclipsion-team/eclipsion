@@ -196,6 +196,37 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
         return true;
     }
 
+    // a warship brought in off the outer war: docked at the faction's station, flying its colours, no deed so it can't be sold
+    public bool TryDeliverWarship(EntityUid stationUid, VesselPrototype vessel, string faction, string name,
+        [NotNullWhen(true)] out EntityUid? grid)
+    {
+        grid = null;
+        if (!TryPurchaseShuttle(stationUid, vessel.Path.ToString(), out var shuttle, out _))
+            return false;
+
+        grid = shuttle.Owner;
+        if (_prototypeManager.TryIndex<GameMapPrototype>(vessel.ID, out var stationProto) &&
+            stationProto.Stations.TryGetValue(vessel.ID, out var config))
+        {
+            var shipStation = _station.InitializeNewStation(config, new List<EntityUid> { shuttle.Owner });
+            _metaData.SetEntityName(shipStation, name);
+        }
+
+        var color = _prototypeManager.TryIndex<Content.Shared.Roles.FactionPrototype>(faction, out var factionProto)
+            ? factionProto.Color
+            : new Color { R = 10, G = 50, B = 100, A = 100 };
+        _shuttle.SetIFFColor(shuttle.Owner, color);
+        _shuttle.AddIFFFlag(shuttle.Owner, IFFFlags.IsPlayerShuttle);
+        _shuttle.SetIFFFaction(shuttle.Owner, faction);
+
+        if (!HasComp<DynamicCodeHolderComponent>(shuttle.Owner))
+            EnsureComp<DynamicAccesGridInitializerComponent>(shuttle.Owner);
+
+        EnsureComp<ShipSpeedByMassAdjusterComponent>(shuttle.Owner);
+        _metaData.SetEntityName(shuttle.Owner, name);
+        return true;
+    }
+
     /// <summary>
     /// Loads a shuttle into the ShipyardMap from a file path
     /// </summary>

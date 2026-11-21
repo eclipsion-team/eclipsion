@@ -243,7 +243,7 @@
 - type: entity
   parent: AirlockSyndicate
   id: AirlockSyndicateLockedTFSCRingleader
-  suffix: TFCF Administrator, Locked
+  suffix: TFCF Ringleader, Locked
   components:
   - type: ContainerFill
     containers:
@@ -306,7 +306,7 @@
 - type: entity
   parent: WindoorSecure
   id: WindoorSecureTFSCRingleader
-  suffix: TFCF Administrator, Windoor
+  suffix: TFCF Ringleader, Windoor
   components:
   - type: ContainerFill
     containers:
@@ -362,7 +362,7 @@
 - type: entity
   parent: WindoorSecurePlasma
   id: WindoorSecurePlasmaTFSCRingleader
-  suffix: TFCF Administrator, Windoor, Plasma
+  suffix: TFCF Ringleader, Windoor, Plasma
   components:
   - type: ContainerFill
     containers:
@@ -436,7 +436,7 @@
 - type: entity
   parent: AirlockSyndicateHorizontal
   id: AirlockSyndicateHorizontalLockedTFSCRingleader
-  suffix: TFCF Administrator, Horizontal
+  suffix: TFCF Ringleader, Horizontal
   components:
   - type: ContainerFill
     containers:

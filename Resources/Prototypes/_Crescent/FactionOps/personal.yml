@@ -1,0 +1,106 @@
+# personal operations from the PDA retinue program. one of the player's own people goes after another player.
+# chance = chance + (level * covert aptitude + kit * 0.75 - difficulty - target's guard) * 0.06, between 2% and 90%
+# guard: half the best level they keep at home, +2 per bodyguard they have out, +2 on their own station, -3 with our file on them
+
+- type: personalOperation
+  id: PersonalDossier
+  name: retinue-personal-dossier
+  description: retinue-personal-dossier-desc
+  kind: Dossier
+  price: 1500
+  duration: 300
+  cooldown: 300
+  minLevel: 2
+  chance: 0.5
+  difficulty: 2
+  xp: 40
+  risk: 0.2
+  lethality: 0.05
+  exposure: 0.3
+  shield: 600
+
+# amount: percent of their merit lost, cap: the least they lose
+- type: personalOperation
+  id: PersonalSmear
+  name: retinue-personal-smear
+  description: retinue-personal-smear-desc
+  kind: Smear
+  price: 4000
+  duration: 600
+  cooldown: 1800
+  minLevel: 4
+  minRank: 1
+  chance: 0.25
+  difficulty: 6
+  xp: 80
+  risk: 0.3
+  lethality: 0.1
+  exposure: 0.5
+  exposureSuccess: 0.1
+  amount: 25
+  cap: 10
+  shield: 2700
+
+# amount: percent of their bank balance, cap: most it can be
+- type: personalOperation
+  id: PersonalTheft
+  name: retinue-personal-theft
+  description: retinue-personal-theft-desc
+  kind: Theft
+  price: 5000
+  duration: 720
+  cooldown: 2700
+  minLevel: 5
+  minRank: 1
+  chance: 0.15
+  difficulty: 8
+  xp: 120
+  risk: 0.5
+  lethality: 0.25
+  exposure: 0.5
+  exposureSuccess: 0.15
+  amount: 10
+  cap: 20000
+  shield: 3600
+
+# amount: units of tetrodotoxin in their blood. untreated it kills in a few minutes, dylovene saves them
+- type: personalOperation
+  id: PersonalAssassination
+  name: retinue-personal-assassination
+  description: retinue-personal-assassination-desc
+  kind: Assassination
+  price: 15000
+  duration: 900
+  cooldown: 3600
+  minLevel: 7
+  minRank: 2
+  chance: 0.05
+  difficulty: 11
+  xp: 250
+  risk: 0.8
+  lethality: 0.5
+  exposure: 0.7
+  exposureSuccess: 0.25
+  amount: 30
+  shield: 5400
+
+- type: reagent
+  id: Tetrodotoxin
+  name: reagent-name-tetrodotoxin
+  group: Toxins
+  desc: reagent-desc-tetrodotoxin
+  physicalDesc: reagent-physical-desc-translucent
+  color: "#e8eef0"
+  metabolisms:
+    Poison:
+      metabolismRate: 0.1
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 1
+      - !type:PopupMessage
+        type: Local
+        visualType: SmallCaution
+        messages: [ "reagent-effect-tetrodotoxin-numb" ]
+        probability: 0.05

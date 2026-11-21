@@ -1,5 +1,6 @@
 using System.Numerics;
 using Content.Server._Crescent.NpcSquad;
+using Content.Server.Storage.EntitySystems;
 using Content.Shared._Crescent.Territory;
 using Content.Shared.Camera;
 using Robust.Server.Audio;
@@ -20,6 +21,7 @@ public sealed class TerritoryDropPodSystem : EntitySystem
     [Dependency] private readonly NpcSquadSystem _squad = default!;
     [Dependency] private readonly SharedCameraRecoilSystem _recoil = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
+    [Dependency] private readonly EntityStorageSystem _storage = default!;
 
     private static readonly EntProtoId Pod = "TerritoryDropPod";
 
@@ -41,6 +43,41 @@ public sealed class TerritoryDropPodSystem : EntitySystem
         payload.RegionId = regionId;
         payload.Escort = escort;
         payload.Recruiter = recruiter;
+        return uid;
+    }
+
+    public EntityUid LaunchRaider(EntityCoordinates target, EntProtoId raider, string regionId, float delay)
+    {
+        var uid = Launch(target, raider, string.Empty, regionId, false, delay: delay);
+        Comp<TerritoryDropPodPayloadComponent>(uid).Raider = true;
+        return uid;
+    }
+
+    public EntityUid LaunchCargo(EntityCoordinates target, EntProtoId cargo, float delay = 0f, List<EntProtoId>? contents = null)
+    {
+        var uid = Launch(target, cargo, string.Empty, string.Empty, false, null, delay);
+        var payload = Comp<TerritoryDropPodPayloadComponent>(uid);
+        payload.Cargo = true;
+        if (contents != null)
+            payload.Contents = contents;
+
+        return uid;
+    }
+
+    public EntityUid LaunchAssault(EntityCoordinates target, EntProtoId soldier, string faction, float delay = 0f)
+    {
+        var uid = Launch(target, soldier, faction, string.Empty, false, null, delay);
+        Comp<TerritoryDropPodPayloadComponent>(uid).Assault = true;
+        return uid;
+    }
+
+    public EntityUid LaunchCompanion(EntityCoordinates target, EntProtoId soldier, string faction, EntityUid recruiter,
+        string owner, int npc)
+    {
+        var uid = Launch(target, soldier, faction, string.Empty, true, recruiter);
+        var payload = Comp<TerritoryDropPodPayloadComponent>(uid);
+        payload.RetinueOwner = owner;
+        payload.RetinueNpc = npc;
         return uid;
     }
 
@@ -83,6 +120,37 @@ public sealed class TerritoryDropPodSystem : EntitySystem
 
         // off first, or this pod still counts against the recruiter's squad room below
         RemComp<TerritoryDropPodPayloadComponent>(uid);
+
+        if (payload.Raider)
+        {
+            EnsureComp<TerritoryRaiderComponent>(soldier).RegionId = payload.RegionId;
+            return;
+        }
+
+        if (payload.Cargo || payload.Assault || payload.RetinueOwner != null)
+        {
+            foreach (var item in payload.Contents)
+            {
+                var thing = Spawn(item, coords);
+                if (!_storage.Insert(thing, soldier))
+                    _transform.SetCoordinates(thing, coords);
+            }
+
+            if (payload.Assault)
+                RemComp<NpcSquadRecruitableComponent>(soldier);
+
+            if (payload.RetinueOwner is { } owner)
+            {
+                var recruiter = payload.Recruiter is { } who && !TerminatingOrDeleted(who) ? who : (EntityUid?) null;
+                if (recruiter != null)
+                    _squad.TryRecruit(recruiter.Value, soldier);
+
+                var ev = new RetinueCompanionLandedEvent(soldier, owner, payload.RetinueNpc, recruiter);
+                RaiseLocalEvent(ref ev);
+            }
+
+            return;
+        }
 
         var marker = EnsureComp<TerritoryGarrisonSoldierComponent>(soldier);
         marker.Faction = payload.Faction;

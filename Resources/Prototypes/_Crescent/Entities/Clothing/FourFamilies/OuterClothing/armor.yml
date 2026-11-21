@@ -160,7 +160,7 @@
   parent: ClothingOuterEVASuitBase
   id: ClothingOuterBeltrunnerEVA
   name: pact beltrunner's voidsuit
-  description: A spaceworthy softsuit belonging to the Izdari family of the Atyrian Pact. Repaired many times over.
+  description: A spaceworthy softsuit belonging to the Izdari family of the Taypani-Atyrian Pact. Repaired many times over.
   components:
   - type: Sprite
     sprite: _Crescent/Clothing/FourFamilies/OuterClothing/beltrunner.rsi

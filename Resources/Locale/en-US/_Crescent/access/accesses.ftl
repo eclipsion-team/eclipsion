@@ -17,7 +17,7 @@ id-card-access-level-syndicateinterdyne = Interdyne
 id-card-access-level-syndicateinterdynearmory = Interdyne Armory
 id-card-access-level-syndicatesaws = Shipbreaker Union
 id-card-access-level-syndicateramzi = Cyberdawn
-id-card-access-level-syndicateringleader = Administrator
+id-card-access-level-syndicateringleader = Ringleader
 id-card-access-level-syndicatearmory = Federation Armory
 
 # empire
@@ -74,6 +74,6 @@ id-card-access-level-arabet = Arabet
 id-card-access-level-thukker = Thukker
 id-card-access-level-Alseik = Al-Seik
 id-card-access-level-Servile = Servile
-id-card-access-level-Families = General Four Families access
+id-card-access-level-Families = General Pact access
 id-card-access-level-Izdari = Izdari
 

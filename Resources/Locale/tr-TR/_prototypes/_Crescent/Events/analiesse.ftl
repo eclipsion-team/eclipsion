@@ -1,2 +1,2 @@
-ent-AnaliesseArrival = Analiesse Varışı
-ent-AnaliesseDerelict = Analiesse Enkazı
+ent-AnaliesseArrival = Analliesse Varışı
+ent-AnaliesseDerelict = Analliesse Enkazı

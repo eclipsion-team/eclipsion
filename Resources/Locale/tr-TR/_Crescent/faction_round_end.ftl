@@ -56,23 +56,23 @@ faction-mission-league-desc =
     Görüşmeler başarısız olursa belgeyi Lig kıdemli subaylarının ofislerinde ara. Sağlam olarak geri getir. Mandanın iznine de ihtiyacımız olacak.
 faction-mission-league-announce = İşçi Ligi Denetim Komitesi, silahlı ticaret gemileri için bir Taypan tonaj iznini onayladı. Oylama kamu kayıtlarına geçirildi.
 faction-mission-league-sender = Denizcilik Komiserliği
-faction-mission-item-authkey = Analiesse yetki anahtarı
-faction-mission-cmm-name = Analiesse Anahtarını Kurtar
+faction-mission-item-authkey = Analliesse yetki anahtarı
+faction-mission-cmm-name = Analliesse Anahtarını Kurtar
 faction-mission-cmm-desc =
     MINUTEMEN KOMUTA DİREKTİFİ
     {""}
-    Uzun menzilli taramalar, kayıp olarak bildirilmesinden yıllar sonra Analiesse ile eşleşen bir gövde tespit etti. Komuta kimlik doğrulama anahtarı hâlâ gemide olabilir.
+    Uzun menzilli taramalar, kayıp olarak bildirilmesinden yıllar sonra Analliesse ile eşleşen bir gövde tespit etti. Komuta kimlik doğrulama anahtarı hâlâ gemide olabilir.
     {""}
     Enkaza bin, anahtarı kurtar ve terminale getir. Diğer ekipler de aynı sinyali almış olabilir.
     {""}
     Anahtarın amacını açık kanallarda konuşma. Döndüğünde Komuta ilgilenecek.
-faction-mission-cmm-announce = Koloni Minutemen'leri Analiesse kimlik doğrulama anahtarını kurtardı. Minutemen Komutası anahtarı teslim aldı.
+faction-mission-cmm-announce = Koloni Minutemen'leri Analliesse kimlik doğrulama anahtarını kurtardı. Minutemen Komutası anahtarı teslim aldı.
 faction-mission-cmm-sender = Minutemen Komutası
 faction-finale-dsm = Mekik sensörlerinde devasa bir İmparatorluk sinyali belirdi: COUNTSMAN. Kont Olywier takviyeleri onayladı ve mobil üssü Taypan'a taşıyor.
 faction-finale-ncwl = Mekik sensörleri, Balreska'nın inşası sırasında görev yapan Komünar kruvazörü DEAR CLEMENTINE'i tespit etti. Lig Yüksek Komutanlığı onu Taypan'a gönderdi.
 faction-finale-tfsc = TFCF, JACKAL'ı Taypan'a getirmeye yetecek kadar sözleşme, erişim ve ortak destek sağladı. Federasyonun artık bağımsız pazarını kendi şartlarıyla savunabilecek bir platformu var. Ticari savaş yeni bir evreye girdi.
 faction-finale-shi = Mekik sensörleri AMATERASU'yu tespit etti. Her iki büyük gücün izniyle Shinohara mobil üssünü Taypan'a taşıyor.
-faction-finale-cmm = Koloni Minutemen'leri, temsil ettiği hayali yeniden canlandırmaya yetecek kadar Analiesse arşivini ve komuta kimlik doğrulamasını kurtardı. CMM yerel hukuku İmparatorluğa itaate dönüştürmeyi reddettikten sonra İmparatorluk kuvvetleri eski mobil karargâhı yok etmişti. Mekik konsolun artık yeniden ANALIESSE'yi algılıyor. Taypan kurtulmuş değil, ama Gliess Santo'nun ötesinde bir kez daha kamusal bir devriye kuvvetine sahip olabilir.
+faction-finale-cmm = Koloni Minutemen'leri, temsil ettiği hayali yeniden canlandırmaya yetecek kadar Analliesse arşivini ve komuta kimlik doğrulamasını kurtardı. CMM yerel hukuku İmparatorluğa itaate dönüştürmeyi reddettikten sonra İmparatorluk kuvvetleri eski mobil karargâhı yok etmişti. Mekik konsolun artık yeniden ANALIESSE'yi algılıyor. Taypan kurtulmuş değil, ama Gliess Santo'nun ötesinde bir kez daha kamusal bir devriye kuvvetine sahip olabilir.
 faction-victory-pending =
     SAVAŞ NEREDEYSE BİTTİ. Hâlâ kendi renklerini dalgalandıran her güç merkezi { $factions } fraksiyonuna ait.
     {""}

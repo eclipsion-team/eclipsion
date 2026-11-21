@@ -29,6 +29,12 @@
     MaterialSilo: 1
     MappingConsole: 1
     RepairConsole: 0
+    SolarPanel: 10
+    SolarTracker: 1
+    SolarConsole: 1
+    MedicalBay: 0
+    SupplyDepot: 1
+    SensorArray: 0
   productionSpeed: 1
   extraStorage: 0
   stockRewardMultiplier: 1
@@ -69,6 +75,12 @@
     MaterialSilo: 1
     MappingConsole: 1
     RepairConsole: 0
+    SolarPanel: 20
+    SolarTracker: 1
+    SolarConsole: 1
+    MedicalBay: 3
+    SupplyDepot: 1
+    SensorArray: 1
   productionSpeed: 1.5
   extraStorage: 3
   stockRewardMultiplier: 1.5
@@ -110,6 +122,12 @@
     MaterialSilo: 1
     MappingConsole: 1
     RepairConsole: 1
+    SolarPanel: 30
+    SolarTracker: 1
+    SolarConsole: 1
+    MedicalBay: 5
+    SupplyDepot: 1
+    SensorArray: 1
   productionSpeed: 2
   extraStorage: 6
   stockRewardMultiplier: 2

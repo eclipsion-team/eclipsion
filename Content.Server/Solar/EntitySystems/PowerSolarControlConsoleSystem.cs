@@ -33,10 +33,16 @@ namespace Content.Server.Solar.EntitySystems
             if (_updateTimer >= 1)
             {
                 _updateTimer -= 1;
-                var state = new SolarControlConsoleBoundInterfaceState(_powerSolarSystem.TargetPanelRotation, _powerSolarSystem.TargetPanelVelocity, _powerSolarSystem.TotalPanelPower, _powerSolarSystem.TowardsSun);
                 var query = EntityQueryEnumerator<SolarControlConsoleComponent, UserInterfaceComponent>();
                 while (query.MoveNext(out var uid, out _, out var uiComp))
                 {
+                    if (!_uiSystem.IsUiOpen((uid, uiComp), SolarControlConsoleUiKey.Key))
+                        continue;
+
+                    var grid = _powerSolarSystem.GetGrid(uid);
+                    var state = grid != null
+                        ? new SolarControlConsoleBoundInterfaceState(grid.TargetRotation, grid.TargetVelocity, grid.TotalPower, _powerSolarSystem.TowardsSun)
+                        : new SolarControlConsoleBoundInterfaceState(_powerSolarSystem.TargetPanelRotation, _powerSolarSystem.TargetPanelVelocity, _powerSolarSystem.TotalPanelPower, _powerSolarSystem.TowardsSun);
                     _uiSystem.SetUiState((uid, uiComp), SolarControlConsoleUiKey.Key, state);
                 }
             }
@@ -44,15 +50,23 @@ namespace Content.Server.Solar.EntitySystems
 
         private void OnUIMessage(EntityUid uid, SolarControlConsoleComponent component, SolarControlConsoleAdjustMessage msg)
         {
+            // Eclipsion - a console only steers the panels on its own grid; a tracker there overrides it
+            if (Transform(uid).GridUid is not { } gridUid)
+                return;
+
+            var grid = EnsureComp<SolarGridComponent>(gridUid);
+            if (grid.Tracking)
+                return;
+
             if (double.IsFinite(msg.Rotation))
             {
-                _powerSolarSystem.TargetPanelRotation = msg.Rotation.Reduced();
+                grid.TargetRotation = msg.Rotation.Reduced();
             }
             if (double.IsFinite(msg.AngularVelocity))
             {
                 var degrees = msg.AngularVelocity.Degrees;
                 degrees = Math.Clamp(degrees, -PowerSolarSystem.MaxPanelVelocityDegrees, PowerSolarSystem.MaxPanelVelocityDegrees);
-                _powerSolarSystem.TargetPanelVelocity = Angle.FromDegrees(degrees);
+                grid.TargetVelocity = Angle.FromDegrees(degrees);
             }
         }
 

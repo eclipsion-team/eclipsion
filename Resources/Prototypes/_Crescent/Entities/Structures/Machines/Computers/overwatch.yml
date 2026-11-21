@@ -263,7 +263,7 @@
 - type: entity
   parent: BaseComputerOverwatch
   id: SRMOverwatchComputer
-  name: overwatch console SRM
+  name: overwatch console Militia
   components:
   - type: OverwatchConsole
     faction: SRM
@@ -408,7 +408,7 @@
 - type: entity
   parent: BaseOverwatchClipboard
   id: SRMOverwatchClipboard
-  name: overwatch console SRM
+  name: overwatch console Militia
   components:
   - type: OverwatchConsole
     faction: SRM

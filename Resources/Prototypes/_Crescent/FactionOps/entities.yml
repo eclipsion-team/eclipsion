@@ -1,0 +1,40 @@
+- type: entity
+  parent: BaseItem
+  id: RetinueCartridge
+  name: retinue cartridge
+  description: Keeps the books on the people who answer to you personally.
+  components:
+  - type: Sprite
+    sprite: Objects/Devices/cartridge.rsi
+    state: cart-y
+  - type: UIFragment
+    ui: !type:RetinueUi
+  - type: Cartridge
+    programName: retinue-program-name
+    icon:
+      sprite: Objects/Devices/cartridge.rsi
+      state: cart-y
+  - type: RetinueCartridge
+  - type: OwnerLockedProgram
+
+# filled with whatever was ordered when it lands
+- type: entity
+  parent: CrateMilitary
+  id: CrateFactionArms
+  name: arms shipment
+  description: Guns and ammunition sent in from outside the sector.
+
+- type: entity
+  parent: CrateGenericSteel
+  id: CrateFactionOreShipment
+  name: ore shipment
+  description: Raw ore from the mining sectors outside.
+  components:
+  - type: StorageFill
+    contents:
+      - id: SteelOre
+        amount: 3
+      - id: PlasmaOre
+      - id: GoldOre
+      - id: SilverOre
+      - id: UraniumOre

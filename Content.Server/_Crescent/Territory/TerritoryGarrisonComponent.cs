@@ -36,7 +36,33 @@ public sealed partial class TerritoryDropPodPayloadComponent : Component
     [DataField]
     public bool Escort;
 
+    // a raider for the holder to fight off, not one of theirs
+    [DataField]
+    public bool Raider;
+
     // an escort joins this player's squad when it lands
     [ViewVariables]
     public EntityUid? Recruiter;
+
+    // a crate, not a soldier
+    [DataField]
+    public bool Cargo;
+
+    // put into the crate when it lands
+    [DataField]
+    public List<EntProtoId> Contents = new();
+
+    // sent against whoever holds the ground
+    [DataField]
+    public bool Assault;
+
+    // somebody's own retinue npc
+    [DataField]
+    public string? RetinueOwner;
+
+    [DataField]
+    public int RetinueNpc;
 }
+
+[ByRefEvent]
+public readonly record struct RetinueCompanionLandedEvent(EntityUid Soldier, string Owner, int Npc, EntityUid? Recruiter);

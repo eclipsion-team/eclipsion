@@ -265,6 +265,26 @@
       - material: Steel
         amount: 1
         doAfter: 1
+    - to: solarPanelFrame
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+    - to: solarTrackerFrame
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+    - to: solarConsoleFrame
+      steps:
+      - material: Steel
+        amount: 10
+        doAfter: 2
+    - to: cableTerminal
+      steps:
+      - material: Cable
+        amount: 10
+        doAfter: 2
     - to: cableHV
       steps:
       - material: CableHV
@@ -538,8 +558,124 @@
         amount: 1
         doAfter: 1
 
-  # Command
+    # Second batch
+    - to: hydroponicsTrayFrame
+      steps:
+      - material: Steel
+        amount: 10
+        doAfter: 2
+    - to: waterTank
+      steps:
+      - material: Steel
+        amount: 10
+        doAfter: 2
+    - to: seedExtractorFrame
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+    - to: seedVendorFrame
+      steps:
+      - material: Steel
+        amount: 10
+        doAfter: 2
+    - to: nutriVendorFrame
+      steps:
+      - material: Steel
+        amount: 10
+        doAfter: 2
+    - to: chefVendFrame
+      steps:
+      - material: Steel
+        amount: 10
+        doAfter: 2
+    - to: microwaveFrame
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+    - to: reagentGrinderFrame
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+    - to: medVendorFrame
+      steps:
+      - material: Steel
+        amount: 10
+        doAfter: 2
+    - to: wallMedVendorFrame
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+    - to: stasisBedFrame
+      steps:
+      - material: Steel
+        amount: 10
+        doAfter: 2
+    - to: blastDoorFrame
+      steps:
+      - material: Steel
+        amount: 10
+        doAfter: 2
+    - to: shuttersFrame
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+    - to: firelockFrame
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+    - to: firelockGlassFrame
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+    - to: doorButton
+      steps:
+      - material: Steel
+        amount: 2
+        doAfter: 2
+    - to: oxygenCanister
+      steps:
+      - material: Steel
+        amount: 15
+        doAfter: 2
+    - to: nitrogenCanister
+      steps:
+      - material: Steel
+        amount: 15
+        doAfter: 2
+    - to: gasMixer
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+    - to: gasFilter
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+    - to: gasPressurePump
+      steps:
+      - material: Steel
+        amount: 5
+        doAfter: 2
+    - to: supplyDepotFrame
+      steps:
+      - material: Steel
+        amount: 20
+        doAfter: 2
+    - to: sensorArrayFrame
+      steps:
+      - material: Steel
+        amount: 15
+        doAfter: 2
 
+  # Command
   - node: administrationConsoleFrame
     entity: PersistentPoiFrameAdministrationConsole
     edges:
@@ -1358,6 +1494,87 @@
   - node: smallLight
     entity: PoweredSmallLightPersistentPoi
 
+  # Solar
+
+  - node: solarPanelFrame
+    entity: PersistentPoiFrameSolarPanel
+    edges:
+    - to: solarPanel
+      steps:
+      - material: Glass
+        amount: 4
+        doAfter: 2
+      completed:
+      - !type:PersistentPoiEnforceLimit
+        category: SolarPanel
+    - to: solarPanelPlasma
+      steps:
+      - material: PlasmaGlass
+        amount: 4
+        doAfter: 2
+      completed:
+      - !type:PersistentPoiEnforceLimit
+        category: SolarPanel
+    - to: solarPanelUranium
+      steps:
+      - material: UraniumGlass
+        amount: 4
+        doAfter: 2
+      completed:
+      - !type:PersistentPoiEnforceLimit
+        category: SolarPanel
+  - node: solarPanel
+    entity: SolarPanelPersistentPoi
+  - node: solarPanelPlasma
+    entity: SolarPanelPlasmaPersistentPoi
+  - node: solarPanelUranium
+    entity: SolarPanelUraniumPersistentPoi
+
+  - node: solarTrackerFrame
+    entity: PersistentPoiFrameSolarTracker
+    edges:
+    - to: solarTrackerGlazed
+      steps:
+      - material: Glass
+        amount: 5
+        doAfter: 2
+  - node: solarTrackerGlazed
+    edges:
+    - to: solarTracker
+      steps:
+      - material: Cable
+        amount: 5
+        doAfter: 2
+      completed:
+      - !type:PersistentPoiEnforceLimit
+        category: SolarTracker
+  - node: solarTracker
+    entity: SolarTrackerPersistentPoi
+
+  - node: solarConsoleFrame
+    entity: PersistentPoiFrameSolarConsole
+    edges:
+    - to: solarConsoleGlazed
+      steps:
+      - material: Glass
+        amount: 5
+        doAfter: 1
+  - node: solarConsoleGlazed
+    edges:
+    - to: solarConsole
+      steps:
+      - material: Cable
+        amount: 10
+        doAfter: 2
+      completed:
+      - !type:PersistentPoiEnforceLimit
+        category: SolarConsole
+  - node: solarConsole
+    entity: ComputerSolarControlPersistentPoi
+
+  - node: cableTerminal
+    entity: CableTerminalPersistentPoi
+
   - node: cableHV
     entity: CableHVPersistentPoi
 
@@ -1963,6 +2180,243 @@
         category: RepairConsole
   - node: repairSlipCMM
     entity: ComputerPersistentPoiRepairSlipCMM
+
+
+  # Second batch: food, medical, blast doors, gas, supply depot, sensor array
+
+  - node: hydroponicsTrayFrame
+    entity: PersistentPoiFrameHydroponicsTray
+    edges:
+    - to: hydroponicsTray
+      steps:
+      - material: Glass
+        amount: 4
+        doAfter: 2
+  - node: hydroponicsTray
+    entity: HydroponicsTrayPersistentPoi
+
+  - node: waterTank
+    entity: WaterTankPersistentPoi
+
+  - node: seedExtractorFrame
+    entity: PersistentPoiFrameSeedExtractor
+    edges:
+    - to: seedExtractor
+      steps:
+      - material: Cable
+        amount: 5
+        doAfter: 2
+  - node: seedExtractor
+    entity: SeedExtractorPersistentPoi
+
+  - node: seedVendorFrame
+    entity: PersistentPoiFrameSeedVendor
+    edges:
+    - to: seedVendor
+      steps:
+      - material: Cable
+        amount: 5
+        doAfter: 2
+  - node: seedVendor
+    entity: VendingMachineSeedsPersistentPoi
+
+  - node: nutriVendorFrame
+    entity: PersistentPoiFrameNutriVendor
+    edges:
+    - to: nutriVendor
+      steps:
+      - material: Cable
+        amount: 5
+        doAfter: 2
+  - node: nutriVendor
+    entity: VendingMachineNutriPersistentPoi
+
+  - node: chefVendFrame
+    entity: PersistentPoiFrameChefVend
+    edges:
+    - to: chefVend
+      steps:
+      - material: Cable
+        amount: 5
+        doAfter: 2
+  - node: chefVend
+    entity: VendingMachineChefvendPersistentPoi
+
+  - node: microwaveFrame
+    entity: PersistentPoiFrameMicrowave
+    edges:
+    - to: microwave
+      steps:
+      - material: Glass
+        amount: 2
+        doAfter: 2
+  - node: microwave
+    entity: KitchenMicrowavePersistentPoi
+
+  - node: reagentGrinderFrame
+    entity: PersistentPoiFrameReagentGrinder
+    edges:
+    - to: reagentGrinder
+      steps:
+      - material: Glass
+        amount: 2
+        doAfter: 2
+  - node: reagentGrinder
+    entity: KitchenReagentGrinderPersistentPoi
+
+  - node: medVendorFrame
+    entity: PersistentPoiFrameMedVendor
+    edges:
+    - to: medVendor
+      steps:
+      - material: Silver
+        amount: 2
+        doAfter: 2
+      completed:
+      - !type:PersistentPoiEnforceLimit
+        category: MedicalBay
+  - node: medVendor
+    entity: VendingMachineMedicalPersistentPoi
+
+  - node: wallMedVendorFrame
+    entity: PersistentPoiFrameWallMedVendor
+    edges:
+    - to: wallMedVendor
+      steps:
+      - material: Silver
+        amount: 1
+        doAfter: 2
+      completed:
+      - !type:PersistentPoiEnforceLimit
+        category: MedicalBay
+  - node: wallMedVendor
+    entity: VendingMachineWallMedicalPersistentPoi
+
+  - node: stasisBedFrame
+    entity: PersistentPoiFrameStasisBed
+    edges:
+    - to: stasisBed
+      steps:
+      - material: Silver
+        amount: 3
+        doAfter: 2
+      completed:
+      - !type:PersistentPoiEnforceLimit
+        category: MedicalBay
+  - node: stasisBed
+    entity: StasisBedPersistentPoi
+
+  - node: blastDoorFrame
+    entity: PersistentPoiFrameBlastDoor
+    edges:
+    - to: blastDoorStage2
+      steps:
+      - material: Plasteel
+        amount: 10
+        doAfter: 2
+  - node: blastDoorStage2
+    edges:
+    - to: blastDoor
+      steps:
+      - material: Cable
+        amount: 5
+        doAfter: 2
+  - node: blastDoor
+    entity: BlastDoorPersistentPoi
+
+  - node: shuttersFrame
+    entity: PersistentPoiFrameShutters
+    edges:
+    - to: shutters
+      steps:
+      - material: Cable
+        amount: 3
+        doAfter: 2
+  - node: shutters
+    entity: ShuttersNormalPersistentPoi
+
+  - node: firelockFrame
+    entity: PersistentPoiFrameFirelock
+    edges:
+    - to: firelock
+      steps:
+      - material: Cable
+        amount: 3
+        doAfter: 2
+  - node: firelock
+    entity: FirelockPersistentPoi
+
+  - node: firelockGlassFrame
+    entity: PersistentPoiFrameFirelockGlass
+    edges:
+    - to: firelockGlass
+      steps:
+      - material: Glass
+        amount: 3
+        doAfter: 2
+  - node: firelockGlass
+    entity: FirelockGlassPersistentPoi
+
+  - node: doorButton
+    entity: SignalButtonPersistentPoi
+
+  - node: oxygenCanister
+    entity: OxygenCanisterPersistentPoi
+
+  - node: nitrogenCanister
+    entity: NitrogenCanisterPersistentPoi
+
+  - node: gasMixer
+    entity: GasMixerPersistentPoi
+
+  - node: gasFilter
+    entity: GasFilterPersistentPoi
+
+  - node: gasPressurePump
+    entity: GasPressurePumpPersistentPoi
+
+  - node: supplyDepotFrame
+    entity: PersistentPoiFrameSupplyDepot
+    edges:
+    - to: supplyDepotStage2
+      steps:
+      - material: Plasteel
+        amount: 10
+        doAfter: 2
+  - node: supplyDepotStage2
+    edges:
+    - to: supplyDepot
+      steps:
+      - material: Cable
+        amount: 10
+        doAfter: 2
+      completed:
+      - !type:PersistentPoiEnforceLimit
+        category: SupplyDepot
+  - node: supplyDepot
+    entity: TerritorySupplyDepot
+
+  - node: sensorArrayFrame
+    entity: PersistentPoiFrameSensorArray
+    edges:
+    - to: sensorArrayStage2
+      steps:
+      - material: Silver
+        amount: 5
+        doAfter: 2
+  - node: sensorArrayStage2
+    edges:
+    - to: sensorArray
+      steps:
+      - material: Cable
+        amount: 10
+        doAfter: 2
+      completed:
+      - !type:PersistentPoiEnforceLimit
+        category: SensorArray
+  - node: sensorArray
+    entity: TerritorySensorArray
+
 
 # Command
 
@@ -2796,7 +3250,7 @@
 - type: construction
   id: PersistentPoiSmes
   name: SMES
-  description: Banks power off high-voltage cable and hands it back when the generators fall short or run dry. Goes between the generators and the substation. Built empty.
+  description: Banks power off high-voltage cable and hands it back when the generators or solars fall short. Goes between the generators and the substation, and only charges through a cable terminal next to it. Built empty.
   graph: PersistentPoiStructures
   startNode: start
   targetNode: smes
@@ -2870,6 +3324,146 @@
   conditions:
   - !type:PersistentPoiHeldGround
   - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiSolarPanel
+  name: solar panel
+  description: A glass solar panel, up to 0.75 kW in full sun. Lay high-voltage cable under it first. Walls and other solid things between it and the sun shade it. The territory's level caps how many panels it can have.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: solarPanel
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Power/Generation/solar_panel.rsi
+    state: solar_panel_glass
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:PersistentPoiWithinLimit
+    category: SolarPanel
+  - !type:TileNotBlocked
+    failIfSpace: false
+
+- type: construction
+  id: PersistentPoiSolarPanelPlasma
+  name: plasma solar panel
+  description: A plasma glass solar panel, up to 4 kW in full sun. Lay high-voltage cable under it first. Walls and other solid things between it and the sun shade it. The territory's level caps how many panels it can have.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: solarPanelPlasma
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Power/Generation/solar_panel.rsi
+    state: solar_panel_plasma
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:PersistentPoiWithinLimit
+    category: SolarPanel
+  - !type:TileNotBlocked
+    failIfSpace: false
+
+- type: construction
+  id: PersistentPoiSolarPanelUranium
+  name: uranium solar panel
+  description: A uranium glass solar panel, up to 6 kW in full sun. Lay high-voltage cable under it first. Walls and other solid things between it and the sun shade it. The territory's level caps how many panels it can have.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: solarPanelUranium
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Power/Generation/solar_panel.rsi
+    state: solar_panel_uranium
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:PersistentPoiWithinLimit
+    category: SolarPanel
+  - !type:TileNotBlocked
+    failIfSpace: false
+
+- type: construction
+  id: PersistentPoiSolarTracker
+  name: solar tracker
+  description: Keeps every solar panel on the territory turned to face the sun, so they always give their full output. One per territory.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: solarTracker
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Power/Generation/solar_panel.rsi
+    state: solar_tracker
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:PersistentPoiWithinLimit
+    category: SolarTracker
+  - !type:TileNotBlocked
+    failIfSpace: false
+
+- type: construction
+  id: PersistentPoiSolarConsole
+  name: solar control console
+  description: Turns the territory's solar panels by hand and shows how much they give. Not needed with a solar tracker, which overrides it. One per territory.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: solarConsole
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Machines/computers.rsi
+    state: solar_screen
+  layers:
+  - sprite: Structures/Machines/computers.rsi
+    state: computer
+  - sprite: Structures/Machines/computers.rsi
+    state: generic_keyboard
+  - sprite: Structures/Machines/computers.rsi
+    state: solar_screen
+  - sprite: Structures/Machines/computers.rsi
+    state: generic_keys
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:PersistentPoiWithinLimit
+    category: SolarConsole
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiCableTerminal
+  name: cable terminal
+  description: The input of an SMES - without one the SMES never charges. Build it next to the SMES with the red cables facing it, and lay high-voltage cable under the terminal.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: cableTerminal
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Power/cable_terminal.rsi
+    state: term
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:PersistentPoiNoPrototypeInTile
+    prototype: CableTerminal
 
 # cable runs go under walls too, so power can be carried through thick hulls; the material silo lays them anywhere in reach
 - type: construction

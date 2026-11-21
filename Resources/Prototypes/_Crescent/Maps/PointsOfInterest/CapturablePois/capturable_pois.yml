@@ -297,6 +297,23 @@
           mapNameTemplate: 'Nemesis Wreck'
 
 - type: gameMap
+  id: DamianPoi
+  mapName: 'DamianPOI'
+  mapPath: /Maps/_Crescent/CapturablePois/damianpoi.yml
+  minPlayers: 0
+  stations:
+    DamianPoi:
+      stationProto: StandardCrescentPOI
+      gridComponents:
+        - type: VesselIcon
+          iffIcon:
+            sprite: _Crescent/ShipIcons/ifficons.rsi
+            state: pointofinterest
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'DamianPOI'
+
+- type: gameMap
   id: CapturablePraxisWreck
   mapName: 'Praxis Wreck'
   mapPath: /Maps/_Crescent/CapturablePois/praxiswreck.yml

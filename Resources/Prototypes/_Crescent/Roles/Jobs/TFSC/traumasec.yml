@@ -27,7 +27,7 @@
   requireAdminNotify: false
   icon: "JobIconSyndieTraumasec"
   chatNameColor: "#b8b8b8"
-  supervisors: You answer to the Interdyne Supervisor and to valid Administrator decisions on Federation-wide matters.
+  supervisors: You answer to the Interdyne Supervisor and to valid Ringleader decisions on Federation-wide matters.
   canBeAntag: false
   requirements:
     - !type:CharacterSpeciesRequirement

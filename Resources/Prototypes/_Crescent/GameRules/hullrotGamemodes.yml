@@ -381,8 +381,8 @@
         pinned: true
         persistent: true
         persistentVersion: 1
-      CapturableNemesisWreck:
-        gameMapID: CapturableNemesisWreck
+      DamianPoi:
+        gameMapID: DamianPoi
         posX: -2500
         posY: 1250
         pinned: true

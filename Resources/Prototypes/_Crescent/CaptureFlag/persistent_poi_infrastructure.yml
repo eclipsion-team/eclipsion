@@ -1,0 +1,1054 @@
+# more territory build menu stuff: food, medbay, blast doors, gas, supply depot, sensor array
+# graph nodes are in persistent_poi_construction.yml
+
+- type: entity
+  parent: SignalButton
+  id: SignalButtonPersistentPoi
+  name: door button
+  suffix: Persistent territory, built
+  description: A button for the blast doors and shutters it is linked to. Only the holder's people can press it.
+  components:
+  - type: PersistentPoiStructure
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: doorButton
+  - type: AccessReader
+    containerAccessProvider: null
+  - type: TerritoryAccess
+  - type: FactionMachine
+    explicit: true
+    normalizeFaction: false
+    deniedPopup: null
+  - type: CaptureRegionDevice
+    updateNpcFaction: false
+
+- type: entity
+  parent: OxygenCanister
+  id: OxygenCanisterPersistentPoi
+  name: oxygen canister
+  suffix: Persistent territory, built
+  description: A canister of oxygen bolted into permanent ground. Only the territory holder's people can work it.
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: oxygenCanister
+  - type: AccessReader
+    access: []
+  - type: FactionMachine
+    faction: ""
+    explicit: true
+    restrictAccess: true
+    normalizeFaction: false
+    deniedPopup: null
+  - type: CaptureRegionDevice
+    updateNpcFaction: false
+
+- type: entity
+  parent: NitrogenCanister
+  id: NitrogenCanisterPersistentPoi
+  name: nitrogen canister
+  suffix: Persistent territory, built
+  description: A canister of nitrogen bolted into permanent ground. Only the territory holder's people can work it.
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: nitrogenCanister
+  - type: AccessReader
+    access: []
+  - type: FactionMachine
+    faction: ""
+    explicit: true
+    restrictAccess: true
+    normalizeFaction: false
+    deniedPopup: null
+  - type: CaptureRegionDevice
+    updateNpcFaction: false
+
+- type: vendingMachineInventory
+  id: TerritorySupplyDepotInventory
+  startingInventory:
+    JugBoriaticFuel: 20
+    CoolantCartridge30: 10
+    MagazineVulcan: 10
+    MagazineLancer: 6
+    MagazineIdna: 6
+    MagazineNeedler: 6
+    MagazineMortar: 6
+    MagazineSwarmer: 4
+    MagazineLightRifleBoxSlug: 6
+    MagazineRocketEmpty: 4
+    CartridgeRocketLowYield: 10
+    CartridgeShellArmorPiercing: 8
+    CartridgeShellHighExplosive: 8
+
+- type: entity
+  parent: NCWLCargoDispenser
+  id: TerritorySupplyDepot
+  name: supply depot
+  suffix: Persistent territory, built
+  description: Fuel, coolant and ship ammunition for anyone passing through. What it takes goes to whoever holds the ground.
+  components:
+  - type: VendingMachine
+    pack: TerritorySupplyDepotInventory
+    offState: off
+    brokenState: broken
+    normalState: normal-unshaded
+  - type: TerritorySupplyDepot
+  - type: PersistentPoiStructure
+  - type: PersistentPoiWorks
+    category: SupplyDepot
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: supplyDepot
+
+- type: entity
+  parent: BaseStructure
+  id: TerritorySensorArray
+  name: sensor array
+  suffix: Persistent territory, built
+  description: A long-range sensor dish. While it has power, every foreign ship in the territory's hex shows on the holder's political map. It also warns of sabotage and assaults being prepared against the territory and makes sabotage harder.
+  components:
+  - type: Sprite
+    sprite: _NF/Structures/Specific/Explorers/salvageradar.rsi
+    noRot: true
+    layers:
+    - state: base
+    - state: unshaded
+      shader: unshaded
+      map: ["enum.PowerDeviceVisualLayers.Powered"]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.Powered:
+        enum.PowerDeviceVisualLayers.Powered:
+          True: { visible: true }
+          False: { visible: false }
+  - type: InteractionOutline
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.45"
+        density: 190
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: ApcPowerReceiver
+    powerLoad: 10000
+  - type: ExtensionCableReceiver
+  - type: TerritorySensorArray
+  - type: PersistentPoiStructure
+  - type: PersistentPoiWorks
+    category: SensorArray
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: sensorArray
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 250
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalGlassBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 2
+            max: 4
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: hydroponicsTray
+  id: HydroponicsTrayPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: hydroponicsTray
+
+- type: entity
+  parent: WaterTankHighCapacity
+  id: WaterTankPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: waterTank
+
+- type: entity
+  parent: SeedExtractor
+  id: SeedExtractorPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: seedExtractor
+
+- type: entity
+  parent: VendingMachineSeeds
+  id: VendingMachineSeedsPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: seedVendor
+
+- type: entity
+  parent: VendingMachineNutri
+  id: VendingMachineNutriPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: nutriVendor
+
+- type: entity
+  parent: VendingMachineChefvend
+  id: VendingMachineChefvendPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: chefVend
+
+- type: entity
+  parent: KitchenMicrowave
+  id: KitchenMicrowavePersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: microwave
+
+- type: entity
+  parent: KitchenReagentGrinder
+  id: KitchenReagentGrinderPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: reagentGrinder
+
+- type: entity
+  parent: VendingMachineMedical
+  id: VendingMachineMedicalPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: PersistentPoiWorks
+    category: MedicalBay
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: medVendor
+
+- type: entity
+  parent: VendingMachineWallMedical
+  id: VendingMachineWallMedicalPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: PersistentPoiWorks
+    category: MedicalBay
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: wallMedVendor
+
+- type: entity
+  parent: StasisBed
+  id: StasisBedPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: PersistentPoiWorks
+    category: MedicalBay
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: stasisBed
+
+- type: entity
+  parent: BlastDoor
+  id: BlastDoorPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: blastDoor
+
+- type: entity
+  parent: ShuttersNormal
+  id: ShuttersNormalPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: shutters
+
+- type: entity
+  parent: Firelock
+  id: FirelockPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: firelock
+
+- type: entity
+  parent: FirelockGlass
+  id: FirelockGlassPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: firelockGlass
+
+- type: entity
+  parent: GasMixer
+  id: GasMixerPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: gasMixer
+
+- type: entity
+  parent: GasFilter
+  id: GasFilterPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: gasFilter
+
+- type: entity
+  parent: GasPressurePump
+  id: GasPressurePumpPersistentPoi
+  suffix: Persistent territory, built
+  components:
+  - type: PersistentPoiStructure
+  - type: Transform
+    anchored: true
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: gasPressurePump
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameHydroponicsTray
+  name: hydroponics tray frame
+  components:
+  - type: Sprite
+    sprite: Structures/Hydroponics/containers.rsi
+    state: hydrotray3
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: hydroponicsTrayFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameSeedExtractor
+  name: seed extractor frame
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/seed_extractor.rsi
+    state: seedextractor-off
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: seedExtractorFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameSeedVendor
+  name: vendor frame
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/VendingMachines/seeds.rsi
+    state: off
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: seedVendorFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameNutriVendor
+  name: vendor frame
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/VendingMachines/nutri_green.rsi
+    state: off
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: nutriVendorFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameChefVend
+  name: vendor frame
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/VendingMachines/chefvend.rsi
+    state: off
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: chefVendFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameMicrowave
+  name: microwave frame
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/microwave.rsi
+    state: mw0
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: microwaveFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameReagentGrinder
+  name: grinder frame
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/juicer.rsi
+    state: juicer0
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: reagentGrinderFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameMedVendor
+  name: vendor frame
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/VendingMachines/medivend.rsi
+    state: off
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: medVendorFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameWallMedVendor
+  name: vendor frame
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/VendingMachines/wallmed.rsi
+    state: off
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: wallMedVendorFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameStasisBed
+  name: stasis bed frame
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/stasis_bed.rsi
+    state: icon
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: stasisBedFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameBlastDoor
+  name: blast door assembly
+  components:
+  - type: Sprite
+    sprite: Structures/Doors/Shutters/blastdoor.rsi
+    state: assembly
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: blastDoorFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameShutters
+  name: shutter frame
+  components:
+  - type: Sprite
+    sprite: Structures/Doors/Shutters/shutters.rsi
+    state: frame
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: shuttersFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameFirelock
+  name: firelock assembly
+  components:
+  - type: Sprite
+    sprite: Structures/Doors/Airlocks/Standard/firelock.rsi
+    state: assembly
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: firelockFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameFirelockGlass
+  name: glass firelock assembly
+  components:
+  - type: Sprite
+    sprite: Structures/Doors/Airlocks/Glass/firelock.rsi
+    state: assembly
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: firelockGlassFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameSupplyDepot
+  name: supply depot frame
+  components:
+  - type: Sprite
+    sprite: _Crescent/Structures/cargovendor.rsi
+    state: off
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: supplyDepotFrame
+
+- type: entity
+  parent: PersistentPoiFrameBase
+  id: PersistentPoiFrameSensorArray
+  name: sensor array frame
+  components:
+  - type: Sprite
+    sprite: _NF/Structures/Specific/Explorers/salvageradar.rsi
+    state: base
+  - type: Construction
+    graph: PersistentPoiStructures
+    node: sensorArrayFrame
+
+# build menu recipes
+
+- type: construction
+  id: PersistentPoiHydroponicsTray
+  name: hydroponics tray
+  description: A tray to grow plants in. Fill it with water and nutrients, plant seeds and look after them.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: hydroponicsTray
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Hydroponics/containers.rsi
+    state: hydrotray3
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiWaterTank
+  name: water tank
+  description: A big tank of water for the trays and the kitchen. It comes full.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: waterTank
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Storage/tanks.rsi
+    state: highwatertank-2
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiSeedExtractor
+  name: seed extractor
+  description: Turns harvested produce back into seeds. Needs power.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: seedExtractor
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Machines/seed_extractor.rsi
+    state: seedextractor-off
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiSeedVendor
+  name: seed vendor
+  description: Sells seeds to plant. Restocked every round. Needs power.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: seedVendor
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Machines/VendingMachines/seeds.rsi
+    state: off
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiNutriVendor
+  name: nutrient vendor
+  description: Sells plant nutrients and gardening tools. Restocked every round. Needs power.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: nutriVendor
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Machines/VendingMachines/nutri_green.rsi
+    state: off
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiChefVend
+  name: ingredient vendor
+  description: Sells cooking ingredients. Restocked every round. Needs power.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: chefVend
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Machines/VendingMachines/chefvend.rsi
+    state: off
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiMicrowave
+  name: microwave
+  description: Cooks food. It can stand on a table. Needs power.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: microwave
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Machines/microwave.rsi
+    state: mw0
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+
+- type: construction
+  id: PersistentPoiReagentGrinder
+  name: reagent grinder
+  description: Grinds and juices produce. It can stand on a table. Needs power.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: reagentGrinder
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Machines/juicer.rsi
+    state: juicer0
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+
+- type: construction
+  id: PersistentPoiMedVendor
+  name: medical vendor
+  description: Sells medicine, bandages and medical tools. Restocked every round. Needs power. Level 2 and up; counts toward the medical bay cap.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: medVendor
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Machines/VendingMachines/medivend.rsi
+    state: off
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:PersistentPoiWithinLimit
+    category: MedicalBay
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiWallMedVendor
+  name: wall medical vendor
+  description: A small medicine vendor on a wall. Restocked every round. Needs power. Level 2 and up; counts toward the medical bay cap.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: wallMedVendor
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Machines/VendingMachines/wallmed.rsi
+    state: off
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: true
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:PersistentPoiWithinLimit
+    category: MedicalBay
+  - !type:WallmountCondition
+
+- type: construction
+  id: PersistentPoiStasisBed
+  name: stasis bed
+  description: Slows everything down for whoever lies on it, so the badly hurt live long enough to be treated. Needs power. Level 2 and up; counts toward the medical bay cap.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: stasisBed
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Machines/stasis_bed.rsi
+    state: icon
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:PersistentPoiWithinLimit
+    category: MedicalBay
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiBlastDoor
+  name: blast door
+  description: A heavy door that only opens on a signal. Link it to a door button with a multitool. Needs power.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: blastDoor
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Doors/Shutters/blastdoor.rsi
+    state: closed
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiShutters
+  name: shutters
+  description: Light shutters that open on a signal. Link them to a door button with a multitool. Needs power.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: shutters
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Doors/Shutters/shutters.rsi
+    state: closed
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiFirelock
+  name: firelock
+  description: Shuts by itself when the air on one side goes bad, holding the breach. It can go under an airlock. Needs power.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: firelock
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Doors/Airlocks/Standard/firelock.rsi
+    state: closed
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: true
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+
+- type: construction
+  id: PersistentPoiFirelockGlass
+  name: glass firelock
+  description: A see-through firelock. Shuts by itself when the air on one side goes bad. It can go under an airlock. Needs power.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: firelockGlass
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Doors/Airlocks/Glass/firelock.rsi
+    state: closed
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: true
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+
+- type: construction
+  id: PersistentPoiDoorButton
+  name: door button
+  description: A wall button for blast doors and shutters - link it to them with a multitool. Only the holder's people can press it.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: doorButton
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Wallmounts/switch.rsi
+    state: dead
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: true
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:WallmountCondition
+
+- type: construction
+  id: PersistentPoiOxygenCanister
+  name: oxygen canister
+  description: A canister full of oxygen, bolted down. Build it on a connector port to feed a mixer. Only the holder's people can work its valve.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: oxygenCanister
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Storage/canister.rsi
+    state: blue
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiNitrogenCanister
+  name: nitrogen canister
+  description: A canister full of nitrogen, bolted down. Build it on a connector port to feed a mixer. Only the holder's people can work its valve.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: nitrogenCanister
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Storage/canister.rsi
+    state: red
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiGasMixer
+  name: gas mixer
+  description: Mixes two gas inlets into one outlet in the ratio you set - oxygen and nitrogen make air. It can run under walls.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: gasMixer
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Piping/Atmospherics/gasmixer.rsi
+    state: gasMixer
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: true
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+
+- type: construction
+  id: PersistentPoiGasFilter
+  name: gas filter
+  description: Pulls one gas out of a pipe into its side outlet. It can run under walls.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: gasFilter
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Piping/Atmospherics/gasfilter.rsi
+    state: gasFilter
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: true
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+
+- type: construction
+  id: PersistentPoiGasPressurePump
+  name: gas pump
+  description: Pushes gas along a pipe up to the pressure you set. It can run under walls.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: gasPressurePump
+  category: construction-category-structures
+  icon:
+    sprite: Structures/Piping/Atmospherics/pump.rsi
+    state: pumpPressure
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: true
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+
+- type: construction
+  id: PersistentPoiSupplyDepot
+  name: supply depot
+  description: Sells boriatic fuel, coolant and ship ammunition to anyone who comes by, and every credit goes into the holder's treasury. Restocked every round. Needs power. One per territory.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: supplyDepot
+  category: construction-category-structures
+  icon:
+    sprite: _Crescent/Structures/cargovendor.rsi
+    state: off
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: true
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:PersistentPoiWithinLimit
+    category: SupplyDepot
+  - !type:TileNotBlocked
+
+- type: construction
+  id: PersistentPoiSensorArray
+  name: sensor array
+  description: While powered, shows your faction every foreign ship in this territory's hex on the political map. Draws 10 kW. Level 2 and up, one per territory.
+  graph: PersistentPoiStructures
+  startNode: start
+  targetNode: sensorArray
+  category: construction-category-structures
+  icon:
+    sprite: _NF/Structures/Specific/Explorers/salvageradar.rsi
+    state: base
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canRotate: false
+  canBuildInImpassable: false
+  hide: true
+  conditions:
+  - !type:PersistentPoiHeldGround
+  - !type:PersistentPoiWithinLimit
+    category: SensorArray
+  - !type:TileNotBlocked
+

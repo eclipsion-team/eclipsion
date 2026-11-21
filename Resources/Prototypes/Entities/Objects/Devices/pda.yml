@@ -109,6 +109,7 @@
       - MoneyTransferCartridge # Ratgore
       - GamblingCartridge # Crescent
       - StockMarketCartridge
+      - RetinueCartridge # Eclipsion
     cartridgeSlot:
       priority: -1
       name: device-pda-slot-component-slot-name-cartridge
@@ -167,6 +168,7 @@
       - MedTekCartridge
       - NanoChatCartridge # DeltaV
       - StockMarketCartridge
+      - RetinueCartridge # Eclipsion
 
 - type: entity
   parent: BasePDA
@@ -240,6 +242,7 @@
       - SecWatchCartridge
       - NanoChatCartridge
       - StockMarketCartridge
+      - RetinueCartridge # Eclipsion
 
 - type: entity
   parent: BasePDA
@@ -406,6 +409,7 @@
       - NanoChatCartridge # DeltaV
       - PsiWatchCartridge
       - StockMarketCartridge
+      - RetinueCartridge # Eclipsion
 
 - type: entity
   name: logistics officer PDA # DeltaV - Logistics Department replacing Cargo
@@ -428,6 +432,7 @@
       - NanoChatCartridge
       - StockTradingCartridge # DeltaV - StockTrading
       - StockMarketCartridge
+      - RetinueCartridge # Eclipsion
 
 - type: entity
   name: LO special PDA unit # DeltaV - Logistics Department replacing Cargo
@@ -450,6 +455,7 @@
       - StockTradingCartridge # DeltaV - StockTrading
       - NanoChatCartridge # DeltaV
       - StockMarketCartridge
+      - RetinueCartridge # Eclipsion
 
 - type: entity
   parent: BasePDA
@@ -470,6 +476,7 @@
     - StockTradingCartridge # DeltaV - StockTrading
     - NanoChatCartridge # DeltaV
     - StockMarketCartridge
+    - RetinueCartridge # Eclipsion
 
 - type: entity
   parent: BasePDA
@@ -492,6 +499,7 @@
       - AstroNavCartridge
       - NanoChatCartridge
       - StockMarketCartridge
+      - RetinueCartridge # Eclipsion
 
 - type: entity
   parent: BasePDA
@@ -533,6 +541,7 @@
       - SecWatchCartridge
       - NanoChatCartridge
       - StockMarketCartridge
+      - RetinueCartridge # Eclipsion
 
 - type: entity
   parent: BasePDA
@@ -847,6 +856,7 @@
     - LogProbeCartridge
     - NanoChatCartridge # DeltaV
     - StockMarketCartridge
+    - RetinueCartridge # Eclipsion
 
 - type: entity
   parent: BasePDA
@@ -869,6 +879,7 @@
       - SecWatchCartridge
       - NanoChatCartridge
       - StockMarketCartridge
+      - RetinueCartridge # Eclipsion
 
 - type: entity
   parent: BasePDA
@@ -891,6 +902,7 @@
       - SecWatchCartridge
       - NanoChatCartridge
       - StockMarketCartridge
+      - RetinueCartridge # Eclipsion
 
 - type: entity
   parent: BasePDA

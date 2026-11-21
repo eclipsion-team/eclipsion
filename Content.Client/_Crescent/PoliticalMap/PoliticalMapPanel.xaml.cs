@@ -71,6 +71,7 @@ public sealed partial class PoliticalMapPanel : BoxContainer
         Map.ViewerPosition = Viewer is { } viewer && _entMan.TryGetComponent(viewer, out TransformComponent? xform)
             ? _transform.GetWorldPosition(xform)
             : null;
+        Map.Contacts = _system.Contacts;
     }
 
     private void SetData(PoliticalMapData data)

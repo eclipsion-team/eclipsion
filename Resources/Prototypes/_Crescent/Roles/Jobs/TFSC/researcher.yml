@@ -19,7 +19,7 @@
   requireAdminNotify: false
   icon: "JobIconCyberdawnTech"
   chatNameColor: "#2e4e9a"
-  supervisors: You answer to the Cyberdawn Supervisor and to valid Administrator decisions on Federation-wide matters.
+  supervisors: You answer to the Cyberdawn Supervisor and to valid Ringleader decisions on Federation-wide matters.
   canBeAntag: false
   requirements:
     - !type:CharacterSpeciesRequirement

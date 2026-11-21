@@ -257,7 +257,7 @@
 
 - type: entity
   id: RandomHumanoidSpawnerTFSCInfanteer
-  name: Coalition Infanteer
+  name: Gorlex Infanteer
   suffix: TFSC, Infanteer, Ghost Role
   components:
     - type: Sprite
@@ -275,9 +275,9 @@
     - Abductor
   components:
     - type: GhostRole
-      name: Coalition Infanteer
-      description: A hardsuited Coalition infanteer, sent in as part of a strike team.
-      rules: Serve the Coalition and follow your lieutenant. Fight the enemies of the Coalition.
+      name: Gorlex Infanteer
+      description: A hardsuited Gorlex infanteer, sent in as part of a strike team.
+      rules: Serve the Federation and follow your lieutenant. Fight the enemies of the Federation.
       raffle:
         settings: short
     - type: LanguageAdder
@@ -320,7 +320,7 @@
 
 - type: entity
   id: RandomHumanoidSpawnerTFSCLieutenant
-  name: Coalition Lieutenant
+  name: Gorlex Lieutenant
   suffix: TFSC, Lieutenant, Ghost Role
   components:
     - type: Sprite
@@ -338,9 +338,9 @@
     - Abductor
   components:
     - type: GhostRole
-      name: Coalition Lieutenant
-      description: A Coalition lieutenant, leading a strike team of infanteers.
-      rules: Lead your infanteers and serve the Coalition. Fight the enemies of the Coalition.
+      name: Gorlex Lieutenant
+      description: A Gorlex lieutenant, leading a strike team of infanteers.
+      rules: Lead your infanteers and serve the Federation. Fight the enemies of the Federation.
       raffle:
         settings: short
     - type: LanguageAdder

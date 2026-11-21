@@ -102,9 +102,9 @@ great-hunt-victory-tap = { $viewer ->
    *[other] TAP VICTORY — The Pact holds the Great Altar. The Great Hunt is over.
 }
 great-hunt-victory-srm = { $viewer ->
-    [SRM] SRM VICTORY — The Great Altar burns blue, consecrated in the Saint's name. The Pact's caravans flee the field and the hymns of the faithful fill the halls. The Great Hunt is won.
+    [SRM] MILITIA VICTORY — The Great Altar burns blue, consecrated in the Saint's name. The Pact's caravans flee the field and the hymns of the faithful fill the halls. The Great Hunt is won.
     [TAP] DEFEAT — The Great Altar burns with the hunters' pale fire. Our caravans flee the field. The Great Hunt is lost.
-   *[other] SRM VICTORY — The Militia holds the Great Altar. The Great Hunt is over.
+   *[other] MILITIA VICTORY — The Militia holds the Great Altar. The Great Hunt is over.
 }
 great-hunt-victory-generic = { $viewer ->
     [TAP] { $faction ->

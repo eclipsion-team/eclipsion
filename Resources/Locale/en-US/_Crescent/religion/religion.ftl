@@ -26,7 +26,7 @@ religion-name-veiled-mother = Covenant of the Veiled Mother
 religion-description-veiled-mother = The psionic faith of the Taypani-Atyrian Pact. Every mind is a separated child of the Mother, and psions hear her most clearly. The Covenant is entered only through the Binding, at the Prophet's hand. One family, one Mother, one road beyond the veil.
 
 religion-name-unbroken-pattern = Doctrine of the Unbroken Pattern
-religion-description-unbroken-pattern = The Saint's Militia's hunter-faith. Psionics fracture the sacred human pattern, and the Veiled Mother is a false presence speaking through damaged minds. What is whole must hunt what would deform it.
+religion-description-unbroken-pattern = The Saint's Militia's hunter-faith, a radical reading of the Four Saints that accuses the Synod of compromise. Psionics fracture the sacred human pattern, and the Veiled Mother is a false presence speaking through damaged minds. What is whole must hunt what would deform it.
 
 religion-name-last-watch = Creed of the Last Watch
 religion-description-last-watch = The civic martyr-creed of Gliessian law. Every Sheriff and Deputy inherits the unfinished watch of Analliesse and the First Watchers. Analliesse did not fall. It completed its watch.

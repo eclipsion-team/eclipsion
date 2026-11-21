@@ -108,7 +108,7 @@ public sealed class StockCompanySystem : EntitySystem
 
             // Only companies that actually traded this round recover. A delisted company is frozen in
             // every sense — it comes back at exactly the price it crashed to. You recover by playing.
-            if (!company.Active)
+            if (!company.InPool)
                 continue;
 
             company.PriceMultiplier += (1f - company.PriceMultiplier) * RoundRecovery;
@@ -183,7 +183,7 @@ public sealed class StockCompanySystem : EntitySystem
         for (var i = 0; i < _companies.Count; i++)
         {
             var company = _companies[i];
-            if (!company.Active)
+            if (!company.InPool)
                 continue;
 
             var shift = ConsumePressure(company);
@@ -245,19 +245,16 @@ public sealed class StockCompanySystem : EntitySystem
         return total;
     }
 
-    /// <summary>
-    /// The total weight the listed companies share out between them. Equals the sum of their opening
-    /// shares, so with everyone at their opening price every multiplier is exactly 1.
-    /// </summary>
-    private float ListedWeightTarget()
+    // what the listed companies weigh right now, a shift only moves weight around inside this
+    private float ListedWeight()
     {
-        var target = 0f;
+        var sum = 0f;
         foreach (var company in _companies)
         {
-            if (company.Active)
-                target += company.InitialShare;
+            if (company.InPool)
+                sum += company.InitialShare * company.PriceMultiplier;
         }
-        return target;
+        return sum;
     }
 
     /// <summary>
@@ -279,7 +276,7 @@ public sealed class StockCompanySystem : EntitySystem
         for (var i = 0; i < _companies.Count; i++)
         {
             var company = _companies[i];
-            if (!company.Active)
+            if (!company.InPool)
                 continue;
 
             weights[i] = company.InitialShare * company.PriceMultiplier;
@@ -297,7 +294,7 @@ public sealed class StockCompanySystem : EntitySystem
 
         for (var i = 0; i < _companies.Count; i++)
         {
-            if (!_companies[i].Active)
+            if (!_companies[i].InPool)
                 continue;
 
             gains[i] = weights[i] * shifts[i];
@@ -307,39 +304,35 @@ public sealed class StockCompanySystem : EntitySystem
         for (var i = 0; i < _companies.Count; i++)
         {
             var company = _companies[i];
-            if (!company.Active)
+            if (!company.InPool)
                 continue;
 
             var funding = totalGain * (weights[i] / totalWeight);
             company.PriceMultiplier = (weights[i] + gains[i] - funding) / company.InitialShare;
         }
 
-        Normalize();
+        Normalize(totalWeight);
     }
 
     /// <summary>
-    /// Clamps every price into its allowed band, rescales the listed companies so the pool's weight is
-    /// exactly conserved, then rebuilds the derived prices and percentages.
+    /// Clamps every price into its allowed band and rebuilds the derived prices and percentages. With a
+    /// target it also rescales the listed companies back to that weight, so clamping can't leak value.
     /// </summary>
-    private void Normalize()
+    private void Normalize(float target = 0f)
     {
         foreach (var company in _companies)
             company.PriceMultiplier = Math.Clamp(company.PriceMultiplier, MinMultiplier, MaxMultiplier);
 
-        var target = ListedWeightTarget();
-        var sum = 0f;
-        foreach (var company in _companies)
-        {
-            if (company.Active)
-                sum += company.InitialShare * company.PriceMultiplier;
-        }
+        // no fixed target. scaling to the opening shares made every price jump on the next tick
+        // whenever a company got listed or delisted (round start, other gamemode, offline protection)
+        var sum = ListedWeight();
 
         if (target > 0f && sum > 0f)
         {
             var scale = target / sum;
             foreach (var company in _companies)
             {
-                if (!company.Active)
+                if (!company.InPool)
                     continue;
 
                 // Clamped again after scaling, not just before it. The rescale is what conserves the pool, but
@@ -360,13 +353,13 @@ public sealed class StockCompanySystem : EntitySystem
     /// </summary>
     private void RecalculateDerived()
     {
-        var target = ListedWeightTarget();
+        var target = ListedWeight();
 
         foreach (var company in _companies)
         {
             company.CurrentPrice = company.BasePrice * company.PriceMultiplier;
             company.PriceChange = company.PriceMultiplier - 1.0f;
-            company.Share = company.Active && target > 0f
+            company.Share = company.InPool && target > 0f
                 ? company.InitialShare * company.PriceMultiplier / target
                 : 0f;
         }
@@ -397,7 +390,7 @@ public sealed class StockCompanySystem : EntitySystem
             return false;
 
         var company = _companies.Find(c => c.Id == companyId);
-        if (company == null || !company.Active)
+        if (company == null || !company.InPool)
             return false;
 
         company.Pressures.Add(new StockPressure(magnitude / durationTicks, durationTicks));
@@ -418,7 +411,7 @@ public sealed class StockCompanySystem : EntitySystem
         EnsureInitialized();
 
         var index = _companies.FindIndex(c => c.Id == companyId);
-        if (index < 0 || !_companies[index].Active || !float.IsFinite(magnitude) || magnitude == 0f)
+        if (index < 0 || !_companies[index].InPool || !float.IsFinite(magnitude) || magnitude == 0f)
             return false;
 
         var shifts = new float[_companies.Count];
@@ -470,25 +463,24 @@ public sealed class StockCompanySystem : EntitySystem
         RaiseLocalEvent(ref ev);
     }
 
-    /// <summary>
-    /// Delists every faction company. The signal system relists the ones whose faction actually turns
-    /// up, so a mode that fields only two powers trades only those two.
-    /// </summary>
-    public void DeactivateFactionCompanies()
+    // still tradable, but its price sits still while its faction is not in the round.
+    // otherwise it soaks up whatever the fielded ones lose and climbs for free
+    public void SetFrozen(string companyId, bool frozen)
     {
         EnsureInitialized();
 
-        foreach (var company in _companies)
-        {
-            if (company.Neutral)
-                continue;
+        var company = _companies.Find(c => c.Id == companyId);
+        if (company == null || company.Neutral || company.Frozen == frozen)
+            return;
 
-            company.Active = false;
-            company.Pressures.Clear();
-        }
+        company.Frozen = frozen;
+        company.Pressures.Clear();
 
         RecalculateDerived();
+
         _dirty = true;
+        var ev = new StockCompaniesUpdatedEvent();
+        RaiseLocalEvent(ref ev);
     }
 
     public List<StockCompanyData> GetCompanies()
@@ -554,19 +546,19 @@ public sealed class StockCompanySystem : EntitySystem
         if (target == null || target.BasePrice <= 0f || !double.IsFinite(price) || price <= 0d)
             return false;
 
+        var poolTarget = ListedWeight();
         target.PriceMultiplier = Math.Clamp((float) (price / target.BasePrice), MinMultiplier, MaxMultiplier);
 
         // Absorb the difference across the *other* listed companies, so the admin gets exactly the
         // price they asked for instead of one that has been scaled away underneath them.
-        if (target.Active)
+        if (target.InPool)
         {
-            var poolTarget = ListedWeightTarget();
             var othersTarget = poolTarget - target.InitialShare * target.PriceMultiplier;
             var othersSum = 0f;
 
             foreach (var company in _companies)
             {
-                if (company.Active && company != target)
+                if (company.InPool && company != target)
                     othersSum += company.InitialShare * company.PriceMultiplier;
             }
 
@@ -575,7 +567,7 @@ public sealed class StockCompanySystem : EntitySystem
                 var scale = othersTarget / othersSum;
                 foreach (var company in _companies)
                 {
-                    if (company.Active && company != target)
+                    if (company.InPool && company != target)
                         company.PriceMultiplier = Math.Clamp(company.PriceMultiplier * scale, MinMultiplier, MaxMultiplier);
                 }
             }
@@ -710,12 +702,15 @@ public sealed class StockCompanyData
     public readonly bool Neutral;
 
     /// <summary>
-    /// Whether this company's faction is actually fielded this round. A company that is not is held
-    /// completely out of the market: its price is frozen, it neither funds nor receives redistribution,
-    /// and it is not offered for trade. Otherwise an absent faction would drift upward for free every
-    /// time the present ones took losses, which is money for nothing.
+    /// Listed and offered for trade. A delisted company is held completely out of the market: its price
+    /// is frozen, it neither funds nor receives redistribution, and it cannot be bought or sold.
     /// </summary>
     public bool Active = true;
+
+    // listed but its faction isn't fielded this round: tradable at a frozen price, out of the pool
+    public bool Frozen;
+
+    public bool InPool => Active && !Frozen;
 
     /// <summary>
     /// The authoritative state. Price is this times <see cref="BasePrice"/>; share is derived from it.
