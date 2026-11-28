@@ -166,9 +166,7 @@ public sealed class PokerTableSystem : EntitySystem
             p.Status = p.Stack > 0 ? PokerPlayerStatus.Active : PokerPlayerStatus.Folded;
         }
 
-        // Everyone left in comp.Players is funded - the RemoveAll at the top of this method saw to that - so the
-        // seats are indexed directly. Deriving the blinds from a filtered copy and then applying the result
-        // modulo comp.Players.Count only lined up because the two lists happened to be identical.
+        // broke players got removed above so seats index straight into Players
         if (comp.Players.Count < 2)
         {
             EndRound(uid, comp);

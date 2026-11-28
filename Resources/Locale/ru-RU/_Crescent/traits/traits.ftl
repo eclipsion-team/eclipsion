@@ -32,3 +32,15 @@ trait-name-OldTaypani = Древнетайпанский
 trait-description-OldTaypani = Созданный из отчаяния и постоянной миграции — Древнетайпанский — это язык, происходящий от различных диалектов унати и атириан. Иногда глоттальный и гортанный, говорение на этом языке является знаком благочестия в кругах Матроны и признаком нищеты для многих.
 trait-name-American = Американский
 trait-description-American = Смесь различных древних языков, происходящих со Старой Терры, на котором говорят жители Нового Американского Протектората.
+trait-name-LowImperialRival = { trait-name-LowImperial } (язык врага)
+trait-description-LowImperialRival = [color=orange]Язык вашего заклятого врага. Мало кто из ваших его учит, поэтому он стоит вдвое дороже.[/color]
+    { trait-description-LowImperial }
+trait-name-DocktaRival = { trait-name-Dockta } (язык врага)
+trait-description-DocktaRival = [color=orange]Язык вашего заклятого врага. Мало кто из ваших его учит, поэтому он стоит вдвое дороже.[/color]
+    { trait-description-Dockta }
+trait-name-FreespeakRival = { trait-name-Freespeak } (язык врага)
+trait-description-FreespeakRival = [color=orange]Язык вашего заклятого врага. Мало кто из ваших его учит, поэтому он стоит вдвое дороже.[/color]
+    { trait-description-Freespeak }
+trait-name-KaishagoRival = { trait-name-Kaishago } (язык врага)
+trait-description-KaishagoRival = [color=orange]Язык вашего заклятого врага. Мало кто из ваших его учит, поэтому он стоит вдвое дороже.[/color]
+    { trait-description-Kaishago }

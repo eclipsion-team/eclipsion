@@ -1,3 +1,5 @@
+# faction languages. your own faction already speaks it, the sworn enemy (DSM <-> NCWL, SHI <-> TFSC)
+# can only take the Rival version which costs double
 - type: trait
   id: LowImperial
   category: TraitsSpeechLanguages
@@ -6,12 +8,18 @@
     - !type:FactionRequirement
       inverted: true
       factionID: DSM
+    - !type:FactionRequirement
+      inverted: true
+      factionID: NCWL
     - !type:CharacterTraitRequirement
       inverted: true
       traits:
         - Dockta
+        - DocktaRival
         - Freespeak
+        - FreespeakRival
         - Kaishago
+        - KaishagoRival
   functions:
     - !type:TraitModifyLanguages
       languagesSpoken:
@@ -19,16 +27,28 @@
       languagesUnderstood:
         - LowImperial
 
-#- type: trait
-#  id: HighImperial
-#  category: TraitsSpeechLanguages
-#  points: -6
-#  functions:
-#    - !type:TraitModifyLanguages
-#      languagesSpoken:
-#        - HighImperial
-#      languagesUnderstood:
-#        - HighImperial
+- type: trait
+  id: LowImperialRival
+  category: TraitsSpeechLanguages
+  points: -6
+  requirements:
+    - !type:FactionRequirement
+      factionID: NCWL
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - Dockta
+        - DocktaRival
+        - Freespeak
+        - FreespeakRival
+        - Kaishago
+        - KaishagoRival
+  functions:
+    - !type:TraitModifyLanguages
+      languagesSpoken:
+        - LowImperial
+      languagesUnderstood:
+        - LowImperial
 
 - type: trait
   id: Dockta
@@ -38,12 +58,41 @@
     - !type:FactionRequirement
       inverted: true
       factionID: NCWL
+    - !type:FactionRequirement
+      inverted: true
+      factionID: DSM
     - !type:CharacterTraitRequirement
       inverted: true
       traits:
         - LowImperial
+        - LowImperialRival
         - Freespeak
+        - FreespeakRival
         - Kaishago
+        - KaishagoRival
+  functions:
+    - !type:TraitModifyLanguages
+      languagesSpoken:
+        - Dockta
+      languagesUnderstood:
+        - Dockta
+
+- type: trait
+  id: DocktaRival
+  category: TraitsSpeechLanguages
+  points: -6
+  requirements:
+    - !type:FactionRequirement
+      factionID: DSM
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - LowImperial
+        - LowImperialRival
+        - Freespeak
+        - FreespeakRival
+        - Kaishago
+        - KaishagoRival
   functions:
     - !type:TraitModifyLanguages
       languagesSpoken:
@@ -59,12 +108,41 @@
     - !type:FactionRequirement
       inverted: true
       factionID: TFSC
+    - !type:FactionRequirement
+      inverted: true
+      factionID: SHI
     - !type:CharacterTraitRequirement
       inverted: true
       traits:
         - LowImperial
+        - LowImperialRival
         - Dockta
+        - DocktaRival
         - Kaishago
+        - KaishagoRival
+  functions:
+    - !type:TraitModifyLanguages
+      languagesSpoken:
+        - Freespeak
+      languagesUnderstood:
+        - Freespeak
+
+- type: trait
+  id: FreespeakRival
+  category: TraitsSpeechLanguages
+  points: -6
+  requirements:
+    - !type:FactionRequirement
+      factionID: SHI
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - LowImperial
+        - LowImperialRival
+        - Dockta
+        - DocktaRival
+        - Kaishago
+        - KaishagoRival
   functions:
     - !type:TraitModifyLanguages
       languagesSpoken:
@@ -80,18 +158,58 @@
     - !type:FactionRequirement
       inverted: true
       factionID: SHI
+    - !type:FactionRequirement
+      inverted: true
+      factionID: TFSC
     - !type:CharacterTraitRequirement
       inverted: true
       traits:
         - LowImperial
+        - LowImperialRival
         - Dockta
+        - DocktaRival
         - Freespeak
+        - FreespeakRival
   functions:
     - !type:TraitModifyLanguages
       languagesSpoken:
         - Kaishago
       languagesUnderstood:
         - Kaishago
+
+- type: trait
+  id: KaishagoRival
+  category: TraitsSpeechLanguages
+  points: -6
+  requirements:
+    - !type:FactionRequirement
+      factionID: TFSC
+    - !type:CharacterTraitRequirement
+      inverted: true
+      traits:
+        - LowImperial
+        - LowImperialRival
+        - Dockta
+        - DocktaRival
+        - Freespeak
+        - FreespeakRival
+  functions:
+    - !type:TraitModifyLanguages
+      languagesSpoken:
+        - Kaishago
+      languagesUnderstood:
+        - Kaishago
+
+#- type: trait
+#  id: HighImperial
+#  category: TraitsSpeechLanguages
+#  points: -6
+#  functions:
+#    - !type:TraitModifyLanguages
+#      languagesSpoken:
+#        - HighImperial
+#      languagesUnderstood:
+#        - HighImperial
 
 - type: trait
   id: Clarizian

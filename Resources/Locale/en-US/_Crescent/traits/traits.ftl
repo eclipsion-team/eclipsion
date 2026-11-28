@@ -41,6 +41,18 @@ trait-description-OldTaypani = Formed out of desperation and constant migration 
 
 trait-name-American = American
 trait-description-American = An amalgamation of various ancient languages originating from Old Terra, spoken by those of the New American Protectorate.
+trait-name-LowImperialRival = { trait-name-LowImperial } (Enemy Tongue)
+trait-description-LowImperialRival = [color = orange]The language of your sworn enemy. Few of your people ever learn it, so it costs double.[/color]
+    { trait-description-LowImperial }
+trait-name-DocktaRival = { trait-name-Dockta } (Enemy Tongue)
+trait-description-DocktaRival = [color = orange]The language of your sworn enemy. Few of your people ever learn it, so it costs double.[/color]
+    { trait-description-Dockta }
+trait-name-FreespeakRival = { trait-name-Freespeak } (Enemy Tongue)
+trait-description-FreespeakRival = [color = orange]The language of your sworn enemy. Few of your people ever learn it, so it costs double.[/color]
+    { trait-description-Freespeak }
+trait-name-KaishagoRival = { trait-name-Kaishago } (Enemy Tongue)
+trait-description-KaishagoRival = [color = orange]The language of your sworn enemy. Few of your people ever learn it, so it costs double.[/color]
+    { trait-description-Kaishago }
 
 character-flag-requirement = You must {$inverted ->
     [true] not have

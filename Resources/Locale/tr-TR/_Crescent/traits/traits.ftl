@@ -32,6 +32,18 @@ trait-name-OldTaypani = Eski Taypanca
 trait-description-OldTaypani = Çaresizlik ve sürekli göç içinde şekillenen Eski Taypanca, çeşitli Unathi ve Atyria lehçelerinden türemiş bir dildir. Zaman zaman gırtlaksı ve boğuk olan bu dili konuşmak, Arabet çevrelerinde dindarlığın, pek çokları içinse yoksulluğun işaretidir.
 trait-name-American = Amerikanca
 trait-description-American = Eski Terra kökenli çeşitli kadim dillerin bir karışımı; Yeni Amerikan Himayesi halkı tarafından konuşulur.
+trait-name-LowImperialRival = { trait-name-LowImperial } (Düşman Dili)
+trait-description-LowImperialRival = [color = orange]Yeminli düşmanının dili. Halkından pek azı bunu öğrenir, bu yüzden iki kat pahalıdır.[/color]
+    { trait-description-LowImperial }
+trait-name-DocktaRival = { trait-name-Dockta } (Düşman Dili)
+trait-description-DocktaRival = [color = orange]Yeminli düşmanının dili. Halkından pek azı bunu öğrenir, bu yüzden iki kat pahalıdır.[/color]
+    { trait-description-Dockta }
+trait-name-FreespeakRival = { trait-name-Freespeak } (Düşman Dili)
+trait-description-FreespeakRival = [color = orange]Yeminli düşmanının dili. Halkından pek azı bunu öğrenir, bu yüzden iki kat pahalıdır.[/color]
+    { trait-description-Freespeak }
+trait-name-KaishagoRival = { trait-name-Kaishago } (Düşman Dili)
+trait-description-KaishagoRival = [color = orange]Yeminli düşmanının dili. Halkından pek azı bunu öğrenir, bu yüzden iki kat pahalıdır.[/color]
+    { trait-description-Kaishago }
 character-flag-requirement = [color=red]Belirli bir şeyi[/color] {$inverted ->
     [true] yapmamış olmalısın
     *[other] yapmış olmalısın

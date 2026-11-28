@@ -1265,8 +1265,9 @@ public sealed class WarfrontSystem : EntitySystem
         if (won)
             to.Hold -= 1;
 
-        // one won battle rarely takes a sector, the defenders have to be worn down first
-        if (won && to.Hold <= 0)
+        // one won battle rarely takes a sector, the defenders have to be worn down first.
+        // with nobody left in it there is nothing to hold it though
+        if (won && (to.Hold <= 0 || to.Units.Count == 0))
         {
             Retreat(toId, to);
             RetreatShips(toId, to);

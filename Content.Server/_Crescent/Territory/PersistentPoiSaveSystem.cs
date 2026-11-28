@@ -295,11 +295,28 @@ public sealed class PersistentPoiSaveSystem : EntitySystem
                 continue;
             }
 
-            if (TrySave(grid))
-                saved++;
+            try
+            {
+                if (TrySave(grid))
+                    saved++;
+            }
+            catch (Exception e)
+            {
+                Log.Error($"Exception while saving persistent territory '{grid.Comp.Key}': {e}");
+            }
         }
 
         return saved;
+    }
+
+    // server going down mid round never hits PostRound
+    public void SaveOnShutdown()
+    {
+        if (_ticker.RunLevel != GameRunLevel.InRound || _savedThisRound)
+            return;
+
+        Log.Info("Server is shutting down mid-round, saving persistent territories.");
+        SaveAll();
     }
 
     public bool IsHeld(string key)

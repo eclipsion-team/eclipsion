@@ -1,4 +1,5 @@
 using Content.Server._Crescent.LagMonitor;
+using Content.Server._Crescent.Territory;
 using Content.Server.Acz;
 using Content.Server.Administration;
 using Content.Server.Administration.Logs;
@@ -184,6 +185,21 @@ namespace Content.Server.Entry
                     _playTimeTracking?.Update();
                     break;
             }
+        }
+
+        public override void Shutdown()
+        {
+            // entities still exist here, the engine cleans them up after the mod shutdown
+            try
+            {
+                _sysMan?.GetEntitySystem<PersistentPoiSaveSystem>().SaveOnShutdown();
+            }
+            catch (Exception e)
+            {
+                Logger.GetSawmill("territory").Error($"Failed to save persistent territories on shutdown: {e}");
+            }
+
+            base.Shutdown();
         }
 
         protected override void Dispose(bool disposing)

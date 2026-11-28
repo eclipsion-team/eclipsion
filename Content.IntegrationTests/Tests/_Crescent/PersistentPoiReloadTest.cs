@@ -1,6 +1,8 @@
 using System.Numerics;
 using Content.Server._Crescent.Territory;
+using Content.Server.GameTicking;
 using Content.Server.Power.EntitySystems;
+using Content.Shared.GameTicking;
 using Content.Shared.Audio;
 using Content.Shared.Gravity;
 using Content.Shared.Power.Generator;
@@ -112,6 +114,59 @@ public sealed class PersistentPoiReloadTest
             Assert.That(gens, Is.EqualTo(1));
 
             mapSystem.DeleteMap(pausedMap);
+            saves.Reset(key);
+        });
+
+        await pair.CleanReturnAsync();
+    }
+
+    [Test]
+    public async Task MidRoundShutdownSavesTerritory()
+    {
+        await using var pair = await PoolManager.GetServerClient(new PoolSettings { Dirty = true, DummyTicker = false });
+        var server = pair.Server;
+        var entMan = server.EntMan;
+        var mapSystem = server.System<SharedMapSystem>();
+        var saves = server.System<PersistentPoiSaveSystem>();
+        var ticker = server.System<GameTicker>();
+        var key = $"shutdown-test-{Guid.NewGuid():N}";
+
+        EntityUid grid = default;
+        EntityUid? loaded = null;
+
+        await server.WaitAssertion(() =>
+        {
+            Assert.That(ticker.RunLevel, Is.EqualTo(GameRunLevel.InRound));
+
+            mapSystem.CreateMap(out var mapId);
+            var gridEnt = mapSystem.CreateGridEntity(mapId);
+            grid = gridEnt.Owner;
+            var plating = server.ResolveDependency<ITileDefinitionManager>()["Plating"];
+            mapSystem.SetTile(gridEnt, Vector2i.Zero, new Tile(plating.TileId));
+            mapSystem.SetTile(gridEnt, new Vector2i(1, 0), new Tile(plating.TileId));
+            saves.MarkPersistent(grid, key);
+
+            // built after the natives were stamped, like a player build
+            entMan.SpawnEntity("SolarPanelUraniumPersistentPoi", new EntityCoordinates(grid, 1.5f, 0.5f));
+
+            saves.SaveOnShutdown();
+            entMan.DeleteEntity(grid);
+
+            mapSystem.CreateMap(out var fresh, runMapInit: false);
+            Assert.That(saves.TryLoad(fresh, key, 1, new ResPath("/Maps/none.yml"), Vector2.Zero, out loaded), Is.True,
+                "nothing was saved on shutdown");
+
+            var panels = 0;
+            var query = entMan.AllEntityQueryEnumerator<TransformComponent, MetaDataComponent>();
+            while (query.MoveNext(out _, out var xform, out var meta))
+            {
+                if (xform.GridUid == loaded && meta.EntityPrototype?.ID == "SolarPanelUraniumPersistentPoi")
+                    panels++;
+            }
+
+            Assert.That(panels, Is.EqualTo(1));
+
+            mapSystem.DeleteMap(fresh);
             saves.Reset(key);
         });
 
