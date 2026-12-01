@@ -186,6 +186,7 @@ ui-options-function-show-escape-menu = Показать игровое меню
 ui-options-function-escape-context = Закрыть окно или показать игровое меню
 ui-options-function-take-screenshot = Сделать скриншот
 ui-options-function-take-screenshot-no-ui = Сделать скриншот (без интерфейса)
+ui-options-function-toggle-cinematic-mode = Кинематографический режим (скрыть интерфейс, оставить реплики)
 ui-options-function-toggle-fullscreen = Переключить полноэкранный режим
 ui-options-function-editor-place-object = Разместить объект
 ui-options-function-editor-cancel-place = Отменить размещение

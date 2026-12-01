@@ -2,6 +2,7 @@ using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using System.Text;
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Robust.Shared.ContentPack;
 using Robust.Shared.Network;
 using Robust.Shared.Player;
@@ -104,11 +105,8 @@ internal sealed partial class ChatManager
 
     private void LoadSootProtocols()
     {
-        try
+        var result = SaveFiles.Read(_resources.UserData, SootProtocolSavePath, _sawmill, json =>
         {
-            if (!_resources.UserData.TryReadAllText(SootProtocolSavePath, out var json))
-                return;
-
             var data = JsonSerializer.Deserialize<Dictionary<Guid, SootProtocolEntry>>(json)
                 ?? throw new JsonException("Missing Soot Contingency Protocol entries.");
 
@@ -116,25 +114,13 @@ internal sealed partial class ChatManager
             {
                 _sootProtocol[new NetUserId(user)] = entry;
             }
+        });
 
-            PruneExpiredSootProtocols();
-            _sawmill.Info($"Loaded {_sootProtocol.Count} Soot Contingency Protocol entries.");
-        }
-        catch (Exception e)
-        {
-            _sawmill.Error($"Failed to load Soot Contingency Protocol entries: {e}");
+        if (result != SaveRead.Loaded)
+            return;
 
-            try
-            {
-                var broken = SootProtocolSavePath.WithName($"soot_contingency_protocol.broken-{DateTime.UtcNow:yyyyMMddHHmmss}.json");
-                _resources.UserData.Rename(SootProtocolSavePath, broken);
-                _sawmill.Error($"Moved the unreadable file to {broken}.");
-            }
-            catch (Exception renameError)
-            {
-                _sawmill.Error($"Couldn't move the unreadable Soot Contingency Protocol file aside: {renameError}");
-            }
-        }
+        PruneExpiredSootProtocols();
+        _sawmill.Info($"Loaded {_sootProtocol.Count} Soot Contingency Protocol entries.");
     }
 
     private void SaveSootProtocols()
@@ -142,7 +128,7 @@ internal sealed partial class ChatManager
         try
         {
             var data = _sootProtocol.ToDictionary(kv => kv.Key.UserId, kv => kv.Value);
-            _resources.UserData.WriteAllText(SootProtocolSavePath, JsonSerializer.Serialize(data));
+            SaveFiles.Write(_resources.UserData, SootProtocolSavePath, JsonSerializer.Serialize(data));
         }
         catch (Exception e)
         {

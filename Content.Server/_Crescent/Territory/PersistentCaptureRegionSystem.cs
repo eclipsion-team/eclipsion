@@ -1,6 +1,7 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Server.Chat.Managers;
 using Content.Server.DoAfter;
 using Content.Server.PointCannons;
@@ -1135,11 +1136,8 @@ public sealed class PersistentCaptureRegionSystem : EntitySystem
         _owners.Clear();
         _customNames.Clear();
 
-        try
+        SaveFiles.Read(_resources.UserData, SavePath, Log, json =>
         {
-            if (!_resources.UserData.Exists(SavePath) || !_resources.UserData.TryReadAllText(SavePath, out var json))
-                return;
-
             var data = JsonSerializer.Deserialize<CaptureRegionSaveData>(json);
             if (data is null || data.Version != SaveVersion)
                 return;
@@ -1155,11 +1153,7 @@ public sealed class PersistentCaptureRegionSystem : EntitySystem
                 if (!string.IsNullOrWhiteSpace(region) && !string.IsNullOrWhiteSpace(name))
                     _customNames[region.Trim()] = name.Trim();
             }
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load persistent capture regions: {e}");
-        }
+        });
     }
 
     private void Save()
@@ -1175,9 +1169,7 @@ public sealed class PersistentCaptureRegionSystem : EntitySystem
             foreach (var (region, owner) in _owners)
                 data.Owners[region] = owner;
 
-            var path = SavePath;
-            _resources.UserData.CreateDir(path.Directory);
-            _resources.UserData.WriteAllText(path, JsonSerializer.Serialize(data));
+            SaveFiles.Write(_resources.UserData, SavePath, JsonSerializer.Serialize(data));
         }
         catch (Exception e)
         {

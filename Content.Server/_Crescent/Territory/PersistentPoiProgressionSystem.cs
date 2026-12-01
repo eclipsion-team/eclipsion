@@ -1,5 +1,6 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Server.Popups;
 using Content.Server.Stack;
 using Content.Shared._Crescent.HullrotFaction;
@@ -943,11 +944,8 @@ public sealed class PersistentPoiProgressionSystem : EntitySystem
     {
         _progress.Clear();
 
-        try
+        SaveFiles.Read(_resources.UserData, SavePath, Log, json =>
         {
-            if (!_resources.UserData.Exists(SavePath) || !_resources.UserData.TryReadAllText(SavePath, out var json))
-                return;
-
             var data = JsonSerializer.Deserialize<TerritoryProgressSaveData>(json);
             if (data is null || data.Version != SaveVersion)
                 return;
@@ -957,11 +955,7 @@ public sealed class PersistentPoiProgressionSystem : EntitySystem
                 if (!string.IsNullOrWhiteSpace(regionId))
                     _progress[regionId.Trim()] = progress;
             }
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load territory progress: {e}");
-        }
+        });
     }
 
     private void Save()
@@ -974,9 +968,7 @@ public sealed class PersistentPoiProgressionSystem : EntitySystem
                 data.Territories[regionId] = progress;
             }
 
-            var path = SavePath;
-            _resources.UserData.CreateDir(path.Directory);
-            _resources.UserData.WriteAllText(path, JsonSerializer.Serialize(data));
+            SaveFiles.Write(_resources.UserData, SavePath, JsonSerializer.Serialize(data));
         }
         catch (Exception e)
         {

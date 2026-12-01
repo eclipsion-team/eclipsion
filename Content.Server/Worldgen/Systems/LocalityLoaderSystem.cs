@@ -10,9 +10,19 @@ public sealed class LocalityLoaderSystem : BaseWorldSystem
 {
     [Dependency] private readonly TransformSystem _xformSys = default!;
 
+    // every tick was too much
+    private const float CheckInterval = 0.25f;
+    private float _sinceCheck;
+
     /// <inheritdoc />
     public override void Update(float frameTime)
     {
+        _sinceCheck += frameTime;
+        if (_sinceCheck < CheckInterval)
+            return;
+
+        _sinceCheck = 0f;
+
         var e = EntityQueryEnumerator<LocalityLoaderComponent, TransformComponent>();
         var loadedQuery = GetEntityQuery<LoadedChunkComponent>();
         var xformQuery = GetEntityQuery<TransformComponent>();

@@ -2,7 +2,11 @@ using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using System.Numerics;
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
+using Content.Server.Disposal.Unit.Components;
 using Content.Server.GameTicking;
+using Content.Server.Kitchen.Components;
+using Content.Server.Power.Components;
 using Content.Server.Shuttles.Systems;
 using Content.Server.Storage.Components;
 using Content.Shared._Crescent.Territory;
@@ -13,6 +17,8 @@ using Content.Shared.Follower.Components;
 using Content.Shared.Fluids.Components;
 using Content.Shared.GameTicking;
 using Content.Shared.Ghost;
+using Content.Shared.Hands.Components;
+using Content.Shared.Inventory;
 using Content.Shared.Item;
 using Content.Shared.Mind.Components;
 using Content.Shared.Mobs.Components;
@@ -96,28 +102,40 @@ public sealed class PersistentPoiSaveSystem : EntitySystem
         [NotNullWhen(true)] out EntityUid? grid)
     {
         grid = null;
-        var savePath = GetSavePath(key);
 
-        if (_resources.UserData.Exists(savePath))
+        // try the backup too
+        foreach (var savePath in new[] { GetSavePath(key), GetBackupPath(key) })
         {
-            switch (TryLoadSave(map, key, version, savePath, position, out var saved))
+            if (!_resources.UserData.Exists(savePath))
+                continue;
+
+            var backup = savePath != GetSavePath(key);
+            var result = TryLoadSave(map, key, version, savePath, position, out var saved);
+            if (result == SaveLoadResult.Loaded && saved != null)
             {
-                case SaveLoadResult.Loaded when saved != null:
-                    grid = saved;
-                    return true;
+                if (backup)
+                    Log.Warning($"Persistent territory '{key}' had no usable save, it was loaded from the one before.");
 
-                case SaveLoadResult.Superseded:
-                    Log.Info($"Persistent territory '{key}' was saved against an older version of its map; it starts " +
-                             "over from the new one.");
-                    Archive(key, "superseded");
-                    break;
-
-                case SaveLoadResult.Failed:
-                    Log.Error($"Persistent territory '{key}' could not be loaded from its save and starts over from " +
-                              "its map file. The save was set aside for inspection.");
-                    Archive(key, "broken");
-                    break;
+                grid = saved;
+                return true;
             }
+
+            if (result == SaveLoadResult.Superseded)
+            {
+                Log.Info($"Persistent territory '{key}' was saved against an older version of its map; it starts " +
+                         "over from the new one.");
+                if (backup)
+                    SetAside(savePath, GetArchivePath(key, "supersededbak"));
+                else
+                    Archive(key, "superseded");
+                break;
+            }
+
+            Log.Error($"Persistent territory '{key}' could not be loaded from {savePath}. It was set aside for inspection.");
+            if (backup)
+                SetAside(savePath, GetArchivePath(key, "brokenbak"));
+            else
+                Archive(key, "broken", withBackup: false);
         }
 
         if (!_mapLoader.TryLoadGrid(map, mapPath, out var fresh, offset: position))
@@ -263,7 +281,8 @@ public sealed class PersistentPoiSaveSystem : EntitySystem
                 _held.Clear();
                 break;
 
-            case GameRunLevel.PostRound:
+            // end of post round, before cleanup
+            case GameRunLevel.PreRoundLobby when !_savedThisRound && ev.Old is GameRunLevel.InRound or GameRunLevel.PostRound:
                 SaveAll();
                 break;
         }
@@ -309,13 +328,13 @@ public sealed class PersistentPoiSaveSystem : EntitySystem
         return saved;
     }
 
-    // server going down mid round never hits PostRound
+    // shutdown before the lobby
     public void SaveOnShutdown()
     {
-        if (_ticker.RunLevel != GameRunLevel.InRound || _savedThisRound)
+        if (_ticker.RunLevel is not (GameRunLevel.InRound or GameRunLevel.PostRound) || _savedThisRound)
             return;
 
-        Log.Info("Server is shutting down mid-round, saving persistent territories.");
+        Log.Info("Server is shutting down before the round end save, saving persistent territories.");
         SaveAll();
     }
 
@@ -378,15 +397,7 @@ public sealed class PersistentPoiSaveSystem : EntitySystem
                 return false;
             }
 
-            if (userData.Exists(current))
-            {
-                if (userData.Exists(previous))
-                    userData.Delete(previous);
-
-                userData.Rename(current, previous);
-            }
-
-            userData.Rename(temporary, current);
+            SaveFiles.Swap(userData, temporary, current, previous);
         }
         catch (Exception e)
         {
@@ -497,8 +508,14 @@ public sealed class PersistentPoiSaveSystem : EntitySystem
 
         if (_container.TryGetContainingContainer((uid, null, null), out var container))
         {
+            // loot stashed in appliances
             return HasComp<EntityStorageComponent>(container.Owner) ||
                    HasComp<StorageComponent>(container.Owner) ||
+                   TryComp<DisposalUnitComponent>(container.Owner, out var disposal) && container == disposal.Container ||
+                   TryComp<MicrowaveComponent>(container.Owner, out var microwave) && container == microwave.Storage ||
+                   TryComp<ChargerComponent>(container.Owner, out var charger) && container.ID == charger.SlotId ||
+                   // loot map npcs picked up
+                   HasComp<HandsComponent>(container.Owner) || HasComp<InventoryComponent>(container.Owner) ||
                    HasComp<PersistentPoiFurnishingComponent>(container.Owner) && HasComp<ItemComponent>(uid);
         }
 
@@ -535,8 +552,11 @@ public sealed class PersistentPoiSaveSystem : EntitySystem
 
     public bool Reset(string key)
     {
-        if (!_index.ContainsKey(key) && !_resources.UserData.Exists(GetSavePath(key)) && !IsLoaded(key))
+        if (!_index.ContainsKey(key) && !_resources.UserData.Exists(GetSavePath(key)) &&
+            !_resources.UserData.Exists(GetBackupPath(key)) && !IsLoaded(key))
+        {
             return false;
+        }
 
         Archive(key, "reset");
         _held.Add(key);
@@ -631,15 +651,20 @@ public sealed class PersistentPoiSaveSystem : EntitySystem
         return SaveDirectory / $"{key}.{reason}-{DateTime.UtcNow:yyyyMMdd-HHmmss}.yml";
     }
 
-    private void Archive(string key, string reason)
+    private void Archive(string key, string reason, bool withBackup = true)
     {
         var userData = _resources.UserData;
         var current = GetSavePath(key);
+        var backup = GetBackupPath(key);
 
         try
         {
             if (userData.Exists(current))
                 userData.Rename(current, GetArchivePath(key, reason));
+
+            // or it loads from the backup
+            if (withBackup && userData.Exists(backup))
+                userData.Rename(backup, GetArchivePath(key, reason + "bak"));
         }
         catch (Exception e)
         {
@@ -650,15 +675,24 @@ public sealed class PersistentPoiSaveSystem : EntitySystem
             SaveIndex();
     }
 
+    private void SetAside(ResPath path, ResPath to)
+    {
+        try
+        {
+            _resources.UserData.Rename(path, to);
+        }
+        catch (Exception e)
+        {
+            Log.Error($"Failed to set aside {path}: {e}");
+        }
+    }
+
     private void LoadIndex()
     {
         _index.Clear();
 
-        try
+        SaveFiles.Read(_resources.UserData, IndexPath, Log, json =>
         {
-            if (!_resources.UserData.Exists(IndexPath) || !_resources.UserData.TryReadAllText(IndexPath, out var json))
-                return;
-
             var data = JsonSerializer.Deserialize<PersistentPoiIndexData>(json);
             if (data is null || data.Version != IndexVersion)
                 return;
@@ -668,11 +702,7 @@ public sealed class PersistentPoiSaveSystem : EntitySystem
                 if (!string.IsNullOrWhiteSpace(key))
                     _index[key.Trim()] = entry;
             }
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load the persistent territory index: {e}");
-        }
+        });
     }
 
     private void SaveIndex()
@@ -685,8 +715,7 @@ public sealed class PersistentPoiSaveSystem : EntitySystem
                 data.Pois[key] = entry;
             }
 
-            _resources.UserData.CreateDir(SaveDirectory);
-            _resources.UserData.WriteAllText(IndexPath, JsonSerializer.Serialize(data));
+            SaveFiles.Write(_resources.UserData, IndexPath, JsonSerializer.Serialize(data));
         }
         catch (Exception e)
         {

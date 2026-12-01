@@ -55,11 +55,12 @@ public sealed class OracleSystem : EntitySystem
                     comp.LastDesiredPrototype = last;
             }
 
-            if (_timing.CurTime >= comp.NextBarkTime)
+            // nothing picked yet
+            if (comp.DesiredPrototype is { } desired && _timing.CurTime >= comp.NextBarkTime)
             {
                 comp.NextBarkTime = _timing.CurTime + comp.BarkDelay;
 
-                var message = Loc.GetString(_random.Pick(comp.DemandMessages), ("item", comp.DesiredPrototype.Name)).ToUpper();
+                var message = Loc.GetString(_random.Pick(comp.DemandMessages), ("item", desired.Name)).ToUpper();
                 _chat.TrySendInGameICMessage(uid, message, InGameICChatType.Speak, false);
             }
         }
@@ -77,11 +78,12 @@ public sealed class OracleSystem : EntitySystem
     private void OnInteractHand(Entity<OracleComponent> oracle, ref InteractHandEvent args)
     {
         if (!HasComp<PsionicComponent>(args.User) || HasComp<PsionicInsulationComponent>(args.User)
-            || !TryComp<ActorComponent>(args.User, out var actor))
+            || !TryComp<ActorComponent>(args.User, out var actor)
+            || oracle.Comp.DesiredPrototype is not { } desired)
             return;
 
         SendTelepathicInfo(oracle, actor.PlayerSession.Channel,
-            Loc.GetString("oracle-current-item", ("item", oracle.Comp.DesiredPrototype.Name)), HasComp<PsychognomistComponent>(args.User));
+            Loc.GetString("oracle-current-item", ("item", desired.Name)), HasComp<PsychognomistComponent>(args.User));
 
         if (oracle.Comp.LastDesiredPrototype != null)
             SendTelepathicInfo(oracle, actor.PlayerSession.Channel,
@@ -96,7 +98,7 @@ public sealed class OracleSystem : EntitySystem
         if (HasComp<MobStateComponent>(args.Used) || !TryComp<MetaDataComponent>(args.Used, out var meta) || meta.EntityPrototype == null)
             return;
 
-        var requestValid = IsCorrectItem(meta.EntityPrototype, oracle.Comp.DesiredPrototype);
+        var requestValid = oracle.Comp.DesiredPrototype != null && IsCorrectItem(meta.EntityPrototype, oracle.Comp.DesiredPrototype);
         var updateRequest = true;
 
         if (oracle.Comp.LastDesiredPrototype != null &&

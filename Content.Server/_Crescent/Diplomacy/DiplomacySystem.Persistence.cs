@@ -1,5 +1,6 @@
 using System.Linq;
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Shared._Crescent.Diplomacy;
 using Robust.Shared.ContentPack;
 using Robust.Shared.Utility;
@@ -29,11 +30,8 @@ public sealed partial class DiplomacySystem
 
     private void LoadOverrides()
     {
-        try
+        SaveFiles.Read(_res.UserData, SavePath, Log, json =>
         {
-            if (!_res.UserData.TryReadAllText(SavePath, out var json))
-                return;
-
             var saved = JsonSerializer.Deserialize<IffDiplomacySaveData>(json);
             if (saved is null || saved.Version != SaveVersion)
                 return;
@@ -44,11 +42,7 @@ public sealed partial class DiplomacySystem
                 if (Enum.TryParse<Relations>(relation, out var parsed))
                     _overrides[key] = parsed;
             }
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load IFF diplomacy: {e}");
-        }
+        });
     }
 
     /// <summary>Replays the saved overrides onto a freshly built matrix. Factions that no longer exist are dropped.</summary>
@@ -77,7 +71,7 @@ public sealed partial class DiplomacySystem
             foreach (var (key, relation) in _overrides)
                 data.Relations[key] = relation.ToString();
 
-            _res.UserData.WriteAllText(SavePath, JsonSerializer.Serialize(data));
+            SaveFiles.Write(_res.UserData, SavePath, JsonSerializer.Serialize(data));
         }
         catch (Exception e)
         {

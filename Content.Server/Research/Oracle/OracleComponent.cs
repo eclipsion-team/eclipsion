@@ -39,7 +39,7 @@ public sealed partial class OracleComponent : Component
         RejectDelay = TimeSpan.FromSeconds(10);
 
     [ViewVariables(VVAccess.ReadWrite)]
-    public EntityPrototype DesiredPrototype = default!;
+    public EntityPrototype? DesiredPrototype;
 
     [ViewVariables(VVAccess.ReadWrite)]
     public EntityPrototype? LastDesiredPrototype = default!;

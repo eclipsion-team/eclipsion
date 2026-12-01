@@ -1,4 +1,5 @@
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Shared.GameTicking;
 using Robust.Shared.ContentPack;
 using Robust.Shared.Network;
@@ -58,6 +59,12 @@ public sealed class FactionTreasurySystem : EntitySystem
         });
 
         Load();
+    }
+
+    public override void Shutdown()
+    {
+        base.Shutdown();
+        Save();
     }
 
     /// <summary>Current balance for a faction (0 if the faction has never banked anything).</summary>
@@ -204,11 +211,8 @@ public sealed class FactionTreasurySystem : EntitySystem
 
     private void Load()
     {
-        try
+        SaveFiles.Read(_res.UserData, SavePath, Log, json =>
         {
-            if (!_res.UserData.TryReadAllText(SavePath, out var json))
-                return;
-
             var loaded = JsonSerializer.Deserialize<Dictionary<string, int>>(json);
             if (loaded is null)
                 return;
@@ -216,11 +220,7 @@ public sealed class FactionTreasurySystem : EntitySystem
             _balances.Clear();
             foreach (var (faction, balance) in loaded)
                 _balances[faction] = Math.Max(0, balance);
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load faction treasury balances: {e}");
-        }
+        });
     }
 
     private void Save()
@@ -231,8 +231,7 @@ public sealed class FactionTreasurySystem : EntitySystem
 
         try
         {
-            var json = JsonSerializer.Serialize(_balances);
-            _res.UserData.WriteAllText(SavePath, json);
+            SaveFiles.Write(_res.UserData, SavePath, JsonSerializer.Serialize(_balances));
             _dirty = false;
         }
         catch (Exception e)

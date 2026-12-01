@@ -1,4 +1,5 @@
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Server.Bank;
 using Content.Server.CartridgeLoader;
 using Content.Server.Preferences.Managers;
@@ -98,30 +99,25 @@ public sealed class TaypanAidSystem : EntitySystem
 
     private void Load()
     {
-        try
+        var result = SaveFiles.Read(_resources.UserData, SavePath, Log, json =>
         {
-            if (_resources.UserData.TryReadAllText(SavePath, out var json))
-            {
-                _grants = JsonSerializer.Deserialize<Dictionary<Guid, int>>(json)
-                    ?? throw new JsonException("Missing Taypan aid grant counts.");
-                if (_grants.Values.Any(count => count < 0 || count > MaximumGrants))
-                    throw new JsonException("Invalid Taypan aid grant count.");
-            }
+            var grants = JsonSerializer.Deserialize<Dictionary<Guid, int>>(json)
+                ?? throw new JsonException("Missing Taypan aid grant counts.");
+            if (grants.Values.Any(count => count < 0 || count > MaximumGrants))
+                throw new JsonException("Invalid Taypan aid grant count.");
 
-            _loaded = true;
-        }
-        catch (Exception e)
-        {
-            // Keep aid disabled rather than resetting existing players' allowances on a corrupt file.
-            Log.Error($"Failed to load Taypan aid grants: {e}");
-        }
+            _grants = grants;
+        });
+
+        // broken file, keep aid off
+        _loaded = result != SaveRead.Broken;
     }
 
     private bool Save()
     {
         try
         {
-            _resources.UserData.WriteAllText(SavePath, JsonSerializer.Serialize(_grants));
+            SaveFiles.Write(_resources.UserData, SavePath, JsonSerializer.Serialize(_grants));
             return true;
         }
         catch (Exception e)

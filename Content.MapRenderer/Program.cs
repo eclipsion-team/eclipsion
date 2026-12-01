@@ -9,7 +9,9 @@ using Content.IntegrationTests;
 using Content.MapRenderer.Painters;
 using Content.Server.Maps;
 using Newtonsoft.Json;
+using Robust.Shared.ContentPack;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Utility;
 using SixLabors.ImageSharp;
 using SixLabors.ImageSharp.Formats.Webp;
 
@@ -105,24 +107,24 @@ namespace Content.MapRenderer
 
             if (arguments.ArgumentsAreFileNames)
             {
-                Console.WriteLine("Retrieving map ids by map file names...");
+                Console.WriteLine("Looking up map files...");
 
-                Console.Write("Fetching map prototypes... ");
                 await using var pair = await PoolManager.GetServerClient();
-                var mapPrototypes = pair.Server
-                    .ResolveDependency<IPrototypeManager>()
-                    .EnumeratePrototypes<GameMapPrototype>()
+                var files = pair.Server
+                    .ResolveDependency<IResourceManager>()
+                    .ContentFindFiles(new ResPath("/Maps/"))
+                    .Where(x => x.Extension == "yml")
                     .ToArray();
-                Console.WriteLine("[Done]");
 
+                // grid files don't load through a game map
                 var ids = new List<string>();
 
-                foreach (var mapPrototype in mapPrototypes)
+                foreach (var file in files)
                 {
-                    if (arguments.Maps.Contains(mapPrototype.MapPath.Filename))
+                    if (arguments.Maps.Contains(file.Filename))
                     {
-                        ids.Add(mapPrototype.ID);
-                        Console.WriteLine($"Found map: {mapPrototype.MapName}");
+                        ids.Add(file.ToString());
+                        Console.WriteLine($"Found map file: {file}");
                     }
                 }
 
@@ -146,16 +148,18 @@ namespace Content.MapRenderer
             var mapNames = new List<string>();
             foreach (var map in arguments.Maps)
             {
+                // named after the file
+                var name = map.StartsWith('/') ? Path.GetFileNameWithoutExtension(map) : map;
                 Console.WriteLine($"Painting map {map}");
 
                 var mapViewerData = new MapViewerData
                 {
-                    Id = map,
-                    Name = Thread.CurrentThread.CurrentCulture.TextInfo.ToTitleCase(map)
+                    Id = name,
+                    Name = Thread.CurrentThread.CurrentCulture.TextInfo.ToTitleCase(name)
                 };
 
                 mapViewerData.ParallaxLayers.Add(LayerGroup.DefaultParallax());
-                var directory = Path.Combine(arguments.OutputPath, map);
+                var directory = Path.Combine(arguments.OutputPath, name);
 
                 var i = 0;
                 try
@@ -191,7 +195,7 @@ namespace Content.MapRenderer
 
                         grid.Dispose();
 
-                        mapViewerData.Grids.Add(new GridLayer(renderedGrid, Path.Combine(map, Path.GetFileName(savePath))));
+                        mapViewerData.Grids.Add(new GridLayer(renderedGrid, Path.Combine(name, Path.GetFileName(savePath))));
 
                         mapNames.Add(fileName);
                         i++;
@@ -207,7 +211,7 @@ namespace Content.MapRenderer
                 if (arguments.ExportViewerJson)
                 {
                     var json = JsonConvert.SerializeObject(mapViewerData);
-                    await File.WriteAllTextAsync(Path.Combine(arguments.OutputPath, map, "map.json"), json);
+                    await File.WriteAllTextAsync(Path.Combine(arguments.OutputPath, name, "map.json"), json);
                 }
             }
 

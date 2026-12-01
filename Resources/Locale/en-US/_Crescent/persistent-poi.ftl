@@ -163,7 +163,7 @@ persistent-poi-production-examine-status = Status: [color=cornflowerblue]{ $stat
 persistent-poi-production-examine-stored = It holds [color=cornflowerblue]{ $stored }/{ $max }[/color] finished batches.
 persistent-poi-production-examine-power = It draws [color=orange]{ $kw } kW[/color] from the medium-voltage cable under it while it works.
 persistent-poi-production-nothing-stored = There is nothing to dispense yet.
-persistent-poi-production-round-over = The round is over and the territory has been saved. The works take no more orders until the next round.
+persistent-poi-production-round-over = The round is over. The works take no more orders until the next round.
 persistent-poi-production-decommissioned = { CAPITALIZE($works) } is dismantled.
 persistent-poi-production-output-entry = { $count }x { $item }
 

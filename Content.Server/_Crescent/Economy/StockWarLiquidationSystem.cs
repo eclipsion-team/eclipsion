@@ -69,6 +69,10 @@ public sealed class StockWarLiquidationSystem : EntitySystem
             if (!string.Equals(member.Faction, holderFaction, StringComparison.OrdinalIgnoreCase))
                 continue;
 
+            // nobody in it, done on next spawn
+            if (!_players.TryGetSessionByEntity(uid, out _))
+                continue;
+
             Liquidate(uid, portfolio, companyId);
         }
     }

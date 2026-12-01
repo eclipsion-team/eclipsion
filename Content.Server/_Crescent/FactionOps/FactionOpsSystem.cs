@@ -1,6 +1,7 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Server._Crescent.Diplomacy;
 using Content.Server._Crescent.Economy;
 using Content.Server._Crescent.Retinue;
@@ -1226,25 +1227,18 @@ public sealed partial class FactionOpsSystem : EntitySystem
 
     private void Load()
     {
-        try
+        SaveFiles.Read(_res.UserData, SavePath, Log, json =>
         {
-            if (_res.UserData.TryReadAllText(SavePath, out var json) &&
-                JsonSerializer.Deserialize<OpsSave>(json, Json) is { Version: 1 } saved)
-            {
+            if (JsonSerializer.Deserialize<OpsSave>(json, Json) is { Version: 1 } saved)
                 _save = saved;
-            }
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load faction operations: {e}");
-        }
+        });
     }
 
     private void Save()
     {
         try
         {
-            _res.UserData.WriteAllText(SavePath, JsonSerializer.Serialize(_save, Json));
+            SaveFiles.Write(_res.UserData, SavePath, JsonSerializer.Serialize(_save, Json));
         }
         catch (Exception e)
         {

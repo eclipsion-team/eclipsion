@@ -1,6 +1,7 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Server._Crescent.FactionOps;
 using Content.Server._Crescent.Taxation;
 using Content.Server._Crescent.Territory;
@@ -1790,18 +1791,11 @@ public sealed class WarfrontSystem : EntitySystem
 
     private void Load()
     {
-        try
+        SaveFiles.Read(_res.UserData, SavePath, Log, json =>
         {
-            if (_res.UserData.TryReadAllText(SavePath, out var json) &&
-                JsonSerializer.Deserialize<WarfrontSave>(json, Json) is { Version: 2 } saved)
-            {
+            if (JsonSerializer.Deserialize<WarfrontSave>(json, Json) is { Version: 2 } saved)
                 _save = saved;
-            }
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load the warfront: {e}");
-        }
+        });
 
         // the map changed under the save, start it over
         var known = _proto.EnumeratePrototypes<WarSectorPrototype>().Select(proto => proto.ID).ToHashSet();
@@ -1821,7 +1815,7 @@ public sealed class WarfrontSystem : EntitySystem
     {
         try
         {
-            _res.UserData.WriteAllText(SavePath, JsonSerializer.Serialize(_save, Json));
+            SaveFiles.Write(_res.UserData, SavePath, JsonSerializer.Serialize(_save, Json));
         }
         catch (Exception e)
         {

@@ -8,12 +8,14 @@ using Content.Server.Maps;
 using Robust.Client.GameObjects;
 using Robust.Server.GameObjects;
 using Robust.Server.Player;
+using Robust.Shared.EntitySerialization.Systems;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Maths;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
+using Robust.Shared.Utility;
 using SixLabors.ImageSharp;
 using SixLabors.ImageSharp.PixelFormats;
 using SixLabors.ImageSharp.Processing;
@@ -27,14 +29,23 @@ namespace Content.MapRenderer.Painters
             var stopwatch = new Stopwatch();
             stopwatch.Start();
 
-            await using var pair = await PoolManager.GetServerClient(new PoolSettings
-            {
-                DummyTicker = false,
-                Connected = true,
-                Fresh = true,
-                // Seriously whoever made MapPainter use GameMapPrototype I wish you step on a lego one time.
-                Map = map,
-            });
+            // -f file, load it directly
+            var isFile = map.StartsWith('/');
+
+            await using var pair = await PoolManager.GetServerClient(isFile
+                ? new PoolSettings
+                {
+                    Connected = true,
+                    Fresh = true,
+                }
+                : new PoolSettings
+                {
+                    DummyTicker = false,
+                    Connected = true,
+                    Fresh = true,
+                    // Seriously whoever made MapPainter use GameMapPrototype I wish you step on a lego one time.
+                    Map = map,
+                });
 
             var server = pair.Server;
             var client = pair.Client;
@@ -62,8 +73,15 @@ namespace Content.MapRenderer.Painters
 
             var sMapManager = server.System<SharedMapSystem>();
 
-            var tilePainter = new TilePainter(client, server);
-            var entityPainter = new GridPainter(client, server);
+            // painters after the load
+            TilePainter tilePainter = null!;
+            GridPainter entityPainter = null!;
+            if (!isFile)
+            {
+                tilePainter = new TilePainter(client, server);
+                entityPainter = new GridPainter(client, server);
+            }
+
             Entity<MapGridComponent>[] grids = null!;
             var xformQuery = sEntityManager.GetEntityQuery<TransformComponent>();
             var xformSystem = sEntityManager.System<SharedTransformSystem>();
@@ -77,7 +95,26 @@ namespace Content.MapRenderer.Painters
                     sEntityManager.DeleteEntity(playerEntity.Value);
                 }
 
-                var mapId = sEntityManager.System<GameTicker>().DefaultMap;
+                MapId mapId;
+                if (isFile)
+                {
+                    var loader = sEntityManager.System<MapLoaderSystem>();
+                    var path = new ResPath(map);
+                    sMapManager.CreateMap(out mapId);
+                    // grid first, else whole map
+                    if (!loader.TryLoadGrid(mapId, path, out _))
+                    {
+                        if (loader.TryLoadMap(path, out var loaded, out _))
+                            mapId = loaded.Value.Comp.MapId;
+                        else
+                            Console.WriteLine($"Could not load {map} as a grid or a map");
+                    }
+                }
+                else
+                {
+                    mapId = sEntityManager.System<GameTicker>().DefaultMap;
+                }
+
                 grids = sMapManager.GetAllGrids(mapId).ToArray();
 
                 foreach (var (uid, _) in grids)
@@ -89,6 +126,12 @@ namespace Content.MapRenderer.Painters
 
             await pair.RunTicksSync(10);
             await Task.WhenAll(client.WaitIdleAsync(), server.WaitIdleAsync());
+
+            if (isFile)
+            {
+                tilePainter = new TilePainter(client, server);
+                entityPainter = new GridPainter(client, server);
+            }
 
             foreach (var (uid, grid) in grids)
             {

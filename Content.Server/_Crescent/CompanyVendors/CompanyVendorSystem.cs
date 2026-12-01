@@ -1,5 +1,6 @@
 using System.Linq;
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Server._Crescent.Diplomacy;
 using Content.Server.DoAfter;
 using Content.Server.GameTicking;
@@ -517,11 +518,8 @@ public sealed class CompanyVendorSystem : EntitySystem
 
     private void Load()
     {
-        try
+        SaveFiles.Read(_resources.UserData, SavePath, Log, json =>
         {
-            if (!_resources.UserData.TryReadAllText(SavePath, out var json))
-                return;
-
             var data = JsonSerializer.Deserialize<CompanyVendorSaveData>(json);
             if (data is null || data.Version != SaveVersion)
                 return;
@@ -532,11 +530,7 @@ public sealed class CompanyVendorSystem : EntitySystem
                 if (!string.IsNullOrWhiteSpace(key) && !string.IsNullOrWhiteSpace(record.Prototype))
                     _records[key] = record;
             }
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load company vendors: {e}");
-        }
+        });
     }
 
     private void Save()
@@ -544,7 +538,7 @@ public sealed class CompanyVendorSystem : EntitySystem
         try
         {
             var data = new CompanyVendorSaveData { Version = SaveVersion, Machines = new(_records) };
-            _resources.UserData.WriteAllText(SavePath, JsonSerializer.Serialize(data));
+            SaveFiles.Write(_resources.UserData, SavePath, JsonSerializer.Serialize(data));
         }
         catch (Exception e)
         {

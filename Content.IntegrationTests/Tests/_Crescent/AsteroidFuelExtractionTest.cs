@@ -120,7 +120,7 @@ public sealed class AsteroidFuelExtractionTest
         });
 
         // Allow LocalityLoaderSystem to populate the asteroid.
-        await pair.RunTicksSync(5);
+        await pair.RunTicksSync(10);
 
         await server.WaitPost(() =>
         {

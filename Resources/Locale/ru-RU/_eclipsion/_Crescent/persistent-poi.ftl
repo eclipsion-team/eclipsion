@@ -145,7 +145,7 @@ persistent-poi-production-examine-status = Состояние: [color=cornflower
 persistent-poi-production-examine-stored = В нём [color=cornflowerblue]{ $stored }/{ $max }[/color] готовых партий.
 persistent-poi-production-examine-power = Во время работы берёт [color=orange]{ $kw } кВт[/color] из кабеля среднего напряжения под собой.
 persistent-poi-production-nothing-stored = Выдавать пока нечего.
-persistent-poi-production-round-over = Раунд окончен, территория сохранена. До следующего раунда цеха заказов не принимают.
+persistent-poi-production-round-over = Раунд окончен. До следующего раунда цеха заказов не принимают.
 persistent-poi-production-decommissioned = { CAPITALIZE($works) } разобран.
 persistent-poi-production-ui-title = Производство территории
 persistent-poi-production-ui-capability = Производство

@@ -143,7 +143,7 @@ persistent-poi-production-examine-status = Durum: [color=cornflowerblue]{ $statu
 persistent-poi-production-examine-stored = İçinde [color=cornflowerblue]{ $stored }/{ $max }[/color] hazır parti var.
 persistent-poi-production-examine-power = Çalışırken altındaki orta gerilim kablosundan [color=orange]{ $kw } kW[/color] çeker.
 persistent-poi-production-nothing-stored = Henüz teslim edilecek bir şey yok.
-persistent-poi-production-round-over = Raunt bitti ve bölge kaydedildi. Tesisler sonraki raunda kadar emir almaz.
+persistent-poi-production-round-over = Raunt bitti. Tesisler sonraki raunda kadar emir almaz.
 persistent-poi-production-decommissioned = { CAPITALIZE($works) } söküldü.
 persistent-poi-production-output-entry = { $count }x { $item }
 

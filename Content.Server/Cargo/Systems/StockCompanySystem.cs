@@ -1,5 +1,6 @@
 using System.Linq;
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Shared.Cargo.Cartridges;
 using Content.Shared.GameTicking;
 using Robust.Shared.ContentPack;
@@ -97,6 +98,12 @@ public sealed class StockCompanySystem : EntitySystem
 
         EnsureInitialized();
         Load();
+    }
+
+    public override void Shutdown()
+    {
+        base.Shutdown();
+        Save();
     }
 
     private void OnRoundRestart(RoundRestartCleanupEvent ev)
@@ -612,11 +619,8 @@ public sealed class StockCompanySystem : EntitySystem
 
     private void Load()
     {
-        try
+        var result = SaveFiles.Read(_res.UserData, SavePath, Log, json =>
         {
-            if (!_res.UserData.TryReadAllText(SavePath, out var json))
-                return;
-
             var saved = JsonSerializer.Deserialize<StockMarketSaveData>(json);
             if (saved is null || saved.Version != SaveVersion)
                 return;
@@ -639,18 +643,17 @@ public sealed class StockCompanySystem : EntitySystem
                         company.PriceHistory.Add(price);
                 }
             }
+        });
 
-            Normalize();
+        if (result != SaveRead.Loaded)
+            return;
 
-            foreach (var company in _companies)
-            {
-                if (company.PriceHistory.Count == 0)
-                    company.PriceHistory.Add(company.CurrentPrice);
-            }
-        }
-        catch (Exception e)
+        Normalize();
+
+        foreach (var company in _companies)
         {
-            Log.Error($"Failed to load stock market state: {e}");
+            if (company.PriceHistory.Count == 0)
+                company.PriceHistory.Add(company.CurrentPrice);
         }
     }
 
@@ -672,7 +675,7 @@ public sealed class StockCompanySystem : EntitySystem
                 };
             }
 
-            _res.UserData.WriteAllText(SavePath, JsonSerializer.Serialize(data));
+            SaveFiles.Write(_res.UserData, SavePath, JsonSerializer.Serialize(data));
             _dirty = false;
         }
         catch (Exception e)

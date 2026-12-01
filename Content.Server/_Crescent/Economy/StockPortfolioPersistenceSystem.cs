@@ -1,4 +1,5 @@
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Server.Preferences.Managers;
 using Content.Shared.Bank.Components;
 using Content.Shared.Cargo.Components;
@@ -66,6 +67,12 @@ public sealed class StockPortfolioPersistenceSystem : EntitySystem
         Load();
     }
 
+    public override void Shutdown()
+    {
+        base.Shutdown();
+        Save();
+    }
+
     private void OnRoundRestart(RoundRestartCleanupEvent ev)
     {
         // Mobs are about to be deleted; capture anything that has not been written back yet.
@@ -90,6 +97,13 @@ public sealed class StockPortfolioPersistenceSystem : EntitySystem
 
         if (!TryGetKey(userId, out var key))
             return;
+
+        // old body of the same character stops saving
+        foreach (var (mob, mobKey) in _mobKeys.ToList())
+        {
+            if (mob != uid && mobKey == key)
+                _mobKeys.Remove(mob);
+        }
 
         // Pinned even when there is nothing to restore, so shares bought later this round are still filed
         // against the character that bought them rather than whatever slot is selected at flush time.
@@ -195,11 +209,8 @@ public sealed class StockPortfolioPersistenceSystem : EntitySystem
 
     private void Load()
     {
-        try
+        SaveFiles.Read(_res.UserData, SavePath, Log, json =>
         {
-            if (!_res.UserData.TryReadAllText(SavePath, out var json))
-                return;
-
             var saved = JsonSerializer.Deserialize<StockPortfolioSaveData>(json);
             if (saved is null || saved.Version != SaveVersion)
                 return;
@@ -207,11 +218,7 @@ public sealed class StockPortfolioPersistenceSystem : EntitySystem
             _portfolios.Clear();
             foreach (var (key, stored) in saved.Portfolios)
                 _portfolios[key] = stored;
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load stock portfolios: {e}");
-        }
+        });
     }
 
     private void Save()
@@ -228,7 +235,7 @@ public sealed class StockPortfolioPersistenceSystem : EntitySystem
                 Portfolios = new Dictionary<string, StoredPortfolio>(_portfolios),
             };
 
-            _res.UserData.WriteAllText(SavePath, JsonSerializer.Serialize(data));
+            SaveFiles.Write(_res.UserData, SavePath, JsonSerializer.Serialize(data));
             _dirty = false;
         }
         catch (Exception e)

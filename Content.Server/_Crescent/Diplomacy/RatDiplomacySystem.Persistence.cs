@@ -1,5 +1,6 @@
 using System.Linq;
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Shared._Crescent.Diplomacy;
 using Content.Shared.GameTicking;
 using Robust.Shared.ContentPack;
@@ -45,15 +46,17 @@ public sealed partial class RatDiplomacySystem
 
     private void Load()
     {
+        FactionDiplomacySaveData? saved = null;
+        SaveFiles.Read(_res.UserData, SavePath, Log, json =>
+        {
+            saved = JsonSerializer.Deserialize<FactionDiplomacySaveData>(json);
+        });
+
+        if (saved is null || saved.Version != SaveVersion)
+            return;
+
         try
         {
-            if (!_res.UserData.TryReadAllText(SavePath, out var json))
-                return;
-
-            var saved = JsonSerializer.Deserialize<FactionDiplomacySaveData>(json);
-            if (saved is null || saved.Version != SaveVersion)
-                return;
-
             _loading = true;
 
             foreach (var (key, relation) in saved.Relations)
@@ -111,7 +114,7 @@ public sealed partial class RatDiplomacySystem
                 }
             }
 
-            _res.UserData.WriteAllText(SavePath, JsonSerializer.Serialize(data));
+            SaveFiles.Write(_res.UserData, SavePath, JsonSerializer.Serialize(data));
         }
         catch (Exception e)
         {

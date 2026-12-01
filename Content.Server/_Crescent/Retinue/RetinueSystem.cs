@@ -1,6 +1,7 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Server._Crescent.FactionOps;
 using Content.Server._Crescent.NPC;
 using Content.Server._Crescent.NpcSquad;
@@ -990,18 +991,11 @@ public sealed partial class RetinueSystem : EntitySystem
 
     private void Load()
     {
-        try
+        SaveFiles.Read(_res.UserData, SavePath, Log, json =>
         {
-            if (_res.UserData.TryReadAllText(SavePath, out var json) &&
-                JsonSerializer.Deserialize<RetinueSave>(json, Json) is { Version: 1 } saved)
-            {
+            if (JsonSerializer.Deserialize<RetinueSave>(json, Json) is { Version: 1 } saved)
                 _save = saved;
-            }
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load retinues: {e}");
-        }
+        });
 
         // nobody is walking around after a restart
         foreach (var data in _save.Retinues.Values)
@@ -1037,7 +1031,7 @@ public sealed partial class RetinueSystem : EntitySystem
 
         try
         {
-            _res.UserData.WriteAllText(SavePath, JsonSerializer.Serialize(_save, Json));
+            SaveFiles.Write(_res.UserData, SavePath, JsonSerializer.Serialize(_save, Json));
             _dirty = false;
         }
         catch (Exception e)

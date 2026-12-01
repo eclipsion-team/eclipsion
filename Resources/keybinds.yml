@@ -478,6 +478,9 @@ binds:
   type: State
   key: F2
   mod1: Shift
+- function: ToggleCinematicMode
+  type: State
+  key: F9
 - function: GuiTabNavigateNext
   type: State
   key: Tab

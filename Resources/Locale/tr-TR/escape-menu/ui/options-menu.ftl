@@ -206,6 +206,7 @@ ui-options-function-show-escape-menu = Oyun menüsünü aç/kapat
 ui-options-function-escape-context = Son pencereyi kapat ya da oyun menüsünü aç/kapat
 ui-options-function-take-screenshot = Ekran görüntüsü al
 ui-options-function-take-screenshot-no-ui = Ekran görüntüsü al (arayüzsüz)
+ui-options-function-toggle-cinematic-mode = Sinematik mod (arayüzü gizle, konuşma balonları kalsın)
 ui-options-function-toggle-fullscreen = Tam ekranı aç/kapat
 ui-options-function-editor-place-object = Nesne yerleştir
 ui-options-function-editor-cancel-place = Yerleştirmeyi iptal et

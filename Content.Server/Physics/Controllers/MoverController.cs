@@ -23,8 +23,11 @@ public sealed class MoverController : SharedMoverController
 
     private Dictionary<EntityUid, (ShuttleComponent, List<(EntityUid, PilotComponent, InputMoverComponent, TransformComponent)>)> _shuttlePilots = new();
 
+    private EntityQuery<ActorComponent> _actorQuery;
+
     public override void Initialize() {
         base.Initialize();
+        _actorQuery = GetEntityQuery<ActorComponent>();
         SubscribeLocalEvent<RelayInputMoverComponent, PlayerAttachedEvent>(OnRelayPlayerAttached);
         SubscribeLocalEvent<RelayInputMoverComponent, PlayerDetachedEvent>(OnRelayPlayerDetached);
         SubscribeLocalEvent<InputMoverComponent, PlayerAttachedEvent>(OnPlayerAttached);
@@ -118,6 +121,10 @@ public sealed class MoverController : SharedMoverController
                 continue;
             }
 
+            // skip idle npcs
+            if (!body.Awake && !HasInput(mover) && !_actorQuery.HasComp(uid) && !RelayTargetQuery.HasComp(uid))
+                continue;
+
             HandleMobMovement(uid,
                 mover,
                 physicsUid,
@@ -129,6 +136,14 @@ public sealed class MoverController : SharedMoverController
         HandleShuttlePilot(frameTime);
 
         HandleShuttleMovement(frameTime);
+    }
+
+    // same as GetVelocityInput, walk toggle doesnt count
+    private bool HasInput(InputMoverComponent mover)
+    {
+        return (mover.HeldMoveButtons & MoveButtons.AnyDirection) != 0 ||
+               Timing.CurTick <= mover.LastInputTick &&
+               (mover.CurTickWalkMovement != Vector2.Zero || mover.CurTickSprintMovement != Vector2.Zero);
     }
 
     // Mono: make ShuttleInput

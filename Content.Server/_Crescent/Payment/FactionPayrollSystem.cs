@@ -1,4 +1,5 @@
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Server.Administration.Logs;
 using Content.Server.Bank;
 using Content.Server.Crescent.Dispenser;
@@ -82,6 +83,12 @@ public sealed class FactionPayrollSystem : EntitySystem
         SubscribeLocalEvent<RoundRestartCleanupEvent>(_ => Save());
 
         Load();
+    }
+
+    public override void Shutdown()
+    {
+        base.Shutdown();
+        Save();
     }
 
     /// <summary>Standing salary for a member, or null if they aren't on the faction's payroll.</summary>
@@ -247,11 +254,8 @@ public sealed class FactionPayrollSystem : EntitySystem
 
     private void Load()
     {
-        try
+        SaveFiles.Read(_res.UserData, SavePath, Log, json =>
         {
-            if (!_res.UserData.TryReadAllText(SavePath, out var json))
-                return;
-
             var loaded = JsonSerializer.Deserialize<Dictionary<string, Dictionary<string, PayrollEntry>>>(json);
             if (loaded is null)
                 return;
@@ -267,11 +271,7 @@ public sealed class FactionPayrollSystem : EntitySystem
                     _rosters.GetOrNew(faction)[new NetUserId(guid)] = entry;
                 }
             }
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load faction payroll: {e}");
-        }
+        });
     }
 
     private void Save()
@@ -293,7 +293,7 @@ public sealed class FactionPayrollSystem : EntitySystem
                 dto[faction] = inner;
             }
 
-            _res.UserData.WriteAllText(SavePath, JsonSerializer.Serialize(dto));
+            SaveFiles.Write(_res.UserData, SavePath, JsonSerializer.Serialize(dto));
             _dirty = false;
         }
         catch (Exception e)

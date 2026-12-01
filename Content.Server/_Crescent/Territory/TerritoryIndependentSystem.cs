@@ -1,4 +1,5 @@
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Content.Server.Administration.Logs;
 using Content.Server.Popups;
 using Content.Shared._Crescent.HullrotFaction;
@@ -261,11 +262,8 @@ public sealed class TerritoryIndependentSystem : EntitySystem
         _owners.Clear();
         _highest = 0;
 
-        try
+        SaveFiles.Read(_resources.UserData, SavePath, Log, json =>
         {
-            if (!_resources.UserData.Exists(SavePath) || !_resources.UserData.TryReadAllText(SavePath, out var json))
-                return;
-
             var data = JsonSerializer.Deserialize<Dictionary<Guid, string>>(json);
             foreach (var (user, owner) in data ?? new())
             {
@@ -276,11 +274,7 @@ public sealed class TerritoryIndependentSystem : EntitySystem
                 if (int.TryParse(owner.AsSpan(PersistentTerritoryFactions.IndependentFaction.Length), out var number))
                     _highest = Math.Max(_highest, number);
             }
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load independent territory owners: {e}");
-        }
+        });
 
         LoadMembers();
     }
@@ -289,22 +283,15 @@ public sealed class TerritoryIndependentSystem : EntitySystem
     {
         _members.Clear();
 
-        try
+        SaveFiles.Read(_resources.UserData, MembersPath, Log, json =>
         {
-            if (!_resources.UserData.Exists(MembersPath) || !_resources.UserData.TryReadAllText(MembersPath, out var json))
-                return;
-
             var data = JsonSerializer.Deserialize<Dictionary<Guid, IndependentMember>>(json);
             foreach (var (user, member) in data ?? new())
             {
                 if (PersistentTerritoryFactions.IsIndependent(member.Owner))
                     _members[new NetUserId(user)] = member;
             }
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load independent territory members: {e}");
-        }
+        });
     }
 
     private void SaveMembers()
@@ -315,8 +302,7 @@ public sealed class TerritoryIndependentSystem : EntitySystem
             foreach (var (user, member) in _members)
                 data[user.UserId] = member;
 
-            _resources.UserData.CreateDir(MembersPath.Directory);
-            _resources.UserData.WriteAllText(MembersPath, JsonSerializer.Serialize(data));
+            SaveFiles.Write(_resources.UserData, MembersPath, JsonSerializer.Serialize(data));
         }
         catch (Exception e)
         {
@@ -332,8 +318,7 @@ public sealed class TerritoryIndependentSystem : EntitySystem
             foreach (var (user, owner) in _owners)
                 data[user.UserId] = owner;
 
-            _resources.UserData.CreateDir(SavePath.Directory);
-            _resources.UserData.WriteAllText(SavePath, JsonSerializer.Serialize(data));
+            SaveFiles.Write(_resources.UserData, SavePath, JsonSerializer.Serialize(data));
         }
         catch (Exception e)
         {

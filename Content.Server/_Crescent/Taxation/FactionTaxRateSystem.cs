@@ -1,4 +1,5 @@
 using System.Text.Json;
+using Content.Server._Crescent.Misc;
 using Robust.Shared.ContentPack;
 using Robust.Shared.Utility;
 
@@ -71,11 +72,8 @@ public sealed class FactionTaxRateSystem : EntitySystem
 
     private void Load()
     {
-        try
+        SaveFiles.Read(_res.UserData, SavePath, Log, json =>
         {
-            if (!_res.UserData.TryReadAllText(SavePath, out var json))
-                return;
-
             var saved = JsonSerializer.Deserialize<FactionTaxRateSaveData>(json);
             if (saved is null || saved.Version != SaveVersion)
                 return;
@@ -86,11 +84,7 @@ public sealed class FactionTaxRateSystem : EntitySystem
                 if (!string.IsNullOrEmpty(faction))
                     _rates[faction] = rates;
             }
-        }
-        catch (Exception e)
-        {
-            Log.Error($"Failed to load faction tax rates: {e}");
-        }
+        });
     }
 
     /// <summary>
@@ -102,7 +96,7 @@ public sealed class FactionTaxRateSystem : EntitySystem
         try
         {
             var data = new FactionTaxRateSaveData { Version = SaveVersion, Factions = _rates };
-            _res.UserData.WriteAllText(SavePath, JsonSerializer.Serialize(data));
+            SaveFiles.Write(_res.UserData, SavePath, JsonSerializer.Serialize(data));
         }
         catch (Exception e)
         {
