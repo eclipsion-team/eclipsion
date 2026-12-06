@@ -173,7 +173,7 @@
   - CorpsecSHI
   - EmployeeSHI
   - MedtechSHI
-  #- BoardHRSHI
+  - BoardHRSHI
   - HosSHI
   editorHidden: false
 

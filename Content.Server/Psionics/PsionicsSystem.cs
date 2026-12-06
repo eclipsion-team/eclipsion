@@ -81,7 +81,9 @@ public sealed class PsionicsSystem : EntitySystem
     {
         // Not on ComponentStartup: during map load the saved action isn't started yet, and maps
         // saved before MapInit would otherwise carry a stray action entity.
-        _skillTreeSystem.InitializeTreeAction(uid, component);
+        // telegnosis projections are throwaway bodies, their own tree just showed telepathy and hid the real one
+        if (!HasComp<TelegnosticProjectionComponent>(uid))
+            _skillTreeSystem.InitializeTreeAction(uid, component);
         CheckPowerCost(uid, component);
         GenerateAvailablePowers(component);
     }

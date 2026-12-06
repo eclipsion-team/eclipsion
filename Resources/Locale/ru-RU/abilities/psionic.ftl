@@ -34,6 +34,7 @@ glimmer-event-awakened-prefix = пробужденный { $entity }
 noospheric-zap-seize = Вас парализует!
 noospheric-zap-seize-potential-regained = Вас парализует! Похоже, некоторые ментальные блоки тоже исчезли.
 mindswap-trapped = Похоже, вы застряли в этом сосуде.
+mindswap-return-blocked = Что-то не пускает вас обратно в это тело.
 telegnostic-trapped-entity-name = разорванная телегностическая проекция
 telegnostic-trapped-entity-desc = Его многочисленные глаза выражают печаль.
 psionic-burns-up = { CAPITALIZE($item) } сгорает от вспышек странной энергии!

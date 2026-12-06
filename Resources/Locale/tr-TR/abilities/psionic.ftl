@@ -34,6 +34,7 @@ glimmer-event-awakened-prefix = uyanmış {$entity}
 noospheric-zap-seize = Kasılıyorsun!
 noospheric-zap-seize-potential-regained = Kasılıyorsun! Bazı zihinsel engeller de ortadan kalkmış gibi.
 mindswap-trapped = Görünüşe göre bu bedende mahsur kaldın.
+mindswap-return-blocked = Bir şey o bedene geri dönmeni engelliyor.
 telegnostic-trapped-entity-name = kopmuş telegnostik yansıma
 telegnostic-trapped-entity-desc = Çok sayıdaki gözü hüznünü ele veriyor.
 psionic-burns-up = {CAPITALIZE(THE($item))} tuhaf enerji arklarıyla yanıp kül oluyor!

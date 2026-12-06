@@ -179,6 +179,7 @@
   - type: Psionic
     removable: false
     roller: false
+    skillPoints: 0
     psychognomicDescriptors:
       - p-descriptor-liminal # because you arnt currently in your body
   - type: InnatePsionicPowers

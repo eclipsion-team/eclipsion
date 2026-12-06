@@ -51,7 +51,11 @@ namespace Content.Server.Abilities.Psionics
         private void OnPowerReturned(EntityUid uid, MindSwappedComponent component, MindSwapPowerReturnActionEvent args)
         {
             if (HasComp<PsionicInsulationComponent>(component.OriginalEntity) || HasComp<PsionicInsulationComponent>(uid))
+            {
+                // used to fail silently, players thought the power was just broken
+                _popupSystem.PopupEntity(Loc.GetString("mindswap-return-blocked"), uid, uid, Shared.Popups.PopupType.MediumCaution);
                 return;
+            }
 
             if (HasComp<MobStateComponent>(uid) && !_mobStateSystem.IsAlive(uid))
                 return;
